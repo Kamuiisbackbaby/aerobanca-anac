@@ -1,0 +1,632 @@
+[
+  {
+    "id": "PSS-01",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Fisiologia da Altitude — Lei de Boyle e Disbarismos",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma subida em cabine, com a redução da pressão atmosférica ambiente, os gases retidos nas cavidades corporais (ouvido médio, seios da face e trato gastrointestinal) tendem a se expandir. Esse fenômeno físico é regido pela:",
+    "options": [
+      "Lei de Ohm.",
+      "Lei de Boyle-Mariotte (a temperatura constante, o volume de um gás é inversamente proporcional à pressão).",
+      "Lei de Graham.",
+      "Lei da Inércia de Newton."
+    ],
+    "correct": 1,
+    "explanation": "Pela Lei de Boyle (P1·V1 = P2·V2), ao diminuir a pressão externa durante a subida, o volume do gás aprisionado aumenta (e durante a descida, comprime-se, podendo causar barotraumas se a tuba auditiva estiver obstruída).",
+    "referencia_normativa": "FAA PHAK Ch. 17 / Manual de Medicina Aeroespacial CMS",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-02",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Barotrauma Otológico (Aerotite) na Descida",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro resfriado sente dor aguda no ouvido durante a descida da aeronave para pouso. Qual manobra ajuda a equalizar a pressão do ouvido médio quando não há infecção purulenta nasal severa?",
+    "options": [
+      "Subir rapidamente para 40.000 pés.",
+      "Deglutir, bocejar, mascar ou executar suavemente a Manobra de Valsalva (soprar suavemente com o nariz pinçado e boca fechada para abrir a tuba auditiva).",
+      "Tampar ambos os ouvidos com algodão seco com força.",
+      "Prender a respiração por 2 minutos."
+    ],
+    "correct": 1,
+    "explanation": "Na descida, o ar precisa entrar pela tuba auditiva para equalizar o aumento de pressão externa; deglutir, bocejar ou Valsalva suave auxiliam a abertura tubária (para bebês, estimular sucção/mamadeira).",
+    "referencia_normativa": "Manual de Medicina Aeroespacial — Disbarismos",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-03",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Hipóxia — Definição e Tipos",
+    "difficulty": "Essencial",
+    "stem": "A condição fisiológica caracterizada pela deficiência de oxigênio suficiente nos tecidos corporais devido à queda da pressão parcial de oxigênio no ar inspirado em grandes altitudes denomina-se:",
+    "options": [
+      "Hipóxia Histotóxica.",
+      "Hipóxia Hipóxica (ou Hipobárica).",
+      "Hipóxia Anêmica.",
+      "Hipóxia Estagnante."
+    ],
+    "correct": 1,
+    "explanation": "Os 4 tipos de hipóxia são: Hipóxica (baixa pressão parcial de O2 na altitude), Hipêmica/Anêmica (baixa capacidade de transporte da hemoglobina, ex.: CO), Estagnante (má circulação) e Histotóxica (células impedidas de usar O2, ex.: álcool/cianeto).",
+    "referencia_normativa": "FAA PHAK Ch. 17 — Aeromedical Factors (Hypoxia)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-04",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Sintomas da Hipóxia",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que a hipóxia hipóxica é considerada insidiosa e traiçoeira para tripulantes?",
+    "options": [
+      "Porque sempre causa dor intensa imediata no estômago.",
+      "Porque seus primeiros sintomas incluem falsa sensação de euforia, comprometimento do julgamento crítico, tontura, cianose (lábios/unhas arroxeados) e visão em túnel, fazendo a vítima não perceber que está debilitada.",
+      "Porque provoca imediatamente febre acima de 40 °C.",
+      "Porque só ocorre abaixo do nível do mar."
+    ],
+    "correct": 1,
+    "explanation": "A hipóxia afeta o córtex cerebral rapidamente, causando euforia ou confusão mental que mascara a gravidade da própria incapacitação.",
+    "referencia_normativa": "FAA PHAK Ch. 17 — Hypoxia Symptoms",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-05",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Hiperventilação — Causas e Conduta",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro em crise aguda de ansiedade e medo de voar passa a respirar muito rápido e profundamente (hiperventilação), apresentando formigamento nas mãos/lábios e tontura por queda de gás carbônico (CO2) no sangue. A conduta correta é:",
+    "options": [
+      "Administrar adrenalina injetável.",
+      "Acalmar o passageiro, orientá-lo a respirar lenta e pausadamente (ou falar pausadamente em voz alta para regular o ritmo respiratório), restaurando o nível normal de CO2.",
+      "Forçá-lo a correr pelo corredor.",
+      "Administrar choque com o DEA."
+    ],
+    "correct": 1,
+    "explanation": "A hiperventilação elimina CO2 em excesso (alcalose respiratória). Como seus sintomas se parecem com hipóxia em cabine despressurizada, caso haja dúvida em altitude, administra-se O2 primeiro; em cabine pressurizada por ansiedade, acalmar e controlar a respiração resolve o quadro.",
+    "referencia_normativa": "FAA PHAK Ch. 17 / Manual de Primeiros Socorros a Bordo",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-06",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Doença Descompressiva (Lei de Henry)",
+    "difficulty": "Banca ANAC",
+    "stem": "Por qual motivo passageiros que praticaram mergulho autônomo (SCUBA) com ar comprimido devem aguardar pelo menos 12 a 24 horas antes de embarcar em um voo comercial?",
+    "options": [
+      "Para evitar enjoo por movimento apenas.",
+      "Pela Lei de Henry: a redução de pressão da cabine (~8.000 ft) pode liberar bolhas de nitrogênio dissolvidas no sangue e tecidos, causando Doença Descompressiva (bends, dor articular grave e embolia).",
+      "Para secar completamente o traje de mergulho.",
+      "Porque o sal impede a detecção de metais."
+    ],
+    "correct": 1,
+    "explanation": "A Lei de Henry governa a solubilidade dos gases em líquidos: subir em altitude após mergulho pode formar bolhas de nitrogênio na corrente sanguínea (aerembolismo / doença descompressiva).",
+    "referencia_normativa": "FAA PHAK Ch. 17 — Decompression Sickness After Scuba Diving",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-07",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Suporte Básico de Vida — RCP em Adulto",
+    "difficulty": "Essencial",
+    "stem": "Ao constatar que um passageiro adulto está inconsciente, sem resposta e sem respiração normal (parada cardiorrespiratória), qual é a relação padrão e técnica recomendada na RCP básica atual (AHA)?",
+    "options": [
+      "Apenas ventilar boca a boca sem comprimir o tórax.",
+      "Acionar socorro/DEA imediatamente e iniciar compressões torácicas contínuas no centro do peito (100 a 120/min, profundidade de 5 a 6 cm), na proporção de 30 compressões para 2 ventilações (com barreira/máscara pocket) ou compressões contínuas se sem via aérea.",
+      "Aplicar apenas tapinhas no rosto e oferecer água.",
+      "Realizar 5 compressões leves por minuto no abdômen."
+    ],
+    "correct": 1,
+    "explanation": "O protocolo AHA enfatiza compressões torácicas de alta qualidade (100–120 bpm, 5–6 cm em adultos, permitindo retorno completo do tórax) na razão 30:2 e aplicação precoce do DEA.",
+    "referencia_normativa": "Diretrizes AHA / Manual de Primeiros Socorros ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-08",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Uso do DEA (Desfibrilador Externo Automático)",
+    "difficulty": "Essencial",
+    "stem": "Em relação à segurança ao utilizar o DEA (Desfibrilador Externo Automático) a bordo em um passageiro em parada cardiorrespiratória:",
+    "options": [
+      "É proibido usar DEA em aeronaves metálicas.",
+      "Deve-se secar o tórax se molhado, posicionar as pás conforme o diagrama, afastar todas as pessoas ('Ninguém toca no paciente!') durante a análise de ritmo e disparo do choque, retomando as compressões logo em seguida.",
+      "Manter as mãos segurando os ombros do paciente durante o choque.",
+      "Aplicar o choque mesmo se a vítima estiver consciente e conversando."
+    ],
+    "correct": 1,
+    "explanation": "O DEA analisa o ritmo automaticamente e só libera choque se houver fibrilação ventricular/taquicardia sem pulso. Ninguém deve tocar na vítima durante análise e choque.",
+    "referencia_normativa": "RBAC 121.803 / Diretrizes AHA — DEA a Bordo",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-09",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Engasgo (OVACE) — Manobra de Heimlich",
+    "difficulty": "Essencial",
+    "stem": "Um passageiro adulto consciente levanta-se levando as mãos ao pescoço (sinal universal de asfixia), sem conseguir falar, tossir ou respirar devido à obstrução total das vias aéreas por alimento. Qual manobra imediata deve ser executada?",
+    "options": [
+      "Oferecer um copo de água para empurrar o alimento.",
+      "Compressões abdominais rápidas para dentro e para cima (Manobra de Heimlich) posicionado atrás da vítima até desobstruir (ou iniciar RCP se perder a consciência).",
+      "Dar tapinhas suaves no rosto enquanto deitado.",
+      "Fazer respiração boca a boca sem desobstruir."
+    ],
+    "correct": 1,
+    "explanation": "Em obstrução grave de adulto consciente (não tosse/não fala), aplica-se a Manobra de Heimlich (em gestantes avançadas e obesos, compressões torácicas no centro do esterno).",
+    "referencia_normativa": "Diretrizes AHA / Manual de Primeiros Socorros CMS",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-10",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Desobstrução em Lactentes (< 1 ano)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um bebê (lactente menor de 1 ano) consciente engasgado e incapaz de chorar ou respirar, qual é a técnica correta em substituição às compressões abdominais?",
+    "options": [
+      "Compressões abdominais fortes com punho fechado.",
+      "Alternar 5 tapotagens (golpes firmes nas costas entre as escápulas) com o bebê de bruços sobre o antebraço (cabeça mais baixa) e 5 compressões torácicas com dois dedos sobre o esterno.",
+      "Sacudir o bebê pelos tornozelos de cabeça para baixo.",
+      "Introduzir os dedos cegamente na garganta."
+    ],
+    "correct": 1,
+    "explanation": "Em lactentes NÃO se fazem compressões abdominais (risco de lesar fígado/órgãos); alternam-se 5 golpes dorsais e 5 compressões torácicas.",
+    "referencia_normativa": "Diretrizes AHA — Suporte Básico em Lactentes",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-11",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Controle de Hemorragia Externa Grave",
+    "difficulty": "Essencial",
+    "stem": "Diante de um ferimento cortante com hemorragia arterial/venosa intensa em membro de um passageiro ou tripulante, qual é a primeira e mais eficaz medida de controle?",
+    "options": [
+      "Aplicar torniquete no pescoço.",
+      "Calçar luvas de proteção, aplicar pressão direta firme e contínua sobre o ferimento com compressas/gazes limpas (sobrepondo novas gazes sem retirar a primeira se encharcar).",
+      "Lavar continuamente retirando qualquer coágulo formado.",
+      "Aplicar pó de café ou pomada caseira."
+    ],
+    "correct": 1,
+    "explanation": "A compressão direta firme com EPI (luvas) controla a grande maioria das hemorragias; nunca retire a primeira gaze para não arrancar o coágulo inicial (coloque outras por cima). Torniquete reserva-se a sangramentos ameaçadores à vida em extremidades que não cedem à pressão direta.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS / PHTLS",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-12",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Estado de Choque Hipovolêmico — Sinais e Conduta",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro que sofreu perda sanguínea importante apresenta pele fria, pálida e pegajosa, sudorese intensa, pulso rápido e fino, respiração acelerada e confusão mental. Esse quadro caracteriza:",
+    "options": [
+      "Insolação leve apenas.",
+      "Estado de choque (hipovolêmico), devendo-se controlar a causa (sangramento), manter a vítima deitada (elevando membros inferiores se não houver trauma de coluna/cabeça/fratura), aquecida e com oxigênio.",
+      "Crise apenas de sono normal.",
+      "Hipertensão arterial benigna."
+    ],
+    "correct": 1,
+    "explanation": "Sinais clássicos de choque circulatório exigem decúbito dorsal, controle da hemorragia, prevenção de hipotermia (cobertor), administração de O2 e não oferecer líquidos via oral.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-13",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Crise Convulsiva a Bordo",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma crise convulsiva tônico-clônica de um passageiro a bordo, qual é a conduta correta do comissário?",
+    "options": [
+      "Colocar uma colher, dedo ou pano forçado entre os dentes da vítima para impedir que morda a língua.",
+      "Proteger a cabeça da vítima contra impactos (com travesseiro/casaco), afastar objetos próximos, afrouxar roupas apertadas no pescoço, NÃO conter os movimentos à força nem colocar nada na boca; após cessar, colocá-la em posição lateral de segurança.",
+      "Jogar água gelada no rosto durante os espasmos.",
+      "Oferecer água ou comprimidos imediatamente durante a convulsão."
+    ],
+    "correct": 1,
+    "explanation": "Nunca introduzir objetos na boca nem imobilizar à força durante a convulsão (risco de fraturas e asfixia). Proteger a cabeça, cronometrar a crise e lateralizar após o término (fase pós-ictal).",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-14",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Queimaduras Térmicas — Classificação e Cuidado",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro sofre queimadura térmica com formação de bolhas (flictenas) e dor intensa por derramamento de líquido quente da galley. Essa queimadura é classificada como de:",
+    "options": [
+      "1º grau — devendo-se passar manteiga ou pasta de dente.",
+      "2º grau — devendo-se resfriar suavemente com água limpa em temperatura ambiente/fresca (não gelo), cobrir com curativo estéril não aderente e NÃO estourar as bolhas.",
+      "3º grau — devendo-se estourar todas as bolhas com agulha.",
+      "4º grau — devendo-se aplicar álcool."
+    ],
+    "correct": 1,
+    "explanation": "1º grau = vermelhidão (epiderme); 2º grau = bolhas/flictenas e dor intensa (derme parcial); 3º grau = lesão profunda esbranquiçada/carbonizada. Jamais furar bolhas ou aplicar gelo/pomadas caseiras.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-15",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Desmaio (Síncope) vs. Posição de Recuperação",
+    "difficulty": "Essencial",
+    "stem": "Quando um passageiro apresenta sensação iminente de desmaio (lipotimia — tontura, palidez e suor frio) durante o voo, mas permanece respirando normalmente:",
+    "options": [
+      "Mantê-lo em pé caminhando pelo corredor.",
+      "Deitá-lo em decúbito dorsal (de barriga para cima) no corredor ou assentos livres, elevando suas pernas cerca de 30 cm, afrouxando roupas apertadas e garantindo ventilação/oxigênio se indicado.",
+      "Sentá-lo com a cabeça erguida no banheiro trancado.",
+      "Administrar bebida alcoólica para estimular."
+    ],
+    "correct": 1,
+    "explanation": "A elevação dos membros inferiores favorece o retorno venoso e a perfusão cerebral, revertendo rapidamente síncopes vasovagais simples (se inconsciente e respirando, lateralizar).",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-16",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Suspeita de Trauma Raquimedular (Coluna)",
+    "difficulty": "Banca ANAC",
+    "stem": "Após uma turbulência severa ou impacto de pouso, um passageiro caiu violentamente apresentando dor intensa na coluna cervical/lombar e formigamento nos membros. Qual princípio deve guiar o atendimento inicial?",
+    "options": [
+      "Puxar o passageiro pelos braços rapidamente para sentá-lo na poltrona.",
+      "Manter imobilização manual neutra da cabeça e coluna, NÃO movimentar a vítima sem necessidade extrema (risco de fogo/evacuação imediata) e aguardar equipe especializada.",
+      "Pedir que gire o pescoço para testar a dor.",
+      "Dobrar as pernas sobre o peito."
+    ],
+    "correct": 1,
+    "explanation": "Movimentação inadequada de vítima com suspeita de lesão vertebral pode transformar fratura estável em lesão medular irreversível; só se move em risco iminente de vida (técnica em bloco).",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS / PHTLS",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-17",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Hipoglicemia em Passageiro Diabético Consciente",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro diabético apresenta sudorese fria, tremores, fraqueza e irritabilidade, mas está consciente e consegue deglutir normalmente. Suspeitando-se de hipoglicemia, a conduta segura é:",
+    "options": [
+      "Aplicar insulina imediatamente sem medir glicemia.",
+      "Oferecer líquido ou alimento açucarado de absorção rápida (suco com açúcar, refrigerante comum ou sachê de açúcar) enquanto estiver consciente e deglutindo.",
+      "Obrigar a vítima a ficar em jejum absoluto.",
+      "Oferecer bebida diet/zero açúcar."
+    ],
+    "correct": 1,
+    "explanation": "Na hipoglicemia com vítima lúcida, açúcar de rápida absorção reverte o quadro rapidamente (nunca dê líquidos/alimentos pela boca se a vítima estiver inconsciente/sonolenta). Insulina agravaria fatalmente a hipoglicemia.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-18",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Kits Médicos de Bordo (RBAC 121 Apêndice A)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual a diferença entre o Conjunto de Primeiros Socorros (First Aid Kit — FAK) e o Conjunto Médico de Emergência (Emergency Medical Kit — EMK) exigidos pelo RBAC 121 em voos comerciais?",
+    "options": [
+      "Ambos contêm apenas curativos adesivos simples.",
+      "O FAK destina-se ao atendimento básico pela própria tripulação (curativos, antissépticos, luvas, ataduras); o EMK contém medicamentos injetáveis e instrumentos invasivos lacrados para uso exclusivo de médico ou profissional de saúde qualificado a bordo (ou sob orientação médica).",
+      "O EMK pode ser aberto livremente por qualquer passageiro para dor de cabeça.",
+      "O FAK só existe em voos internacionais."
+    ],
+    "correct": 1,
+    "explanation": "Pelo RBAC 121 Apêndice A, os comissários operam o FAK e o UPK (kit de precaução universal); o EMK contém fármacos controlados e equipamentos médicos para médico voluntário/telemedicina.",
+    "referencia_normativa": "RBAC 121.803 e Apêndice A — Kits Médicos",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-19",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Kit de Precaução Universal (UPK — Biossegurança)",
+    "difficulty": "Banca ANAC",
+    "stem": "Para atender um passageiro apresentando vômito, sangue ou suspeita de doença infectocontagiosa com fluidos biológicos, qual kit específico a bordo contém avental, máscara, óculos de proteção, luvas e pó solidificante desinfetante?",
+    "options": [
+      "Kit de Sobrevivência na Selva.",
+      "Kit de Precaução Universal (UPK — Universal Precaution Kit).",
+      "Conjunto de Ferramentas de Manutenção.",
+      "Kit de Cortesia Comercial."
+    ],
+    "correct": 1,
+    "explanation": "O UPK protege tripulantes contra riscos biológicos (sangue, vômito, fluidos corporais) e auxilia na contenção sanitária de acordo com recomendações da ICAO/OMS.",
+    "referencia_normativa": "ICAO Doc 10002 / RBAC 121 / ANVISA",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-20",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Suspeita de Infarto / Dor Torácica (SCA)",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro idoso queixa-se de dor forte em aperto no peito irradiando para o braço esquerdo e mandíbula, acompanhada de falta de ar e suor frio. Qual é a ação imediata do comissário?",
+    "options": [
+      "Fazer o passageiro caminhar para aliviar a dor.",
+      "Manter o passageiro em repouso absoluto em posição confortável (semi-sentado), afrouxar roupas, administrar oxigênio suplementar conforme protocolo, solicitar médico a bordo/telemedicina e preparar o DEA e EMK, informando o comandante.",
+      "Servir refeição pesada e café.",
+      "Ignorar até o pouso."
+    ],
+    "correct": 1,
+    "explanation": "Dor torácica anginosa suspeita exige repouso absoluto (para reduzir demanda cardíaca de O2), conforto em posição semi-sentada, oxigênio suplementar, acionamento de médico/DEA de prontidão e aviso ao comandante (possível desvio médico).",
+    "referencia_normativa": "Manual de Emergências Médicas a Bordo / ICAO",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-21",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Suspeita de AVC (Acidente Vascular Cerebral)",
+    "difficulty": "Banca ANAC",
+    "stem": "A escala rápida \"SAMU\" (ou FAST) aplicada por comissários para identificar rapidamente sinais de AVC a bordo avalia:",
+    "options": [
+      "Pressão dos pneus e temperatura externa.",
+      "Sorriso (assimetria facial), Abraço (fraqueza/queda de um braço), Música/Fala (fala arrastada ou confusa) e Urgência (anotar o horário exato do início dos sintomas e comunicar o comandante).",
+      "Apenas frequência respiratória.",
+      "Cor da pele dos pés."
+    ],
+    "correct": 1,
+    "explanation": "O método SAMU/FAST identifica déficit neurológico súbito (rosto torto, perda de força unilateral, fala enrolada), sendo crucial registrar a hora exata do início dos sintomas para a equipe médica em solo.",
+    "referencia_normativa": "Diretrizes AHA / Manual de Primeiros Socorros",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-22",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Uso de Oxigênio Terapêutico Portátil vs. Fogo",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao administrar oxigênio terapêutico a partir de um cilindro portátil para um passageiro com mal-estar a bordo, qual precaução rigorosa de segurança deve ser observada?",
+    "options": [
+      "Aplicar graxa ou óleo lubrificante na válvula do cilindro antes de abrir.",
+      "Manter o cilindro afastado de fontes de calor/chamas/cigarros, verificar ausência total de óleo/graxa nos conectores (risco de combustão espontânea com O2 puro) e manter passageiro e cilindro bem fixados.",
+      "Usar oxigênio exclusivamente perto do forno quente da galley.",
+      "Esvaziar o cilindro na atmosfera antes de usar."
+    ],
+    "correct": 1,
+    "explanation": "O oxigênio sob pressão reage violentamente com óleos/graxas/petróleo e acelera intensamente qualquer combustão — jamais lubrifique válvulas de O2 e mantenha distância de faíscas ou calor.",
+    "referencia_normativa": "ICAO Doc 10002 — Portable Oxygen Bottles",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-23",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Intoxicação por Monóxido de Carbono (CO)",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que o Monóxido de Carbono (CO) — gás incolor e inodoro proveniente de combustão incompleta ou falhas de aquecedores — é tão letal na aviação?",
+    "options": [
+      "Porque congela os pulmões imediatamente.",
+      "Porque possui afinidade pela hemoglobina cerca de 200 vezes maior que a do oxigênio, formando carboxiemoglobina e provocando hipóxia hipêmica grave mesmo com ventilação normal.",
+      "Porque reduz apenas o nível de nitrogênio.",
+      "Porque aumenta a oxigenação do cérebro."
+    ],
+    "correct": 1,
+    "explanation": "O CO bloqueia o transporte de oxigênio pela hemoglobina (hipóxia hipêmica/anêmica), causando cefaleia, sonolência e inconsciência sem que a vítima sinta falta de ar intensa.",
+    "referencia_normativa": "FAA PHAK Ch. 17 — Carbon Monoxide Poisoning",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-24",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Cinetose (Enjoo do Movimento)",
+    "difficulty": "Essencial",
+    "stem": "Qual é a causa fisiológica da cinetose (enjoo aéreo — motion sickness) e qual medida simples ajuda o passageiro a aliviá-la?",
+    "options": [
+      "Excesso de oxigênio puro; fechar totalmente todas as saídas de ar.",
+      "Conflito sensorial entre os sinais visuais e o sistema vestibular (ouvido interno) durante turbulências/curvas; aliviar abrindo a saída de ar individual (gasper), fixando o olhar em ponto estável distante/horizonte e mantendo a cabeça apoiada.",
+      "Infecção bacteriana transmitida pelo ar condicionado.",
+      "Falta de comida gordurosa antes do voo."
+    ],
+    "correct": 1,
+    "explanation": "A cinetose decorre da divergência entre visão e aparelho vestibular; ar fresco no rosto, apoio da cabeça e foco visual estável reduzem o desconforto.",
+    "referencia_normativa": "FAA PHAK Ch. 17 / Manual de Medicina Aeroespacial",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-25",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Fratura Fechada vs. Fratura Exposta",
+    "difficulty": "Essencial",
+    "stem": "Ao suspeitar de fratura em membro de um passageiro (dor localizada, deformidade, edema e incapacidade funcional), como o comissário deve proceder?",
+    "options": [
+      "Tentar colocar o osso no lugar puxando com força antes de imobilizar.",
+      "Imobilizar o membro na posição encontrada abrangendo as articulações imediatamente acima e abaixo da fratura (em fratura exposta, cobrir com gaze estéril sem empurrar o osso para dentro).",
+      "Massagear vigorosamente o local fraturado.",
+      "Pedir para o passageiro caminhar para testar."
+    ],
+    "correct": 1,
+    "explanation": "Jamais tente reduzir (alinhar) ossos fraturados nem empurre extremidades ósseas expostas; imobilize na posição encontrada mantendo perfusão distal.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-26",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Anafilaxia / Reação Alérgica Grave a Bordo",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro alérgico a amendoim desenvolve rapidamente urticária generalizada, inchaço nos lábios e língua, rouquidão e chiado grave para respirar (choque anafilático). Qual é a ação crítica?",
+    "options": [
+      "Oferecer apenas um copo de leite morno.",
+      "Acionar médico a bordo/EMK (o tratamento de escolha imediato é adrenalina/epinefrina intramuscular via autoinjetor do passageiro ou EMK sob indicação médica), administrar oxigênio e notificar o comandante com urgência.",
+      "Aguardar 2 horas para ver se melhora sozinho.",
+      "Deixar o passageiro em pé no toalete."
+    ],
+    "correct": 1,
+    "explanation": "Anafilaxia fecha as vias aéreas rapidamente (edema de glote); requer oxigênio imediato, uso do autoinjetor pessoal se o passageiro portar ou acionamento imediato de médico/EMK e possível pouso de emergência.",
+    "referencia_normativa": "Manual de Emergências Médicas a Bordo — Anafilaxia",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-27",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Crise Asmática a Bordo",
+    "difficulty": "Banca ANAC",
+    "stem": "Um passageiro asmático apresenta falta de ar intensa e sibilos (chiado no peito). Qual posicionamento e auxílio inicial favorecem a respiração enquanto se busca apoio médico?",
+    "options": [
+      "Deitá-lo totalmente de barriga para baixo.",
+      "Mantê-lo sentado e levemente inclinado para frente (posição ortopneica que facilita a musculatura respiratória), acalmá-lo, auxiliar com seu próprio broncodilatador inalatório (bombinha) e oferecer oxigênio se necessário.",
+      "Comprimir fortemente o abdômen.",
+      "Cobrir a cabeça completamente com um cobertor grosso."
+    ],
+    "correct": 1,
+    "explanation": "A posição sentada facilita a expansão pulmonar; auxiliar o paciente com sua própria medicação prescrita e manter calma reduz o broncoespasmo.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-28",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Hipotermia e Insolação (Intermação)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em sobrevivência ou atendimento a bordo, como diferenciar o tratamento de uma vítima em HIPOTERMIA severa (temperatura corporal muito baixa) da vítima com INTERMAÇÃO (hipertermia grave por calor)?",
+    "options": [
+      "Ambas devem receber banho de água gelada.",
+      "Na hipotermia: remover roupas molhadas, aquecer gradualmente o tronco primeiro (sem friccionar vigorosamente extremidades); na intermação: levar à sombra/local fresco, resfriar rapidamente com compressas frias/ventilação e hidratar se lúcida.",
+      "Na hipotermia deve-se oferecer álcool para esquentar.",
+      "Na intermação deve-se cobrir com vários cobertores térmicos."
+    ],
+    "correct": 1,
+    "explanation": "Álcool causa vasodilatação agravando a hipotermia; fricção agressiva em hipotermia severa pode deslocar sangue frio para o coração (afterdrop). Cada extremo térmico exige reequilíbrio gradual/adequado.",
+    "referencia_normativa": "Manual de Sobrevivência e Primeiros Socorros ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-29",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Fadiga de Voo e Desincronose (Jet Lag)",
+    "difficulty": "Banca ANAC",
+    "stem": "O desalinhamento temporário do ritmo circadiano (relógio biológico) causado pelo cruzamento rápido de múltiplos fusos horários em voos de longa distância é conhecido na medicina aeroespacial como:",
+    "options": [
+      "Barotite média.",
+      "Desincronose (Jet Lag).",
+      "Hipóxia histotóxica.",
+      "Ilusão somatográvica."
+    ],
+    "correct": 1,
+    "explanation": "A desincronose (Jet Lag) resulta da dessincronização entre o ritmo circadiano interno (ciclo sono-vigília, melatonina, temperatura corporal) e o horário local do destino.",
+    "referencia_normativa": "RBAC 117 / Medicina Aeroespacial",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-30",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Óbito Presumido a Bordo — Conduta da Tripulação",
+    "difficulty": "Banca ANAC",
+    "stem": "Caso ocorra parada cardiorrespiratória em voo sem reversão e um médico a bordo (ou orientação médica) declare óbito presumido, qual conduta ética e operacional cabe aos comissários?",
+    "options": [
+      "Declarar formalmente o óbito por conta própria sem apoio médico e anunciar no sistema de som (PA) para toda a cabine.",
+      "Comunicar discretamente o comandante, acomodar o corpo respeitosamente fora da visão geral (assento isolado/fileira reservada conforme procedimento da empresa) coberto até o pescoço/rosto com cinto afivelado, e informar autoridades sanitárias/policiais no pouso.",
+      "Abrir a porta em voo.",
+      "Abandonar os demais passageiros."
+    ],
+    "correct": 1,
+    "explanation": "Comissários não atestam óbito legalmente; preservam a dignidade do falecido e a serenidade da cabine, mantendo o corpo seguro com cinto afivelado até entrega às autoridades competentes no pouso.",
+    "referencia_normativa": "ICAO Doc 10002 / ANVISA — Procedimento de Óbito a Bordo",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-31",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Parto de Emergência a Bordo",
+    "difficulty": "Banca ANAC",
+    "stem": "Se uma gestante entrar em trabalho de parto ativo e iminente durante o voo sem possibilidade de pouso antes do nascimento, qual cuidado essencial deve ser observado após o nascimento do bebê?",
+    "options": [
+      "Cortar imediatamente o cordão umbilical com tesoura comum sem pinçar.",
+      "Secar e aquecer o recém-nascido (contato pele a pele com a mãe/cobertor), desobstruir suavemente boca/nariz se necessário, pinçar o cordão umbilical em dois pontos antes de cortar (somente se indicado/com material estéril do EMK; caso contrário mantê-lo intacto até solo mantendo o bebê no mesmo nível ou abaixo da placenta).",
+      "Deixar a mãe em pé durante todo o trabalho de parto.",
+      "Administrar oxigênio diretamente no cordão."
+    ],
+    "correct": 1,
+    "explanation": "O recém-nascido perde calor muito rápido na cabine fria (secar e aquecer é prioritário); o corte sem material estéril e pinçamento adequado apresenta risco de infecção/hemorragia.",
+    "referencia_normativa": "Manual de Emergências Médicas a Bordo ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-32",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Sangramento Nasal (Epistaxe)",
+    "difficulty": "Essencial",
+    "stem": "Em um passageiro com sangramento nasal simples (epistaxe) causado pelo ar seco da cabine, qual é a posição correta da cabeça para conter o sangramento?",
+    "options": [
+      "Inclinar a cabeça totalmente para trás para o sangue descer pela garganta.",
+      "Sentar o passageiro, inclinar levemente a cabeça para FRENTE e comprimir as narinas abaixo do osso nasal por cerca de 10 minutos (respirando pela boca).",
+      "Deitar de costas com pernas elevadas.",
+      "Assoar o nariz com máxima força repetidamente."
+    ],
+    "correct": 1,
+    "explanation": "Inclinar para trás faz o sangue escorrer para a faringe/estômago provocando náuseas/vômitos ou risco de aspiração; inclinar levemente para frente com compressão nasal controla o sangramento com segurança.",
+    "referencia_normativa": "Manual de Primeiros Socorros CMS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-33",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Visão Noturna e Adaptação ao Escuro",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que durante decolagens e pousos noturnos as luzes internas da cabine de passageiros são reduzidas (dimming) e as persianas das janelas devem permanecer abertas?",
+    "options": [
+      "Para economizar combustível no motor esquerdo.",
+      "Para adaptar os olhos dos passageiros e tripulantes à escuridão externa (melhorando a visão escotópica em caso de evacuação) e permitir visualizar fogo ou obstáculos externos pelas janelas.",
+      "Para impedir o uso de cintos.",
+      "Apenas para ajudar passageiros a dormir."
+    ],
+    "correct": 1,
+    "explanation": "Os bastonetes da retina levam minutos para se adaptar à baixa luminosidade; reduzir a luz interna evita cegueira temporária numa evacuação noturna, e persianas abertas permitem checar perigos externos.",
+    "referencia_normativa": "ICAO Doc 10002 — Cabin Lighting & Window Shades",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-34",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Doenças Transmissíveis a Bordo (ANVISA / RSI)",
+    "difficulty": "Banca ANAC",
+    "stem": "Caso um passageiro apresente febre alta associada a tosse persistente, erupção cutânea ou diarreia aguda grave durante um voo internacional ou doméstico, a tripulação deve:",
+    "options": [
+      "Trancá-lo dentro da galley de alimentos.",
+      "Isolá-lo na medida do possível (separando banheiro exclusivo se viável), fornecer máscara cirúrgica, utilizar EPIs do UPK, anotar dados dos assentos vizinhos e notificar o comandante para aviso prévio às autoridades sanitárias (ANVISA) no pouso.",
+      "Distribuir os mesmos copos utilizados por ele aos demais.",
+      "Omitir a informação no pouso para agilizar o desembarque."
+    ],
+    "correct": 1,
+    "explanation": "Protocolo sanitário internacional (RSI/ANVISA/ICAO) visa contenção da transmissão a bordo e aviso antecipado ao aeroporto de destino para recepção médica/sanitária.",
+    "referencia_normativa": "Regulamento Sanitário Internacional / ANVISA / ICAO",
+    "origem": "autoral"
+  },
+  {
+    "id": "PSS-35",
+    "subject": "PSS",
+    "carreiras": ["CMS"],
+    "topic": "Desidratação e Baixa Umidade em Cabine",
+    "difficulty": "Essencial",
+    "stem": "Em voos de longo curso em altitudes elevadas (FL350–FL410), a umidade relativa dentro da cabine pressurizada costuma cair para cerca de 10% a 20% porque:",
+    "options": [
+      "Os comissários desligam o ar-condicionado.",
+      "O ar externo captado em grande altitude e baixíssima temperatura contém quantidade mínima de vapor d'água; ao ser comprimido e aquecido para a cabine, sua umidade relativa torna-se muito baixa.",
+      "As máscaras de oxigênio absorvem toda a umidade.",
+      "O combustível evapora dentro da cabine."
+    ],
+    "correct": 1,
+    "explanation": "O ar frio de grandes altitudes é extremamente seco; ao aquecê-lo nos packs até ~22 °C, a umidade relativa despenca para 10–20%, exigindo hidratação regular de tripulantes e passageiros.",
+    "referencia_normativa": "Manual de Medicina Aeroespacial — Ambiente de Cabine",
+    "origem": "autoral"
+  }
+]

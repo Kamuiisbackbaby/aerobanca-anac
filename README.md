@@ -1,267 +1,95 @@
-# AeroBanca ANAC
+# AeroBanca — Simulados Preparatórios ANAC
 
-Plataforma web *mobile-first* de estudos, prática comentada e simulados preparatórios para as provas teóricas da **ANAC** (Agência Nacional de Aviação Civil), voltada às carreiras de **Piloto Privado (`PP`)**, **Piloto Comercial / IFR (`PC`)** e **Comissário de Voo (`CMS`)**.
+Plataforma web *mobile-first* e independente de estudos, prática comentada e simulados preparatórios para as provas teóricas da **ANAC** (Agência Nacional de Aviação Civil), sem vínculo oficial com a ANAC ou com a FGV.
 
 ---
 
-## 1. Visão Geral & Identidade Visual
+## 1. Visão Geral, Legalidade & Banco de Questões
 
-- **Propósito educacional:** Preparar alunos da aviação civil com foco na **meta oficial da banca ANAC de 70% (`PASSING_THRESHOLD = 70`) por matéria**, combinando diagnóstico inicial obrigatório, prática por disciplina com gabarito comentado e acompanhamento contínuo de métricas no PostgreSQL.
-- **Matérias oficiais contempladas:**
-  - `MET` — Meteorologia Aeronáutica
-  - `NAV` — Navegação Aérea
-  - `RPA` — Regulamentos de Tráfego Aéreo (ICA 100-12 / RBAC 61)
-  - `CT` — Conhecimentos Técnicos e Motores
-  - `TSV` — Teoria de Voo
-- **Banco inicial (*seed*):** 30 questões no padrão Banca ANAC (6 por matéria) definidas em [`api/src/seed-data.json`](api/src/seed-data.json) e carregadas automaticamente na inicialização do banco (`api/src/db.js`). O frontend também mantém uma cópia em `INITIAL_QUESTIONS` ([`app.js`](app.js)) para *fallback* offline.
-- **Identidade visual e favicon (`favicon.svg`):** Símbolo vetorial próprio em [`favicon.svg`](favicon.svg) combinando arco de horizonte artificial/radar e asa delta estilizada nas cores da marca (`#07132c`, `#0ea5e9`, `#38bdf8` e `#ffffff`), aplicado em `<link rel="icon" type="image/svg+xml" href="favicon.svg">` no [`index.html`](index.html), na tela de login e na barra lateral.
+- **Propósito educacional:** Preparar candidatos de todas as principais áreas teóricas da aviação civil com foco na **meta de aprovação de 70% (`PASSING_THRESHOLD = 70`) por matéria**, oferecendo diagnóstico inicial (30 questões), simulados personalizados, gabarito comentado com revisão de erros pós-prova e métricas salvas no PostgreSQL.
+- **8 Áreas de Foco (Carreiras) e 15 Matérias:**
+  - `PP` (**Piloto Privado**): `MET`, `NAV`, `RPA`, `CT`, `TSV`
+  - `PC` (**Piloto Comercial**): `MET`, `NAV`, `RPA`, `CT`, `TSV`, `PPB`
+  - `IFR` (**Voo por Instrumentos**): `MET`, `NAV`, `RPA`
+  - `PLA` (**Piloto de Linha Aérea**): `MET`, `NAV`, `RPA`, `CT`, `TSV`, `PPB`
+  - `INV` (**Instrutor de Voo**): `DID`, `RPA`, `MET`, `NAV`, `TSV`
+  - `CMS` (**Comissário de Voo**): `ESS`, `LEGA`, `PSS`, `CGA`
+  - `MMA` (**Mecânico de Manutenção Aeronáutica**): `BAS`, `CEL`, `GMP`, `AVI`
+  - `DOV` (**Despachante Operacional de Voo**): `MET`, `NAV`, `RPA`, `PPB`, `TSV`
+- **Banco inicial autoral (`>= 500` questões — 550 questões em `api/src/data/questions/*.json`):**
+  - Todas as 550 questões têm origem **autoral**, foram redigidas originalmente a partir de normas e publicações oficiais públicas isentas de proteção autoral (Lei nº 9.610/1998, Art. 8º, IV: RBACs da ANAC, ICA/MCA/FCA do DECEA, Lei nº 7.565/1986 CBAer, Lei nº 13.475/2017, CENIPA e manuais FAA em domínio público segundo 17 U.S.C. § 105) e carregam `referencia_normativa`. Nenhuma questão real sigilosa de prova ou banco de terceiros é utilizada.
+  - O relacionamento `questao_carreiras` (`N:N`) no PostgreSQL permite que questões de matérias em comum (ex.: `MET`, `NAV`, `RPA`, `TSV`, `CT`, `PPB`) sejam compartilhadas entre múltiplas carreiras sem duplicação.
 
 ---
 
 ## 2. Fluxo do Aluno
 
 1. **Login ou Cadastro (`#authScreen`):**
-   - Exibido quando não há token válido em `sessionStorage` (`aerobanca_user_token`).
-   - Alternância entre **Entrar** (`POST /auth/login`) e **Criar Conta** (`POST /auth/register`).
-2. **Escolha Obrigatória de Carreira (`PP`, `PC`, `CMS`):**
-   - Na tela de acesso, o aluno deve selecionar explicitamente um dos cards de carreira (`PP — Piloto Privado`, `PC — Piloto Comercial`, `CMS — Comissário`). O envio do formulário é bloqueado caso nenhuma carreira tenha sido escolhida.
-   - No login, se a carreira escolhida for diferente da salva anteriormente, o servidor atualiza `usuarios.carreira` no PostgreSQL. Após autenticado, a troca rápida na barra lateral (`#careerQuickSelect`) persiste via `PATCH /auth/career`.
+   - Exibido quando não há token em `sessionStorage` (`aerobanca_user_token`), com alternância entre **Entrar** (`POST /auth/login`) e **Criar Conta** (`POST /auth/register` com aceite LGPD).
+2. **"Escolha sua área de foco hoje" (`PP`, `PC`, `IFR`, `PLA`, `INV`, `CMS`, `MMA`, `DOV`):**
+   - Na tela de acesso, o aluno escolhe obrigatoriamente sua área do dia. Todas as questões, matérias, simulados e indicadores passam a refletir apenas as disciplinas da rota escolhida.
+   - Após autenticado, a troca rápida na barra lateral (`#careerQuickSelect`) atualiza `usuarios.carreira` via `PATCH /auth/career` e recarrega questões e métricas para a nova área.
 3. **Simulado de Nivelamento Obrigatório (`nivelamento_concluido === false`):**
-   - Contas novas (ou com `nivelamento_concluido = false` no PostgreSQL) entram em estado travado (`body.leveling-locked`): a barra de módulos permanece oculta/bloqueada e o aluno é levado diretamente ao **Simulado de Nivelamento Inicial de 30 questões** (6 por matéria via `GET /simulado`, com cronômetro de 90s por questão).
-   - O envio a `POST /simulado/corrigir` (`tipo: "nivelamento"`) exige que **todas as 30 questões** estejam respondidas, tanto no frontend quanto no backend.
-4. **Desbloqueio dos 3 Módulos:**
-   - Após a correção do nivelamento no servidor, `usuarios.nivelamento_concluido` passa a `TRUE`, a tela de diagnóstico é exibida com os pontos de atenção por matéria e os 3 módulos principais são liberados.
+   - Contas novas entram no modo travado (`body.leveling-locked`) e iniciam um simulado diagnóstico de 30 questões equilibradas entre as matérias da área selecionada (`GET /simulado?carreira=...`).
+4. **Painel, Métricas & Simulado Personalizado (`#view-dashboard`, `#view-metrics`, `#view-simulado`):**
+   - **Painel & Matérias:** prática comentada por matéria da carreira ativa com verificação imediata via `POST /questoes/:codigo/responder`.
+   - **Métricas:** histórico unificado da conta e desempenho detalhado nas matérias da carreira ativa (`GET /metricas`).
+   - **Simulado Personalizado:** seleção dinâmica das matérias da área ativa, cronômetro opcional, mapa de prova colapsável e **Gabarito dos Seus Erros** ao final (`POST /simulado/corrigir`).
 
 ---
 
-## 3. Módulos do Sistema, Navegação & Acesso Admin Oculto
+## 3. Painel Administrativo Dedicado (`/admin`)
 
-### Os 3 Módulos Visíveis
-
-1. **Módulo 1 — Painel & Matérias (`#view-dashboard`):**
-   - Exibe 3 indicadores principais (*KPIs*): **Aproveitamento Geral**, **Matérias Aprovadas** (`0 / 5` com meta `≥ 70%` na última tentativa) e **Prioridade de Foco**.
-   - Lista os **5 cards das matérias oficiais** (`MET`, `NAV`, `RPA`, `CT`, `TSV`) com taxa da última tentativa e chips de tópicos.
-   - **Prática inline por matéria (`#subjectPracticePanel`):** Ao selecionar uma matéria, abre na própria tela a busca por código, subtópico ou enunciado (`#practiceSearchInput`) e o modo de prática com correção imediata via `POST /questoes/:codigo/responder` (revelando a alternativa correta e o gabarito comentado).
-2. **Módulo 2 — Métricas (`#view-metrics`):**
-   - Alimentado em tempo real por `GET /metricas` a partir da tabela `tentativas_simulado` no PostgreSQL (histórico unificado da conta, exibindo a carreira registrada em cada tentativa).
-   - Mostra resumo consolidado, barras de desempenho por matéria (`ultimoPercentual` e `mediaAcumulada`), ranking de **Prioridades de Foco** (`pontosFracos` com `< 70%`, subtópicos errados recentes e botão direto para praticar a matéria no Módulo 1) e **Histórico Recente** (até as últimas 10 tentativas).
-3. **Módulo 3 — Simulado Personalizado (`#view-simulado`):**
-   - Permite escolher livremente as matérias (`MET`, `NAV`, `RPA`, `CT`, `TSV`), a quantidade de questões (`10`, `15`, `20` ou `30` na interface; a API aceita `5` a `50`), ativar/desativar o cronômetro (`#simTimerToggle`) ou **Refazer Nivelamento (30q)** (`#startLevelingBtn`).
-   - Execução focada (uma questão por vez, barra de progresso, marcador `⚑ Dúvida` e mapa de questões colapsável via `#toggleExamMapBtn` em telas pequenas) com correção e persistência no servidor (`POST /simulado/corrigir`).
-
-### Responsividade & Barra Lateral Ocultável
-
-- **Barra lateral ocultável (`#sidebar` / `#toggleSidebarBtn`):**
-  - Em **desktop (`> 820px`)**, recolhe e expande suavemente via classe `body.sidebar-collapsed`, salvando a preferência em `localStorage` (`aerobanca_sidebar_collapsed`).
-  - Em **dispositivos móveis (`<= 820px`)**, abre como gaveta lateral sobreposta (*drawer*) com fundo escurecido (`#sidebarBackdrop`) e botão de fechar (`#closeSidebarBtn`).
-- **Navegação inferior mobile (`#mobileBottomNav`):** Em telas `<= 820px`, exibe barra fixa inferior com acesso direto aos 3 módulos (**Painel**, **Métricas**, **Simulado**).
-
-### Acesso Administrativo Oculto (`#view-database`)
-
-- O painel administrativo não aparece nos menus de navegação dos alunos.
-- É ativado por **3 cliques rápidos** (intervalo de até `1200ms`) no ícone discreto de cadeado localizado tanto no rodapé da tela de login (`#authAdminTrigger`) quanto no rodapé da barra lateral (`#sysRevNode`).
-- Quando acionado antes do login de aluno, abre em modo isolado (`body.admin-standalone`).
-- Exige autenticação com `ADMIN_TOKEN` via `GET /admin/check` (armazenado apenas em `sessionStorage` sob a chave `aerobanca_admin_token`), liberando listagem completa com gabarito (`GET /admin/questoes`), cadastro de novas questões (`POST /questoes`), exclusão (`DELETE /questoes/:codigo`) e exportação em JSON (`#exportJsonBtn`).
+- Os antigos botões ocultos de cadeado foram removidos da interface do aluno.
+- A administração do banco agora reside exclusivamente na rota dedicada **`/admin`** ([`admin.html`](admin.html) + [`admin.js`](admin.js), com rewrite configurado em [`vercel.json`](vercel.json)).
+- **Isolamento estrito:** o administrador autenticado via `ADMIN_TOKEN` gerencia **apenas o banco de questões** (cadastro individual com multi-carreiras, edição, exclusão, importação em lote JSON/CSV com *dry-run*, histórico de lotes e rollback). O `/admin` não possui acesso a contas, dados pessoais ou métricas dos alunos.
+- **Importação via CLI (opcional):**
+  ```bash
+  node api/scripts/import-questions.js --file caminho/lote.json --dry-run
+  node api/scripts/import-questions.js --file caminho/lote.csv --mode=skip
+  ```
 
 ---
 
-## 4. Arquitetura
+## 4. Arquitetura & Arquivos Principais
 
-```text
-+-----------------------------------+        HTTPS (JSON + Bearer)        +-------------------------------------+
-|        Frontend Estático          | ----------------------------------> |          API Node.js / Express      |
-|   Vercel (sem etapa de build)     |                                     |              Railway                |
-|                                   | <---------------------------------- |                                     |
-| index.html, style.css,            |                                     | api/src/server.js, auth.js, db.js   |
-| app.js, admin.js, favicon.svg     |                                     +------------------+------------------+
-+-----------------------------------+                                                        |
-                                                                                             | pg (Pool + SSL auto)
-                                                                                             v
-                                                                          +-------------------------------------+
-                                                                          |            PostgreSQL               |
-                                                                          | materias, questoes,                 |
-                                                                          | usuarios, tentativas_simulado       |
-                                                                          +-------------------------------------+
-```
-
-### Estrutura de Arquivos
-
-| Caminho | Responsabilidade |
-| --- | --- |
-| `index.html` | Estrutura HTML5 da tela de autenticação, shell dos 3 módulos, barra lateral, barra inferior mobile e painel admin oculto |
-| `style.css` | Paleta azul aeronáutica, layout responsivo (*desktop* e *mobile* `<= 820px`), `sidebar-collapsed`, `leveling-locked` e `admin-standalone` |
-| `app.js` | Estado da aplicação, cliente HTTP `apiFetch`, sanitização `esc()`, fluxo de auth/nivelamento, Módulo 1, Módulo 2, Módulo 3 e gatilho admin |
-| `admin.js` | Configuração `API_URL` e cliente `AdminApi` (`sessionStorage`, `/admin/check`, `/admin/questoes`, `/questoes`) |
-| `favicon.svg` | Logotipo/favicon vetorial SVG da marca AeroBanca ANAC |
-| `vercel.json` | Configuração de hospedagem estática na Vercel (`framework: null`, `buildCommand: null`, `outputDirectory: "."`) |
-| `api/package.json` | Manifesto do backend Node.js (`>= 18`) e dependências (`express`, `pg`, `cors`, `helmet`, `express-rate-limit`) |
-| `api/src/server.js` | Fábrica `createApp`, middlewares de segurança, rotas de auth, simulados, métricas e admin |
-| `api/src/auth.js` | Normalização/validação de e-mail e carreira, hash `scrypt` e tokens HMAC-SHA256 |
-| `api/src/db.js` | Conexão `pg.Pool`, `SCHEMA` SQL e inicialização/seed automático (`init`) |
-| `api/src/seed-data.json` | Dados iniciais das 5 matérias e 30 questões ANAC |
-| `api/tests/*.test.js` | Testes unitários e de integração do backend (`auth`, `db`, `routes`) |
-| `tests/frontend-smoke.test.mjs` | Testes automatizados de estrutura e runtime simulado do frontend |
+- **Frontend estático (Vercel):** [`index.html`](index.html), [`admin.html`](admin.html), [`config.js`](config.js), [`app.js`](app.js), [`admin.js`](admin.js), [`style.css`](style.css), [`favicon.svg`](favicon.svg), [`vercel.json`](vercel.json).
+- **Backend Node.js/Express (Railway em `api/`):**
+  - [`api/src/data/catalog.js`](api/src/data/catalog.js): fonte única de verdade das 8 carreiras e 15 matérias.
+  - [`api/src/data/questions/*.json`](api/src/data/questions/index.js): 550 questões autorais validadas com hash SHA-256 anti-duplicidade.
+  - [`api/src/question-importer.js`](api/src/question-importer.js): normalizador JSON/CSV, validação e detecção de duplicadas.
+  - [`api/src/db.js`](api/src/db.js): `SCHEMA` idempotente (incluindo migração segura para bancos Railway já existentes), catálogo `carreiras` / `materias` / `carreira_materias` / `questao_carreiras` / `importacoes_lote` e carga das 550 questões.
+  - [`api/src/server.js`](api/src/server.js): rotas públicas (`/catalogo`, `/questoes?carreira=`, `/simulado?carreira=`), aluno + LGPD (`/auth/*`, `/simulado/personalizado`, `/simulado/corrigir`, `/metricas`) e rotas admin restritas a questões (`/admin/questoes`, `/admin/questoes/lote`, `/admin/importacoes`).
 
 ---
 
-## 5. Segurança
+## 5. Segurança & LGPD
 
-- **Hash de senhas (`api/src/auth.js`):** Utiliza `crypto.scryptSync` com *salt* aleatório de `16` bytes (`crypto.randomBytes(16)`) e chave derivada de `64` bytes, persistindo no formato `scrypt$<salt_hex>$<derived_key_hex>`. A verificação usa `crypto.timingSafeEqual`.
-- **Tokens de sessão (`api/src/auth.js`):** Formato `<payload_base64url>.<assinatura_hmac_sha256_base64url>` contendo `{ uid, email, exp }` com expiração padrão de **7 dias** (`604800` segundos), assinados com HMAC-SHA256 usando `AUTH_SECRET` e validados em tempo constante com `crypto.timingSafeEqual`. Caso `AUTH_SECRET` não esteja configurado, `resolveAuthSecret` deriva um segredo *fallback* determinístico (via SHA-256 sobre `ADMIN_TOKEN` e `DATABASE_URL`) e registra um aviso no boot.
-- **Middleware `requireAuth` (`api/src/server.js`):** Valida o header `Authorization: Bearer <token>`, verifica assinatura e expiração e consulta o usuário atual no PostgreSQL (sempre omitindo `senha_hash` via `sanitizeUser`).
-- **Proteção Admin (`requireAdmin`):** Compara o `Bearer <token>` contra `ADMIN_TOKEN` usando `crypto.timingSafeEqual`.
-- **Rate Limiting (`express-rate-limit`):**
-  - **Global:** `120` requisições por minuto por IP.
-  - **Autenticação (`authLimiter`):** `20` requisições a cada `15` minutos por IP aplicadas a `POST /auth/login` e `POST /auth/register`, com `app.set("trust proxy", 1)` para leitura correta do IP atrás do proxy do Railway.
-- **CORS & Headers (`helmet`):** `helmet()` ativo; `express.json({ limit: "20kb" })`; CORS restrito às origens listadas em `FRONTEND_URL` (separadas por vírgula), liberando métodos `GET`, `POST`, `PATCH`, `DELETE` e headers `Content-Type` e `Authorization`.
-- **Correção *server-side* e proteção de gabarito:** As rotas públicas e de simulado (`GET /questoes`, `GET /simulado`, `GET /simulado/personalizado`) retornam apenas `publica(row)` (sem `indice_correta` nem `comentario`). A correção e a gravação de desempenho acontecem exclusivamente no servidor (`POST /questoes/:codigo/responder` e `POST /simulado/corrigir`).
-- **Prevenção anti-XSS no frontend:** `esc()` em [`app.js`](app.js) escapa `&`, `<`, `>`, `"` e `'` antes de interpolar dados em `innerHTML`; [`admin.js`](admin.js) renderiza textos via `textContent`. Tokens permanecem em `sessionStorage`, encerrando com a aba do navegador.
+- Senhas com `scrypt` (`16` bytes de *salt*, chave de `64` bytes); sessões de aluno com HMAC-SHA256 minimizado (`{ uid, tv, exp }` sem e-mail no payload) e revogação via `token_version`.
+- `requireAuth` e `requireAdmin` são completamente separados; o token administrativo não dá acesso a nenhuma rota de dados pessoais de usuários.
+- Gabarito (`indice_correta` e `comentario`) nunca é retornado em rotas públicas de listagem ou geração de simulado.
+- Direitos do titular (LGPD Art. 18): retificação (`PATCH /auth/me`), troca de senha (`PATCH /auth/password`), portabilidade (`GET /auth/me/export`), logout (`POST /auth/logout`), exclusão definitiva (`DELETE /auth/me`) e trilha em `audit_logs`.
+- CSP estrita em [`vercel.json`](vercel.json) (`script-src 'self'`) sem scripts inline.
 
 ---
 
-## 6. Modelo do Banco de Dados (`api/src/db.js`)
-
-O método `init()` executa o `SCHEMA` idempotente no PostgreSQL e popula `materias` e `questoes` caso a tabela `questoes` esteja vazia:
-
-### `materias`
-| Coluna | Tipo / Restrição | Descrição |
-| --- | --- | --- |
-| `sigla` | `VARCHAR(5) PRIMARY KEY` | Sigla oficial (`MET`, `NAV`, `RPA`, `CT`, `TSV`) |
-| `nome` | `VARCHAR(100) NOT NULL` | Nome completo da matéria |
-
-### `questoes`
-| Coluna | Tipo / Restrição | Descrição |
-| --- | --- | --- |
-| `id` | `SERIAL PRIMARY KEY` | Identificador interno |
-| `codigo` | `VARCHAR(20) UNIQUE NOT NULL` | Código único (ex.: `MET-01`) |
-| `materia_sigla` | `VARCHAR(5) NOT NULL REFERENCES materias(sigla)` | Matéria vinculada |
-| `subtopico` | `VARCHAR(120) NOT NULL` | Subtópico da questão |
-| `dificuldade` | `VARCHAR(30) NOT NULL DEFAULT 'Banca ANAC'` | Nível de dificuldade |
-| `enunciado` | `TEXT NOT NULL` | Texto da pergunta |
-| `alternativas` | `JSONB NOT NULL` | Array JSON com 4 alternativas |
-| `indice_correta` | `SMALLINT NOT NULL CHECK (indice_correta BETWEEN 0 AND 3)` | Índice da resposta correta (`0` a `3`) |
-| `comentario` | `TEXT` | Explicação técnica do gabarito |
-| `criado_em` | `TIMESTAMPTZ NOT NULL DEFAULT NOW()` | Data de criação |
-
-- **Índice:** `idx_questoes_materia ON questoes(materia_sigla)`
-
-### `usuarios`
-| Coluna | Tipo / Restrição | Descrição |
-| --- | --- | --- |
-| `id` | `SERIAL PRIMARY KEY` | Identificador do aluno |
-| `nome` | `VARCHAR(120) NOT NULL` | Nome completo |
-| `email` | `VARCHAR(180) UNIQUE NOT NULL` | E-mail normalizado em minúsculas |
-| `senha_hash` | `TEXT NOT NULL` | Hash `scrypt$<salt_hex>$<derived_key_hex>` |
-| `carreira` | `VARCHAR(10) NOT NULL CHECK (carreira IN ('PP', 'PC', 'CMS'))` | Carreira de foco ativa |
-| `nivelamento_concluido` | `BOOLEAN NOT NULL DEFAULT FALSE` | Indica se o nivelamento obrigatório foi concluído |
-| `criado_em` | `TIMESTAMPTZ NOT NULL DEFAULT NOW()` | Data de cadastro |
-
-### `tentativas_simulado`
-| Coluna | Tipo / Restrição | Descrição |
-| --- | --- | --- |
-| `id` | `SERIAL PRIMARY KEY` | Identificador da tentativa |
-| `usuario_id` | `INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE` | Aluno proprietário |
-| `tipo` | `VARCHAR(20) NOT NULL CHECK (tipo IN ('nivelamento', 'personalizado'))` | Modalidade da prova |
-| `carreira` | `VARCHAR(10) NOT NULL CHECK (carreira IN ('PP', 'PC', 'CMS'))` | Carreira ativa no momento da tentativa |
-| `total_questoes` | `INTEGER NOT NULL CHECK (total_questoes > 0)` | Quantidade de questões avaliadas |
-| `total_acertos` | `INTEGER NOT NULL CHECK (total_acertos >= 0)` | Total de acertos |
-| `percentual` | `INTEGER NOT NULL CHECK (percentual BETWEEN 0 AND 100)` | Percentual inteiro (`0` a `100`) |
-| `detalhes_materias` | `JSONB NOT NULL` | Mapa `{ SIGLA: { total, acertos, percentual, erradas: [{ id, topic }] } }` |
-| `criado_em` | `TIMESTAMPTZ NOT NULL DEFAULT NOW()` | Data/hora de conclusão |
-
-- **Índice:** `idx_tentativas_usuario_data ON tentativas_simulado(usuario_id, criado_em DESC)`
-
----
-
-## 7. Referência de Endpoints REST
-
-Base da API definida em [`api/src/server.js`](api/src/server.js). Rotas protegidas exigem header `Authorization: Bearer <token>`.
-
-### Rotas Públicas & Saúde
-
-| Método | Rota | Autenticação | Parâmetros / Body | Resposta |
-| --- | --- | --- | --- | --- |
-| `GET` | `/` | Pública | — | `200`: `{ status, db, rotas }` |
-| `GET` | `/health` | Pública | — | `200`: `{ ok: true, db }` |
-| `GET` | `/questoes` | Pública | Query opcional `materia` (`MET`, `NAV`, `RPA`, `CT`, `TSV`) | `200`: lista de questões públicas `{ id, subject, topic, difficulty, stem, options }` (sem gabarito) |
-| `GET` | `/simulado` | Pública | — | `200`: até 6 questões aleatórias por matéria (30 no total) sem gabarito |
-
-### Autenticação de Alunos
-
-| Método | Rota | Autenticação | Body | Resposta |
-| --- | --- | --- | --- | --- |
-| `POST` | `/auth/register` | Pública (`authLimiter`) | `{ nome, email, senha, carreira }` (`senha` 6–128 chars; `carreira` em `PP \| PC \| CMS`) | `201`: `{ token, user }` (`400` validação, `409` e-mail duplicado) |
-| `POST` | `/auth/login` | Pública (`authLimiter`) | `{ email, senha, carreira }` (atualiza `carreira` se diferente da salva) | `200`: `{ token, user }` (`400` validação, `401` credenciais inválidas) |
-| `GET` | `/auth/me` | `requireAuth` (Aluno) | — | `200`: `{ user }` (`401` se inválido/expirado) |
-| `PATCH` | `/auth/career` | `requireAuth` (Aluno) | `{ carreira }` (`PP \| PC \| CMS`) | `200`: `{ user }` |
-
-### Prática, Simulados & Métricas do Aluno
-
-| Método | Rota | Autenticação | Parâmetros / Body | Resposta |
-| --- | --- | --- | --- | --- |
-| `GET` | `/simulado/personalizado` | `requireAuth` (Aluno) | Query: `materias=MET,NAV,...` (padrão todas), `quantidade=10` (`5` a `50`) | `200`: lista aleatória de questões públicas sem gabarito |
-| `POST` | `/questoes/:codigo/responder` | `requireAuth` (Aluno) | Body: `{ alternativa }` (`0..3`) | `200`: `{ correta, indice_correta, comentario }` (`404` se código inexistente) |
-| `POST` | `/simulado/corrigir` | `requireAuth` (Aluno) | Body: `{ respostas: { [codigo]: 0..3 }, questoes: [codigo, ...], tipo: "nivelamento" \| "personalizado" }` (`nivelamento` exige 30 questões válidas todas respondidas) | `200`: `{ tentativaId, tipo, carreira, total_questoes, total_acertos, percentual, nivelamento_concluido, porMateria }` |
-| `GET` | `/metricas` | `requireAuth` (Aluno) | — | `200`: `{ resumo, porMateria, pontosFracos, historico }` (últimas 10 tentativas) |
-
-### Administração (`ADMIN_TOKEN`)
-
-| Método | Rota | Autenticação | Parâmetros / Body | Resposta |
-| --- | --- | --- | --- | --- |
-| `GET` | `/admin/check` | `requireAdmin` | — | `200`: `{ ok: true }` |
-| `GET` | `/admin/questoes` | `requireAdmin` | — | `200`: questões completas com `correct` e `explanation` |
-| `POST` | `/questoes` | `requireAdmin` | `{ subject, topic, difficulty?, stem, options[4], correct, explanation? }` | `201`: `{ id }` (código gerado) |
-| `DELETE` | `/questoes/:codigo` | `requireAdmin` | Param `:codigo` | `200`: `{ removidas }` |
-
----
-
-## 8. Variáveis de Ambiente, Execução Local, Testes & Deploy
-
-### Variáveis de Ambiente (API em `api/`)
-
-| Variável | Obrigatória | Descrição |
-| --- | --- | --- |
-| `DATABASE_URL` | Sim | String de conexão PostgreSQL (SSL desativado automaticamente para hosts `.railway.internal`; caso contrário usa `{ rejectUnauthorized: false }`) |
-| `ADMIN_TOKEN` | Sim (para admin) | Token secreto aceito nas rotas administrativas (`/admin/*`, `POST /questoes`, `DELETE /questoes/:codigo`) |
-| `AUTH_SECRET` | Recomendada | Segredo HMAC-SHA256 para assinar tokens de sessão dos alunos (se ausente, usa fallback derivado com aviso no log) |
-| `FRONTEND_URL` | Sim (produção) | Lista separada por vírgulas das origens permitidas no CORS (ex.: `https://seu-app.vercel.app,http://localhost:8080`) |
-| `PORT` | Não | Porta HTTP da API (padrão `3000`; definida automaticamente pelo Railway) |
-
-### Execução Local
-
-1. **Instale as dependências da API** (Node.js `>= 18`):
-   ```bash
-   cd api
-   npm install
-   ```
-2. **Configure as variáveis de ambiente** (em um arquivo `.env` carregado pelo seu ambiente ou exportadas no shell; `.env` e `.env.*` já estão no [`.gitignore`](.gitignore)) e inicie a API:
-   ```bash
-   npm start
-   # ou em desenvolvimento com reload:
-   npm run dev
-   ```
-3. **Frontend estático:** Sirva a raiz do repositório com qualquer servidor HTTP estático (ex.: `npx serve .` ou `python -m http.server 8080`) e ajuste `API_URL` em [`admin.js`](admin.js) para `http://localhost:3000` (ou `''` para operar apenas em modo local offline). Lembre-se de incluir a origem local em `FRONTEND_URL`.
-
-### Testes Automatizados
-
-O projeto usa o executor nativo `node --test` (sem frameworks externos de teste):
+## 6. Testes Automatizados & Checklist de Deploy
 
 ```bash
-# Testes unitários de autenticação, schema/seed de banco e smoke/runtime do frontend
-node --test api/tests/auth.test.js api/tests/db.test.js tests/frontend-smoke.test.mjs
+# Instalar dependências da API
+cd api && npm install
 
-# Testes de integração HTTP das rotas (requer permissão de bind/connect em 127.0.0.1)
-node --test api/tests/routes.test.js
-
-# Suíte completa
-node --test api/tests/*.test.js tests/*.test.mjs
+# Suíte completa (Node.js >= 18)
+node --test api/tests/question-bank.test.js api/tests/auth.test.js api/tests/db.test.js api/tests/routes.test.js tests/frontend-smoke.test.mjs
 ```
 
 ### Deploy (Railway + Vercel)
-
-1. **Backend + PostgreSQL no Railway:**
-   - Crie um serviço PostgreSQL e um serviço Node.js apontando o *Root Directory* para `api` com comando de início `npm start`.
-   - Configure `DATABASE_URL` (referenciando o Postgres do Railway), `ADMIN_TOKEN`, `AUTH_SECRET` e `FRONTEND_URL` (URL pública do projeto na Vercel).
-2. **Frontend na Vercel:**
-   - Conecte o repositório com *Root Directory* na raiz (`/`). O arquivo [`vercel.json`](vercel.json) instrui a publicação estática sem etapa de build.
-   - Confirme que `API_URL` em [`admin.js`](admin.js) aponta para a URL pública da API no Railway (sem barra `/` no final).
+1. **Railway (`api/` como Root Directory, comando `npm start`):**
+   - `NODE_ENV=production`
+   - `DATABASE_URL` (Postgres gerenciado do Railway)
+   - `AUTH_SECRET` (string aleatória longa e secreta — obrigatória em produção)
+   - `ADMIN_TOKEN` (chave secreta forte para acesso a `/admin`)
+   - `FRONTEND_URL` (ex.: `https://seu-dominio.vercel.app`)
+2. **Vercel (raiz `/` sem etapa de build):**
+   - Confirmar `window.AEROBANCA_API_URL` em [`config.js`](config.js) apontando para a URL HTTPS pública da API no Railway (sem barra `/` final).
+   - O arquivo [`vercel.json`](vercel.json) já reescreve `/admin` para [`admin.html`](admin.html).

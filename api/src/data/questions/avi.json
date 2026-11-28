@@ -1,0 +1,632 @@
+[
+  {
+    "id": "AVI-01",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Lei de Ohm e Circuitos Série vs Paralelo",
+    "difficulty": "Essencial",
+    "stem": "Em um barramento aeronáutico de 28 V DC, duas cargas resistivas iguais de 14 Ω cada são ligadas EM PARALELO. Qual será a resistência equivalente do conjunto e a corrente total consumida da barra?",
+    "options": [
+      "Resistência equivalente = 28 Ω; corrente total = 1 A.",
+      "Resistência equivalente = 7 Ω; corrente total = 4 A.",
+      "Resistência equivalente = 14 Ω; corrente total = 2 A.",
+      "Resistência equivalente = 3,5 Ω; corrente total = 8 A."
+    ],
+    "correct": 1,
+    "explanation": "Para dois resistores iguais em paralelo: Req = 14 / 2 = 7 Ω. Pela Lei de Ohm, I = V / Req = 28 / 7 = 4 A (2 A em cada ramo).",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — Fundamentals of Electricity",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-02",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Potência Elétrica e Dimensionamento de Proteção",
+    "difficulty": "Essencial",
+    "stem": "Um farol de pouso alimentado pelo sistema de 28 V DC possui potência nominal de 280 W. Desprezando perdas na fiação, qual é a corrente contínua nominal que circula pelo disjuntor (circuit breaker) desse circuito?",
+    "options": [
+      "5 A.",
+      "10 A.",
+      "28 A.",
+      "0,1 A."
+    ],
+    "correct": 1,
+    "explanation": "Pela relação P = V × I, temos I = P / V = 280 W / 28 V = 10 A.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — Electrical Power",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-03",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Corrente Alternada Aeronáutica — Frequência 400 Hz",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que os sistemas elétricos primários de corrente alternada das aeronaves de grande porte operam padronizadamente na frequência de 400 Hz (115/200 V trifásica) em vez dos 50/60 Hz industriais?",
+    "options": [
+      "Para eliminar totalmente qualquer choque elétrico.",
+      "Porque uma frequência mais alta reduz drasticamente a massa e o tamanho do núcleo de ferro dos transformadores, motores e geradores embarcados, economizando peso precioso na aeronave.",
+      "Porque 400 Hz dispensa o uso de cabos blindados.",
+      "Porque as baterias de níquel-cádmio fornecem 400 Hz naturalmente."
+    ],
+    "correct": 1,
+    "explanation": "Em máquinas e transformadores AC, a densidade de fluxo exige menos núcleo magnético quanto maior a frequência; 400 Hz é o ponto ótimo da aviação entre redução de peso e perdas no ferro/reatâncias.",
+    "referencia_normativa": "FAA-H-8083-30B / FAA-H-8083-31B Cap. 9 — Aircraft Electrical Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-04",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Capacitores, Indutores e Impedância (RLC)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um circuito puramente capacitivo e em um circuito puramente indutivo alimentados por corrente alternada (AC), como se comportam as fases entre corrente e tensão?",
+    "options": [
+      "Em ambos a corrente e a tensão estão sempre perfeitamente em fase.",
+      "No capacitor puro, a corrente adianta a tensão em 90° (ICE); no indutor puro, a tensão adianta a corrente em 90° (ELI).",
+      "Em ambos a corrente atrasa 180° em relação à tensão.",
+      "Capacitores conduzem perfeitamente corrente contínua em regime permanente."
+    ],
+    "correct": 1,
+    "explanation": "Pelo mnemônico clássico ELI the ICE man: no indutor (L) a tensão (E) está adiantada 90° à corrente (I); no capacitor (C) a corrente (I) está adiantada 90° à tensão (E).",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — AC Capacitance and Inductance",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-05",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Baterias Chumbo-Ácido vs Níquel-Cádmio — Contaminação Cruzada",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que é estritamente obrigatório manter oficinas, bancadas, hidrômetros e ferramentas totalmente separados para a manutenção de baterias Chumbo-Ácido e baterias de Níquel-Cádmio (Ni-Cd)?",
+    "options": [
+      "Porque possuem dimensões externas idênticas.",
+      "Porque o eletrólito da chumbo-ácido é ácido sulfúrico (H₂SO₄) e o da Ni-Cd é alcalino (hidróxido de potássio — KOH); mínima contaminação cruzada neutraliza e destrói quimicamente as células e pode causar reação térmica perigosa.",
+      "Porque apenas as baterias chumbo-ácido usam terminais metálicos.",
+      "Porque o hidróxido de potássio transforma o chumbo em cobre."
+    ],
+    "correct": 1,
+    "explanation": "Ácido (chumbo-ácido) e base forte (KOH da Ni-Cd) neutralizam-se violentamente; além disso, vapores/resíduos em sala única danificam placas e comprometem a confiabilidade da bateria de emergência.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — Aircraft Batteries",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-06",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Disparo Térmico (Thermal Runaway) em Baterias Ni-Cd",
+    "difficulty": "Avançado",
+    "stem": "O que desencadeia o fenômeno grave chamado \"Thermal Runaway\" (disparo térmico) em baterias de Níquel-Cádmio durante carregamento sob tensão constante a bordo ou em oficina?",
+    "options": [
+      "Congelamento total do eletrólito abaixo de 0 °C.",
+      "A elevação de temperatura da bateria reduz sua resistência interna, o que permite maior passagem de corrente de carga, que por sua vez gera ainda mais calor em ciclo autossustentado até ferver eletrólito e derreter separadores.",
+      "Falta de ventilação durante descarga lenta.",
+      "Uso de cabos com bitola excessiva."
+    ],
+    "correct": 1,
+    "explanation": "A redução da força contra-eletromotriz / resistência interna com o calor faz a bateria puxar corrente crescente de uma fonte de tensão constante, retroalimentando o aquecimento até possível incêndio ou ruptura.",
+    "referencia_normativa": "FAA-H-8083-30B / FAA-H-8083-31B Cap. 9 — Ni-Cad Thermal Runaway",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-07",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Neutralização de Derramamento de Eletrólito",
+    "difficulty": "Essencial",
+    "stem": "Caso ocorra derramamento de eletrólito de uma bateria Chumbo-Ácido sobre estrutura metálica, qual solução é usada para neutralizá-lo? E no caso de eletrólito de bateria Ni-Cd?",
+    "options": [
+      "Água pura em ambos apenas.",
+      "Para Chumbo-Ácido (ácido sulfúrico): solução de bicarbonato de sódio (ou amônia diluída); para Ni-Cd (KOH alcalino): solução de ácido bórico ou ácido acético fraco (vinagre), seguido de lavagem abundante e proteção anticorrosiva.",
+      "Gasolina de aviação para ambos.",
+      "Soda cáustica concentrada para ambos."
+    ],
+    "correct": 1,
+    "explanation": "Neutraliza-se ácido com base fraca (bicarbonato de sódio) e base alcalina (KOH) com ácido fraco (solução de ácido bórico ou vinagre diluído), evitando contato com células vivas e protegendo a chapa em seguida.",
+    "referencia_normativa": "AC 43.13-1B Cap. 6 & Cap. 11 / FAA-H-8083-30B",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-08",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Geradores AC, IDG (Integrated Drive Generator) e CSD",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a função do CSD (Constant Speed Drive) ou do módulo equivalente dentro de um IDG (Integrated Drive Generator) acoplado ao motor a turbina de um avião comercial?",
+    "options": [
+      "Converter 400 Hz diretamente em 28 V DC.",
+      "Manter a velocidade de rotação do eixo do gerador rigorosamente constante (ex.: 6.000/12.000 RPM) independentemente das variações de RPM do motor da aeronave, assegurando frequência estável de 400 Hz na saída.",
+      "Substituir a bateria de reserva.",
+      "Refrigerar os pneus após o pouso."
+    ],
+    "correct": 1,
+    "explanation": "Como f = (P × N) / 120 em alternadores síncronos, manter N constante pelo acionamento hidro-mecânico CSD/IDG garante frequência fixa de 400 Hz desde marcha lenta até decolagem.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 9 — Constant Speed Drive & IDG",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-09",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Unidade Transformadora-Retificadora (TRU) vs Inversor Estático",
+    "difficulty": "Essencial",
+    "stem": "Em aeronaves com geração primária AC de 115 V / 400 Hz e equipamentos DC de 28 V, quais funções desempenham respectivamente a TRU (Transformer Rectifier Unit) e o Inversor Estático (Static Inverter)?",
+    "options": [
+      "Ambos convertem DC em AC.",
+      "A TRU abaixa e retifica 115 V AC trifásico para 28 V DC; o Inversor Estático converte 28 V DC (da bateria) em 115 V AC monofásico de 400 Hz em emergências.",
+      "A TRU fornece energia pneumática e o inversor ativa os freios.",
+      "O Inversor Estático abaixa 28 V DC para 1,5 V DC."
+    ],
+    "correct": 1,
+    "explanation": "TRU = AC para DC em operação normal; Inversor = DC (da bateria) para AC monofásico para instrumentos essenciais caso todos os geradores AC caiam.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 9 — Power Conversion Units",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-10",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Fiação Aeronáutica — Padrão AWG e Queda de Tensão",
+    "difficulty": "Banca ANAC",
+    "stem": "Na escala americana AWG (American Wire Gauge) utilizada em chicotes elétricos aeronáuticos, comparando um fio AWG 12 com um fio AWG 20, qual possui maior seção transversal (espessura metálica) e maior capacidade de corrente?",
+    "options": [
+      "O fio AWG 20 é mais grosso e suporta mais corrente.",
+      "O fio AWG 12 é significativamente mais grosso (menor resistência por metro) e suporta muito mais corrente.",
+      "Ambos têm exatamente o mesmo diâmetro de cobre.",
+      "A numeração AWG indica apenas o comprimento do chicote em pés."
+    ],
+    "correct": 1,
+    "explanation": "Na escala AWG, quanto menor o número, maior a espessura do condutor (AWG 8 > AWG 12 > AWG 20 > AWG 22).",
+    "referencia_normativa": "AC 43.13-1B Cap. 11 — Aircraft Electrical Systems (Wire Sizing)",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-11",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Disjuntores Térmicos (Circuit Breakers) e Proteção do Fio",
+    "difficulty": "Essencial",
+    "stem": "A principal função elétrica de um disjuntor (circuit breaker) ou fusível em uma aeronave é proteger:",
+    "options": [
+      "Exclusivamente a lâmpada indicadora dentro do equipamento eletrônico.",
+      "A fiação elétrica (chicote) entre a barra e a carga contra sobrecargas e curtos-circuitos que causariam superaquecimento e incêndio a bordo.",
+      "O piloto contra vibração do manche.",
+      "A bateria contra descarga lenta quando estacionada por 6 meses."
+    ],
+    "correct": 1,
+    "explanation": "Disjuntores são dimensionados conforme a capacidade térmica do fio que protegem (AC 43.13-1B Cap. 11), abrindo antes que a isolação do condutor derreta e provoque fumaça/fogo na fuselagem.",
+    "referencia_normativa": "AC 43.13-1B Cap. 11 — Circuit Protection Devices",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-12",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Cordoalhas de Bonding e Descarregadores Estáticos (Static Wicks)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual a importância da medição de baixíssima resistência nas cordoalhas metálicas de equipotencialização (bonding straps) ligando superfícies de comando à estrutura e da integridade dos descarregadores de estática (static wicks)?",
+    "options": [
+      "Aumentar o peso dos bordos de fuga.",
+      "Prover caminho contínuo de baixa impedância para descarga atmosférica/raios sem centelhamento em dobradiças e dissipar gradualmente cargas eletrostáticas em voo, evitando interferência severa (chiado) nos rádios VHF/HF/NAV.",
+      "Servir de antena transmissora primária para o transponder.",
+      "Substituir os cabos de comando metálicos."
+    ],
+    "correct": 1,
+    "explanation": "Bonding evita diferenciais de potencial entre painéis/superfícies (protegendo tanques/dobradiças contra raios e estática) e os static wicks escoam a carga por descarga corona silenciosa preservando a recepção de rádio/navegação.",
+    "referencia_normativa": "AC 43.13-1B Cap. 11 / FAA-H-8083-31B Cap. 9 — Bonding and Static Dischargers",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-13",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Semicondutores — Diodo Retificador e Diodo Zener",
+    "difficulty": "Essencial",
+    "stem": "Na eletrônica de bordo, qual é a aplicação típica de um Diodo Zener quando polarizado reversamente dentro de um circuito regulador de tensão?",
+    "options": [
+      "Amplificar sinais de áudio VHF em potência de 50 W.",
+      "Manter uma tensão de referência praticamente constante em seus terminais quando atinge sua tensão de ruptura controlada (tensão Zener).",
+      "Armazenar carga elétrica indefinidamente como uma bateria.",
+      "Gerar campo magnético rotativo de 400 Hz."
+    ],
+    "correct": 1,
+    "explanation": "Diferente do diodo comum (usado para retificação/proteção de polaridade), o diodo Zener é projetado para conduzir em polarização reversa na tensão de Zener sem se destruir, fornecendo tensão de referência estável.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — Electronic Fundamentals (Semiconductors)",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-14",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Eletrônica Digital — Portas Lógicas (AND, OR, NAND, XOR)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um circuito lógico digital de aviso de trem de pouso, deseja-se acender a luz verde (saída = 1) somente quando TODOS os três microinterruptores de travamento embaixo estiverem fechados (A=1, B=1, C=1). Qual porta lógica executa exatamente essa função?",
+    "options": [
+      "Porta OR (OU).",
+      "Porta AND (E).",
+      "Porta NOT (Inversora).",
+      "Porta XOR (OU Exclusivo)."
+    ],
+    "correct": 1,
+    "explanation": "A porta AND produz saída nível lógico 1 se e somente se todas as suas entradas estiverem em nível lógico 1 simultaneamente.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — Digital Logic Gates",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-15",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Sistema Numérico Binário e Hexadecimal em Aviônicos",
+    "difficulty": "Banca ANAC",
+    "stem": "Na manutenção de sistemas digitais de aeronaves modernas (como códigos de falha BITE e endereçamento), qual é o valor decimal do número binário 10110₂?",
+    "options": [
+      "18.",
+      "22.",
+      "26.",
+      "14."
+    ],
+    "correct": 1,
+    "explanation": "1×2⁴ + 0×2³ + 1×2² + 1×2¹ + 0×2⁰ = 16 + 0 + 4 + 2 + 0 = 22.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 12 — Digital Numbering Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-16",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Barramento de Dados Digital — ARINC 429",
+    "difficulty": "Avançado",
+    "stem": "Sobre a arquitetura padrão do barramento de dados digitais ARINC 429 amplamente empregada em aviônicos comerciais e executivos, assinale a característica verdadeira:",
+    "options": [
+      "É um barramento coaxial de fibra ótica bidirecional de 10 Gbps.",
+      "Utiliza par trançado blindado (shielded twisted pair) unidirecional (um transmissor para até 20 receptores), transmitindo palavras digitais de 32 bits com sinalização diferencial bipolar RZ (return-to-zero).",
+      "Transmite apenas sinais analógicos senoidais de 60 Hz.",
+      "Cada fio carrega alimentação trifásica de 115 V."
+    ],
+    "correct": 1,
+    "explanation": "ARINC 429 é simplex/unidirecional sobre par trançado blindado (linha A e linha B), usando palavras de 32 bits (Label, SDI, Data, SSM, Parity) em alta (100 kbps) ou baixa velocidade (12–14,5 kbps).",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 10 / Especificação ARINC 429",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-17",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Proteção contra Descarga Eletrostática (ESD) em Bancada",
+    "difficulty": "Essencial",
+    "stem": "Ao manusear cartões eletrônicos (LRUs abertos / módulos com circuitos CMOS e microprocessadores) durante uma troca de aviônico ou reparo em oficina, por que o técnico utiliza pulseira aterrada com resistor limitador e tapete antiestático?",
+    "options": [
+      "Para magnetizar os circuitos integrados antes da instalação.",
+      "Para equalizar gradualmente o potencial eletrostático do corpo humano com a bancada, evitando que uma descarga de centenas/milhares de volts (imperceptível ao tato) perfure óxidos microscópicos internos dos chips (dano latente ou catastrófico).",
+      "Para proteger o técnico contra choques de 400 Hz da rede elétrica pública (o que exigiria luva isolante sem resistor de aterramento).",
+      "Para aquecer as soldas dos componentes SMD."
+    ],
+    "correct": 1,
+    "explanation": "Descargas ESD de apenas 100 V já podem danificar ou degradar semicondutores sensíveis (dano latente em voo); a pulseira ESD contém resistor de proteção (~1 MΩ) para descarregar estática de forma segura.",
+    "referencia_normativa": "FAA-H-8083-30B / FAA-H-8083-31B — Electrostatic Discharge (ESD) Protection",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-18",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Instrumentos Pitot-Estático — Conexões dos 3 Instrumentos Clássicos",
+    "difficulty": "Essencial",
+    "stem": "Nos instrumentos convencionais de voo, quais instrumentos são ligados APENAS à linha de Pressão Estática e qual instrumento utiliza simultaneamente a Pressão Total (Pitot) e a Pressão Estática?",
+    "options": [
+      "Altímetro e Velocímetro usam só estática; Climb (VSI) usa Pitot + Estática.",
+      "Altímetro e Indicador de Velocidade Vertical (VSI/Climb) usam apenas a tomada Estática; o Velocímetro (ASI) recebe Pressão Total (Pitot) dentro do diafragma/cápsula e Pressão Estática na caixa do instrumento.",
+      "Todos os três recebem apenas pressão total do tubo Pitot.",
+      "Nenhum dos três usa linhas pneumáticas."
+    ],
+    "correct": 1,
+    "explanation": "Altímetro e VSI medem variações de pressão atmosférica estática; o Velocímetro mede pressão dinâmica (Pt - Ps) subtraindo pressão estática da caixa da pressão total no tubo de Pitot.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 10 — Aircraft Instrument Systems (Pitot-Static)",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-19",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Cuidados no Teste de Vazamento Pitot-Estático",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao executar um teste de estanqueidade e calibração de altímetro e sistema estático (padrão RBAC 43 Apêndice E) com unidade de teste (Pitot-Static Test Set), qual erro grave deve ser evitado para NÃO destruir os diafragmas delicados dos instrumentos?",
+    "options": [
+      "Conectar os cabos elétricos da bateria.",
+      "Aplicar pressão positiva na linha estática ou aplicar sucção/vácuo na tomada Pitot (invertendo pressões), bem como aplicar pressão sem verificar que as tampas/vedações temporárias de outras tomadas estejam vedadas e dentro das taxas máximas de variação de climb/velocidade.",
+      "Testar com o avião dentro do hangar.",
+      "Fazer a leitura em pés."
+    ],
+    "correct": 1,
+    "explanation": "Aplicar vácuo diretamente na linha Pitot ou pressão positiva no circuito estático estoura instantaneamente cápsulas anaeroides/diafragmas de velocímetros, altímetros e VSIs.",
+    "referencia_normativa": "RBAC 43 Apêndice E / FAA-H-8083-31B Cap. 10",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-20",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Periodicidade de Inspeções de Altímetro e Transponder (RBAC 43)",
+    "difficulty": "Banca ANAC",
+    "stem": "Para aeronaves que operam sob regras IFR conforme o RBAC 91 / RBAC 43 (Apêndices E e F), qual é o intervalo regulamentar máximo em que os sistemas de altimetria/estático e de transponder ATC devem ser testados e inspecionados?",
+    "options": [
+      "A cada 6 meses calendáricos.",
+      "A cada 24 meses calendáricos.",
+      "A cada 60 meses (5 anos).",
+      "Apenas uma vez na fabricação da aeronave."
+    ],
+    "correct": 1,
+    "explanation": "Tanto o RBAC 91 quanto o RBAC 43 (Apêndices E e F) estabelecem periodicidade de 24 meses calendáricos para o teste/inspeção do sistema altimétrico (IFR) e de qualquer transponder instalado.",
+    "referencia_normativa": "RBAC 43 (Apêndices E e F) / RBAC 91",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-21",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Princípios Giroscópicos — Rigidez no Espaço e Precessão",
+    "difficulty": "Essencial",
+    "stem": "As duas propriedades físicas fundamentais utilizadas nos instrumentos giroscópicos de bordo (horizonte artificial, giro direcional e indicador de curva) são:",
+    "options": [
+      "Efeito Doppler e ressonância magnética.",
+      "Rigidez no espaço (inércia do rotor em alta rotação mantendo seu plano) e Precessão (reação defasada em 90° no sentido da rotação quando aplicada uma força externa).",
+      "Capilaridade e pressão osmótica.",
+      "Reflexão especular e refração luminosa."
+    ],
+    "correct": 1,
+    "explanation": "Horizonte artificial e giro direcional exploram principalmente a rigidez no espaço; o turn indicator / turn coordinator explora a precessão giroscópica controlada por mola calibrada.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 10 — Gyroscopic Principles",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-22",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "AHRS vs Giroscópios Mecânicos Convencionais",
+    "difficulty": "Banca ANAC",
+    "stem": "Em suítes aviônicas modernas (Glass Cockpit / EFIS), os tradicionais giros mecânicos a vácuo ou rotativos de atitude e proa foram amplamente substituídos pelo sistema AHRS (Attitude and Heading Reference System), que utiliza:",
+    "options": [
+      "Cápsulas de mercúrio líquido.",
+      "Sensores de estado sólido (acelerômetros e girômetros MEMS ou a fibra ótica / anel a laser) acoplados a um magnetômetro remoto (flux valve) para fornecer atitude, guinada e proa estabilizada sem partes móveis giratórias sujeitas a desgaste mecânico.",
+      "Apenas um tubo de Pitot secundário.",
+      "Cabos de comando ligados ao leme."
+    ],
+    "correct": 1,
+    "explanation": "O AHRS combina sensores inerciais de estado sólido (3 eixos de razão angular e aceleração) integrados ao flux valve magnético e dados do ADC (Air Data Computer) para alimentar os displays PFD/MFD.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 10 — EFIS and AHRS",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-23",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Bússola Magnética — Compensação (Compass Swing)",
+    "difficulty": "Banca ANAC",
+    "stem": "Após substituir o painel de instrumentos, instalar um novo rádio ou reparar estrutura próxima à cabine, qual procedimento calibrado o mecânico deve executar na rosa dos ventos do aeroporto (compass rose)?",
+    "options": [
+      "Apenas trocar o querosene interno da bússola.",
+      "Executar a compensação da bússola (compass swing) ajustando os parafusos N-S e E-W para minimizar desvios magnéticos (deviation) e preencher o cartão de correção atualizado com os equipamentos elétricos/motores operando conforme procedimento.",
+      "Desmagnetizar o eixo do motor principal.",
+      "Colocar ímãs de neodímio ao lado da caixa da bússola."
+    ],
+    "correct": 1,
+    "explanation": "Campos magnéticos residuais da aeronave e de equipamentos ligados desviam a agulha (desvio Bússola); a compensação na compass rose ajusta os imãs compensadores (N-S / E-W) e registra o desvio residual (< 10°) no cartão.",
+    "referencia_normativa": "AC 43.13-1B Cap. 12 / FAA-H-8083-31B Cap. 10 — Magnetic Compass Compensation",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-24",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Radiocomunicação VHF Aeronáutica — Faixa e Modulação",
+    "difficulty": "Essencial",
+    "stem": "Em qual faixa de frequências e tipo de modulação operam os transceptores de comunicação por voz VHF aeronáutica civil (VHF-COM)?",
+    "options": [
+      "30 a 50 MHz em FM (Frequência Modulada).",
+      "118,000 a 136,975 MHz em AM (Amplitude Modulada), com propagação em linha de visada (line-of-sight).",
+      "960 a 1215 MHz em pulsos de radar.",
+      "2 a 30 MHz em UHF."
+    ],
+    "correct": 1,
+    "explanation": "A aviação usa modulação AM na faixa de 118–136,975 MHz (canais 25 kHz ou 8,33 kHz) justamente porque na AM dois sinais simultâneos permitem ouvir heteródino/aviso de interferência em vez de captura total do sinal mais forte como no FM.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — Aircraft Communication Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-25",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Sistema HF (Alta Frequência) e Acoplador de Antena",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que os transceptores HF de longo alcance (2 a 30 MHz em SSB) dependem de um acoplador automático de antena (HF Antenna Coupler) pressurizado/isolado para transmitir corretamente?",
+    "options": [
+      "Porque o sinal HF funciona apenas debaixo d'água.",
+      "Porque o comprimento de onda em HF varia muito (de ~10 m a ~150 m) e a antena fixa da aeronave não ressoa naturalmente em todas as frequências; o acoplador ajusta indutância/capacitância para casar a impedância (~50 Ω) e evitar onda estacionária destrutiva (VSWR alto).",
+      "Porque o acoplador converte voz humana em código Morse.",
+      "Porque o rádio HF consome 115V diretamente na antena sem cabo coaxial."
+    ],
+    "correct": 1,
+    "explanation": "Sem casamento de impedância pelo acoplador em cada frequência selecionada, grande parte da potência de RF refletiria de volta ao amplificador de saída aquecendo e danificando o transmissor HF.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — HF Communication and Antenna Couplers",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-26",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Cabos Coaxiais e Medição de VSWR em Antenas",
+    "difficulty": "Banca ANAC",
+    "stem": "Na manutenção de antenas VHF/UHF e linhas coaxiais (como RG-400 ou RG-58 com conectores BNC/TNC), o que indica uma leitura muito elevada de VSWR (Voltage Standing Wave Ratio — ex.: > 3:1)?",
+    "options": [
+      "Casamento perfeito de impedância e máxima eficiência irradiada.",
+      "Forte descasamento de impedância ou defeito na antena, conector mal crimpado/oxidado, cabo dobrado/esmagado ou falta de plano terra (ground plane), fazendo potência refletir de volta ao transmissor.",
+      "Bateria com carga total.",
+      "Recepção simultânea de dois satélites GPS."
+    ],
+    "correct": 1,
+    "explanation": "Um VSWR próximo de 1:1 (tipicamente <= 1,5:1 ou <= 2:1 na aviação) indica transferência eficiente de potência; VSWR alto revela curto, abertura ou corrosão no conector/antena/plano terra.",
+    "referencia_normativa": "AC 43.13-1B Cap. 12 / FAA-H-8083-31B Cap. 11 — Coaxial Lines & VSWR",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-27",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Radionavegação — Faixas do VOR, Localizer e Glide Slope (ILS)",
+    "difficulty": "Banca ANAC",
+    "stem": "No sistema padrão de radionavegação aeronáutica, quais faixas de frequência correspondem respectivamente ao conjunto VOR/Localizer (VHF) e ao feixe vertical de rampa de planeio Glide Slope (UHF)?",
+    "options": [
+      "VOR/LOC: 118–136 MHz; Glide Slope: 1090 MHz.",
+      "VOR/LOC: 108,00 a 117,95 MHz (com Localizer nos canais ímpares décimos entre 108,10 e 111,95 MHz); Glide Slope pareado em UHF de 329,15 a 335,00 MHz.",
+      "VOR/LOC: 190 a 535 kHz; Glide Slope: 406 MHz.",
+      "Ambos operam em 400 Hz."
+    ],
+    "correct": 1,
+    "explanation": "O receptor VHF NAV (108–117,95 MHz) sintoniza VOR e Localizer; ao sintonizar uma frequência ILS Localizer, o seletor ajusta automaticamente o canal UHF pareado correspondente do Glide Slope (329–335 MHz).",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — Navigation Systems (VOR / ILS)",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-28",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Sistemas de Vigilância — Transponder Modos A, C e S",
+    "difficulty": "Banca ANAC",
+    "stem": "Quais frequências operam na troca de interrogação (estação radar/TCAS -> aeronave) e resposta (transponder da aeronave -> estação) dos transponders aeronáuticos e qual é o código de pressão no Modo C?",
+    "options": [
+      "Interroga em 118 MHz e responde em 121,5 MHz.",
+      "O transponder recebe interrogações em 1030 MHz e transmite respostas em 1090 MHz; no Modo C (e no Modo S), além do código octal de 4 dígitos, envia automaticamente a altitude pressão codificada a partir do altímetro/ADC (sempre referenciada a 1013,25 hPa).",
+      "Recebe em 406 MHz e responde em 243 MHz.",
+      "Opera em ondas longas abaixo de 500 kHz."
+    ],
+    "correct": 1,
+    "explanation": "SSR/Transponder: 1030 MHz (interrogação uplink) / 1090 MHz (resposta downlink, incluindo ADS-B 1090ES no Modo S), transmitindo sempre altitude pressão padrão (QNE).",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — ATC Transponder and Mode S",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-29",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Sistema TCAS II — Resolução de Tráfego (TA e RA)",
+    "difficulty": "Banca ANAC",
+    "stem": "Como um sistema TCAS II instalado na aeronave determina o risco de colisão e emite comandos verticais coordenados (RA — Resolution Advisory) para as duas tripulações?",
+    "options": [
+      "Consultando apenas câmeras de vídeo na ponta das asas.",
+      "Interrogando os transponders de aeronaves próximas em 1030/1090 MHz com antenas direcionais (superior/inferior), calculando distância, razão de aproximação e diferença de altitude e coordenando manobras opostas (ex.: Subir vs Descer) via enlace Modo S.",
+      "Medindo a temperatura externa pelo tubo Pitot.",
+      "Comunicando-se com radares primários do solo apenas."
+    ],
+    "correct": 1,
+    "explanation": "O TCAS II opera de forma independente do solo interrogando os transponders vizinhos e utilizando enlace aire-ar Modo S para coordenar RAs complementares entre aeronaves equipadas.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — TCAS / ACAS",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-30",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Radar Meteorológico de Bordo — Precaução de Radiação RF",
+    "difficulty": "Essencial",
+    "stem": "Durante testes em rampa de um radar meteorológico embarcado (banda X), qual é a medida crítica de segurança para proteger técnicos e evitar ignição em operações próximas a abastecimento?",
+    "options": [
+      "Olhar diretamente dentro do radome com a antena em transmissão máxima.",
+      "Nunca colocar o radar em transmissão (TX) com pessoal na zona de radiação frontal nem dentro de hangares ou próximo a operações de reabastecimento (mínimo conforme manual — usando sempre modo STBY/TEST ou carga fantasma — dummy load).",
+      "Remover o radome metálico enquanto o radar transmite.",
+      "Lavar o guia de ondas com álcool."
+    ],
+    "correct": 1,
+    "explanation": "Pulsos de micro-ondas em banda X (cerca de 9,3 GHz) causam aquecimento térmico ocular/tecidual e risco de faísca em vapores inflamáveis; testes de campo requerem área frontal livre ou uso de dummy load.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — Airborne Weather Radar Safety",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-31",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Rádio Altímetro (Radar Altimeter) — Princípio e Faixa Baixa",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual informação exata o Rádio Altímetro fornece à tripulação e aos sistemas como Piloto Automático (Autoland) e GPWS/EGPWS?",
+    "options": [
+      "Altitude pressão em relação ao nível de 1013,2 hPa até o FL450.",
+      "Altura absoluta real acima do terreno diretamente abaixo da aeronave (AGL — geralmente da pista até 2.500 pés), medindo o tempo/diferença de frequência de sinal RF (~4,3 GHz) refletido pelo solo.",
+      "Proa verdadeira em relação ao polo norte geográfico.",
+      "Velocidade do vento na cabeceira."
+    ],
+    "correct": 1,
+    "explanation": "O Rádio Altímetro transmite onda modulada (FMCW ou pulsada em ~4,3 GHz) para baixo usando antenas separadas TX/RX e mede a altura AGL real sobre o solo/pista (0 a ~2.500 ft).",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — Radio Altimeter",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-32",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "ELT 406 MHz — Testes e Registro na Manutenção",
+    "difficulty": "Banca ANAC",
+    "stem": "Na inspeção periódica de um Transmissor Localizador de Emergência (ELT 406 MHz / 121,5 MHz) instalada em aeronave civil brasileira, qual procedimento evita acionamento falso da busca e salvamento via Cospas-Sarsat?",
+    "options": [
+      "Deixar o ELT ligado em modo ON por 10 minutos no pátio para checar bateria.",
+      "Usar exclusivamente o comando momentâneo TEST conforme instruções do fabricante (e se houver teste de 121,5 MHz ao ar livre, apenas nos primeiros 5 minutos da hora por no máximo 3 varreduras de áudio), conferindo validade da bateria, interruptor G-switch e código hex ID.",
+      "Jogar o equipamento no chão da oficina para testar o sensor de impacto.",
+      "Substituir a antena coaxial por fio de cobre rígido sem conexão."
+    ],
+    "correct": 1,
+    "explanation": "O transmissor digital 406 MHz envia rajada com ID hexadecimal para satélites Cospas-Sarsat em ~50s se ligado acidentalmente; apenas o modo TEST certificado do fabricante é seguro (e testes na 121,5 MHz seguem janela de 5 primeiros minutos da hora).",
+    "referencia_normativa": "RBAC 91 / RBAC 43 / FAA-H-8083-31B Cap. 11 — ELT Inspection",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-33",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Piloto Automático — Servos, Embreagens Deslizantes e Yaw Damper",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual função cumpre a embreagem deslizante mecânica (slip clutch) presente nos atuadores (servos) elétricos ou eletromecânicos de um sistema de Piloto Automático conectado aos comandos primários?",
+    "options": [
+      "Impedir definitivamente o piloto humano de mover o manche enquanto o servo estiver ligado.",
+      "Permitir que a força muscular do piloto sobrepuje (override) manualmente os comandos de voo em caso de disparo ou emergência do piloto automático, garantindo o controle seguro sem romper cabos.",
+      "Dobrar a velocidade de movimento dos ailerons em solo.",
+      "Ligar automaticamente os motores da aeronave."
+    ],
+    "correct": 1,
+    "explanation": "As embreagens deslizantes calibradas (ou pinos de cisalhamento/limitadores de torque nos atuadores) garantem que o piloto sempre consiga vencer o servo do piloto automático mesmo antes de desligá-lo.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — Autopilot Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-34",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "Sistema Yaw Damper (Amortecedor de Guinada)",
+    "difficulty": "Essencial",
+    "stem": "Em aeronaves a jato e turboélices de asa enflechada, qual problema dinâmico é corrigido automaticamente pelo subsistema \"Yaw Damper\" atuando sobre o leme de direção (rudder)?",
+    "options": [
+      "Desbalanceamento lateral entre tanques de combustível.",
+      "Oscilações acopladas latero-direcionais conhecidas como \"Dutch Roll\" (rolamento holandês).",
+      "Superaquecimento dos freios principais no solo.",
+      "Perda de vácuo na cabine pressurizada."
+    ],
+    "correct": 1,
+    "explanation": "O Yaw Damper detecta razões iniciais de guinada (yaw rate) e aplica deflexões rápidas e automáticas do leme de direção opondo-se ao movimento, amortecendo o Dutch Roll sem interferir nos pedais em coordenação normal.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — Yaw Damper System",
+    "origem": "autoral"
+  },
+  {
+    "id": "AVI-35",
+    "subject": "AVI",
+    "carreiras": ["MMA"],
+    "topic": "EGPWS / TAWS e Bancos de Dados de Terreno",
+    "difficulty": "Banca ANAC",
+    "stem": "Diferentemente dos antigos sistemas GPWS (baseados apenas em rádio altímetro e variações verticais abaixo do avião), como um sistema TAWS / EGPWS antecipa colisões iminentes contra montanhas ou encostas íngremes à frente (CFIT)?",
+    "options": [
+      "Através de sensores ultrassônicos no nariz da aeronave.",
+      "Combinando posição GPS/FMS, altitude barométrica, velocidade e rumo com uma base digital embarcada mundial de elevação de terreno e obstáculos (Look-Ahead Terrain Database).",
+      "Recebendo ligações telefônicas da torre.",
+      "Medindo apenas a pressão estática externa."
+    ],
+    "correct": 1,
+    "explanation": "O EGPWS/TAWS projeta a trajetória 3D à frente da aeronave contra um banco topográfico interno (requerendo atualizações periódicas da database na manutenção de aviônicos).",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 11 — TAWS / EGPWS",
+    "origem": "autoral"
+  }
+]

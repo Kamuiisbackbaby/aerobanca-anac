@@ -1,0 +1,542 @@
+[
+  {
+    "id": "DID-01",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Leis da Aprendizagem (Thorndike)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo as Leis da Aprendizagem aplicadas à instrução aérea (Thorndike), a \"Lei da Prontidão\" (Readiness) estabelece que o aluno piloto aprende melhor quando:",
+    "options": [
+      "É submetido a provas surpresa sem aviso prévio.",
+      "Está fisicamente, mentalmente e emocionalmente preparado, motivado e compreende o propósito da instrução antes da prática.",
+      "Repete uma manobra incorreta dezenas de vezes sem correção.",
+      "Memoriza apenas definições teóricas sem aplicação prática."
+    ],
+    "correct": 1,
+    "explanation": "Na Lei da Prontidão, o aprendizado ocorre com mais eficiência quando o instruendo tem motivação clara, objetivo definido e condições físicas/mentais adequadas.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook (FAA-H-8083-9B) Ch. 3",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-02",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Lei da Primazia",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que o instrutor de voo deve ensinar um procedimento ou técnica corretamente já na primeira demonstração ao aluno, sem deixar que hábitos errados se consolidem?",
+    "options": [
+      "Por causa da Lei da Intensidade, que apaga a memória antiga imediatamente.",
+      "Por causa da Lei da Primazia: aquilo que é aprendido primeiro cria uma impressão forte e duradoura, sendo muito mais difícil desaprender depois.",
+      "Por causa da Lei da Recência, pois o último exercício sempre anula o primeiro.",
+      "Apenas para economizar combustível na decolagem."
+    ],
+    "correct": 1,
+    "explanation": "Pela Lei da Primazia, as primeiras impressões e técnicas aprendidas fixam-se profundamente; corrigir um vício consolidado exige muito mais esforço do que ensinar certo desde o início.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 3 — Laws of Learning",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-03",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Lei do Exercício e Lei do Efeito",
+    "difficulty": "Essencial",
+    "stem": "De acordo com a Lei do Efeito (Law of Effect) no processo de instrução de voo, as conexões de aprendizagem são fortalecidas quando:",
+    "options": [
+      "O aluno sofre punição severa e humilhação a cada erro cometido em voo.",
+      "A experiência de aprendizagem é acompanhada por uma sensação positiva de satisfação, progresso ou realização reconhecida pelo instrutor.",
+      "O instrutor permanece em silêncio absoluto durante todo o debriefing.",
+      "O intervalo entre os voos de instrução ultrapassa 90 dias."
+    ],
+    "correct": 1,
+    "explanation": "A Lei do Efeito afirma que o aprendizado se fortalece quando associado a emoções positivas e reforço construtivo, e enfraquece diante de frustração sem orientação.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 3",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-04",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Lei da Recência e Lei da Intensidade",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que os instrutores de voo realizam um resumo conclusivo no debriefing destacando os principais acertos e pontos de melhoria logo após o pouso?",
+    "options": [
+      "Para aplicar a Lei da Recência, pois os conceitos apresentados por último e revisados imediatamente tendem a ser melhor retidos pelo aluno.",
+      "Para cumprir exclusivamente a tabela de horas do aeroclube.",
+      "Porque o aluno esquece tudo após 10 segundos.",
+      "Para evitar o briefing antes do próximo voo."
+    ],
+    "correct": 0,
+    "explanation": "A Lei da Recência indica que eventos e ensinamentos mais recentes são lembrados com maior facilidade — por isso o debriefing imediato e o resumo final são tão eficazes.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 3",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-05",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Domínios da Aprendizagem (Bloom)",
+    "difficulty": "Banca ANAC",
+    "stem": "Na taxonomia educacional aplicada à aviação, quais são os três grandes domínios de aprendizagem que o instrutor deve desenvolver no futuro piloto?",
+    "options": [
+      "Teórico, Jurídico e Financeiro.",
+      "Cognitivo (conhecimento/raciocínio), Afetivo (atitudes, valores e julgamento) e Psicomotor (habilidades físicas e coordenação de comandos).",
+      "Visual, Auditivo e Transponder.",
+      "Básico, Intermediário e Avançado."
+    ],
+    "correct": 1,
+    "explanation": "Os três domínios são Cognitivo (pensar/saber), Afetivo (sentir/atitude de segurança) e Psicomotor (executar com coordenação).",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 3 — Domains of Learning",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-06",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Níveis de Aprendizagem Cognitiva",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a sequência crescente correta dos quatro níveis clássicos de aprendizagem cognitiva (RUAC) na formação de pilotos?",
+    "options": [
+      "Compreensão -> Memorização -> Correlação -> Aplicação.",
+      "Memorização (Rote) -> Compreensão (Understanding) -> Aplicação (Application) -> Correlação (Correlation).",
+      "Correlação -> Aplicação -> Compreensão -> Memorização.",
+      "Aplicação -> Memorização -> Correlação -> Compreensão."
+    ],
+    "correct": 1,
+    "explanation": "A progressão vai da Memorização (repetir sem entender), passando pela Compreensão (entender princípios) e Aplicação (executar na prática), até a Correlação (integrar novos problemas de forma autônoma).",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 3 — Levels of Learning",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-07",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Briefing Pré-Voo (Pré-Briefing)",
+    "difficulty": "Essencial",
+    "stem": "Qual é o objetivo principal de um briefing pré-voo bem estruturado conduzido pelo instrutor antes de embarcar na aeronave?",
+    "options": [
+      "Substituir o exame médico CMA do aluno.",
+      "Estabelecer objetivos claros da missão, revisar manobras e parâmetros de segurança, definir divisão de tarefas/comandos em cabine e alinhar expectativas antes do acionamento.",
+      "Apontar somente os defeitos de voos anteriores para intimidar o aluno.",
+      "Preencher o diário de bordo após o pouso."
+    ],
+    "correct": 1,
+    "explanation": "No solo o ambiente é calmo e sem ruído: o pré-briefing fixa objetivos da lição, padrões esperados, meteorologia, NOTAMs e transferência positiva de comandos ('I have controls').",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 5 & 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-08",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Debriefing e Crítica Construtiva",
+    "difficulty": "Banca ANAC",
+    "stem": "Para que uma crítica ou avaliação pós-voo (debriefing) seja verdadeiramente eficaz e educativa, o instrutor de voo deve garantir que ela seja:",
+    "options": [
+      "Vaga, emotiva e focada na personalidade do aluno.",
+      "Objetiva, construtiva, específica quanto aos fatos observados, abrangente (destacando acertos e falhas) e aceitável pelo aluno, estimulando a autoavaliação.",
+      "Realizada apenas 15 dias após o voo.",
+      "Limitada a dizer 'foi tudo péssimo' sem plano de ação."
+    ],
+    "correct": 1,
+    "explanation": "Critérios de crítica eficaz (FAA AIH): objetiva, flexível, aceitável, abrangente, construtiva, organizada, ponderada e específica — começando preferencialmente pela autoavaliação do aluno.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 6 — Assessment",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-09",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Método de Instrução Demonstração-Desempenho",
+    "difficulty": "Banca ANAC",
+    "stem": "No método de ensino prático \"Demonstração-Desempenho\" (Demonstration-Performance), muito utilizado na instrução de manobras de voo, quais são as cinco fases essenciais em ordem lógica?",
+    "options": [
+      "Avaliação -> Explicação -> Supervisão -> Demonstração -> Prova.",
+      "Explicação -> Demonstração (pelo instrutor) -> Desempenho do aluno -> Supervisão do instrutor -> Avaliação.",
+      "Desempenho -> Explicação -> Avaliação -> Demonstração -> Punição.",
+      "Leitura -> Memorização -> Solo -> Exame."
+    ],
+    "correct": 1,
+    "explanation": "As 5 fases do Demonstration-Performance Method são: (1) Explicação, (2) Demonstração, (3) Desempenho do aluno, (4) Supervisão e (5) Avaliação.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 5 — Teaching Process",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-10",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Comunicação Efetiva na Instrução",
+    "difficulty": "Essencial",
+    "stem": "Os três elementos básicos de todo processo de comunicação entre instrutor e aluno piloto são:",
+    "options": [
+      "Emissor (Fonte), Símbolo/Mensagem e Receptor (além da verificação por feedback).",
+      "Rádio VHF, Microfone e Fone de ouvido.",
+      "Manche, Pedais e Manete.",
+      "Carta WAC, Computador de Voo e Cronômetro."
+    ],
+    "correct": 0,
+    "explanation": "A comunicação envolve Fonte (instrutor), Símbolos/Mensagem (palavras, gestos, demonstração) e Receptor (aluno), completando-se somente quando há feedback confirmando compreensão.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 4 — Effective Communication",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-11",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Barreiras à Comunicação",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando um instrutor utiliza excessivamente jargões técnicos avançados para um aluno piloto em seu primeiro voo de instrução sem explicá-los antes, qual barreira de comunicação está ocorrendo?",
+    "options": [
+      "Interferência física do motor apenas.",
+      "Confusão entre o símbolo e o objeto simbolizado / falta de experiência comum (abstração e jargão inadequado ao nível do aluno).",
+      "Uso excessivo de checklists escritos.",
+      "Excesso de entusiasmo do aluno."
+    ],
+    "correct": 1,
+    "explanation": "A falta de experiência comum e o uso de palavras/siglas desconhecidas impedem o receptor de associar o símbolo ao conceito correto.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 4 — Barriers to Communication",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-12",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Mecanismos de Defesa Psicológica",
+    "difficulty": "Banca ANAC",
+    "stem": "Um aluno realiza um pouso duro e, no debriefing, afirma: \"O vento cortante e esse avião mal trimado que me fizeram pousar mal, não foi erro meu\". Esse comportamento exemplifica qual mecanismo de defesa?",
+    "options": [
+      "Sublimação positiva.",
+      "Racionalização e/ou Projeção (transferência de culpa para fatores externos para proteger o ego).",
+      "Repressão inconsciente total.",
+      "Motivação intrínseca elevada."
+    ],
+    "correct": 1,
+    "explanation": "Na racionalização/projeção, o aluno cria desculpas plausíveis ou atribui responsabilidade a terceiros/equipamento para evitar admitir a falha técnica.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 2 — Defense Mechanisms",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-13",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Platô de Aprendizagem (Learning Plateau)",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o curso prático, é comum o aluno atravessar um \"platô de aprendizagem\", fase em que o desempenho parece estagnar temporariamente apesar da prática contínua. Como o instrutor deve agir diante disso?",
+    "options": [
+      "Desligar o aluno imediatamente do curso por incapacidade.",
+      "Tranquilizar o aluno explicando que o platô é normal na consolidação de habilidades, variar cenários/exercícios e focar na compreensão dos fundamentos antes de avançar.",
+      "Aumentar o ritmo exigindo duas vezes mais manobras no mesmo voo.",
+      "Ignorar o erro e passar para voo solo imediato."
+    ],
+    "correct": 1,
+    "explanation": "O platô é um fenômeno natural de consolidação: empurrar manobras avançadas ou pressionar gera frustração; consolidar fundamentos e variar abordagens ajuda a retomar a curva ascendente.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 3 — Learning Plateaus",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-14",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Fatores Humanos — Cinco Atitudes Perigosas",
+    "difficulty": "Banca ANAC",
+    "stem": "No Gerenciamento de Risco Aeronáutico (ADM/SRM), um piloto que pensa \"Eu sei exatamente o que estou fazendo, esse procedimento de checklist não precisa ser seguido hoje\" manifesta qual atitude perigosa e qual deve ser seu antídoto?",
+    "options": [
+      "Resignação -> Antídoto: 'Eu não sou impotente'.",
+      "Antiautoridade -> Antídoto: 'Siga as regras — elas existem por uma razão'.",
+      "Impulsividade -> Antídoto: 'Devagar, pense primeiro'.",
+      "Invulnerabilidade -> Antídoto: 'Isso pode acontecer comigo'."
+    ],
+    "correct": 1,
+    "explanation": "As 5 atitudes perigosas e seus antídotos: Antiautoridade ('Siga as regras'); Impulsividade ('Pense antes'); Invulnerabilidade ('Pode acontecer comigo'); Machismo ('Correr riscos sem motivo é tolice'); Resignação ('Eu posso fazer a diferença').",
+    "referencia_normativa": "FAA PHAK Ch. 2 / Aviation Instructor's Handbook Ch. 1",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-15",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Modelo SHELL de Fatores Humanos",
+    "difficulty": "Banca ANAC",
+    "stem": "No modelo SHELL utilizado em Segurança de Voo e Fatores Humanos pela ICAO/CENIPA/ANAC, a sigla representa a interação do elemento central humano (Liveware) com:",
+    "options": [
+      "Sol, Horizonte, Espaço, Luz e Leme.",
+      "Software (normas, checklists, manuais), Hardware (aeronave, controles, instrumentos), Environment (ambiente físico/meteorologia) e outros Liveware (pessoas/tripulação/ATC).",
+      "Segurança, Hidráulica, Elétrica, Logística e Licença.",
+      "Somente equipamentos eletrônicos de bordo."
+    ],
+    "correct": 1,
+    "explanation": "Modelo SHELL (Edwards/Hawkins): Software (S), Hardware (H), Environment (E), Liveware (L central) e Liveware (L pares/equipe).",
+    "referencia_normativa": "Doc 9859 ICAO / NSCA 3-13 CENIPA",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-16",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Transferência Positiva de Comandos",
+    "difficulty": "Essencial",
+    "stem": "Para evitar ambiguidade perigosa em cabine durante voos de instrução de duplo comando, qual regra padrão deve ser ensinada desde o primeiro voo na transferência do controle da aeronave?",
+    "options": [
+      "Soltar o manche sem avisar quando o outro piloto parecer estar olhando.",
+      "Procedimento positivo de 3 etapas verbais e visuais: 'Comigo os comandos' / 'Com você os comandos' / 'Comigo os comandos', sempre confirmando quem está voando.",
+      "Usar apenas gestos discretos com a cabeça.",
+      "Apenas o aluno decide quando assumir sem avisar o instrutor."
+    ],
+    "correct": 1,
+    "explanation": "A troca positiva de controles em 3 passos ('You have the flight controls' / 'I have...' / 'You have...') garante que nunca haja dúvida sobre quem pilota a aeronave.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 9 — Positive Exchange of Controls",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-17",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Princípio da Troca Integrada de Instrução (Integrated Flight Instruction)",
+    "difficulty": "Banca ANAC",
+    "stem": "A abordagem de \"Instrução Integrada de Voo\" desde as primeiras missões de Piloto Privado consiste em ensinar o aluno a:",
+    "options": [
+      "Voar exclusivamente olhando para os instrumentos sem olhar para fora.",
+      "Associar continuamente as referências visuais externas (atitude no horizonte) com a confirmação cruzada dos instrumentos do painel desde o início da formação.",
+      "Nunca olhar para o painel durante o voo visual.",
+      "Utilizar o piloto automático em todas as manobras."
+    ],
+    "correct": 1,
+    "explanation": "Na instrução integrada, o aluno aprende a manter a atenção externa (atitude e vigilância contra tráfego) usando os instrumentos apenas como referência cruzada precisa, evitando fixação visual no painel.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-18",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Técnica de Perguntas em Aula (Questioning)",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma aula teórica ou briefing em grupo, qual é a técnica recomendada ao fazer uma pergunta pedagógica para estimular a participação de todos os alunos?",
+    "options": [
+      "Chamar o nome do aluno primeiro e depois fazer a pergunta para colocá-lo sob pressão.",
+      "Fazer a pergunta para toda a turma, aguardar alguns segundos para que todos pensem e, só então, designar um aluno para responder.",
+      "Responder à própria pergunta imediatamente sem dar tempo de reflexão.",
+      "Aceitar apenas respostas de 'sim' ou 'não' sem justificativa."
+    ],
+    "correct": 1,
+    "explanation": "Fazer a pergunta antes de nomear o aluno mantém toda a classe atenta e raciocinando; perguntar 'por quê?' aprofunda a compreensão em nível de aplicação.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 5 — Questioning Techniques",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-19",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Estresse e Tunelamento Atencional em Voo",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando um aluno piloto é submetido a nível excessivo de estresse ou sobrecarga de tarefas em voo (task saturation), qual reação prejudicial à aprendizagem e à segurança costuma ocorrer?",
+    "options": [
+      "Expansão imediata da consciência situacional periférica.",
+      "Estreitamento do campo de atenção (visão em túnel), fixação em um único instrumento ou tarefa, bloqueio cognitivo e regressão a erros básicos.",
+      "Melhora instantânea na coordenação de pedais.",
+      "Aumento da capacidade de memorizar frequências longas."
+    ],
+    "correct": 1,
+    "explanation": "Sob estresse extremo, o aluno sofre fixação/tunelamento e perde consciência situacional; cabe ao instrutor aliviar a carga, retomar comandos se necessário e restabelecer a calma.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 2 — Human Behavior & Stress",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-20",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Motivação Positiva vs. Negativa",
+    "difficulty": "Essencial",
+    "stem": "Em relação ao uso da motivação na formação aeronáutica, as pesquisas em psicologia educacional indicam que:",
+    "options": [
+      "Ameaças e punições (motivação negativa) produzem resultados mais duradouros que o incentivo.",
+      "A motivação positiva (recompensa por progresso, reconhecimento de acertos e metas alcançáveis) é muito mais eficaz a longo prazo do que o medo ou a repreensão constante.",
+      "O instrutor não tem influência sobre a motivação do aluno.",
+      "Elogiar qualquer acerto impede o aluno de evoluir."
+    ],
+    "correct": 1,
+    "explanation": "A motivação positiva engaja e gera confiança sólida; a negativa pode até gerar obediência imediata, mas cria ansiedade, aversão e bloqueios de aprendizagem.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 2 — Motivation",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-21",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Critérios de Avaliação Autêntica (Validade e Confiabilidade)",
+    "difficulty": "Banca ANAC",
+    "stem": "Um instrumento de avaliação (prova teórica ou ficha de voo) tem \"Validade\" e \"Confiabilidade\" (Fidedignidade) quando, respectivamente:",
+    "options": [
+      "É muito curto e tem apenas perguntas fáceis.",
+      "Mede exatamente aquilo que se propõe a medir (Validade) e produz resultados consistentes e estáveis quando aplicado em condições equivalentes (Confiabilidade).",
+      "É aplicado apenas oralmente sem critérios escritos.",
+      "Reprova pelo menos metade da turma."
+    ],
+    "correct": 1,
+    "explanation": "Características de uma boa avaliação (FAA AIH Ch. 6): Confiabilidade, Validade, Usabilidade, Objetividade, Abrangência e Discriminação.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 6 — Characteristics of Effective Assessment",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-22",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Prerrogativas e Responsabilidades do Instrutor (RBAC 61)",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com o RBAC 61 (Subparte K — Instrutores de Voo), para que um Instrutor de Voo (INVA/INVH) ministre instrução prática visando concessão de licença ou habilitação, ele deve:",
+    "options": [
+      "Possuir apenas licença de Piloto Privado sem habilitação de instrutor.",
+      "Possuir habilitação de Instrutor de Voo válida na categoria pertinente, CMA válido e manter registros fidedignos das instruções e endossos realizados.",
+      "Estar dispensado de cumprir os limites de voo VFR/IFR.",
+      "Delegar a assinatura da CIV a outro aluno."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 61 exige habilitação INV válida, CMA vigente, qualificação na categoria/classe/tipo correspondente e responsabilidade ética pelo registro na CIV e endossos (inclusive para voo solo).",
+    "referencia_normativa": "RBAC 61 Subparte K — Instrutores de Voo",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-23",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Endosso para Primeiro Voo Solo",
+    "difficulty": "Banca ANAC",
+    "stem": "Antes de autorizar (endossar) um aluno piloto para realizar seu primeiro voo solo local, qual responsabilidade fundamental recai sobre o instrutor de voo?",
+    "options": [
+      "Liberar o aluno apenas por atingir exatamente 10 horas, mesmo que ainda erre pousos.",
+      "Assegurar por avaliação prática real que o aluno demonstra proficiência consistente e segura em circuito, arremetida, recuperação de estol e emergências básicas, além de checar condições meteorológicas adequadas.",
+      "Permitir que o aluno leve um passageiro no primeiro solo.",
+      "Deixar o aluno sem comunicação rádio no circuito controlado."
+    ],
+    "correct": 1,
+    "explanation": "O voo solo não é mera contagem de horas: o instrutor assume responsabilidade direta por atestar que o aluno tem proficiência segura para lidar com operações normais e panes básicas sozinho.",
+    "referencia_normativa": "RBAC 61 / FAA Aviation Instructor's Handbook Ch. 8",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-24",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Erro do Instrutor — Intervenção Prematura vs. Tardia",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o treinamento de aproximação e pouso com um aluno em evolução, qual equilíbrio o instrutor deve buscar ao supervisionar os comandos?",
+    "options": [
+      "Manter as mãos constantemente segurando o manche corrigindo cada microdesvio.",
+      "Permitir que o aluno sinta os erros leves e os corrija por conta própria (guardando os comandos discretamente para segurança), intervindo imediatamente apenas se a segurança ou os limites estruturais estiverem em risco.",
+      "Nunca tocar nos comandos mesmo diante de impacto iminente.",
+      "Falar ininterruptamente durante o arredondamento inteiro."
+    ],
+    "correct": 1,
+    "explanation": "Aprender exige feedback real das próprias ações; intervir cedo demais cria dependência do aluno, enquanto intervir tarde demais compromete a segurança (princípio 'follow through / guard controls').",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-25",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Gerenciamento de Recursos de Cabine (CRM) na Instrução",
+    "difficulty": "Banca ANAC",
+    "stem": "A aplicação dos princípios de CRM (Crew Resource Management) e SRM (Single-Pilot Resource Management) desde a instrução inicial tem como finalidade:",
+    "options": [
+      "Substituir o treinamento de manobras básicas.",
+      "Ensinar o aluno a gerenciar todos os recursos disponíveis (checklists, automação, ATC, instrutor, meteorologia e tomada de decisão aeronáutica — ADM) para reduzir erros humanos.",
+      "Eliminar a autoridade do comandante.",
+      "Aplicar-se somente a aeronaves com mais de 100 passageiros."
+    ],
+    "correct": 1,
+    "explanation": "SRM/CRM integra consciência situacional, tomada de decisão (ADM), gerenciamento de carga de trabalho e comunicação efetiva desde os primeiros voos.",
+    "referencia_normativa": "IAC 060-1002A (CRM ANAC) / FAA AIH Ch. 1",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-26",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Modelo PAVE de Avaliação de Risco Pré-Voo",
+    "difficulty": "Banca ANAC",
+    "stem": "Na metodologia PAVE recomendada para instrução de Gerenciamento de Risco Pré-Voo, quais quatro categorias de risco o piloto deve avaliar antes de decolar?",
+    "options": [
+      "Pressão, Altitude, Velocidade e Eixo.",
+      "Pilot (estado do piloto — IMSAFE), Aircraft (aeronave), enVironment (meteorologia, pista, espaço aéreo) e External Pressures (pressões externas/compromissos).",
+      "Peso, Autonomia, Vento e Estol.",
+      "Plano de Voo, Alternativa, Vácuo e Elétrica."
+    ],
+    "correct": 1,
+    "explanation": "PAVE = Pilot, Aircraft, enVironment, External Pressures — checklist estruturado de gerenciamento de risco antes e durante o voo.",
+    "referencia_normativa": "FAA Risk Management Handbook / PHAK Ch. 2",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-27",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Checklist IMSAFE para Condições do Piloto",
+    "difficulty": "Essencial",
+    "stem": "O mnemônico \"IMSAFE\", utilizado pelos pilotos e instrutores antes de cada missão para autoavaliação de aptidão ao voo, verifica respectivamente:",
+    "options": [
+      "Instrumentos, Magnetos, Selos, Altímetro, Flapes e Elétrica.",
+      "Illness (doença), Medication (medicação), Stress (estresse), Alcohol (álcool), Fatigue (fadiga) e Emotion/Eating (estado emocional/alimentação).",
+      "IFR, METAR, SIGMET, ATIS, FCA e EOBT.",
+      "Apenas validade do CMA e da CHT."
+    ],
+    "correct": 1,
+    "explanation": "IMSAFE avalia as condições fisiológicas e psicológicas do tripulante antes de voar: Doença, Medicação, Estresse, Álcool, Fadiga e Emoção/Alimentação.",
+    "referencia_normativa": "FAA PHAK Ch. 2 — IMSAFE Checklist",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-28",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Estrutura de Plano de Aula (Lesson Plan)",
+    "difficulty": "Banca ANAC",
+    "stem": "Todo plano de aula bem elaborado por um instrutor teórico ou prático de aviação deve conter uma estrutura clara composta por:",
+    "options": [
+      "Apenas uma lista de slides sem objetivos.",
+      "Introdução (atenção, motivação e visão geral), Desenvolvimento (conteúdo organizado do simples ao complexo) e Conclusão (resumo e verificação de aprendizagem).",
+      "Somente prova escrita ao final do módulo.",
+      "Improviso livre conforme o humor do dia."
+    ],
+    "correct": 1,
+    "explanation": "Organização clássica da aula (FAA AIH Ch. 5): Introdução (Attention, Motivation, Overview), Desenvolvimento (organização lógica) e Conclusão (revisão e amarração dos pontos-chave).",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 5 & 7",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-29",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Tipos de Conhecimento e Treinamento Baseado em Cenários (SBT)",
+    "difficulty": "Avançado",
+    "stem": "O Treinamento Baseado em Cenários (SBT — Scenario-Based Training) é valorizado na formação moderna de pilotos porque:",
+    "options": [
+      "Elimina a necessidade de manobras básicas de voo.",
+      "Insere as manobras e regras em situações realistas de tomada de decisão, desenvolvendo julgamento aeronáutico (nível de Correlação) além da mera destreza mecânica.",
+      "Foca apenas na memorização de fórmulas matemáticas.",
+      "Só pode ser realizado em jatos multimotores."
+    ],
+    "correct": 1,
+    "explanation": "O SBT simula missões realistas (ex.: mudança repentina de clima no destino ou desvio), treinando pensamento crítico, ADM e aplicação integrada dos conhecimentos.",
+    "referencia_normativa": "FAA Aviation Instructor's Handbook Ch. 5 — Scenario-Based Training",
+    "origem": "autoral"
+  },
+  {
+    "id": "DID-30",
+    "subject": "DID",
+    "carreiras": ["INV"],
+    "topic": "Cultura Justa e Segurança na Instrução (SGSO)",
+    "difficulty": "Banca ANAC",
+    "stem": "No contexto do Sistema de Gerenciamento da Segurança Operacional (SGSO) em Centros de Instrução de Aviação Civil (CIAC), o princípio da \"Cultura Justa\" preconiza que:",
+    "options": [
+      "Nenhum erro jamais deve ser reportado para evitar registro.",
+      "Erros humanos honestos são encorajados a serem reportados para aprendizado e mitigação sistêmica (sem punição arbitrária), diferenciando-os claramente de violações intencionais ou negligência grosseira.",
+      "Qualquer erro de aluno leva à expulsão imediata.",
+      "Somente acidentes fatais são investigados."
+    ],
+    "correct": 1,
+    "explanation": "A Cultura Justa cria confiança para relatos voluntários de desvios/perigos (base da prevenção pró-ativa no SGSO), mantendo responsabilização apenas para dolo ou imprudência grave.",
+    "referencia_normativa": "RBAC 141 / Doc 9859 ICAO — Cultura de Segurança",
+    "origem": "autoral"
+  }
+]

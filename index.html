@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>AeroBanca ANAC — Estudos &amp; Simulados de Aviação</title>
+  <title>AeroBanca — Simulados Preparatórios ANAC</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -22,8 +22,8 @@
           </svg>
         </div>
         <div class="auth-brand-text">
-          <h1>AeroBanca ANAC</h1>
-          <p>Simulados oficiais • Meta 70%</p>
+          <h1>AeroBanca</h1>
+          <p>Simulados preparatórios • Meta 70%</p>
         </div>
       </div>
 
@@ -49,8 +49,8 @@
         </div>
 
         <div class="form-group">
-          <span class="field-label">Carreira de foco <small>(obrigatório)</small></span>
-          <div class="career-cards" id="authCareerCards" role="group" aria-label="Escolha sua carreira ANAC">
+          <span class="field-label">Escolha sua área de foco hoje <small>(obrigatório)</small></span>
+          <div class="career-cards" id="authCareerCards" role="group" aria-label="Escolha sua área ANAC">
             <button type="button" class="career-card" data-career="PP">
               <strong>PP</strong>
               <span>Piloto Privado</span>
@@ -59,9 +59,29 @@
               <strong>PC</strong>
               <span>Piloto Comercial</span>
             </button>
+            <button type="button" class="career-card" data-career="IFR">
+              <strong>IFR</strong>
+              <span>Voo Instrumentos</span>
+            </button>
+            <button type="button" class="career-card" data-career="PLA">
+              <strong>PLA</strong>
+              <span>Linha Aérea</span>
+            </button>
+            <button type="button" class="career-card" data-career="INV">
+              <strong>INV</strong>
+              <span>Instrutor de Voo</span>
+            </button>
             <button type="button" class="career-card" data-career="CMS">
               <strong>CMS</strong>
-              <span>Comissário</span>
+              <span>Comissário Voo</span>
+            </button>
+            <button type="button" class="career-card" data-career="MMA">
+              <strong>MMA</strong>
+              <span>Mecânico MMA</span>
+            </button>
+            <button type="button" class="career-card" data-career="DOV">
+              <strong>DOV</strong>
+              <span>Despachante DOV</span>
             </button>
           </div>
         </div>
@@ -83,15 +103,9 @@
 
       <footer class="auth-footer">
         <div class="auth-footer-left">
-          <span>RBAC 61 • ICA 100-12</span>
+          <span class="auth-disclaimer">Plataforma independente de simulados preparatórios • Sem vínculo oficial com a ANAC ou FGV</span>
           <button type="button" class="link-btn link-btn-muted" id="authFooterPrivacyBtn">Privacidade &amp; LGPD</button>
         </div>
-        <span class="meta-glyph" id="authAdminTrigger" aria-hidden="true">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-          </svg>
-        </span>
       </footer>
     </div>
   </section>
@@ -133,17 +147,22 @@
         </div>
         <div class="brand-text">
           <span class="brand-title">AeroBanca</span>
-          <span class="brand-subtitle">ANAC • PP / PC / CMS</span>
+          <span class="brand-subtitle">Preparatório ANAC • 8 Áreas</span>
         </div>
         <button type="button" class="mobile-close-btn" id="closeSidebarBtn" aria-label="Fechar menu">✕</button>
       </div>
 
       <div class="license-selector">
-        <label for="careerQuickSelect">Carreira ativa</label>
+        <label for="careerQuickSelect">Área de foco ativa</label>
         <select id="careerQuickSelect">
           <option value="PP">Piloto Privado (PP)</option>
-          <option value="PC">Piloto Comercial (PC / IFR)</option>
+          <option value="PC">Piloto Comercial (PC)</option>
+          <option value="IFR">Voo por Instrumentos (IFR)</option>
+          <option value="PLA">Piloto de Linha Aérea (PLA)</option>
+          <option value="INV">Instrutor de Voo (INV)</option>
           <option value="CMS">Comissário de Voo (CMS)</option>
+          <option value="MMA">Mecânico MMA (MMA)</option>
+          <option value="DOV">Despachante Operacional (DOV)</option>
         </select>
       </div>
 
@@ -177,13 +196,10 @@
         <div class="anac-rule-card">
           <div class="rule-header">
             <span class="status-dot"></span>
-            <strong>Meta Banca ANAC: 70%</strong>
+            <strong>Meta de Aprovação: 70%</strong>
           </div>
           <div class="rule-meta-line">
-            <span>RBAC 61 • ICA 100-12</span>
-            <span class="meta-glyph" id="sysRevNode" aria-hidden="true">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            </span>
+            <span>Simulados Preparatórios • Padrão ANAC</span>
           </div>
         </div>
       </div>
@@ -237,8 +253,8 @@
         <section class="subjects-section" id="subjectsSection">
           <div class="section-header">
             <div>
-              <h3>Matérias Oficiais ANAC</h3>
-              <p class="section-desc">Toque em uma matéria para praticar questões comentadas.</p>
+              <h3>Matérias da Área Selecionada</h3>
+              <p class="section-desc">Toque em uma matéria para praticar questões preparatórias comentadas.</p>
             </div>
           </div>
 
@@ -286,12 +302,8 @@
 
           <div class="sim-config-group">
             <span class="field-label">Matérias incluídas</span>
-            <div class="sim-subject-checks">
-              <label class="sim-check-pill"><input type="checkbox" name="simSubject" value="MET" checked><span>MET • Meteorologia</span></label>
-              <label class="sim-check-pill"><input type="checkbox" name="simSubject" value="NAV" checked><span>NAV • Navegação</span></label>
-              <label class="sim-check-pill"><input type="checkbox" name="simSubject" value="RPA" checked><span>RPA • Regulamentos</span></label>
-              <label class="sim-check-pill"><input type="checkbox" name="simSubject" value="CT" checked><span>CT • Conhec. Técnicos</span></label>
-              <label class="sim-check-pill"><input type="checkbox" name="simSubject" value="TSV" checked><span>TSV • Teoria de Voo</span></label>
+            <div class="sim-subject-checks" id="simSubjectChecks">
+              <!-- Populated dynamically by app.js for active career -->
             </div>
           </div>
 
@@ -378,126 +390,6 @@
           <!-- Populated dynamically when exam finishes -->
         </section>
       </main>
-
-      <!-- HIDDEN ADMIN VIEW -->
-      <main class="view-section" id="view-database">
-        <div class="admin-toolbar">
-          <button type="button" class="btn btn-secondary btn-sm" id="adminBackBtn">← Voltar</button>
-          <button type="button" class="btn btn-secondary btn-sm hidden" id="adminLogoutBtn">Encerrar sessão</button>
-        </div>
-
-        <div class="card-panel admin-gate" id="adminGate">
-          <span class="eyebrow">SINCRONIZAÇÃO DE DADOS</span>
-          <h3>Autenticação de Chave</h3>
-          <p class="gate-desc">Insira a chave administrativa para gerenciar o banco de questões.</p>
-          <div class="gate-row">
-            <input type="password" id="adminTokenInput" placeholder="Chave" autocomplete="off">
-            <button class="btn btn-primary" id="adminLoginBtn" type="button">Validar</button>
-          </div>
-          <div id="adminGateStatus" class="form-feedback hidden" role="status"></div>
-        </div>
-
-        <div class="db-grid-layout">
-          <div class="card-panel hidden" id="adminFormCard">
-            <div class="panel-header">
-              <span class="eyebrow">GESTÃO DO BANCO DE QUESTÕES</span>
-              <h3>Cadastrar Nova Questão ANAC</h3>
-            </div>
-
-            <form id="addQuestionForm" class="form-stack">
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="newQSubject">Matéria Oficial ANAC</label>
-                  <select id="newQSubject" required>
-                    <option value="MET">MET — Meteorologia Aeronáutica</option>
-                    <option value="NAV">NAV — Navegação Aérea</option>
-                    <option value="RPA">RPA — Regulamentos de Tráfego Aéreo</option>
-                    <option value="CT">CT — Conhecimentos Técnicos e Motores</option>
-                    <option value="TSV">TSV — Teoria de Voo</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="newQTopic">Subtópico</label>
-                  <input type="text" id="newQTopic" placeholder="Ex: Altimetria QNH/QNE, METAR, Estol..." required>
-                </div>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="newQLicense">Licença Alvo</label>
-                  <select id="newQLicense">
-                    <option value="PP">Piloto Privado (PP)</option>
-                    <option value="PC">Piloto Comercial (PC/IFR)</option>
-                    <option value="CMS">Comissário (CMS)</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="newQDifficulty">Nível de Dificuldade</label>
-                  <select id="newQDifficulty">
-                    <option value="Essencial">Essencial (Base)</option>
-                    <option value="Banca ANAC" selected>Padrão Banca ANAC</option>
-                    <option value="Avançado">Avançado / Pegadinha</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="newQStem">Enunciado da Questão</label>
-                <textarea id="newQStem" rows="3" placeholder="Digite o enunciado completo..." required></textarea>
-              </div>
-
-              <div class="options-inputs">
-                <div class="form-group">
-                  <label for="newQOptA">Alternativa A</label>
-                  <input type="text" id="newQOptA" placeholder="Texto da alternativa A" required>
-                </div>
-                <div class="form-group">
-                  <label for="newQOptB">Alternativa B</label>
-                  <input type="text" id="newQOptB" placeholder="Texto da alternativa B" required>
-                </div>
-                <div class="form-group">
-                  <label for="newQOptC">Alternativa C</label>
-                  <input type="text" id="newQOptC" placeholder="Texto da alternativa C" required>
-                </div>
-                <div class="form-group">
-                  <label for="newQOptD">Alternativa D</label>
-                  <input type="text" id="newQOptD" placeholder="Texto da alternativa D" required>
-                </div>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-group">
-                  <label for="newQCorrect">Gabarito Oficial</label>
-                  <select id="newQCorrect" required>
-                    <option value="0">Alternativa A</option>
-                    <option value="1">Alternativa B</option>
-                    <option value="2">Alternativa C</option>
-                    <option value="3">Alternativa D</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="newQExplanation">Comentário Técnico</label>
-                  <input type="text" id="newQExplanation" placeholder="Motivo técnico do gabarito..." required>
-                </div>
-              </div>
-
-              <div class="form-actions">
-                <button type="submit" class="btn btn-primary">Salvar Questão</button>
-                <button type="button" class="btn btn-secondary" id="exportJsonBtn">Exportar JSON</button>
-              </div>
-              <div id="formFeedback" class="form-feedback hidden"></div>
-            </form>
-          </div>
-
-          <div class="card-panel hidden" id="adminCloudCard">
-            <div class="panel-header">
-              <span class="eyebrow">POSTGRESQL</span>
-              <h3>Questões na Nuvem</h3>
-            </div>
-            <div id="adminCloudList" class="cloud-list" style="max-height: 520px;"></div>
-          </div>
-        </div>
-      </main>
     </div>
 
     <!-- Mobile Bottom Navigation (3 Modules) -->
@@ -535,7 +427,7 @@
         <section class="lgpd-doc-block">
           <h4>2. Dados Coletados e Finalidade</h4>
           <ul>
-            <li><strong>Cadastro:</strong> nome, e-mail, senha (armazenada exclusivamente em hash criptográfico <code>scrypt</code>) e carreira de foco (PP, PC ou CMS), para autenticação e personalização dos estudos.</li>
+            <li><strong>Cadastro:</strong> nome, e-mail, senha (armazenada exclusivamente em hash criptográfico <code>scrypt</code>) e área de foco selecionada (PP, PC, IFR, PLA, INV, CMS, MMA ou DOV), para autenticação e personalização dos simulados preparatórios.</li>
             <li><strong>Desempenho educacional:</strong> histórico de simulados realizados, acertos e subtópicos errados, para cálculo das suas métricas e prioridades de foco.</li>
             <li><strong>Segurança e auditoria:</strong> registros técnicos de eventos de conta (criação, alterações, exportação, encerramento de sessão e exclusão) e controle de taxa por IP para prevenção a abusos.</li>
           </ul>
@@ -554,7 +446,7 @@
         </section>
         <section class="lgpd-doc-block">
           <h4>6. Termos de Uso</h4>
-          <p>O AeroBanca ANAC é uma ferramenta independente de apoio educacional e simulados preparatórios, sem vínculo oficial com a Agência Nacional de Aviação Civil (ANAC). O usuário é responsável pela veracidade das informações cadastradas e pela guarda confidencial de sua senha de acesso.</p>
+          <p>O AeroBanca é uma ferramenta independente de apoio educacional e simulados preparatórios, sem vínculo oficial com a Agência Nacional de Aviação Civil (ANAC) ou instituições organizadoras de exames (como a FGV). O usuário é responsável pela veracidade das informações cadastradas e pela guarda confidencial de sua senha de acesso.</p>
         </section>
       </div>
     </div>
@@ -633,7 +525,7 @@
     </div>
   </div>
 
-  <script src="admin.js"></script>
+  <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

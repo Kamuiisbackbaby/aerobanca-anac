@@ -1,6 +1,6 @@
 const crypto = require("node:crypto");
+const { VALID_CAREERS } = require("./data/catalog");
 
-const VALID_CAREERS = Object.freeze(["PP", "PC", "CMS"]);
 const PRIVACY_VERSION = "2026-11";
 const MIN_PASSWORD_LENGTH = 8;
 

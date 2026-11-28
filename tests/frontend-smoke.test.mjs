@@ -9,6 +9,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 
 const indexHtml = fs.readFileSync(path.join(rootDir, 'index.html'), 'utf8');
+const adminHtml = fs.readFileSync(path.join(rootDir, 'admin.html'), 'utf8');
+const configJs = fs.readFileSync(path.join(rootDir, 'config.js'), 'utf8');
+const vercelJson = JSON.parse(fs.readFileSync(path.join(rootDir, 'vercel.json'), 'utf8'));
 const appJs = fs.readFileSync(path.join(rootDir, 'app.js'), 'utf8');
 const adminJs = fs.readFileSync(path.join(rootDir, 'admin.js'), 'utf8');
 
@@ -158,7 +161,7 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('input', 'authEmailInput');
   reg('input', 'authPasswordInput');
   const authCareerCards = reg('div', 'authCareerCards', ['career-cards']);
-  const careerBtns = ['PP', 'PC', 'CMS'].map((c) =>
+  const careerBtns = ['PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV'].map((c) =>
     createMockElement('button', '', ['career-card'], { 'data-career': c })
   );
   authCareerCards.querySelectorAll = (sel) => (sel.includes('data-career') ? careerBtns : []);
@@ -168,7 +171,6 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('button', 'openPrivacyFromAuthBtn', ['link-btn']);
   reg('button', 'authFooterPrivacyBtn', ['link-btn']);
   reg('button', 'authSubmitBtn', ['btn', 'btn-primary']);
-  reg('span', 'authAdminTrigger', ['meta-glyph']);
 
   reg('div', 'privacyPolicyModal', ['lgpd-modal-overlay', 'hidden']);
   reg('button', 'closePrivacyModalBtn');
@@ -206,7 +208,6 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('strong', 'sidebarUserName');
   reg('span', 'sidebarUserEmail');
   reg('button', 'logoutBtn');
-  reg('span', 'sysRevNode', ['meta-glyph']);
   reg('header', 'topbar', ['topbar']);
   reg('button', 'toggleSidebarBtn', ['menu-toggle']);
   reg('h1', 'pageTitle');
@@ -245,9 +246,27 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
 
   reg('main', 'view-simulado', ['view-section']);
   const simConfigCard = reg('section', 'simuladoConfigCard', ['card-panel']);
-  const simSubjectChecks = ['MET', 'NAV', 'RPA', 'CT', 'TSV'].map((s) =>
+  let simSubjectChecksList = ['MET', 'NAV', 'RPA', 'CT', 'TSV'].map((s) =>
     createMockElement('input', '', [], { type: 'checkbox', name: 'simSubject', value: s, checked: true })
   );
+  const simSubjectChecksContainer = createMockElement('div', 'simSubjectChecks', ['sim-subject-checks']);
+  let _simHtml = '';
+  Object.defineProperty(simSubjectChecksContainer, 'innerHTML', {
+    get: () => _simHtml,
+    set: (val) => {
+      _simHtml = String(val || '');
+      const matches = [..._simHtml.matchAll(/name="simSubject"\s+value="([^"]+)"([^>]*)/g)];
+      simSubjectChecksList = matches.map((m) =>
+        createMockElement('input', '', [], {
+          type: 'checkbox',
+          name: 'simSubject',
+          value: m[1],
+          checked: /\bchecked\b/.test(m[2]),
+        })
+      );
+    },
+  });
+  byId.set('simSubjectChecks', simSubjectChecksContainer);
   reg('select', 'simCountSelect', [], { value: '15' });
   reg('input', 'simTimerToggle', [], { type: 'checkbox', checked: true });
   reg('button', 'startCustomSimuladoBtn');
@@ -276,31 +295,6 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('div', 'examMapGroups');
   reg('section', 'examResultScreen', ['diagnostic-result-screen', 'hidden']);
 
-  const viewDatabase = reg('main', 'view-database', ['view-section']);
-  reg('button', 'adminBackBtn');
-  reg('button', 'adminLogoutBtn', ['hidden']);
-  reg('div', 'adminGate');
-  reg('input', 'adminTokenInput');
-  reg('button', 'adminLoginBtn');
-  reg('div', 'adminGateStatus', ['hidden']);
-  reg('div', 'adminFormCard', ['hidden']);
-  reg('form', 'addQuestionForm');
-  reg('select', 'newQSubject', [], { value: 'MET' });
-  reg('input', 'newQTopic');
-  reg('select', 'newQLicense', [], { value: 'PP' });
-  reg('select', 'newQDifficulty', [], { value: 'Banca ANAC' });
-  reg('textarea', 'newQStem');
-  reg('input', 'newQOptA');
-  reg('input', 'newQOptB');
-  reg('input', 'newQOptC');
-  reg('input', 'newQOptD');
-  reg('select', 'newQCorrect', [], { value: '0' });
-  reg('input', 'newQExplanation');
-  reg('button', 'exportJsonBtn');
-  reg('div', 'formFeedback', ['hidden']);
-  reg('div', 'adminCloudCard', ['hidden']);
-  reg('div', 'adminCloudList');
-
   // Preserve reset on authForm
   authForm.reset = () => {
     byId.get('authNameInput').value = '';
@@ -308,7 +302,7 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
     byId.get('authPasswordInput').value = '';
   };
 
-  const viewSections = [viewDashboard, byId.get('view-metrics'), byId.get('view-simulado'), viewDatabase];
+  const viewSections = [viewDashboard, byId.get('view-metrics'), byId.get('view-simulado')];
   const docListeners = new Map();
 
   const documentMock = {
@@ -324,8 +318,8 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
       if (sel === '.nav-item') return navButtons;
       if (sel === '.mobile-nav-item') return mobileNavButtons;
       if (sel.includes('#authCareerCards')) return careerBtns;
-      if (sel.includes('input[name="simSubject"]:checked')) return simSubjectChecks.filter((c) => c.checked);
-      if (sel.includes('input[name="simSubject"]')) return simSubjectChecks;
+      if (sel.includes('input[name="simSubject"]:checked')) return simSubjectChecksList.filter((c) => c.checked);
+      if (sel.includes('input[name="simSubject"]')) return simSubjectChecksList;
       return [];
     },
     querySelector: (sel) => {
@@ -418,9 +412,15 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   };
 }
 
-test('index.html loads favicon.svg, auth screen, collapsible sidebar, mobile bottom nav, and exactly 3 modules', () => {
+test('index.html, admin.html, config.js, and vercel.json implement preparatory UI, 8 ANAC areas, and /admin separation', () => {
   assert.match(indexHtml, /<link\s+rel="icon"\s+type="image\/svg\+xml"\s+href="favicon\.svg">/);
   assert.equal(fs.existsSync(path.join(rootDir, 'favicon.svg')), true, 'favicon.svg must exist');
+  assert.equal(fs.existsSync(path.join(rootDir, 'admin.html')), true, 'admin.html must exist');
+  assert.equal(fs.existsSync(path.join(rootDir, 'config.js')), true, 'config.js must exist');
+  assert.match(configJs, /AEROBANCA_API_URL/);
+
+  const rewrites = Array.isArray(vercelJson.rewrites) ? vercelJson.rewrites : [];
+  assert.equal(rewrites.some((r) => r.source === '/admin' && r.destination === '/admin.html'), true, 'vercel.json must rewrite /admin to /admin.html');
 
   const requiredIds = [
     'authScreen',
@@ -438,7 +438,6 @@ test('index.html loads favicon.svg, auth screen, collapsible sidebar, mobile bot
     'authFooterPrivacyBtn',
     'authSubmitBtn',
     'authFeedback',
-    'authAdminTrigger',
     'privacyPolicyModal',
     'accountPrivacyModal',
     'openAccountPrivacyBtn',
@@ -459,12 +458,10 @@ test('index.html loads favicon.svg, auth screen, collapsible sidebar, mobile bot
     'logoutBtn',
     'topbarCareerBadge',
     'topbarLogoutBtn',
-    'sysRevNode',
     'mobileBottomNav',
     'view-dashboard',
     'view-metrics',
     'view-simulado',
-    'view-database',
     'subjectsGrid',
     'subjectPracticePanel',
     'practiceBackBtn',
@@ -473,6 +470,7 @@ test('index.html loads favicon.svg, auth screen, collapsible sidebar, mobile bot
     'metricsContent',
     'refreshMetricsBtn',
     'simuladoConfigCard',
+    'simSubjectChecks',
     'simCountSelect',
     'simTimerToggle',
     'startCustomSimuladoBtn',
@@ -482,12 +480,15 @@ test('index.html loads favicon.svg, auth screen, collapsible sidebar, mobile bot
     'examMapCard',
     'finishExamBtn',
     'examResultScreen',
-    'adminBackBtn',
   ];
 
   for (const id of requiredIds) {
     assert.match(indexHtml, new RegExp(`id="${id}"`), `index.html must include #${id}`);
   }
+
+  assert.equal(indexHtml.includes('Escolha sua área de foco hoje'), true);
+  assert.equal(indexHtml.includes('Simulados preparatórios'), true);
+  assert.equal(indexHtml.includes('<script src="config.js"></script>'), true);
 
   const sidebarNavItems = indexHtml.match(/class="nav-item[^"]*"/g) || [];
   assert.equal(sidebarNavItems.length, 3, 'Sidebar must have exactly 3 .nav-item modules');
@@ -495,24 +496,53 @@ test('index.html loads favicon.svg, auth screen, collapsible sidebar, mobile bot
   const mobileNavItems = indexHtml.match(/class="mobile-nav-item[^"]*"/g) || [];
   assert.equal(mobileNavItems.length, 3, 'Mobile bottom nav must have exactly 3 .mobile-nav-item modules');
 
-  for (const career of ['PP', 'PC', 'CMS']) {
+  for (const career of ['PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV']) {
     assert.match(indexHtml, new RegExp(`data-career="${career}"`), `Career card ${career} must exist`);
+    assert.match(indexHtml, new RegExp(`<option value="${career}">`), `Quick select option ${career} must exist`);
   }
 
-  for (const forbidden of ['view-questions', 'loadSampleResultBtn', 'fillDemoDiagnosticBtn', 'sys RevNode', 'fonts.googleapis.com', 'fonts.gstatic.com']) {
-    assert.equal(indexHtml.includes(forbidden), false, `index.html must not contain legacy/external "${forbidden}"`);
+  for (const forbidden of [
+    'authAdminTrigger',
+    'sysRevNode',
+    'view-database',
+    '<script src="admin.js">',
+    'Simulados oficiais',
+    'Matérias Oficiais ANAC',
+    'view-questions',
+    'loadSampleResultBtn',
+    'fillDemoDiagnosticBtn',
+    'sys RevNode',
+    'fonts.googleapis.com',
+    'fonts.gstatic.com',
+  ]) {
+    assert.equal(indexHtml.includes(forbidden), false, `index.html must not contain removed/forbidden "${forbidden}"`);
   }
+
+  // Dedicated /admin page assertions
+  assert.equal(adminHtml.includes('<script src="config.js"></script>'), true);
+  assert.equal(adminHtml.includes('<script src="admin.js"></script>'), true);
+  assert.equal(adminHtml.includes('<script src="app.js">'), false, 'admin.html must never load student app.js');
+  assert.equal(adminHtml.includes('Escopo Restrito ao Banco de Questões'), true);
+  assert.equal(adminHtml.includes('id="adminGate"'), true);
+  assert.equal(adminHtml.includes('id="bulkImportBtn"'), true);
+  assert.equal(/\bonclick\s*=/i.test(adminHtml), false, 'admin.html must comply with CSP (no onclick=)');
+  assert.equal(/\bonclick\s*=/i.test(adminJs), false, 'admin.js must comply with CSP (no onclick=)');
 });
 
 test('app.js and admin.js parse cleanly without syntax errors', () => {
+  assert.doesNotThrow(() => new vm.Script(configJs, { filename: 'config.js' }));
   assert.doesNotThrow(() => new vm.Script(appJs, { filename: 'app.js' }));
   assert.doesNotThrow(() => new vm.Script(adminJs, { filename: 'admin.js' }));
 });
 
-test('app.js implements required API endpoints, state keys, XSS escaping, and removes old 4th tab references', () => {
+test('app.js implements required API endpoints, 8 careers, XSS escaping, and removes hidden admin view', () => {
   const requiredTokens = [
     'aerobanca_user_token',
     'aerobanca_sidebar_collapsed',
+    'AEROBANCA_API_URL',
+    'CAREER_CATALOG',
+    'ALL_SUBJECTS',
+    'renderSimuladoSubjectChecks',
     '/auth/login',
     '/auth/register',
     '/auth/me',
@@ -520,13 +550,12 @@ test('app.js implements required API endpoints, state keys, XSS escaping, and re
     '/simulado',
     '/simulado/personalizado',
     '/simulado/corrigir',
-    '/questoes/',
+    '/questoes',
     '/responder',
     '/metricas',
     'nivelamento_concluido',
     'leveling-locked',
     'sidebar-collapsed',
-    'admin-standalone',
     'map-collapsed',
     'esc(',
   ];
@@ -536,6 +565,12 @@ test('app.js implements required API endpoints, state keys, XSS escaping, and re
   }
 
   const deadReferences = [
+    'view-database',
+    'authAdminTrigger',
+    'sysRevNode',
+    'admin-standalone',
+    'openAdminPanel',
+    'Resultado Oficial ANAC',
     'view-questions',
     'loadSampleResultBtn',
     'fillDemoDiagnosticBtn',
@@ -609,10 +644,10 @@ test('runtime: login with nivelamento_concluido=false enforces mandatory levelin
           }),
         };
       }
-      if (url.endsWith('/simulado')) {
+      if (url.includes('/simulado') && !url.includes('/corrigir')) {
         return { ok: true, status: 200, json: async () => mock30 };
       }
-      if (url.endsWith('/questoes')) {
+      if (url.includes('/questoes') && !url.includes('/responder')) {
         return { ok: true, status: 200, json: async () => mock30 };
       }
       if (url.endsWith('/metricas')) {
@@ -707,7 +742,7 @@ test('runtime: login with nivelamento_concluido=false enforces mandatory levelin
   assert.equal(resultHtml.includes('&lt;img src=x&gt;'), true);
 });
 
-test('runtime: desktop sidebar collapse persists in localStorage and admin trigger opens standalone view', async () => {
+test('runtime: desktop sidebar collapse persists in localStorage cleanly without hidden admin', async () => {
   const env = buildDomHarness({ innerWidth: 1280 });
   await env.boot();
 
@@ -719,22 +754,8 @@ test('runtime: desktop sidebar collapse persists in localStorage and admin trigg
   await env.byId.get('toggleSidebarBtn').click();
   assert.equal(env.document.body.classList.contains('sidebar-collapsed'), false);
   assert.equal(env.localStorage.getItem('aerobanca_sidebar_collapsed'), 'false');
-
-  // 3-click hidden admin trigger from authScreen
-  const adminTrigger = env.byId.get('authAdminTrigger');
-  await adminTrigger.click();
-  await adminTrigger.click();
-  assert.equal(env.document.body.classList.contains('admin-standalone'), false);
-  await adminTrigger.click();
-  assert.equal(env.document.body.classList.contains('admin-standalone'), true);
-  assert.equal(env.byId.get('view-database').classList.contains('active'), true);
-  assert.equal(env.authScreen.classList.contains('hidden'), true);
-  assert.equal(env.appShell.classList.contains('hidden'), false);
-
-  await env.byId.get('adminBackBtn').click();
-  assert.equal(env.document.body.classList.contains('admin-standalone'), false);
-  assert.equal(env.authScreen.classList.contains('hidden'), false);
-  assert.equal(env.appShell.classList.contains('hidden'), true);
+  assert.equal(env.document.getElementById('authAdminTrigger'), null);
+  assert.equal(env.document.getElementById('sysRevNode'), null);
 });
 
 test('runtime: register mode, token bootstrap, career switch, Module 1 practice, Module 2 metrics, Module 3 custom exam, and mobile drawer', async () => {
@@ -786,7 +807,7 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
         };
       }
       if (url.endsWith('/metricas')) return { ok: true, status: 200, json: async () => sampleMetrics };
-      if (url.endsWith('/questoes')) {
+      if (url.includes('/questoes')) {
         return {
           ok: true,
           status: 200,
@@ -820,10 +841,11 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
   await regEnv.byId.get('logoutBtn').click();
   assert.equal(regEnv.byId.get('welcomeSplash').classList.contains('hidden'), true);
 
-  // 2) Token hydration + 3 modules + mobile drawer + 401 handling
+  // 2) Token hydration + 3 modules + mobile drawer + 401 handling + multi-career dynamic reload
   let customUrlSeen = '';
   let customSubmitBody = null;
   let force401OnMetrics = false;
+  let activeServerCareer = 'PP';
 
   const env = buildDomHarness({
     initialToken: 'saved.token.xyz',
@@ -834,22 +856,42 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: 'PP', nivelamento_concluido: true },
+            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: activeServerCareer, nivelamento_concluido: true },
           }),
         };
       }
       if (url.endsWith('/auth/career')) {
         const body = JSON.parse(opts.body);
-        assert.equal(body.carreira, 'CMS');
+        activeServerCareer = body.carreira;
         return {
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: 'CMS', nivelamento_concluido: true },
+            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: activeServerCareer, nivelamento_concluido: true },
           }),
         };
       }
-      if (url.endsWith('/questoes')) {
+      if (url.includes('/questoes?carreira=CMS')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => [
+            { id: 'ESS-01', subject: 'ESS', topic: 'Evacuação', difficulty: 'Essencial', stem: 'Tempo máximo?', options: ['A', 'B', 'C', 'D'] },
+            { id: 'LEGA-01', subject: 'LEGA', topic: 'Lei do Aeronauta', difficulty: 'Banca ANAC', stem: 'Tripulação?', options: ['A', 'B', 'C', 'D'] },
+          ],
+        };
+      }
+      if (url.includes('/questoes?carreira=MMA')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => [
+            { id: 'BAS-01', subject: 'BAS', topic: 'Metrologia', difficulty: 'Banca ANAC', stem: 'Micrômetro?', options: ['A', 'B', 'C', 'D'] },
+            { id: 'CEL-01', subject: 'CEL', topic: 'Hidráulico', difficulty: 'Essencial', stem: 'Fluido?', options: ['A', 'B', 'C', 'D'] },
+          ],
+        };
+      }
+      if (url.includes('/questoes') && !url.includes('/responder')) {
         return {
           ok: true,
           status: 200,
@@ -861,6 +903,18 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
       }
       if (url.endsWith('/metricas')) {
         if (force401OnMetrics) return { ok: false, status: 401, json: async () => ({ erro: 'Expirado' }) };
+        if (activeServerCareer === 'CMS') {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              resumo: { totalSimulados: 0, totalQuestoes: 0, totalAcertos: 0, aproveitamentoGeral: 0, materiasAprovadas: 0, totalMaterias: 4, materiaCritica: null },
+              porMateria: {},
+              pontosFracos: [],
+              historico: [],
+            }),
+          };
+        }
         return { ok: true, status: 200, json: async () => sampleMetrics };
       }
       if (url.endsWith('/questoes/MET-01/responder')) {
@@ -923,11 +977,6 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
   await env.byId.get('closeSidebarBtn').click();
   assert.equal(env.byId.get('sidebar').classList.contains('open'), false);
 
-  // Career quick switch
-  env.byId.get('careerQuickSelect').value = 'CMS';
-  await env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
-  assert.equal(env.byId.get('topbarCareerBadge').textContent, 'CMS');
-
   // Module 1 inline practice + POST /questoes/:codigo/responder + esc()
   env.context.openSubjectPractice('MET');
   assert.equal(env.byId.get('subjectPracticePanel').classList.contains('hidden'), false);
@@ -966,6 +1015,27 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
   assert.equal(customSubmitBody.tipo, 'personalizado');
   assert.deepEqual(customSubmitBody.questoes, ['MET-01', 'NAV-01']);
   assert.deepEqual(customSubmitBody.respostas, { 'MET-01': 1 });
+
+  // Career quick switch to CMS and MMA dynamically updates subjects, KPIs, and checkboxes
+  env.byId.get('careerQuickSelect').value = 'CMS';
+  await env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
+  assert.equal(env.byId.get('topbarCareerBadge').textContent, 'CMS');
+  assert.equal(env.byId.get('kpiPassedSubjects').textContent, '0 / 4');
+  assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('ESS'), true);
+  assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('LEGA'), true);
+  assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('MET'), false);
+  assert.equal(env.byId.get('simSubjectChecks').innerHTML.includes('value="ESS"'), true);
+
+  env.byId.get('careerQuickSelect').value = 'MMA';
+  await env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
+  assert.equal(env.byId.get('topbarCareerBadge').textContent, 'MMA');
+  assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('BAS'), true);
+  assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('AVI'), true);
+  assert.equal(env.byId.get('simSubjectChecks').innerHTML.includes('value="GMP"'), true);
+  await env.navButtons[2].click();
+  await env.byId.get('startCustomSimuladoBtn').click();
+  assert.match(customUrlSeen, /materias=BAS%2CCEL%2CGMP%2CAVI/);
+  env.context.resetSimuladoToConfig();
 
   // 401 on protected endpoint clears session token and returns to authScreen
   force401OnMetrics = true;
@@ -1052,12 +1122,12 @@ test('runtime: offline/null-response practice fallback, <30 leveling merge, and 
             });
         });
       }
-      if (url.endsWith('/questoes')) {
+      if (url.includes('/questoes') && !url.includes('/responder')) {
         return new Promise((resolve) => {
           resolveQuestoes = () => resolve({ ok: true, status: 200, json: async () => [] });
         });
       }
-      if (url.endsWith('/simulado')) {
+      if (url.includes('/simulado') && !url.includes('/corrigir')) {
         return Promise.resolve({
           ok: true,
           status: 200,
@@ -1137,7 +1207,7 @@ test('runtime: welcome splash greets by time of day on login and celebrates on r
           }),
         };
       }
-      if (url.endsWith('/questoes')) return { ok: true, status: 200, json: async () => [] };
+      if (url.includes('/questoes')) return { ok: true, status: 200, json: async () => [] };
       if (url.endsWith('/metricas')) {
         return {
           ok: true,
@@ -1212,7 +1282,7 @@ test('runtime: LGPD modals allow reading privacy policy, rectifying profile, exp
         deleted = true;
         return { ok: true, status: 200, json: async () => ({ ok: true }) };
       }
-      if (url.endsWith('/questoes')) return { ok: true, status: 200, json: async () => [] };
+      if (url.includes('/questoes') && !url.includes('/responder')) return { ok: true, status: 200, json: async () => [] };
       if (url.endsWith('/metricas')) {
         return {
           ok: true,
@@ -1300,7 +1370,7 @@ test('runtime: post-exam error review renders escaped errors, subject filters, a
           }),
         };
       }
-      if (url.endsWith('/questoes')) {
+      if (url.includes('/questoes')) {
         return { ok: true, status: 200, json: async () => mockQuestions };
       }
       if (url.endsWith('/metricas')) {

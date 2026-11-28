@@ -1,8 +1,19 @@
 // ============================================================================
-// AEROBANCA ANAC — BANCO INICIAL DE 30 QUESTÕES (6 POR MATÉRIA OFICIAL ANAC)
+// AEROBANCA — CATÁLOGO DE CARREIRAS, MATÉRIAS E FALLBACK OFFLINE
 // ============================================================================
 
-const ANAC_SUBJECTS = [
+const CAREER_CATALOG = [
+  { code: 'PP', name: 'Piloto Privado', subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV'] },
+  { code: 'PC', name: 'Piloto Comercial', subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV', 'PPB'] },
+  { code: 'IFR', name: 'Voo por Instrumentos', subjects: ['MET', 'NAV', 'RPA'] },
+  { code: 'PLA', name: 'Linha Aérea', subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV', 'PPB'] },
+  { code: 'INV', name: 'Instrutor de Voo', subjects: ['DID', 'RPA', 'MET', 'NAV', 'TSV'] },
+  { code: 'CMS', name: 'Comissário de Voo', subjects: ['ESS', 'LEGA', 'PSS', 'CGA'] },
+  { code: 'MMA', name: 'Mecânico MMA', subjects: ['BAS', 'CEL', 'GMP', 'AVI'] },
+  { code: 'DOV', name: 'Despachante DOV', subjects: ['MET', 'NAV', 'RPA', 'PPB', 'TSV'] }
+];
+
+const ALL_SUBJECTS = [
   {
     code: 'MET',
     name: 'Meteorologia Aeronáutica',
@@ -12,26 +23,86 @@ const ANAC_SUBJECTS = [
   {
     code: 'NAV',
     name: 'Navegação Aérea',
-    description: 'Proas e rumos, declinação magnética, fuso horário UTC, computador de voo, pé-de-galinha e radionavegação.',
-    topics: ['Magnetismo & Proas', 'Fuso Horário UTC', 'Triângulo de Vento', 'Cartas & Autonomia']
+    description: 'Proas e rumos, declinação magnética, fuso horário UTC, escalas, triângulo de vento e radionavegação/RNAV.',
+    topics: ['Magnetismo & Proas', 'Fuso Horário UTC', 'Velocidades & Vento', 'VOR / RNAV / Cartas']
   },
   {
     code: 'RPA',
     name: 'Regulamentos de Tráfego Aéreo',
-    description: 'Regras do ar (ICA 100-12), mínimos VFR, espaços aéreos (Classes A–G), circuito de tráfego e separação.',
-    topics: ['Espaços Aéreos', 'Mínimos VFR', 'Circuito Padrão', 'Direito de Passagem']
+    description: 'Regras do ar (ICA 100-12), mínimos VFR/IFR, espaços aéreos (Classes A–G), plano de voo e fraseologia.',
+    topics: ['Espaços Aéreos', 'Mínimos VFR & IFR', 'Circuito Padrão', 'Plano de Voo & ATC']
   },
   {
     code: 'CT',
     name: 'Conhecimentos Técnicos e Motores',
-    description: 'Motores a pistão 4 tempos, carburação, magnetos, sistema elétrico, hidráulico, instrumentos e célula.',
-    topics: ['Ciclo Otto 4 Tempos', 'Ignição & Magnetos', 'Instrumentos Pitot-Estático', 'Mistura & Gelo']
+    description: 'Motores a pistão e turbina, sistemas elétrico, hidráulico, combustível, magnetos e instrumentos Pitot-Estático.',
+    topics: ['Motores & Turbina', 'Ignição & Mistura', 'Pitot-Estático & Giro', 'Sistemas da Aeronave']
   },
   {
     code: 'TSV',
     name: 'Teoria de Voo',
-    description: 'Aerodinâmica de baixa velocidade, sustentação, arrasto induzido e parasita, estol, fator de carga e estabilidade.',
-    topics: ['Sustentação & Bernoulli', 'Ângulo Crítico & Estol', 'Arrasto Induzido', 'Fator de Carga & Curvas']
+    description: 'Aerodinâmica de baixa e alta velocidade, sustentação, arrasto, estol, fator de carga, estabilidade e efeito solo.',
+    topics: ['Sustentação & Estol', 'Arrasto & Flapes', 'Fator de Carga', 'Estabilidade & Mach']
+  },
+  {
+    code: 'PPB',
+    name: 'Performance, Peso e Balanceamento',
+    description: 'Cálculo de CG (%CMA), limites estruturais (MTOW/MLW/MZFW), comprimentos de pista (TODA/ASDA) e planejamento.',
+    topics: ['Centro de Gravidade', 'Limites Estruturais', 'Distâncias de Pista', 'Combustível & ETOPS']
+  },
+  {
+    code: 'DID',
+    name: 'Didática e Pedagogia Aeronáutica',
+    description: 'Processo ensino-aprendizagem na aviação, briefing/debriefing, avaliação prática, CRM e fatores humanos na instrução.',
+    topics: ['Teorias de Aprendizagem', 'Briefing & Debriefing', 'Fatores Humanos & CRM', 'Avaliação de Instrução']
+  },
+  {
+    code: 'ESS',
+    name: 'Emergência, Segurança e Sobrevivência',
+    description: 'Evacuação em 90s, combate a incêndio a bordo, despressurização, equipamentos de emergência e sobrevivência.',
+    topics: ['Evacuação & Fogo', 'Despressurização', 'Equipamentos de Bordo', 'Sobrevivência Selva/Mar']
+  },
+  {
+    code: 'LEGA',
+    name: 'Regulamentação da Profissão e Aviação Civil',
+    description: 'Lei do Aeronauta (Lei 13.475/2017), CBAer (Lei 7.565/1986), RBAC 63/91/121, jornadas, folgas e AVSEC.',
+    topics: ['Lei do Aeronauta', 'Jornada & Repouso', 'CBAer & ANAC', 'AVSEC & SGSO']
+  },
+  {
+    code: 'PSS',
+    name: 'Primeiros Socorros e Medicina Aeroespacial',
+    description: 'Fisiologia da altitude, hipóxia, disbarismos, RCP, uso de DEA, engasgo, hemorragias e emergências médicas a bordo.',
+    topics: ['Hipóxia & Disbarismos', 'RCP & DEA', 'Traumas & Hemorragias', 'Mal Súbito a Bordo']
+  },
+  {
+    code: 'CGA',
+    name: 'Conhecimentos Gerais de Aeronaves',
+    description: 'Estrutura da aeronave, portas e saídas, sistemas de oxigênio, pressurização, ar-condicionado e princípios de voo para cabine.',
+    topics: ['Estrutura & Portas', 'Pressurização & Oxigênio', 'Sistemas de Cabine', 'Motores & Aerodinâmica']
+  },
+  {
+    code: 'BAS',
+    name: 'MMA — Módulo Básico',
+    description: 'Matemática e física aplicadas, desenho técnico, ferramentas, metrologia, materiais, corrosão, RBAC 43/65 e fatores humanos.',
+    topics: ['Física & Matemática', 'Metrologia & Desenho', 'Materiais & Corrosão', 'RBAC 43 / 65 & Peso']
+  },
+  {
+    code: 'CEL',
+    name: 'MMA — Célula',
+    description: 'Estruturas metálicas e compostas, superfícies de comando, trem de pouso, sistemas hidráulico, pneumático e proteção contra gelo.',
+    topics: ['Estruturas & Reparos', 'Hidráulico & Pneumático', 'Trem de Pouso & Freios', 'Controles & Pressurização']
+  },
+  {
+    code: 'GMP',
+    name: 'MMA — Grupo Motopropulsor',
+    description: 'Motores convencionais e a reação, sistemas de combustível, ignição, lubrificação, arrefecimento, hélices e inspeção.',
+    topics: ['Pistão & Turbina', 'Ignição & Combustível', 'Lubrificação & Hélices', 'Operação & Inspeção']
+  },
+  {
+    code: 'AVI',
+    name: 'MMA — Aviônicos',
+    description: 'Eletricidade e eletrônica digital, sistemas elétricos de bordo, instrumentos Pitot-Estático/giroscópicos, comunicação e navegação.',
+    topics: ['Eletricidade & Digital', 'Instrumentos de Bordo', 'Comunicação & Nav', 'Piloto Automático']
   }
 ];
 
@@ -494,6 +565,156 @@ const INITIAL_QUESTIONS = [
     ],
     correct: 1,
     explanation: 'Um CG além do limite traseiro reduz o braço de alavanca do estabilizador horizontal, tornando o avião longitudinalmente instável e perigoso na recuperação de estol/parafuso.'
+  },
+  {
+    id: 'PPB-01',
+    subject: 'PPB',
+    topic: 'Centro de Gravidade e Momento',
+    difficulty: 'Essencial',
+    stem: 'Na fórmula básica de peso e balanceamento, como é calculado o Centro de Gravidade (CG) resultante de uma aeronave carregada?',
+    options: [
+      'Dividindo o peso total pelo somatório dos braços.',
+      'Dividindo o somatório dos momentos totais pelo peso total.',
+      'Multiplicando o peso vazio básico pela corda média aerodinâmica.',
+      'Subtraindo o combustível da carga útil máxima.'
+    ],
+    correct: 1,
+    explanation: 'CG = Momento Total / Peso Total, mantendo a distância referenciada ao datum definido pelo fabricante.'
+  },
+  {
+    id: 'DID-01',
+    subject: 'DID',
+    topic: 'Briefing e Debriefing',
+    difficulty: 'Essencial',
+    stem: 'Qual é o objetivo central do debriefing imediatamente após um voo de instrução?',
+    options: [
+      'Apresentar somente novas manobras do próximo mês sem revisar o voo realizado.',
+      'Analisar objetivamente o desempenho do aluno em relação aos objetivos da missão, reforçar acertos e orientar correções práticas.',
+      'Substituir o diário de bordo da aeronave.',
+      'Aplicar prova escrita de meteorologia em cabine.'
+    ],
+    correct: 1,
+    explanation: 'O debriefing imediato consolida o aprendizado analisando fatos observados, causas dos desvios e metas de melhoria.'
+  },
+  {
+    id: 'ESS-01',
+    subject: 'ESS',
+    topic: 'Evacuação de Emergência',
+    difficulty: 'Essencial',
+    stem: 'Qual é o tempo-padrão máximo de certificação estabelecido pelos requisitos aeronáuticos (RBAC 25/121) para evacuação completa de passageiros usando metade das saídas de emergência operacionais?',
+    options: [
+      '30 segundos.',
+      '90 segundos.',
+      '3 minutos.',
+      '5 minutos.'
+    ],
+    correct: 1,
+    explanation: 'O requisito de demonstração de evacuação em emergência fixa o teto de 90 segundos com 50% das saídas disponíveis.'
+  },
+  {
+    id: 'LEGA-01',
+    subject: 'LEGA',
+    topic: 'Lei do Aeronauta — Tripulação',
+    difficulty: 'Essencial',
+    stem: 'Segundo a Lei nº 13.475/2017, os comissários de voo integram a tripulação da aeronave na qualidade de:',
+    options: [
+      'Tripulantes de cabine.',
+      'Despachantes operacionais em solo.',
+      'Mecânicos de manutenção em trânsito.',
+      'Passageiros extraordinários sem habilitação.'
+    ],
+    correct: 0,
+    explanation: 'A Lei nº 13.475/2017 classifica os comissários como tripulantes de cabine encarregados da segurança e atendimento a bordo.'
+  },
+  {
+    id: 'PSS-01',
+    subject: 'PSS',
+    topic: 'Fisiologia de Altitude — Hipóxia',
+    difficulty: 'Essencial',
+    stem: 'A redução do oxigênio disponível nos tecidos causada pela diminuição da pressão parcial atmosférica em grandes altitudes denomina-se:',
+    options: [
+      'Hipóxia hipêmica.',
+      'Hipóxia hipóxica.',
+      'Barotrauma dentário.',
+      'Descompressão explosiva.'
+    ],
+    correct: 1,
+    explanation: 'Na hipóxia hipóxica (ou de altitude), a queda da pressão atmosférica reduz a pressão parcial de O₂ nos alvéolos pulmonares.'
+  },
+  {
+    id: 'CGA-01',
+    subject: 'CGA',
+    topic: 'Sistema de Oxigênio de Cabine',
+    difficulty: 'Essencial',
+    stem: 'Ao puxar firmemente uma máscara de oxigênio de passageiros que caiu do PSU em caso de despressurização, o que inicia o fluxo de oxigênio nos geradores químicos ou linhas contínuas?',
+    options: [
+      'A pressurização reversa do lavatório.',
+      'O acionamento do pino disparador ou válvula do fluxo no mecanismo ligado ao cordão da máscara.',
+      'A abertura das portas principais da aeronave.',
+      'O desligamento das luzes de leitura.'
+    ],
+    correct: 1,
+    explanation: 'Puxar a máscara até a face traciona o cordão preso ao pino atuador/válvula, iniciando a reação química ou fluxo de oxigênio.'
+  },
+  {
+    id: 'BAS-01',
+    subject: 'BAS',
+    topic: 'Prevenção de Corrosão Galvânica',
+    difficulty: 'Essencial',
+    stem: 'Por que escovas de aço carbono não devem ser usadas para limpar corrosão em chapas de liga de alumínio?',
+    options: [
+      'Porque partem a chapa ao meio por impacto.',
+      'Porque deixam partículas de ferro incrustadas que geram núcleos de corrosão galvânica acelerada no alumínio.',
+      'Porque dissolvem apenas alumínio fundido.',
+      'Porque magnetizam os rebites de alumínio.'
+    ],
+    correct: 1,
+    explanation: 'Resíduos metálicos dissimilares em contato com umidade formam células galvânicas corroendo rapidamente o alumínio.'
+  },
+  {
+    id: 'CEL-01',
+    subject: 'CEL',
+    topic: 'Fluidos Hidráulicos',
+    difficulty: 'Essencial',
+    stem: 'Fluidos hidráulicos resistentes ao fogo à base de éster de fosfato (tipo Skydrol) exigem vedações específicas como:',
+    options: [
+      'Borracha natural comum.',
+      'EPR (Etileno-Propileno) ou PTFE (Teflon), nunca Buna-N.',
+      'Buna-N exclusiva de óleo mineral.',
+      'Cortiça prensada com graxa.'
+    ],
+    correct: 1,
+    explanation: 'O éster de fosfato degrada vedações Buna-N usadas no óleo mineral MIL-H-5606, exigindo EPR/Butyl/Teflon.'
+  },
+  {
+    id: 'GMP-01',
+    subject: 'GMP',
+    topic: 'Ciclo Termodinâmico de Turbinas',
+    difficulty: 'Essencial',
+    stem: 'Qual ciclo termodinâmico aberto rege o funcionamento dos motores aeronáuticos a turbina a gás?',
+    options: [
+      'Ciclo Otto.',
+      'Ciclo Brayton.',
+      'Ciclo Diesel.',
+      'Ciclo Carnot fechado.'
+    ],
+    correct: 1,
+    explanation: 'Turbinas a gás operam em combustão contínua a pressão quase constante, correspondente ao ciclo Brayton.'
+  },
+  {
+    id: 'AVI-01',
+    subject: 'AVI',
+    topic: 'Sistemas Elétricos AC 400 Hz',
+    difficulty: 'Essencial',
+    stem: 'Qual é a vantagem principal do uso de corrente alternada em 400 Hz em grandes aeronaves?',
+    options: [
+      'Dispensa isolamento nos chicotes elétricos.',
+      'Permite transformar e gerar potência com núcleos magnéticos muito menores e mais leves.',
+      'Permite conectar baterias automotivas de 12V em paralelo direto no alternador.',
+      'Elimina totalmente ondas eletromagnéticas.'
+    ],
+    correct: 1,
+    explanation: 'Frequências mais elevadas reduzem peso e volume de transformadores, geradores e motores elétricos de bordo.'
   }
 ];
 
@@ -504,9 +725,32 @@ const INITIAL_QUESTIONS = [
 const USER_TOKEN_KEY = 'aerobanca_user_token';
 const SIDEBAR_COLLAPSED_KEY = 'aerobanca_sidebar_collapsed';
 const LOCAL_QUESTIONS_KEY = 'aerobanca_questions_v1';
-const VALID_CAREERS = ['PP', 'PC', 'CMS'];
+const VALID_CAREERS = CAREER_CATALOG.map((c) => c.code);
 const PASSING_THRESHOLD = 70;
 const LETTERS = ['A', 'B', 'C', 'D'];
+
+function getActiveCareer() {
+  if (currentUser && VALID_CAREERS.includes(currentUser.carreira)) {
+    return currentUser.carreira;
+  }
+  if (selectedAuthCareer && VALID_CAREERS.includes(selectedAuthCareer)) {
+    return selectedAuthCareer;
+  }
+  return 'PP';
+}
+
+function getCareerMeta(code) {
+  return CAREER_CATALOG.find((c) => c.code === code) || CAREER_CATALOG[0];
+}
+
+function getSubjectMeta(code) {
+  return ALL_SUBJECTS.find((s) => s.code === code) || null;
+}
+
+function getActiveCareerSubjects(careerCode = getActiveCareer()) {
+  const career = getCareerMeta(careerCode);
+  return career.subjects.map((sigla) => getSubjectMeta(sigla)).filter(Boolean);
+}
 
 function esc(value) {
   if (value === null || value === undefined) return '';
@@ -540,13 +784,14 @@ function setFeedback(el, message, tone = 'error') {
 }
 
 function getApiUrl() {
-  return window.AdminApi && window.AdminApi.url ? window.AdminApi.url : '';
+  if (window.AdminApi && typeof window.AdminApi.url === 'string') return window.AdminApi.url;
+  if (typeof window.AEROBANCA_API_URL === 'string') return window.AEROBANCA_API_URL;
+  return '';
 }
 
 function isApiEnabled() {
-  if (!window.AdminApi) return false;
-  if (typeof window.AdminApi.enabled === 'function') return window.AdminApi.enabled();
-  return Boolean(window.AdminApi.url);
+  if (window.AdminApi && typeof window.AdminApi.enabled === 'function') return window.AdminApi.enabled();
+  return getApiUrl() !== '';
 }
 
 function formatTimer(seconds) {
@@ -825,7 +1070,6 @@ async function bootstrapApp() {
   setupDashboardListeners();
   setupMetricsListeners();
   setupSimuladoListeners();
-  setupAdminListeners();
 
   const token = getUserToken();
   if (!token) {
@@ -895,7 +1139,7 @@ function setAuthMode(mode) {
 
 function showAuthScreen(message = '', tone = 'error') {
   stopExamTimer();
-  document.body.classList.remove('leveling-locked', 'admin-standalone');
+  document.body.classList.remove('leveling-locked');
   closeMobileSidebar();
 
   const appShell = document.getElementById('appShell');
@@ -968,7 +1212,7 @@ async function handleAuthSubmit(event) {
     return;
   }
   if (!VALID_CAREERS.includes(selectedAuthCareer)) {
-    setAuthFeedback('Selecione sua carreira de foco (PP, PC ou CMS) antes de continuar.', 'error');
+    setAuthFeedback('Escolha sua área de foco hoje antes de continuar.', 'error');
     return;
   }
   if (authMode === 'register' && (!privacyCheck || !privacyCheck.checked)) {
@@ -1022,7 +1266,6 @@ async function handleAuthSubmit(event) {
 
 async function enterAuthenticatedApp(user) {
   currentUser = user;
-  document.body.classList.remove('admin-standalone');
 
   const authScreen = document.getElementById('authScreen');
   const appShell = document.getElementById('appShell');
@@ -1031,6 +1274,7 @@ async function enterAuthenticatedApp(user) {
 
   syncUserChrome();
   closeSubjectPractice();
+  renderSimuladoSubjectChecks();
 
   if (isLevelingLocked()) {
     document.body.classList.add('leveling-locked');
@@ -1340,7 +1584,7 @@ function setupPrivacyAndAccountListeners() {
 }
 
 // ============================================================================
-// SIDEBAR RECOLHÍVEL, NAVEGAÇÃO 3 MÓDULOS E ACESSO ADMIN OCULTO
+// SIDEBAR RECOLHÍVEL E NAVEGAÇÃO 3 MÓDULOS
 // ============================================================================
 
 function applySavedSidebarState() {
@@ -1378,24 +1622,6 @@ function toggleSidebar() {
   const backdrop = document.getElementById('sidebarBackdrop');
   const isOpen = sidebar ? sidebar.classList.toggle('open') : false;
   if (backdrop) backdrop.classList.toggle('open', isOpen);
-}
-
-function bindTripleTapTrigger(element, callback) {
-  if (!element) return;
-  let taps = 0;
-  let tapTimer = null;
-  element.addEventListener('click', () => {
-    taps += 1;
-    clearTimeout(tapTimer);
-    tapTimer = setTimeout(() => {
-      taps = 0;
-    }, 1200);
-    if (taps >= 3) {
-      taps = 0;
-      clearTimeout(tapTimer);
-      callback();
-    }
-  });
 }
 
 function setupNavigationListeners() {
@@ -1445,6 +1671,15 @@ function setupNavigationListeners() {
         if (res && res.user) {
           currentUser = res.user;
           syncUserChrome();
+          closeSubjectPractice();
+          resetSimuladoToConfig();
+          renderSimuladoSubjectChecks();
+          await Promise.allSettled([loadQuestionsFromApi(), loadMetricsFromApi()]);
+          renderDashboardKPIs();
+          renderSubjectsDashboard();
+          if (currentView === 'metrics' && metricsData) {
+            renderMetricsView(metricsData);
+          }
         }
       } catch {
         if (currentUser) careerSelect.value = currentUser.carreira;
@@ -1456,18 +1691,15 @@ function setupNavigationListeners() {
 
   if (logoutBtn) logoutBtn.addEventListener('click', logoutUser);
   if (topbarLogoutBtn) topbarLogoutBtn.addEventListener('click', logoutUser);
-
-  bindTripleTapTrigger(document.getElementById('authAdminTrigger'), openAdminPanel);
-  bindTripleTapTrigger(document.getElementById('sysRevNode'), openAdminPanel);
 }
 
 function switchView(viewName) {
   let targetView = viewName;
-  if (isLevelingLocked() && targetView !== 'simulado' && targetView !== 'database') {
+  if (isLevelingLocked() && targetView !== 'simulado') {
     targetView = 'simulado';
   }
 
-  const allowedViews = ['dashboard', 'metrics', 'simulado', 'database'];
+  const allowedViews = ['dashboard', 'metrics', 'simulado'];
   if (!allowedViews.includes(targetView)) {
     targetView = 'dashboard';
   }
@@ -1490,8 +1722,7 @@ function switchView(viewName) {
     metrics: ['Métricas & Evolução', 'Histórico real salvo no PostgreSQL'],
     simulado: isLevelingLocked()
       ? ['Simulado de Nivelamento', 'Avaliação inicial obrigatória de 30 questões']
-      : ['Simulado Personalizado', 'Treino focado por matérias e quantidade'],
-    database: ['Painel Administrativo', 'Gestão do banco de questões PostgreSQL']
+      : ['Simulado Personalizado', 'Treino focado por matérias e quantidade']
   };
 
   const titleEl = document.getElementById('pageTitle');
@@ -1516,6 +1747,8 @@ function switchView(viewName) {
 // ============================================================================
 
 async function loadQuestionsFromApi() {
+  const career = getActiveCareer();
+
   if (!isApiEnabled()) {
     try {
       const saved = localStorage.getItem(LOCAL_QUESTIONS_KEY);
@@ -1523,19 +1756,21 @@ async function loadQuestionsFromApi() {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
           questionsDB = parsed;
+          return questionsDB;
         }
       }
     } catch {
-      questionsDB = [...INITIAL_QUESTIONS];
+      // Ignora falha de leitura local
     }
+    questionsDB = [...INITIAL_QUESTIONS];
     return questionsDB;
   }
 
   try {
-    const response = await fetch(`${getApiUrl()}/questoes`);
+    const response = await fetch(`${getApiUrl()}/questoes?carreira=${encodeURIComponent(career)}`);
     if (!response.ok) return questionsDB;
     const cloudQuestions = await response.json();
-    if (Array.isArray(cloudQuestions) && cloudQuestions.length > 0) {
+    if (Array.isArray(cloudQuestions)) {
       const localMap = new Map(INITIAL_QUESTIONS.map((q) => [q.id, q]));
       questionsDB = cloudQuestions.map((cq) => {
         const loc = localMap.get(cq.id);
@@ -1547,7 +1782,7 @@ async function loadQuestionsFromApi() {
       });
     }
   } catch {
-    // Mantém INITIAL_QUESTIONS como fallback offline
+    // Mantém fallback offline
   }
 
   return questionsDB;
@@ -1619,6 +1854,7 @@ function renderDashboardKPIs() {
   const criticalEl = document.getElementById('kpiCriticalSubject');
   const criticalHelperEl = document.getElementById('kpiCriticalHelper');
 
+  const careerSubjectsCount = getActiveCareerSubjects().length;
   const resumo = metricsData && metricsData.resumo ? metricsData.resumo : null;
   if (!resumo || !resumo.totalSimulados) {
     if (overallPctEl) overallPctEl.textContent = '--%';
@@ -1626,7 +1862,7 @@ function renderDashboardKPIs() {
       overallTagEl.textContent = 'Sem dados';
       overallTagEl.classList.remove('tag-pass', 'tag-warn', 'tag-blue');
     }
-    if (passedEl) passedEl.textContent = '0 / 5';
+    if (passedEl) passedEl.textContent = `0 / ${careerSubjectsCount}`;
     if (criticalEl) criticalEl.textContent = '--';
     if (criticalHelperEl) criticalHelperEl.textContent = 'Conclua um simulado';
     return;
@@ -1639,7 +1875,7 @@ function renderDashboardKPIs() {
     overallTagEl.classList.remove('tag-pass', 'tag-warn', 'tag-blue');
     overallTagEl.classList.add(overallPct >= PASSING_THRESHOLD ? 'tag-pass' : 'tag-warn');
   }
-  if (passedEl) passedEl.textContent = `${num(resumo.materiasAprovadas)} / ${num(resumo.totalMaterias, 5)}`;
+  if (passedEl) passedEl.textContent = `${num(resumo.materiasAprovadas)} / ${num(resumo.totalMaterias, careerSubjectsCount)}`;
 
   const crit = resumo.materiaCritica;
   if (!crit) {
@@ -1668,8 +1904,9 @@ function renderSubjectsDashboard() {
   if (!grid) return;
 
   const bySubject = metricsData && metricsData.porMateria ? metricsData.porMateria : {};
+  const careerSubjects = getActiveCareerSubjects();
 
-  grid.innerHTML = ANAC_SUBJECTS.map((sub) => {
+  grid.innerHTML = careerSubjects.map((sub) => {
     const count = questionsDB.filter((q) => q.subject === sub.code).length;
     const metric = bySubject[sub.code];
     const hasPct = metric && metric.ultimoPercentual !== null && metric.ultimoPercentual !== undefined;
@@ -1713,7 +1950,7 @@ function getDashboardStatsGrid() {
 }
 
 function openSubjectPractice(subjectCode) {
-  const sub = ANAC_SUBJECTS.find((s) => s.code === subjectCode);
+  const sub = getSubjectMeta(subjectCode);
   if (!sub) return;
 
   activePracticeSubject = subjectCode;
@@ -1971,8 +2208,9 @@ function renderMetricsView(data) {
   const porMateria = data.porMateria || {};
   const pontosFracos = Array.isArray(data.pontosFracos) ? data.pontosFracos : [];
   const historico = Array.isArray(data.historico) ? data.historico : [];
+  const careerSubjects = getActiveCareerSubjects();
 
-  const barsHtml = ANAC_SUBJECTS.map((sub) => {
+  const barsHtml = careerSubjects.map((sub) => {
     const m = porMateria[sub.code] || {
       sigla: sub.code,
       nome: sub.name,
@@ -2074,7 +2312,7 @@ function renderMetricsView(data) {
       <div class="stat-card">
         <span class="stat-label">Matérias ≥ ${PASSING_THRESHOLD}%</span>
         <div class="stat-value-row">
-          <strong class="stat-value">${num(resumo.materiasAprovadas)} / ${num(resumo.totalMaterias, 5)}</strong>
+          <strong class="stat-value">${num(resumo.materiasAprovadas)} / ${num(resumo.totalMaterias, careerSubjects.length)}</strong>
           <span class="stat-tag tag-blue">Última nota</span>
         </div>
         <p class="stat-helper">Baseado na última tentativa</p>
@@ -2272,6 +2510,20 @@ function setupSimuladoListeners() {
   }
 }
 
+function renderSimuladoSubjectChecks() {
+  const container = document.getElementById('simSubjectChecks');
+  if (!container) return;
+  const subjects = getActiveCareerSubjects();
+  container.innerHTML = subjects
+    .map((sub) => `
+      <label class="sim-check-pill">
+        <input type="checkbox" name="simSubject" value="${esc(sub.code)}" checked>
+        <span>${esc(sub.code)} • ${esc(sub.name)}</span>
+      </label>
+    `)
+    .join('');
+}
+
 function resetSimuladoToConfig() {
   stopExamTimer();
   activeExam = null;
@@ -2281,6 +2533,7 @@ function resetSimuladoToConfig() {
   activeErrorReviewFilter = 'ALL';
   setSimuladoConfigFeedback('');
   setExamFeedback('');
+  renderSimuladoSubjectChecks();
 
   const configCard = document.getElementById('simuladoConfigCard');
   const activeContainer = document.getElementById('examActiveContainer');
@@ -2306,9 +2559,10 @@ async function startCustomSimulado() {
   if (isLevelingLocked()) return;
   setSimuladoConfigFeedback('');
 
+  const allowedSubjects = getActiveCareerSubjects();
   const checked = Array.from(document.querySelectorAll('input[name="simSubject"]:checked'))
     .map((el) => el.value)
-    .filter((v) => ANAC_SUBJECTS.some((s) => s.code === v));
+    .filter((v) => allowedSubjects.some((s) => s.code === v) || ALL_SUBJECTS.some((s) => s.code === v));
 
   if (checked.length === 0) {
     setSimuladoConfigFeedback('Selecione pelo menos uma matéria para iniciar o simulado.', 'error');
@@ -2361,22 +2615,29 @@ async function startCustomSimulado() {
 
 async function startLevelingExam({ isMandatory = false } = {}) {
   setSimuladoConfigFeedback('');
+  const career = getActiveCareer();
+  const careerCodes = new Set(getActiveCareerSubjects(career).map((s) => s.code));
 
   let questions = [];
   try {
     if (isApiEnabled()) {
-      const fetched = await apiFetch('/simulado', { auth: false, handleUnauthorized: false });
+      const fetched = await apiFetch(`/simulado?carreira=${encodeURIComponent(career)}`, {
+        auth: false,
+        handleUnauthorized: false
+      });
       if (Array.isArray(fetched) && fetched.length > 0) {
         questions = fetched.slice(0, 30);
       }
     }
   } catch {
-    // Fallback para banco local de 30 questões
+    // Fallback para banco local de questões
   }
 
   if (questions.length < 30) {
     const seen = new Set(questions.map((q) => q.id));
-    questions = [...questions, ...INITIAL_QUESTIONS.filter((q) => !seen.has(q.id))].slice(0, 30);
+    const careerMatches = INITIAL_QUESTIONS.filter((q) => !seen.has(q.id) && careerCodes.has(q.subject));
+    const others = INITIAL_QUESTIONS.filter((q) => !seen.has(q.id) && !careerCodes.has(q.subject));
+    questions = [...questions, ...careerMatches, ...others].slice(0, 30);
   }
 
   beginExam({
@@ -2474,7 +2735,7 @@ function renderExamQuestion() {
   const idx = activeExam.currentIndex;
   const total = activeExam.questions.length;
   const q = activeExam.questions[idx];
-  const subMeta = ANAC_SUBJECTS.find((s) => s.code === q.subject);
+  const subMeta = getSubjectMeta(q.subject);
 
   const badgeEl = document.getElementById('examCurrentSubjectBadge');
   const counterEl = document.getElementById('examQuestionCounter');
@@ -2538,7 +2799,7 @@ function renderExamMap() {
   const mapGroups = document.getElementById('examMapGroups');
   if (!mapGroups || !activeExam) return;
 
-  const groupsHtml = ANAC_SUBJECTS.map((sub) => {
+  const groupsHtml = ALL_SUBJECTS.map((sub) => {
     const indices = activeExam.questions
       .map((q, idx) => (q.subject === sub.code ? idx : -1))
       .filter((idx) => idx !== -1);
@@ -2697,7 +2958,7 @@ function buildExamErrorItems(result, examSnapshot = null) {
 
   const porMateria = result && result.porMateria ? result.porMateria : {};
   const fallbackItems = [];
-  ANAC_SUBJECTS.forEach((sub) => {
+  ALL_SUBJECTS.forEach((sub) => {
     const errList = porMateria[sub.code] && Array.isArray(porMateria[sub.code].erradas)
       ? porMateria[sub.code].erradas
       : [];
@@ -2733,12 +2994,12 @@ function renderExamErrorReviewSection(errorItems, filterSubject = 'ALL') {
     countsBySubject.set(code, (countsBySubject.get(code) || 0) + 1);
   });
 
-  const subjectCounts = ANAC_SUBJECTS
+  const subjectCounts = ALL_SUBJECTS
     .filter((sub) => countsBySubject.has(sub.code))
     .map((sub) => ({ code: sub.code, count: countsBySubject.get(sub.code) }));
 
   countsBySubject.forEach((count, code) => {
-    if (!ANAC_SUBJECTS.some((sub) => sub.code === code)) {
+    if (!ALL_SUBJECTS.some((sub) => sub.code === code)) {
       subjectCounts.push({ code, count });
     }
   });
@@ -2849,7 +3110,7 @@ function renderExamErrorReviewSection(errorItems, filterSubject = 'ALL') {
             <h4>Gabarito dos Seus Erros</h4>
             <span class="error-count-badge">${errorItems.length} ${errorItems.length === 1 ? 'erro' : 'erros'}</span>
           </div>
-          <p class="section-desc">Compare o que você marcou com o gabarito oficial e leia a justificativa técnica.</p>
+          <p class="section-desc">Compare o que você marcou com o gabarito comentado e leia a justificativa técnica.</p>
         </div>
         ${filtersHtml}
       </div>
@@ -2910,7 +3171,7 @@ function renderExamResultScreen(result, examSnapshot = lastExamSnapshot) {
     : ' Você acertou todas as questões deste simulado.';
 
   const porMateria = result && result.porMateria ? result.porMateria : {};
-  const entries = ANAC_SUBJECTS
+  const entries = ALL_SUBJECTS
     .map((sub) => {
       const m = porMateria[sub.code];
       if (!m) return null;
@@ -2974,9 +3235,9 @@ function renderExamResultScreen(result, examSnapshot = lastExamSnapshot) {
     <div class="result-banner">
       <div>
         <span class="result-badge">${isLeveling ? 'NIVELAMENTO CONCLUÍDO' : 'SIMULADO CONCLUÍDO'} • ${esc(result.carreira || '')}</span>
-        <h2 style="font-size: 1.45rem; margin-bottom: 6px;">Resultado Oficial ANAC</h2>
+        <h2 style="font-size: 1.45rem; margin-bottom: 6px;">Resultado do Simulado • Padrão ANAC</h2>
         <p style="color: #dbeafe; max-width: 560px;">
-          Meta mínima da banca: <strong>${PASSING_THRESHOLD}% por matéria</strong>. Suas métricas já foram salvas no histórico.${errorBannerNote}
+          Meta mínima preparatória: <strong>${PASSING_THRESHOLD}% por matéria</strong>. Suas métricas já foram salvas no histórico.${errorBannerNote}
         </p>
       </div>
       <div class="result-score-circle">
@@ -3009,145 +3270,12 @@ function renderExamResultScreen(result, examSnapshot = lastExamSnapshot) {
   `;
 }
 
-// ============================================================================
-// ADMINISTRAÇÃO OCULTA (#view-database)
-// ============================================================================
-
-function openAdminPanel() {
-  closeMobileSidebar();
-
-  if (!currentUser) {
-    const authScreen = document.getElementById('authScreen');
-    const appShell = document.getElementById('appShell');
-    if (authScreen) authScreen.classList.add('hidden');
-    if (appShell) appShell.classList.remove('hidden');
-    document.body.classList.add('admin-standalone');
-  }
-
-  switchView('database');
-
-  if (
-    typeof window.refreshAdminList === 'function' &&
-    window.AdminApi &&
-    typeof window.AdminApi.isLoggedIn === 'function' &&
-    window.AdminApi.isLoggedIn()
-  ) {
-    window.refreshAdminList();
-  }
-}
-
-function exitAdminPanel() {
-  document.body.classList.remove('admin-standalone');
-
-  if (!currentUser) {
-    document.querySelectorAll('.view-section').forEach((sec) => sec.classList.remove('active'));
-    const appShell = document.getElementById('appShell');
-    const authScreen = document.getElementById('authScreen');
-    if (appShell) appShell.classList.add('hidden');
-    if (authScreen) authScreen.classList.remove('hidden');
-    return;
-  }
-
-  loadQuestionsFromApi().then(() => {
-    if (currentView === 'dashboard') {
-      renderSubjectsDashboard();
-    }
-  });
-
-  if (isLevelingLocked()) {
-    switchView('simulado');
-  } else {
-    switchView('dashboard');
-  }
-}
-
-function setupAdminListeners() {
-  const adminBackBtn = document.getElementById('adminBackBtn');
-  const form = document.getElementById('addQuestionForm');
-  const exportBtn = document.getElementById('exportJsonBtn');
-
-  if (adminBackBtn) {
-    adminBackBtn.addEventListener('click', exitAdminPanel);
-  }
-
-  if (form) {
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      const subject = document.getElementById('newQSubject')?.value || 'MET';
-      const topic = document.getElementById('newQTopic')?.value.trim() || '';
-      const difficulty = document.getElementById('newQDifficulty')?.value || 'Banca ANAC';
-      const stem = document.getElementById('newQStem')?.value.trim() || '';
-      const optA = document.getElementById('newQOptA')?.value.trim() || '';
-      const optB = document.getElementById('newQOptB')?.value.trim() || '';
-      const optC = document.getElementById('newQOptC')?.value.trim() || '';
-      const optD = document.getElementById('newQOptD')?.value.trim() || '';
-      const correct = Number.parseInt(document.getElementById('newQCorrect')?.value || '0', 10);
-      const explanation = document.getElementById('newQExplanation')?.value.trim() || '';
-
-      const feedbackEl = document.getElementById('formFeedback');
-      const newQuestion = {
-        subject,
-        topic,
-        difficulty,
-        stem,
-        options: [optA, optB, optC, optD],
-        correct,
-        explanation
-      };
-
-      if (isApiEnabled() && window.AdminApi && typeof window.AdminApi.criar === 'function') {
-        try {
-          const r = await window.AdminApi.criar(newQuestion);
-          form.reset();
-          setFeedback(feedbackEl, `✓ Questão ${r.id} salva na nuvem!`, 'success');
-          if (typeof window.refreshAdminList === 'function') window.refreshAdminList();
-          if (typeof window.refreshQuestionsFromApi === 'function') window.refreshQuestionsFromApi();
-        } catch (err) {
-          setFeedback(feedbackEl, `✗ ${(err && err.message) || 'Erro ao salvar questão.'}`, 'error');
-        } finally {
-          if (feedbackEl) {
-            setTimeout(() => feedbackEl.classList.add('hidden'), 5000);
-          }
-        }
-        return;
-      }
-
-      const countInSub = questionsDB.filter((q) => q.subject === subject).length + 1;
-      const newId = `${subject}-${String(countInSub).padStart(2, '0')}`;
-      questionsDB.unshift({ id: newId, ...newQuestion });
-      try {
-        localStorage.setItem(LOCAL_QUESTIONS_KEY, JSON.stringify(questionsDB));
-      } catch {
-        // Ignora falha de localStorage
-      }
-      renderSubjectsDashboard();
-      if (activePracticeSubject === subject) renderPracticeQuestions();
-      form.reset();
-      if (feedbackEl) {
-        setFeedback(feedbackEl, `✓ Questão ${newId} (${topic}) salva localmente!`, 'success');
-        setTimeout(() => feedbackEl.classList.add('hidden'), 5000);
-      }
-    });
-  }
-
-  if (exportBtn) {
-    exportBtn.addEventListener('click', () => {
-      const dataStr = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(questionsDB, null, 2));
-      const a = document.createElement('a');
-      a.setAttribute('href', dataStr);
-      a.setAttribute('download', 'questoes_anac_aerobanca.json');
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-    });
-  }
-}
-
 // Exposição global controlada para integração e testes
 window.apiFetch = apiFetch;
 window.switchView = switchView;
 window.isLevelingLocked = isLevelingLocked;
 window.renderSubjectsDashboard = renderSubjectsDashboard;
+window.renderSimuladoSubjectChecks = renderSimuladoSubjectChecks;
 window.openSubjectPractice = openSubjectPractice;
 window.answerPracticeQuestion = answerPracticeQuestion;
 window.loadAndRenderMetrics = loadAndRenderMetrics;

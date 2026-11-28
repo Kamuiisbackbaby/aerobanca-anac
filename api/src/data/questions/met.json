@@ -1,0 +1,722 @@
+[
+  {
+    "id": "MET-01",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Altimetria Bárica (QNH/QNE)",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando uma aeronave em voo no nível de transição ajusta o seu altímetro de QNH (1018 hPa) para o ajuste padrão QNE (1013,2 hPa), a indicação de altitude no instrumento irá:",
+    "options": [
+      "Aumentar, indicando uma altitude pressão maior.",
+      "Diminuir, passando a indicar nível de voo (FL).",
+      "Permanecer inalterada até cruzar a altitude de transição.",
+      "Indicar a altura exata da aeronave sobre a cabeceira da pista (QFE)."
+    ],
+    "correct": 1,
+    "explanation": "Reduzindo a subescala do altímetro de 1018 hPa para 1013,2 hPa (aprox. 5 hPa a menos), a indicação do altímetro diminui cerca de 150 pés (1 hPa ≈ 30 ft).",
+    "referencia_normativa": "MCA 105-2 / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-02",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Decodificação METAR / TAF",
+    "difficulty": "Banca ANAC",
+    "stem": "No código METAR \"SBGR 161200Z 14008KT 4000 BR SCT008 OVC020 19/18 Q1019=\", o grupo \"BR\" e a cobertura \"OVC020\" significam, respectivamente:",
+    "options": [
+      "Névoa seca com céu encoberto a 200 pés.",
+      "Névoa úmida e camada de nuvens encoberta (8 oitavos) a 2.000 pés de altura.",
+      "Chuva fraca contínua e teto de nuvens esparsas a 2.000 metros.",
+      "Nevoeiro de superfície e nuvens fragmentadas a 20.000 pés."
+    ],
+    "correct": 1,
+    "explanation": "BR significa névoa úmida (visibilidade entre 1000m e 5000m com alta umidade) e OVC020 indica céu encoberto (8/8) a 2.000 pés AGL.",
+    "referencia_normativa": "FCA 105-3 (Códigos METAR e TAF - DECEA)",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-03",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Nuvens Convectivas e Trovoadas",
+    "difficulty": "Essencial",
+    "stem": "A fase de desenvolvimento de uma nuvem Cumulonimbus (CB) caracterizada exclusivamente por correntes ascendentes em seu interior é denominada:",
+    "options": [
+      "Fase de maturidade.",
+      "Fase de dissipação ou bigorna.",
+      "Fase de cumulus (ou formação).",
+      "Fase de frente de rajada (microburst)."
+    ],
+    "correct": 2,
+    "explanation": "Na fase de Cumulus (formação), predominam apenas correntes ascendentes; a maturidade começa quando a precipitação cai gerando correntes descendentes.",
+    "referencia_normativa": "MCA 105-2 / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-04",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Atmosfera Padrão (ISA)",
+    "difficulty": "Banca ANAC",
+    "stem": "Sabendo que na Atmosfera Padrão (ISA) a temperatura ao nível do mar é 15 °C e o gradiente térmico vertical é de 2 °C a cada 1.000 pés, qual é a temperatura ISA no FL100 (10.000 pés)?",
+    "options": [
+      "-5 °C",
+      "+5 °C",
+      "-15 °C",
+      "0 °C"
+    ],
+    "correct": 0,
+    "explanation": "A 10.000 pés a temperatura cai 20 °C (10 × 2 °C). Como ao nível do mar ISA é +15 °C, temos: 15 - 20 = -5 °C.",
+    "referencia_normativa": "Doc 7488 ICAO / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-05",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Formação de Gelo em Aeronaves",
+    "difficulty": "Avançado",
+    "stem": "O tipo de gelo mais perigoso para a aviação, que se forma em nuvens cumuliformes com grandes gotas superesfriadas entre 0 °C e -10 °C, pesado, aderente e que altera rapidamente o perfil do aerofólio, é o:",
+    "options": [
+      "Gelo opaco (amorfo ou granulado).",
+      "Gelo claro (cristal ou liso).",
+      "Geada branca de radiação.",
+      "Gelo seco estratiforme."
+    ],
+    "correct": 1,
+    "explanation": "O gelo claro (liso/cristal) espalha-se antes de congelar totalmente, aderindo fortemente ao bordo de ataque e deformando o perfil aerodinâmico.",
+    "referencia_normativa": "MCA 105-2 / FAA Aviation Weather Handbook",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-06",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Frentes Meteorológicas",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante a aproximação e passagem de uma frente fria ativa sobre um aeródromo no Hemisfério Sul, observa-se tipicamente:",
+    "options": [
+      "Aumento contínuo da temperatura e formação apenas de nuvens Cirrus e Stratus.",
+      "Queda da pressão antes da passagem, pancadas de chuva com CB e queda de temperatura após a passagem.",
+      "Vento calmo contínuo e névoa seca persistente por vários dias.",
+      "Estabilidade atmosférica absoluta sem variação de direção do vento."
+    ],
+    "correct": 1,
+    "explanation": "A frente fria desloca o ar quente bruscamente para cima, formando nuvens convectivas (CB/TCU), pancadas de chuva e queda térmica após a passagem.",
+    "referencia_normativa": "MCA 105-2 / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-07",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Camadas da Atmosfera",
+    "difficulty": "Essencial",
+    "stem": "Qual camada da atmosfera concentra praticamente todo o vapor d'água e quase a totalidade dos fenômenos meteorológicos relevantes para o voo visual e comercial baixo?",
+    "options": [
+      "Estratosfera.",
+      "Mesosfera.",
+      "Troposfera.",
+      "Termosfera."
+    ],
+    "correct": 2,
+    "explanation": "A troposfera é a camada mais baixa, onde ocorre o decréscimo térmico médio de ~2 °C/1.000 ft e se concentram nuvens, precipitação e umidade.",
+    "referencia_normativa": "Aero Saber ANAC — Meteorologia Básica",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-08",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "PLA", "DOV"],
+    "topic": "Camadas da Atmosfera",
+    "difficulty": "Banca ANAC",
+    "stem": "A superfície de descontinuidade que separa a troposfera da estratosfera, caracterizada por inversão ou isotermia e variação de altitude entre o Equador e os polos, é a:",
+    "options": [
+      "Estratopausa.",
+      "Tropopausa.",
+      "Mesopausa.",
+      "Camada de ozônio."
+    ],
+    "correct": 1,
+    "explanation": "A tropopausa limita a troposfera (mais alta no Equador, cerca de 17–18 km, e mais baixa nos polos, cerca de 7–9 km), marcando o fim da queda regular de temperatura.",
+    "referencia_normativa": "MCA 105-2 — Estrutura Vertical da Atmosfera",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-09",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Composição da Atmosfera",
+    "difficulty": "Essencial",
+    "stem": "Na composição padrão do ar seco na atmosfera terrestre, os dois gases predominantes e suas proporções aproximadas são:",
+    "options": [
+      "78% de Oxigênio e 21% de Nitrogênio.",
+      "78% de Nitrogênio e 21% de Oxigênio.",
+      "50% de Nitrogênio e 48% de Oxigênio.",
+      "65% de Hidrogênio e 34% de Oxigênio."
+    ],
+    "correct": 1,
+    "explanation": "O ar seco contém aproximadamente 78% de nitrogênio, 21% de oxigênio e 1% de argônio, CO2 e outros gases traços.",
+    "referencia_normativa": "Aero Saber ANAC — Meteorologia",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-10",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Altimetria e Erro Térmico",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave voa em rota mantendo altitude indicada constante ao cruzar de uma massa de ar quente para uma massa de ar muito mais fria sem reajustar o altímetro. Nessa situação, sua altitude verdadeira:",
+    "options": [
+      "Aumentará progressivamente acima da indicada.",
+      "Diminuirá progressivamente, ficando menor do que a altitude indicada.",
+      "Permanecerá idêntica à altitude pressão.",
+      "Aumentará somente se houver vento de cauda."
+    ],
+    "correct": 1,
+    "explanation": "No ar frio as superfícies isobáricas comprimem-se. Pela regra mnemônica 'de quente para frio, cuidado com o chão', a altitude real fica menor que a indicada.",
+    "referencia_normativa": "ICA 100-12 / FAA PHAK Ch. 8",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-11",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Altimetria e Erro Bárico",
+    "difficulty": "Banca ANAC",
+    "stem": "Se um piloto decola com QNH 1020 hPa ajustado e voa para uma região onde o QNH local caiu para 1008 hPa sem atualizar a janela de Kollsman, ao manter 5.000 ft indicados sua aeronave estará:",
+    "options": [
+      "360 pés acima da altitude real esperada.",
+      "Aproximadamente 360 pés abaixo da altitude verdadeira esperada.",
+      "Exatamente a 5.000 pés acima do nível médio do mar.",
+      "Com indicação de velocidade reduzida em 12 nós."
+    ],
+    "correct": 1,
+    "explanation": "De alta para baixa pressão (1020 para 1008 hPa = 12 hPa de diferença × ~30 ft/hPa = 360 ft), a aeronave voa mais baixa do que a leitura indicada no altímetro.",
+    "referencia_normativa": "Aero Saber ANAC — Altimetria",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-12",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Umidade e Ponto de Orvalho",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando a temperatura do ar aproxima-se da temperatura do ponto de orvalho (diferença de 1 °C ou 2 °C), com vento fraco e céu claro à noite, há elevada probabilidade de formação de:",
+    "options": [
+      "Turbulência de céu claro (CAT).",
+      "Nevoeiro de radiação e redução severa da visibilidade horizontal.",
+      "Trovoadas orográficas secas.",
+      "Granizo estratiforme."
+    ],
+    "correct": 1,
+    "explanation": "Quanto menor a depressão do ponto de orvalho (T - Td), maior a umidade relativa; próximo à saturação à noite com vento calmo forma-se nevoeiro de radiação.",
+    "referencia_normativa": "MCA 105-2 — Hidrometeoros e Nevoeiros",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-13",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Nevoeiros Aeronáuticos",
+    "difficulty": "Banca ANAC",
+    "stem": "O nevoeiro formado pelo deslocamento horizontal de ar quente e úmido sobre uma superfície terrestre ou marítima mais fria é classificado como:",
+    "options": [
+      "Nevoeiro de radiação.",
+      "Nevoeiro de advecção.",
+      "Nevoeiro frontal pós-frio.",
+      "Nevoeiro de vapor."
+    ],
+    "correct": 1,
+    "explanation": "O nevoeiro de advecção resulta do transporte horizontal (vento moderado) de ar úmido sobre superfície fria, podendo persistir mesmo de dia.",
+    "referencia_normativa": "MCA 105-2 — Classificação de Nevoeiros",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-14",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Classificação de Nuvens",
+    "difficulty": "Essencial",
+    "stem": "Quais gêneros de nuvens pertencem ao estágio das nuvens altas, formadas predominantemente por cristais de gelo acima de 20.000 pés?",
+    "options": [
+      "Stratus, Nimbostratus e Stratocumulus.",
+      "Cirrus, Cirrocumulus e Cirrostratus.",
+      "Altocumulus, Altostratus e Cumulus.",
+      "Cumulonimbus, Towering Cumulus e Stratus."
+    ],
+    "correct": 1,
+    "explanation": "O prefixo 'Cirro-' identifica nuvens altas (Cirrus, Cirrocumulus, Cirrostratus), constituídas essencialmente por cristais de gelo.",
+    "referencia_normativa": "Atlas Internacional de Nuvens / MCA 105-2",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-15",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Classificação de Nuvens",
+    "difficulty": "Banca ANAC",
+    "stem": "A nuvem média estratificada que pode causar precipitação leve contínua ou gelo moderado e apresenta o prefixo característico das altitudes médias (6.500 a 20.000 ft) é:",
+    "options": [
+      "Cirrostratus (CS).",
+      "Altostratus (AS).",
+      "Stratocumulus (SC).",
+      "Nimbostratus (NS)."
+    ],
+    "correct": 1,
+    "explanation": "Nuvens médias recebem o prefixo 'Alto-' (Altostratus e Altocumulus). Nimbostratus é tipicamente considerada nuvem de precipitação contínua de base baixa a média.",
+    "referencia_normativa": "MCA 105-2 — Estágios de Nuvens",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-16",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Decodificação METAR / TAF",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um boletim METAR ou TAF, a sigla \"CAVOK\" substitui os grupos de visibilidade, tempo presente e nuvens quando, simultaneamente, ocorrem as seguintes condições:",
+    "options": [
+      "Visibilidade >= 5 km, nenhuma nuvem abaixo de 1.500 ft e ausência de chuva.",
+      "Visibilidade >= 10 km, nenhuma nuvem abaixo de 5.000 ft (ou MSA mais alta), ausência de CB/TCU e nenhum fenômeno significativo de tempo.",
+      "Céu totalmente limpo (SKC) com vento calmo e QNH exatamente em 1013 hPa.",
+      "Visibilidade horizontal superior a 8 km com nuvens dispersas acima de 3.000 ft."
+    ],
+    "correct": 1,
+    "explanation": "CAVOK (Ceiling And Visibility OK) exige visibilidade >= 10 km, ausência de nuvens abaixo de 5.000 ft ou MSA (o que for maior), sem CB/TCU e sem tempo significativo.",
+    "referencia_normativa": "FCA 105-3 — Códigos Meteorológicos",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-17",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Decodificação METAR / TAF",
+    "difficulty": "Banca ANAC",
+    "stem": "No grupo de vento \"27018G30KT\" de um METAR, a informação reportada significa:",
+    "options": [
+      "Vento soprando para o rumo 270°, velocidade média de 18 km/h e máxima de 30 km/h.",
+      "Vento vindo da direção 270° verdadeiro, com velocidade média de 18 nós e rajadas de 30 nós.",
+      "Vento magnético de 270°, variando entre 18° e 30°.",
+      "Vento calmo até 18 UTC, passando a 30 nós."
+    ],
+    "correct": 1,
+    "explanation": "Em METAR, o vento é reportado em graus verdadeiros (de onde sopra: 270°), velocidade média em nós (18 kt) e rajada após 'G' (30 kt).",
+    "referencia_normativa": "FCA 105-3 — Decodificação de Vento no METAR",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-18",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Decodificação METAR / TAF",
+    "difficulty": "Avançado",
+    "stem": "Qual o significado dos indicadores de mudança \"BECMG\" e \"TEMPO\" em um TAF (Terminal Aerodrome Forecast)?",
+    "options": [
+      "BECMG indica flutuação breve inferior a 1 hora; TEMPO indica mudança definitiva.",
+      "BECMG indica mudança gradual para novas condições permanentes/prevalecentes; TEMPO indica flutuações temporárias de duração inferior a 1 hora em cada ocorrência.",
+      "Ambos indicam probabilidade inferior a 30% de ocorrência.",
+      "BECMG aplica-se apenas a vento e TEMPO apenas a teto."
+    ],
+    "correct": 1,
+    "explanation": "BECMG (Becoming) descreve evolução regular ou irregular para novo estado permanente; TEMPO (Temporary) indica variações temporárias < 1h por episódio e < metade do período.",
+    "referencia_normativa": "FCA 105-3 — Previsão de Aeródromo TAF",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-19",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Brisas e Ventos Locais",
+    "difficulty": "Essencial",
+    "stem": "Durante uma tarde ensolarada no litoral, o aquecimento mais rápido do continente em relação ao mar gera a brisa marítima, na qual o vento em superfície sopra:",
+    "options": [
+      "Da terra para o mar.",
+      "Do mar para a terra.",
+      "Paralelo à linha da costa, apenas à noite.",
+      "Verticalmente para baixo sobre a água."
+    ],
+    "correct": 1,
+    "explanation": "De dia a terra aquece mais rápido (menor pressão relativa em superfície), fazendo o ar mais fresco sobre o mar deslocar-se em direção ao continente (brisa marítima).",
+    "referencia_normativa": "Aero Saber ANAC — Circulação Local dos Ventos",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-20",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "PLA", "DOV"],
+    "topic": "Circulação Geral e Coriolis",
+    "difficulty": "Banca ANAC",
+    "stem": "No Hemisfério Sul, devido ao efeito da Força de Coriolis em combinação com o gradiente bárico e o atrito próximo ao solo, os ventos em torno de um centro de Baixa Pressão (ciclone) giram no sentido:",
+    "options": [
+      "Anti-horário e divergente.",
+      "Horário e convergente para o centro.",
+      "Anti-horário e convergente.",
+      "Exclusivamente de Oeste para Leste."
+    ],
+    "correct": 1,
+    "explanation": "No Hemisfério Sul, a Força de Coriolis desvia o ar para a esquerda: ao redor de uma Baixa Pressão (ciclone) a circulação é horária e convergente (subindo no centro).",
+    "referencia_normativa": "MCA 105-2 — Sistemas Báricos",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-21",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Estabilidade Atmosférica",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma massa de ar instável em ascensão favorece a formação de qual tipo de nebulosidade e condições de voo?",
+    "options": [
+      "Nuvens estratiformes, chuva contínua fraca e ar suave.",
+      "Nuvens cumuliformes com desenvolvimento vertical, pancadas de chuva e turbulência.",
+      "Nevoeiro persistente de superfície sem corrente ascendente.",
+      "Ausência total de condensação mesmo após atingir 100% de umidade."
+    ],
+    "correct": 1,
+    "explanation": "O ar instável continua subindo quando deslocado verticalmente, gerando nuvens cumuliformes (CU, TCU, CB), boa visibilidade fora de precipitações e turbulência convectiva.",
+    "referencia_normativa": "MCA 105-2 — Estabilidade e Instabilidade",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-22",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Turbulência e Wind Shear",
+    "difficulty": "Banca ANAC",
+    "stem": "O fenômeno de mudança brusca na direção e/ou velocidade do vento em curta distância vertical ou horizontal, muito perigoso durante decolagens e aproximações próximas a tempestades, é conhecido como:",
+    "options": [
+      "Advecção térmica laminar.",
+      "Cortante de vento (Wind Shear).",
+      "Inversão radiativa noturna.",
+      "Efeito Venturi de altitude."
+    ],
+    "correct": 1,
+    "explanation": "Wind shear (tesoura ou cortante de vento) causa variações rápidas de velocidade aerodinâmica e razão de subida/descida próximo ao solo, exigindo recuperação imediata ou arremetida.",
+    "referencia_normativa": "ICA 105-17 / FAA PHAK Ch. 12",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-23",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Microburst",
+    "difficulty": "Avançado",
+    "stem": "Durante uma aproximação para pouso, a aeronave atravessa um microburst (microrrajada descendente). A sequência típica de efeitos sentida no voo é:",
+    "options": [
+      "Vento de cauda súbito seguido de forte vento de proa.",
+      "Aumento repentino do vento de proa (ganho temporário de desempenho), seguido por forte corrente descendente e vento de cauda intenso com perda abrupta de sustentação.",
+      "Apenas aumento contínuo da velocidade indicada até o toque.",
+      "Estabilização automática da rampa sem alteração de potência."
+    ],
+    "correct": 1,
+    "explanation": "Ao entrar no microburst o piloto encontra vento de proa forte (tendência a subir acima da rampa); no núcleo há forte downdraft e na saída vento de cauda intenso que reduz drasticamente a IAS.",
+    "referencia_normativa": "FAA Aviation Weather Handbook — Microburst",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-24",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Turbulência em Ar Claro (CAT)",
+    "difficulty": "Banca ANAC",
+    "stem": "A Turbulência em Ar Claro (CAT — Clear Air Turbulence) ocorre tipicamente em grandes altitudes sem aviso visual de nuvens e está fortemente associada à:",
+    "options": [
+      "Camada limite térmica próxima ao solo ao meio-dia.",
+      "Proximidade de correntes de jato (Jet Streams) com intenso cisalhamento horizontal e vertical do vento.",
+      "Presença exclusiva de nevoeiro marítimo.",
+      "Zonas de alta pressão estacionárias em baixas latitudes."
+    ],
+    "correct": 1,
+    "explanation": "A CAT surge principalmente no lado frio/baixo de correntes de jato em níveis superiores (próximo à tropopausa) onde há forte gradiente de vento sem umidade suficiente para formar nuvens.",
+    "referencia_normativa": "MCA 105-2 — Correntes de Jato e CAT",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-25",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Mensagens de Alerta (SIGMET / AIRMET)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual mensagem meteorológica é emitida por um Centro de Vigilância Meteorológica (CMV) para alertar todas as aeronaves sobre fenômenos severos em rota, como tempestades intensas em linha (SQL), cinzas vulcânicas ou formação severa de gelo?",
+    "options": [
+      "METAR SPECI.",
+      "SIGMET.",
+      "SYNOP.",
+      "PIREP de rotina."
+    ],
+    "correct": 1,
+    "explanation": "SIGMET (Significant Meteorological Information) informa fenômenos meteorológicos severos em rota que afetam a segurança de todas as aeronaves.",
+    "referencia_normativa": "ICA 105-17 — Mensagens SIGMET e AIRMET",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-26",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Relatos Especiais (SPECI)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual a finalidade do informe meteorológico \"SPECI\" divulgado entre os horários cheios do METAR?",
+    "options": [
+      "Substituir o TAF para as próximas 24 horas.",
+      "Reportar alterações significativas e imediatas nas condições meteorológicas de superfície (como piora ou melhora de teto, visibilidade, vento ou trovoada) fora da hora cheia.",
+      "Informar apenas a temperatura em níveis de voo acima do FL200.",
+      "Autorizar decolagens IFR sem mínimo operacional."
+    ],
+    "correct": 1,
+    "explanation": "O SPECI é um informe meteorológico especial de aeródromo emitido sempre que ocorrem variações críticas entre os intervalos regulares do METAR.",
+    "referencia_normativa": "FCA 105-3 — METAR e SPECI",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-27",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Cartas SIGWX",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma carta de tempo significativo (SIGWX PROG) utilizada no despacho de voos de média/alta altitude (FL250 a FL630), a abreviação \"ISOL EMBD CB\" indica:",
+    "options": [
+      "Nuvens Cirrus isoladas sem risco de gelo.",
+      "Cumulonimbus isolados e embutidos dentro de outras camadas de nuvens.",
+      "Área livre de trovoadas até o FL630.",
+      "Frente estacionária sem precipitação."
+    ],
+    "correct": 1,
+    "explanation": "ISOL = isolados (< 50% da área), EMBD = embutidos (embedded) em outras camadas de nuvens (não visíveis diretamente a olho nu), CB = Cumulonimbus.",
+    "referencia_normativa": "MCA 105-2 — Interpretação de Cartas SIGWX",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-28",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Frentes Meteorológicas",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando uma massa de ar frio alcança uma frente quente e força todo o setor de ar quente a subir da superfície, forma-se uma:",
+    "options": [
+      "Frente estacionária seca.",
+      "Frente oclusa.",
+      "Zona de calmaria equatorial.",
+      "Linha de instabilidade térmica local."
+    ],
+    "correct": 1,
+    "explanation": "Na frente oclusa (oclusão), a frente fria — que se desloca mais rápido — alcança a frente quente, elevando o ar quente do solo e combinando características de ambas.",
+    "referencia_normativa": "MCA 105-2 — Frentes Oclusas",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-29",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Ondas Orográficas",
+    "difficulty": "Avançado",
+    "stem": "Quando um vento forte e estável sopra perpendicularmente contra uma cadeia de montanhas, formando nuvens lenticulares (Altocumulus Lenticularis) e nuvens rotoras no lado de sotavento, o piloto deve esperar:",
+    "options": [
+      "Voo perfeitamente liso a sotavento da elevação.",
+      "Severa turbulência mecânica, fortes correntes descendentes a sotavento e erro na indicação altimétrica.",
+      "Inversão imediata do vento para direção paralela à pista.",
+      "Aumento automático do desempenho de subida a sotavento."
+    ],
+    "correct": 1,
+    "explanation": "Ondas estacionárias de montanha geram nuvens lenticulares e rotoras que sinalizam turbulência extrema e fortes descendentes no lado de sotavento.",
+    "referencia_normativa": "MCA 105-2 / FAA Aviation Weather Handbook",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-30",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Formação de Gelo no Carburador",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves com motor a pistão equipado com carburador, a formação de gelo no venturi pode ocorrer mesmo com temperatura ambiente positiva (até cerca de +20 °C), principalmente quando:",
+    "options": [
+      "O ar possui umidade relativa elevada e a redução de pressão mais a vaporização do combustível resfriam o carburador abaixo de 0 °C.",
+      "O aquecimento do carburador (carb heat) é mantido constantemente na posição quente em cruzeiro.",
+      "A aeronave voa exclusivamente em ar seco acima do FL250.",
+      "A mistura está totalmente cortada em solo."
+    ],
+    "correct": 0,
+    "explanation": "A queda de pressão no venturi e o calor absorvido pela vaporização da gasolina podem resfriar a garganta do carburador em mais de 20 °C, congelando o vapor d'água.",
+    "referencia_normativa": "FAA PHAK Ch. 7 — Carburetor Icing",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-31",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Pressão Atmosférica e Densidade",
+    "difficulty": "Banca ANAC",
+    "stem": "O valor da Pressão Atmosférica Padrão ao nível médio do mar na Atmosfera Padrão Internacional (ISA), expresso em hectopascais e polegadas de mercúrio, é:",
+    "options": [
+      "1000,0 hPa e 30,00 inHg.",
+      "1013,25 hPa e 29,92 inHg.",
+      "1020,0 hPa e 29,50 inHg.",
+      "980,5 hPa e 28,90 inHg."
+    ],
+    "correct": 1,
+    "explanation": "A Atmosfera Padrão (ISA) adota ao nível médio do mar: pressão 1013,25 hPa (29,92 inHg) e temperatura de +15 °C.",
+    "referencia_normativa": "Doc 7488 ICAO / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-32",
+    "subject": "MET",
+    "carreiras": ["PC", "PLA", "DOV"],
+    "topic": "Altitude Densidade",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um aeródromo de elevada elevação durante uma tarde muito quente e com baixa pressão atmosférica (QNH baixo), a Altitude Densidade estará:",
+    "options": [
+      "Muito menor que a elevação real do campo, melhorando o desempenho.",
+      "Muito maior que a altitude pressão, reduzindo a tração, a sustentação e aumentando a distância de decolagem.",
+      "Exatamente igual à elevação topográfica da pista.",
+      "Inalterada se o vento estiver calmo."
+    ],
+    "correct": 1,
+    "explanation": "Alta elevação, alta temperatura e baixa pressão ('High, Hot and Humid') reduzem a densidade do ar, elevando a altitude densidade e degradando o desempenho.",
+    "referencia_normativa": "FAA PHAK Ch. 11 — Density Altitude",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-33",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Trovoadas e Segurança de Voo",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual fenômeno elétrico e mecânico exige que uma aeronave mantenha separação lateral recomendada de pelo menos 20 milhas náuticas de células de trovoada intensas (CB)?",
+    "options": [
+      "Apenas interferência momentânea no relógio de bordo.",
+      "Granizo arremessado até fora da nuvem (inclusive sob a bigorna), turbulência extrema, rajadas descendentes severas e descargas elétricas.",
+      "Redução da pressão QNH para 1050 hPa.",
+      "Formação exclusivamente de nevoeiro de radiação."
+    ],
+    "correct": 1,
+    "explanation": "Células severas de CB podem projetar granizo a grandes distâncias sob a bigorna em ar aparentemente limpo, além de produzir downdrafts e turbulência estruturalmente perigosa.",
+    "referencia_normativa": "FAA Aviation Weather Handbook — Thunderstorms",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-34",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Decodificação METAR / TAF",
+    "difficulty": "Banca ANAC",
+    "stem": "No código METAR \"SBSP 201500Z 16012KT 9999 -SHRA FEW015 BKN025 21/19 Q1016=\", o grupo \"-SHRA\" indica:",
+    "options": [
+      "Chuva forte contínua sem nuvens convectivas.",
+      "Pancada de chuva fraca.",
+      "Chuvisco congelante moderado.",
+      "Granizo leve associado a nevoeiro."
+    ],
+    "correct": 1,
+    "explanation": "'-' indica intensidade leve/fraca, 'SH' significa pancada (showers) e 'RA' significa chuva (rain): pancada de chuva fraca.",
+    "referencia_normativa": "FCA 105-3 — Grupos de Tempo Presente",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-35",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Conceito de Teto Meteorológico",
+    "difficulty": "Banca ANAC",
+    "stem": "Para fins de operação aérea e avaliação de mínimos VFR/IFR em um aeródromo, considera-se \"teto\" a altura da base da camada de nuvens mais baixa que cubra:",
+    "options": [
+      "1 a 2 oitavos do céu (FEW).",
+      "3 a 4 oitavos do céu (SCT).",
+      "Mais da metade do céu — 5 a 7 oitavos (BKN) ou 8 oitavos (OVC), ou a visibilidade vertical quando o céu estiver obscurecido.",
+      "Exclusivamente 8 oitavos (OVC) acima de 20.000 pés."
+    ],
+    "correct": 2,
+    "explanation": "Na meteorologia aeronáutica, apenas camadas BKN (5–7/8), OVC (8/8) ou obscurecimento vertical (VV) constituem teto; FEW e SCT não formam teto.",
+    "referencia_normativa": "ICA 100-12 / FCA 105-3",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-36",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Transferência de Calor na Atmosfera",
+    "difficulty": "Essencial",
+    "stem": "O processo pelo qual a superfície terrestre aquecida pelo Sol transfere calor para as camadas inferiores da atmosfera gerando correntes térmicas ascendentes verticais chama-se:",
+    "options": [
+      "Advecção lateral.",
+      "Convecção.",
+      "Sublimação inversa.",
+      "Reflexão especular."
+    ],
+    "correct": 1,
+    "explanation": "A convecção é a transferência de calor por movimento vertical do fluido (ar aquecido junto ao solo fica menos denso e sobe, gerando térmicas e nuvens cumuliformes).",
+    "referencia_normativa": "MCA 105-2 — Processos Termodinâmicos",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-37",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Zona de Convergência Intertropical (ZCIT)",
+    "difficulty": "Avançado",
+    "stem": "A região próxima ao Equador meteorológico onde os ventos alísios de nordeste e sudeste convergem, produzindo intensa nebulosidade convectiva e trovoadas frequentes (relevante em rotas Norte/Nordeste do Brasil e Atlântico), é a:",
+    "options": [
+      "Zona de Alta Subtropical Polar.",
+      "Zona de Convergência Intertropical (ZCIT / ITCZ).",
+      "Frente Polar Sul.",
+      "Corrente de Jato Polar."
+    ],
+    "correct": 1,
+    "explanation": "A ZCIT (ITCZ) resulta da convergência dos alísios dos dois hemisférios na faixa equatorial, concentrando intensa convecção profunda e CBs.",
+    "referencia_normativa": "MCA 105-2 — Circulação Geral e ZCIT",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-38",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Precipitação Congelante",
+    "difficulty": "Avançado",
+    "stem": "Gotículas de chuva líquida que caem através de uma camada de ar subcongelante e congelam instantaneamente ao atingir a fuselagem fria, criando rapidamente uma crosta de gelo liso muito perigosa, caracterizam:",
+    "options": [
+      "Neve seca em alta altitude.",
+      "Chuva congelante (FZRA).",
+      "Orvalho matinal.",
+      "Névoa seca industrial."
+    ],
+    "correct": 1,
+    "explanation": "Chuva congelante (FZRA) ou chuvisco congelante (FZDZ) é água líquida superesfriada que congela ao impacto, formando gelo claro de rápido acúmulo.",
+    "referencia_normativa": "FCA 105-3 / FAA Aviation Weather Handbook",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-39",
+    "subject": "MET",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Radar Meteorológico de Bordo",
+    "difficulty": "Banca ANAC",
+    "stem": "O radar meteorológico de bordo instalado no nariz das aeronaves detecta primariamente:",
+    "options": [
+      "Turbulência em ar claro (CAT) em ar completamente seco.",
+      "Gotas de precipitação líquida e granizo úmido no interior de formações convectivas.",
+      "Todas as nuvens Cirrus secas acima do FL350.",
+      "Somente a pressão atmosférica QFE da pista de destino."
+    ],
+    "correct": 1,
+    "explanation": "O radar meteorológico convencional reflete energia em partículas de precipitação líquida (chuva/granizo molhado), não enxergando ar seco ou CAT nem nevoeiro leve.",
+    "referencia_normativa": "Aero Saber ANAC / FAA Instrument Flying Handbook",
+    "origem": "autoral"
+  },
+  {
+    "id": "MET-40",
+    "subject": "MET",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Inversão Térmica de Superfície",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma noite calma e de céu limpo no inverno, o resfriamento radiativo do solo faz com que o ar junto à pista fique mais frio que a camada imediatamente acima. Esse fenômeno denomina-se:",
+    "options": [
+      "Gradiente superadiabático.",
+      "Inversão térmica de superfície, frequentemente associada a nevoeiro, névoa e vento cisalhante baixo.",
+      "Convecção térmica noturna.",
+      "Frente quente estacionária."
+    ],
+    "correct": 1,
+    "explanation": "Na inversão térmica a temperatura aumenta com a altitude dentro da camada invertida, aprisionando umidade e poluentes perto do solo e favorecendo nevoeiro e estabilidade.",
+    "referencia_normativa": "MCA 105-2 — Inversões Térmicas",
+    "origem": "autoral"
+  }
+]

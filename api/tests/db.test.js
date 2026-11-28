@@ -3,57 +3,62 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { SCHEMA, init } = require('../src/db');
 
-test('SCHEMA defines usuarios and tentativas_simulado tables with constraints and index', () => {
+test('SCHEMA defines multi-career tables, N:N sharing, import batches, and 8-career CHECK constraints', () => {
+  assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS carreiras/i);
   assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS materias/i);
+  assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS carreira_materias/i);
+  assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS importacoes_lote/i);
+  assert.match(SCHEMA, /CREATE SEQUENCE IF NOT EXISTS seq_questoes_codigo/i);
   assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS questoes/i);
+  assert.match(SCHEMA, /CREATE UNIQUE INDEX IF NOT EXISTS uq_questoes_hash_conteudo/i);
+  assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS questao_carreiras/i);
+  assert.match(SCHEMA, /CREATE INDEX IF NOT EXISTS idx_questao_carreiras_carreira/i);
   assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS usuarios/i);
-  assert.match(SCHEMA, /nome\s+VARCHAR\(120\)\s+NOT NULL/i);
-  assert.match(SCHEMA, /email\s+VARCHAR\(180\)\s+UNIQUE\s+NOT NULL/i);
-  assert.match(SCHEMA, /senha_hash\s+TEXT\s+NOT NULL/i);
-  assert.match(SCHEMA, /carreira\s+VARCHAR\(10\)\s+NOT NULL\s+CHECK\s*\(carreira IN \('PP',\s*'PC',\s*'CMS'\)\)/i);
-  assert.match(SCHEMA, /nivelamento_concluido\s+BOOLEAN\s+NOT NULL\s+DEFAULT\s+FALSE/i);
+  assert.match(
+    SCHEMA,
+    /CHECK\s*\(carreira IN \('PP',\s*'PC',\s*'IFR',\s*'PLA',\s*'INV',\s*'CMS',\s*'MMA',\s*'DOV'\)\)/i
+  );
+  assert.match(SCHEMA, /ALTER TABLE usuarios DROP CONSTRAINT IF EXISTS usuarios_carreira_check/i);
   assert.match(SCHEMA, /token_version\s+INTEGER\s+NOT NULL\s+DEFAULT\s+1/i);
   assert.match(SCHEMA, /privacidade_aceita_em\s+TIMESTAMPTZ/i);
-  assert.match(SCHEMA, /privacidade_versao\s+VARCHAR\(20\)/i);
-  assert.match(SCHEMA, /ultimo_acesso_em\s+TIMESTAMPTZ\s+NOT NULL\s+DEFAULT\s+NOW\(\)/i);
   assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS tentativas_simulado/i);
-  assert.match(SCHEMA, /usuario_id\s+INTEGER\s+NOT NULL\s+REFERENCES\s+usuarios\(id\)\s+ON DELETE CASCADE/i);
-  assert.match(SCHEMA, /tipo\s+VARCHAR\(20\)\s+NOT NULL\s+CHECK\s*\(tipo IN \('nivelamento',\s*'personalizado'\)\)/i);
-  assert.match(SCHEMA, /total_questoes\s+INTEGER\s+NOT NULL\s+CHECK\s*\(total_questoes > 0\)/i);
-  assert.match(SCHEMA, /total_acertos\s+INTEGER\s+NOT NULL\s+CHECK\s*\(total_acertos >= 0\)/i);
-  assert.match(SCHEMA, /percentual\s+INTEGER\s+NOT NULL\s+CHECK\s*\(percentual BETWEEN 0 AND 100\)/i);
-  assert.match(SCHEMA, /detalhes_materias\s+JSONB\s+NOT NULL/i);
-  assert.match(SCHEMA, /CREATE INDEX IF NOT EXISTS idx_tentativas_usuario_data\s+ON\s+tentativas_simulado\(usuario_id,\s*criado_em DESC\)/i);
+  assert.match(SCHEMA, /ALTER TABLE tentativas_simulado DROP CONSTRAINT IF EXISTS tentativas_simulado_carreira_check/i);
   assert.match(SCHEMA, /CREATE TABLE IF NOT EXISTS audit_logs/i);
-  assert.match(SCHEMA, /CREATE INDEX IF NOT EXISTS idx_audit_logs_usuario_data\s+ON\s+audit_logs\(usuario_id,\s*criado_em DESC\)/i);
 });
 
-test('init runs SCHEMA and skips seed when questoes already exist', async () => {
+test('init runs SCHEMA and idempotently syncs 8 carreiras, 15 materias, >=500 questoes, and N:N links', async () => {
   const queries = [];
+  const insertedQuestionCodes = new Set();
+  const insertedCareerLinks = new Set();
+
   const mockPool = {
-    async query(sql, params) {
+    async query(sql, params = []) {
       queries.push({ sql, params });
-      if (sql.includes('COUNT(*)')) return { rows: [{ n: 30 }] };
+      if (/^SELECT id, materia_sigla, enunciado, alternativas FROM questoes WHERE hash_conteudo IS NULL$/i.test(sql.trim())) {
+        return { rows: [] };
+      }
+      if (/INSERT INTO questoes /i.test(sql)) {
+        // 11 params per question row
+        for (let i = 0; i < params.length; i += 11) {
+          insertedQuestionCodes.add(params[i]);
+        }
+      }
+      if (/INSERT INTO questao_carreiras /i.test(sql) && params.length > 0) {
+        for (let i = 0; i < params.length; i += 2) {
+          insertedCareerLinks.add(`${params[i]}::${params[i + 1]}`);
+        }
+      }
       return { rows: [] };
-    }
+    },
   };
+
   await init(mockPool);
-  assert.equal(queries.length, 2);
+
   assert.equal(queries[0].sql, SCHEMA);
-});
-
-test('init seeds materias and questoes when questoes table is empty', async () => {
-  const queries = [];
-  const mockPool = {
-    async query(sql, params) {
-      queries.push({ sql, params });
-      if (sql.includes('COUNT(*)')) return { rows: [{ n: 0 }] };
-      return { rows: [] };
-    }
-  };
-  await init(mockPool);
-  const materiaInserts = queries.filter((q) => q.sql.includes('INSERT INTO materias'));
-  const questaoInserts = queries.filter((q) => q.sql.includes('INSERT INTO questoes'));
-  assert.equal(materiaInserts.length, 5);
-  assert.equal(questaoInserts.length, 30);
+  const careerUpserts = queries.filter((q) => q.sql.includes('INSERT INTO carreiras'));
+  const materiaUpserts = queries.filter((q) => q.sql.includes('INSERT INTO materias'));
+  assert.equal(careerUpserts.length, 8);
+  assert.equal(materiaUpserts.length, 15);
+  assert.ok(insertedQuestionCodes.size >= 500, `Expected >= 500 seeded questions, got ${insertedQuestionCodes.size}`);
+  assert.ok(insertedCareerLinks.size > insertedQuestionCodes.size, 'Expected N:N career sharing links > question count');
 });

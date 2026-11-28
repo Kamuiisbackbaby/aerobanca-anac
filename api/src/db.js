@@ -1,5 +1,6 @@
 const { Pool } = require("pg");
-const seed = require("./seed-data.json");
+const { CARREIRAS, MATERIAS } = require("./data/catalog");
+const { loadQuestionBank, computeQuestionHash } = require("./data/questions");
 
 // O Railway injeta DATABASE_URL automaticamente quando você referencia o Postgres.
 // Dentro do Railway a conexão é interna (sem SSL); localmente ou via URL pública exige SSL validado.
@@ -18,29 +19,84 @@ const pool = new Pool({
 });
 
 const SCHEMA = `
+CREATE TABLE IF NOT EXISTS carreiras (
+  sigla     VARCHAR(10) PRIMARY KEY,
+  nome      VARCHAR(100) NOT NULL,
+  subtitulo VARCHAR(140) NOT NULL DEFAULT '',
+  grupo     VARCHAR(60) NOT NULL DEFAULT '',
+  ordem     SMALLINT NOT NULL DEFAULT 0
+);
 CREATE TABLE IF NOT EXISTS materias (
-  sigla VARCHAR(5) PRIMARY KEY,
-  nome  VARCHAR(100) NOT NULL
+  sigla     VARCHAR(10) PRIMARY KEY,
+  nome      VARCHAR(100) NOT NULL,
+  descricao TEXT NOT NULL DEFAULT '',
+  ordem     SMALLINT NOT NULL DEFAULT 0,
+  ativa     BOOLEAN NOT NULL DEFAULT TRUE
 );
+ALTER TABLE materias ALTER COLUMN sigla TYPE VARCHAR(10);
+ALTER TABLE materias ADD COLUMN IF NOT EXISTS descricao TEXT NOT NULL DEFAULT '';
+ALTER TABLE materias ADD COLUMN IF NOT EXISTS ordem SMALLINT NOT NULL DEFAULT 0;
+ALTER TABLE materias ADD COLUMN IF NOT EXISTS ativa BOOLEAN NOT NULL DEFAULT TRUE;
+CREATE TABLE IF NOT EXISTS carreira_materias (
+  carreira_sigla VARCHAR(10) NOT NULL REFERENCES carreiras(sigla) ON DELETE CASCADE,
+  materia_sigla  VARCHAR(10) NOT NULL REFERENCES materias(sigla) ON DELETE CASCADE,
+  ordem          SMALLINT NOT NULL DEFAULT 0,
+  PRIMARY KEY (carreira_sigla, materia_sigla)
+);
+CREATE TABLE IF NOT EXISTS importacoes_lote (
+  id                SERIAL PRIMARY KEY,
+  nome_arquivo      VARCHAR(180),
+  formato           VARCHAR(10) NOT NULL DEFAULT 'json',
+  modo              VARCHAR(10) NOT NULL DEFAULT 'skip',
+  total_recebidas   INTEGER NOT NULL DEFAULT 0,
+  total_inseridas   INTEGER NOT NULL DEFAULT 0,
+  total_atualizadas INTEGER NOT NULL DEFAULT 0,
+  total_ignoradas   INTEGER NOT NULL DEFAULT 0,
+  total_erros       INTEGER NOT NULL DEFAULT 0,
+  criado_em         TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE SEQUENCE IF NOT EXISTS seq_questoes_codigo START WITH 1000;
 CREATE TABLE IF NOT EXISTS questoes (
-  id             SERIAL PRIMARY KEY,
-  codigo         VARCHAR(20) UNIQUE NOT NULL,
-  materia_sigla  VARCHAR(5) NOT NULL REFERENCES materias(sigla),
-  subtopico      VARCHAR(120) NOT NULL,
-  dificuldade    VARCHAR(30) NOT NULL DEFAULT 'Banca ANAC',
-  enunciado      TEXT NOT NULL,
-  alternativas   JSONB NOT NULL,
-  indice_correta SMALLINT NOT NULL CHECK (indice_correta BETWEEN 0 AND 3),
-  comentario     TEXT,
-  criado_em      TIMESTAMPTZ NOT NULL DEFAULT NOW()
+  id                   SERIAL PRIMARY KEY,
+  codigo               VARCHAR(40) UNIQUE NOT NULL,
+  materia_sigla        VARCHAR(10) NOT NULL REFERENCES materias(sigla),
+  subtopico            VARCHAR(120) NOT NULL,
+  dificuldade          VARCHAR(30) NOT NULL DEFAULT 'Banca ANAC',
+  enunciado            TEXT NOT NULL,
+  alternativas         JSONB NOT NULL,
+  indice_correta       SMALLINT NOT NULL CHECK (indice_correta BETWEEN 0 AND 3),
+  comentario           TEXT,
+  referencia_normativa VARCHAR(200) NOT NULL DEFAULT '',
+  origem               VARCHAR(30) NOT NULL DEFAULT 'autoral',
+  status               VARCHAR(20) NOT NULL DEFAULT 'ativa' CHECK (status IN ('ativa', 'revisao', 'arquivada')),
+  hash_conteudo        CHAR(64),
+  importacao_id        INTEGER REFERENCES importacoes_lote(id) ON DELETE SET NULL,
+  criado_em            TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  atualizado_em        TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+ALTER TABLE questoes ALTER COLUMN codigo TYPE VARCHAR(40);
+ALTER TABLE questoes ALTER COLUMN materia_sigla TYPE VARCHAR(10);
+ALTER TABLE questoes ADD COLUMN IF NOT EXISTS referencia_normativa VARCHAR(200) NOT NULL DEFAULT '';
+ALTER TABLE questoes ADD COLUMN IF NOT EXISTS origem VARCHAR(30) NOT NULL DEFAULT 'autoral';
+ALTER TABLE questoes ADD COLUMN IF NOT EXISTS status VARCHAR(20) NOT NULL DEFAULT 'ativa';
+ALTER TABLE questoes ADD COLUMN IF NOT EXISTS hash_conteudo CHAR(64);
+ALTER TABLE questoes ADD COLUMN IF NOT EXISTS importacao_id INTEGER REFERENCES importacoes_lote(id) ON DELETE SET NULL;
+ALTER TABLE questoes ADD COLUMN IF NOT EXISTS atualizado_em TIMESTAMPTZ NOT NULL DEFAULT NOW();
 CREATE INDEX IF NOT EXISTS idx_questoes_materia ON questoes(materia_sigla);
+CREATE INDEX IF NOT EXISTS idx_questoes_ativas_materia ON questoes(materia_sigla) WHERE status = 'ativa';
+CREATE UNIQUE INDEX IF NOT EXISTS uq_questoes_hash_conteudo ON questoes(hash_conteudo) WHERE hash_conteudo IS NOT NULL;
+CREATE TABLE IF NOT EXISTS questao_carreiras (
+  questao_id     INTEGER NOT NULL REFERENCES questoes(id) ON DELETE CASCADE,
+  carreira_sigla VARCHAR(10) NOT NULL REFERENCES carreiras(sigla) ON DELETE CASCADE,
+  PRIMARY KEY (questao_id, carreira_sigla)
+);
+CREATE INDEX IF NOT EXISTS idx_questao_carreiras_carreira ON questao_carreiras(carreira_sigla, questao_id);
 CREATE TABLE IF NOT EXISTS usuarios (
   id                    SERIAL PRIMARY KEY,
   nome                  VARCHAR(120) NOT NULL,
   email                 VARCHAR(180) UNIQUE NOT NULL,
   senha_hash            TEXT NOT NULL,
-  carreira              VARCHAR(10) NOT NULL CHECK (carreira IN ('PP', 'PC', 'CMS')),
+  carreira              VARCHAR(10) NOT NULL CHECK (carreira IN ('PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV')),
   nivelamento_concluido BOOLEAN NOT NULL DEFAULT FALSE,
   token_version         INTEGER NOT NULL DEFAULT 1,
   privacidade_aceita_em TIMESTAMPTZ,
@@ -52,17 +108,21 @@ ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS token_version INTEGER NOT NULL DEF
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS privacidade_aceita_em TIMESTAMPTZ;
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS privacidade_versao VARCHAR(20);
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS ultimo_acesso_em TIMESTAMPTZ NOT NULL DEFAULT NOW();
+ALTER TABLE usuarios DROP CONSTRAINT IF EXISTS usuarios_carreira_check;
+ALTER TABLE usuarios ADD CONSTRAINT usuarios_carreira_check CHECK (carreira IN ('PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV'));
 CREATE TABLE IF NOT EXISTS tentativas_simulado (
   id                SERIAL PRIMARY KEY,
   usuario_id        INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
   tipo              VARCHAR(20) NOT NULL CHECK (tipo IN ('nivelamento', 'personalizado')),
-  carreira          VARCHAR(10) NOT NULL CHECK (carreira IN ('PP', 'PC', 'CMS')),
+  carreira          VARCHAR(10) NOT NULL CHECK (carreira IN ('PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV')),
   total_questoes    INTEGER NOT NULL CHECK (total_questoes > 0),
   total_acertos     INTEGER NOT NULL CHECK (total_acertos >= 0),
   percentual        INTEGER NOT NULL CHECK (percentual BETWEEN 0 AND 100),
   detalhes_materias JSONB NOT NULL,
   criado_em         TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+ALTER TABLE tentativas_simulado DROP CONSTRAINT IF EXISTS tentativas_simulado_carreira_check;
+ALTER TABLE tentativas_simulado ADD CONSTRAINT tentativas_simulado_carreira_check CHECK (carreira IN ('PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV'));
 CREATE INDEX IF NOT EXISTS idx_tentativas_usuario_data ON tentativas_simulado(usuario_id, criado_em DESC);
 CREATE TABLE IF NOT EXISTS audit_logs (
   id          SERIAL PRIMARY KEY,
@@ -75,25 +135,140 @@ CREATE TABLE IF NOT EXISTS audit_logs (
 CREATE INDEX IF NOT EXISTS idx_audit_logs_usuario_data ON audit_logs(usuario_id, criado_em DESC);
 `;
 
-// Cria as tabelas e, se estiverem vazias, carrega as 30 questões iniciais.
-async function init(targetPool = pool) {
-  await targetPool.query(SCHEMA);
-  const { rows } = await targetPool.query("SELECT COUNT(*)::int AS n FROM questoes");
-  if (rows[0].n > 0) return;
-  for (const m of seed.materias) {
+async function seedCatalog(targetPool) {
+  for (const c of CARREIRAS) {
     await targetPool.query(
-      "INSERT INTO materias (sigla, nome) VALUES ($1,$2) ON CONFLICT DO NOTHING",
-      [m.sigla, m.nome]
+      `INSERT INTO carreiras (sigla, nome, subtitulo, grupo, ordem)
+       VALUES ($1, $2, $3, $4, $5)
+       ON CONFLICT (sigla) DO UPDATE
+       SET nome = EXCLUDED.nome, subtitulo = EXCLUDED.subtitulo, grupo = EXCLUDED.grupo, ordem = EXCLUDED.ordem`,
+      [c.sigla, c.nome, c.subtitulo, c.grupo, c.ordem]
     );
   }
-  for (const q of seed.questoes) {
+
+  for (const m of MATERIAS) {
     await targetPool.query(
-      `INSERT INTO questoes (codigo, materia_sigla, subtopico, dificuldade, enunciado, alternativas, indice_correta, comentario)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8) ON CONFLICT (codigo) DO NOTHING`,
-      [q.id, q.subject, q.topic, q.difficulty, q.stem, JSON.stringify(q.options), q.correct, q.explanation]
+      `INSERT INTO materias (sigla, nome, descricao, ordem, ativa)
+       VALUES ($1, $2, $3, $4, TRUE)
+       ON CONFLICT (sigla) DO UPDATE
+       SET nome = EXCLUDED.nome, descricao = EXCLUDED.descricao, ordem = EXCLUDED.ordem, ativa = TRUE`,
+      [m.sigla, m.nome, m.descricao, m.ordem]
     );
   }
-  console.log(`Seed concluído: ${seed.questoes.length} questões`);
+
+  for (const c of CARREIRAS) {
+    for (let idx = 0; idx < c.materias.length; idx++) {
+      await targetPool.query(
+        `INSERT INTO carreira_materias (carreira_sigla, materia_sigla, ordem)
+         VALUES ($1, $2, $3)
+         ON CONFLICT (carreira_sigla, materia_sigla) DO UPDATE SET ordem = EXCLUDED.ordem`,
+        [c.sigla, c.materias[idx], idx + 1]
+      );
+    }
+  }
 }
 
-module.exports = { pool, init, SCHEMA };
+async function backfillQuestionHashes(targetPool) {
+  const { rows } = await targetPool.query(
+    "SELECT id, materia_sigla, enunciado, alternativas FROM questoes WHERE hash_conteudo IS NULL"
+  );
+  for (const row of rows) {
+    const hash = computeQuestionHash({
+      subject: row.materia_sigla,
+      stem: row.enunciado,
+      options: Array.isArray(row.alternativas) ? row.alternativas : [],
+    });
+    try {
+      await targetPool.query("UPDATE questoes SET hash_conteudo = $1 WHERE id = $2", [hash, row.id]);
+    } catch (e) {
+      if (!e || e.code !== "23505") throw e;
+    }
+  }
+}
+
+async function seedQuestionsBank(targetPool) {
+  const bank = loadQuestionBank();
+  const CHUNK_SIZE = 100;
+
+  for (let i = 0; i < bank.length; i += CHUNK_SIZE) {
+    const chunk = bank.slice(i, i + CHUNK_SIZE);
+    const values = [];
+    const params = [];
+    chunk.forEach((q, idx) => {
+      const base = idx * 11;
+      values.push(
+        `($${base + 1}, $${base + 2}, $${base + 3}, $${base + 4}, $${base + 5}, $${base + 6}::jsonb, $${base + 7}, $${base + 8}, $${base + 9}, $${base + 10}, $${base + 11})`
+      );
+      params.push(
+        q.id,
+        q.subject,
+        q.topic,
+        q.difficulty,
+        q.stem,
+        JSON.stringify(q.options),
+        q.correct,
+        q.explanation,
+        q.referencia_normativa,
+        q.origem,
+        q.hash_conteudo
+      );
+    });
+
+    await targetPool.query(
+      `INSERT INTO questoes (codigo, materia_sigla, subtopico, dificuldade, enunciado, alternativas, indice_correta, comentario, referencia_normativa, origem, hash_conteudo)
+       VALUES ${values.join(", ")}
+       ON CONFLICT DO NOTHING`,
+      params
+    );
+  }
+
+  const pairs = [];
+  for (const q of bank) {
+    for (const carreira of q.carreiras) {
+      pairs.push([q.id, carreira]);
+    }
+  }
+
+  const PAIR_CHUNK = 200;
+  for (let i = 0; i < pairs.length; i += PAIR_CHUNK) {
+    const chunk = pairs.slice(i, i + PAIR_CHUNK);
+    const values = [];
+    const params = [];
+    chunk.forEach(([codigo, carreira], idx) => {
+      const base = idx * 2;
+      values.push(`($${base + 1}::text, $${base + 2}::text)`);
+      params.push(codigo, carreira);
+    });
+    await targetPool.query(
+      `INSERT INTO questao_carreiras (questao_id, carreira_sigla)
+       SELECT q.id, v.carreira_sigla
+       FROM (VALUES ${values.join(", ")}) AS v(codigo, carreira_sigla)
+       JOIN questoes q ON q.codigo = v.codigo
+       ON CONFLICT (questao_id, carreira_sigla) DO NOTHING`,
+      params
+    );
+  }
+
+  // Fallback para eventuais questões legadas sem vínculo em questao_carreiras
+  await targetPool.query(
+    `INSERT INTO questao_carreiras (questao_id, carreira_sigla)
+     SELECT q.id, cm.carreira_sigla
+     FROM questoes q
+     JOIN carreira_materias cm ON cm.materia_sigla = q.materia_sigla
+     WHERE NOT EXISTS (SELECT 1 FROM questao_carreiras qc WHERE qc.questao_id = q.id)
+     ON CONFLICT (questao_id, carreira_sigla) DO NOTHING`
+  );
+
+  await backfillQuestionHashes(targetPool);
+  return bank.length;
+}
+
+// Cria/atualiza o schema, catálogo e carrega de forma idempotente as questões autorais e seus vínculos por carreira.
+async function init(targetPool = pool) {
+  await targetPool.query(SCHEMA);
+  await seedCatalog(targetPool);
+  const seededCount = await seedQuestionsBank(targetPool);
+  console.log(`Banco sincronizado: ${CARREIRAS.length} carreiras, ${MATERIAS.length} matérias, ${seededCount} questões no catálogo base.`);
+}
+
+module.exports = { pool, init, SCHEMA, seedCatalog, seedQuestionsBank };

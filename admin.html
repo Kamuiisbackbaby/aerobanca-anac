@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>AeroBanca — Banco de Questões (/admin)</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+  <div class="admin-page-shell">
+    <header class="topbar admin-topbar">
+      <div class="topbar-left">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="16" fill="#07132c"/>
+            <path d="M13 38 A19 19 0 0 1 51 38" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+            <path d="M12 42 H20 M44 42 H52" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.8"/>
+            <path d="M32 13 L17 46 L32 38.5 Z" fill="#ffffff"/>
+            <path d="M32 13 L47 46 L32 38.5 Z" fill="#38bdf8"/>
+          </svg>
+        </div>
+        <div class="topbar-titles">
+          <h1 class="page-title">AeroBanca • Gestão de Questões</h1>
+          <p class="page-subtitle">Acesso administrativo exclusivo ao banco de questões preparatórias (/admin)</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <a href="/" class="btn btn-secondary btn-sm">← Ir para Simulados</a>
+        <button type="button" class="btn btn-danger btn-sm hidden" id="adminLogoutBtn">Encerrar sessão</button>
+      </div>
+    </header>
+
+    <main class="admin-main-content">
+      <div class="admin-scope-banner" role="note">
+        <strong>Escopo Restrito ao Banco de Questões:</strong> este painel gerencia exclusivamente questões, matérias, referências normativas e lotes de importação. Dados cadastrais, e-mails e históricos de alunos não são acessíveis aqui.
+      </div>
+
+      <section class="card-panel admin-gate" id="adminGate">
+        <span class="eyebrow">AUTENTICAÇÃO /ADMIN</span>
+        <h2>Chave Administrativa de Questões</h2>
+        <p class="gate-desc">Informe o <code>ADMIN_TOKEN</code> configurado no servidor para gerenciar questões e importações em lote.</p>
+        <div class="gate-row">
+          <input type="password" id="adminTokenInput" placeholder="Cole a chave ADMIN_TOKEN" autocomplete="off">
+          <button class="btn btn-primary" id="adminLoginBtn" type="button">Entrar no /admin</button>
+        </div>
+        <div id="adminGateStatus" class="form-feedback hidden" role="status"></div>
+      </section>
+
+      <section class="hidden" id="adminWorkspace">
+        <div class="stats-grid admin-summary-grid" id="adminSummaryBar">
+          <div class="stat-card">
+            <span class="stat-label">Questões Exibidas</span>
+            <div class="stat-value-row"><strong class="stat-value" id="adminTotalCount">0</strong></div>
+            <p class="stat-helper">Conforme filtros atuais</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Status Ativas</span>
+            <div class="stat-value-row"><strong class="stat-value" id="adminActiveCount">0</strong></div>
+            <p class="stat-helper">Disponíveis nos simulados</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Compartilhadas</span>
+            <div class="stat-value-row"><strong class="stat-value" id="adminSharedCount">0</strong></div>
+            <p class="stat-helper">Vinculadas a 2+ áreas</p>
+          </div>
+        </div>
+
+        <div class="admin-tabs" role="tablist" aria-label="Ferramentas do banco de questões">
+          <button type="button" class="auth-mode-btn active" id="adminTabSingle" data-admin-tab="single" role="tab" aria-selected="true">Cadastro Individual</button>
+          <button type="button" class="auth-mode-btn" id="adminTabBulk" data-admin-tab="bulk" role="tab" aria-selected="false">Importação em Lote (JSON/CSV)</button>
+          <button type="button" class="auth-mode-btn" id="adminTabBatches" data-admin-tab="batches" role="tab" aria-selected="false">Histórico de Lotes</button>
+        </div>
+
+        <div class="db-grid-layout admin-db-grid">
+          <div class="admin-left-column">
+            <!-- TAB 1: CADASTRO INDIVIDUAL / EDIÇÃO -->
+            <section class="card-panel" id="adminPanelSingle">
+              <div class="panel-header">
+                <span class="eyebrow">BANCO DE QUESTÕES</span>
+                <h3 id="singleFormTitle">Cadastrar Nova Questão Preparatória</h3>
+              </div>
+
+              <div class="form-feedback hidden" id="editModeBanner">
+                <span id="editModeText">Editando questão</span>
+                <button type="button" class="link-btn" id="cancelEditBtn">Cancelar edição</button>
+              </div>
+
+              <form id="addQuestionForm" class="form-stack">
+                <input type="hidden" id="editQuestionCode" value="">
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="newQSubject">Matéria</label>
+                    <select id="newQSubject" required>
+                      <option value="MET">MET — Meteorologia Aeronáutica</option>
+                      <option value="NAV">NAV — Navegação Aérea</option>
+                      <option value="RPA">RPA — Regulamentos de Tráfego Aéreo</option>
+                      <option value="CT">CT — Conhecimentos Técnicos e Motores</option>
+                      <option value="TSV">TSV — Teoria de Voo</option>
+                      <option value="PPB">PPB — Performance, Peso e Balanceamento</option>
+                      <option value="DID">DID — Didática e Pedagogia Aeronáutica</option>
+                      <option value="ESS">ESS — Emergência, Segurança e Sobrevivência</option>
+                      <option value="LEGA">LEGA — Regulamentação da Profissão</option>
+                      <option value="PSS">PSS — Primeiros Socorros e Medicina</option>
+                      <option value="CGA">CGA — Conhecimentos Gerais de Aeronaves</option>
+                      <option value="BAS">BAS — MMA Módulo Básico</option>
+                      <option value="CEL">CEL — MMA Célula</option>
+                      <option value="GMP">GMP — MMA Grupo Motopropulsor</option>
+                      <option value="AVI">AVI — MMA Aviônicos</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQTopic">Subtópico</label>
+                    <input type="text" id="newQTopic" placeholder="Ex: Altimetria QNH/QNE, METAR..." maxlength="120" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <span class="field-label">Áreas / Carreiras compartilhadas <small>(selecione 1 ou mais)</small></span>
+                  <div class="admin-career-checks" id="newQCareersGroup">
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="PP"><span>PP</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="PC"><span>PC</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="IFR"><span>IFR</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="PLA"><span>PLA</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="INV"><span>INV</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="CMS"><span>CMS</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="MMA"><span>MMA</span></label>
+                    <label class="sim-check-pill"><input type="checkbox" name="qCareer" value="DOV"><span>DOV</span></label>
+                  </div>
+                </div>
+
+                <div class="form-row-3">
+                  <div class="form-group">
+                    <label for="newQDifficulty">Dificuldade</label>
+                    <select id="newQDifficulty">
+                      <option value="Essencial">Essencial (Base)</option>
+                      <option value="Banca ANAC" selected>Padrão Banca ANAC</option>
+                      <option value="Avançado">Avançado / Pegadinha</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQStatus">Status</label>
+                    <select id="newQStatus">
+                      <option value="ativa" selected>Ativa (visível)</option>
+                      <option value="revisao">Em revisão</option>
+                      <option value="arquivada">Arquivada</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQOrigin">Origem</label>
+                    <select id="newQOrigin">
+                      <option value="autoral" selected>Autoral</option>
+                      <option value="publico_oficial">Material Público Oficial</option>
+                      <option value="parceiro">Banco Parceiro</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="newQRef">Referência Normativa (opcional)</label>
+                  <input type="text" id="newQRef" placeholder="Ex: ICA 100-12, RBAC 61, FAA-H-8083-25B..." maxlength="200">
+                </div>
+
+                <div class="form-group">
+                  <label for="newQStem">Enunciado da Questão</label>
+                  <textarea id="newQStem" rows="3" placeholder="Digite o enunciado original completo..." maxlength="2000" required></textarea>
+                </div>
+
+                <div class="options-inputs">
+                  <div class="form-group">
+                    <label for="newQOptA">Alternativa A</label>
+                    <input type="text" id="newQOptA" placeholder="Texto da alternativa A" maxlength="500" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQOptB">Alternativa B</label>
+                    <input type="text" id="newQOptB" placeholder="Texto da alternativa B" maxlength="500" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQOptC">Alternativa C</label>
+                    <input type="text" id="newQOptC" placeholder="Texto da alternativa C" maxlength="500" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQOptD">Alternativa D</label>
+                    <input type="text" id="newQOptD" placeholder="Texto da alternativa D" maxlength="500" required>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="newQCorrect">Alternativa Correta</label>
+                    <select id="newQCorrect" required>
+                      <option value="0">Alternativa A</option>
+                      <option value="1">Alternativa B</option>
+                      <option value="2">Alternativa C</option>
+                      <option value="3">Alternativa D</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="newQExplanation">Comentário Técnico</label>
+                    <input type="text" id="newQExplanation" placeholder="Justificativa técnica do gabarito..." maxlength="2000" required>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="saveQuestionBtn">Salvar Questão</button>
+                </div>
+                <div id="formFeedback" class="form-feedback hidden" role="status"></div>
+              </form>
+            </section>
+
+            <!-- TAB 2: IMPORTAÇÃO EM LOTE -->
+            <section class="card-panel hidden" id="adminPanelBulk">
+              <div class="panel-header">
+                <span class="eyebrow">IMPORTAÇÃO EM MASSA</span>
+                <h3>Importar Lote JSON ou CSV</h3>
+                <p>Envie lotes com envio automático em blocos de até 200 questões por requisição e deduplicação por conteúdo.</p>
+              </div>
+
+              <div class="form-stack">
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="bulkFileInput">Carregar arquivo (.json ou .csv)</label>
+                    <input type="file" id="bulkFileInput" accept=".json,.csv,application/json,text/csv">
+                  </div>
+                  <div class="form-group">
+                    <label for="bulkModeSelect">Modo de conflito</label>
+                    <select id="bulkModeSelect">
+                      <option value="skip" selected>Ignorar duplicadas (skip)</option>
+                      <option value="upsert">Atualizar existentes (upsert)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="bulkPayloadInput">Conteúdo JSON (array de questões) ou CSV</label>
+                  <textarea id="bulkPayloadInput" rows="10" placeholder='Cole aqui o array JSON ou linhas CSV...'></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="button" class="btn btn-secondary btn-sm" id="downloadJsonTemplateBtn">Baixar Modelo JSON</button>
+                  <button type="button" class="btn btn-secondary btn-sm" id="downloadCsvTemplateBtn">Baixar Modelo CSV</button>
+                  <button type="button" class="btn btn-outline-blue" id="bulkDryRunBtn">Simular (Dry-Run)</button>
+                  <button type="button" class="btn btn-primary" id="bulkImportBtn">Importar Lote</button>
+                </div>
+
+                <div id="bulkFeedback" class="form-feedback hidden" role="status"></div>
+                <div id="bulkResultBox" class="hidden"></div>
+              </div>
+            </section>
+
+            <!-- TAB 3: HISTÓRICO DE LOTES -->
+            <section class="card-panel hidden" id="adminPanelBatches">
+              <div class="section-header" style="margin-bottom: 12px;">
+                <div>
+                  <span class="eyebrow">AUDITORIA DE IMPORTAÇÕES</span>
+                  <h3>Últimos Lotes Importados</h3>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="refreshBatchesBtn">Atualizar</button>
+              </div>
+              <div id="adminBatchesList" class="cloud-list"></div>
+            </section>
+          </div>
+
+          <!-- COLUNA DIREITA: LISTAGEM E FILTROS -->
+          <section class="card-panel" id="adminCloudCard">
+            <div class="panel-header" style="margin-bottom: 12px;">
+              <span class="eyebrow">POSTGRESQL</span>
+              <h3>Banco de Questões</h3>
+            </div>
+
+            <div class="admin-filters-bar">
+              <select id="filterCareerSelect" aria-label="Filtrar por carreira">
+                <option value="">Todas as áreas</option>
+                <option value="PP">PP</option>
+                <option value="PC">PC</option>
+                <option value="IFR">IFR</option>
+                <option value="PLA">PLA</option>
+                <option value="INV">INV</option>
+                <option value="CMS">CMS</option>
+                <option value="MMA">MMA</option>
+                <option value="DOV">DOV</option>
+              </select>
+              <select id="filterSubjectSelect" aria-label="Filtrar por matéria">
+                <option value="">Todas matérias</option>
+                <option value="MET">MET</option>
+                <option value="NAV">NAV</option>
+                <option value="RPA">RPA</option>
+                <option value="CT">CT</option>
+                <option value="TSV">TSV</option>
+                <option value="PPB">PPB</option>
+                <option value="DID">DID</option>
+                <option value="ESS">ESS</option>
+                <option value="LEGA">LEGA</option>
+                <option value="PSS">PSS</option>
+                <option value="CGA">CGA</option>
+                <option value="BAS">BAS</option>
+                <option value="CEL">CEL</option>
+                <option value="GMP">GMP</option>
+                <option value="AVI">AVI</option>
+              </select>
+              <select id="filterStatusSelect" aria-label="Filtrar por status">
+                <option value="">Todos status</option>
+                <option value="ativa">Ativa</option>
+                <option value="revisao">Revisão</option>
+                <option value="arquivada">Arquivada</option>
+              </select>
+              <input type="search" id="filterSearchInput" placeholder="Buscar código ou texto...">
+              <button type="button" class="btn btn-secondary btn-sm" id="exportJsonBtn">Exportar JSON</button>
+            </div>
+
+            <div id="adminCloudList" class="cloud-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

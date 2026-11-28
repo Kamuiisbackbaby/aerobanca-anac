@@ -41,15 +41,18 @@ test('signToken and verifyToken validate HMAC signature, token version, minimiza
   assert.equal(verifyToken(expired, secret), null);
 });
 
-test('email and career validators enforce PP/PC/CMS and normalized email', () => {
-  assert.deepEqual(VALID_CAREERS, ['PP', 'PC', 'CMS']);
+test('email and career validators enforce all 8 ANAC areas and normalized email', () => {
+  assert.deepEqual(VALID_CAREERS, ['PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV']);
   assert.equal(normalizeEmail(' Piloto@Exemplo.COM '), 'piloto@exemplo.com');
   assert.equal(isValidEmail('piloto@exemplo.com'), true);
   assert.equal(isValidEmail('invalido'), false);
-  assert.equal(isValidCareer('PP'), true);
-  assert.equal(isValidCareer('PC'), true);
-  assert.equal(isValidCareer('CMS'), true);
-  assert.equal(isValidCareer('PLA'), false);
+
+  for (const career of ['PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV']) {
+    assert.equal(isValidCareer(career), true, `Career ${career} should be valid`);
+  }
+  assert.equal(isValidCareer('ATP'), false);
+  assert.equal(isValidCareer(''), false);
+  assert.equal(isValidCareer(null), false);
 });
 
 test('resolveAuthSecret prefers explicit authSecret, derives fallback in dev, and throws in production', () => {

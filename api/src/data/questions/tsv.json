@@ -1,0 +1,722 @@
+[
+  {
+    "id": "TSV-01",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Ângulo de Ataque Crítico e Estol",
+    "difficulty": "Banca ANAC",
+    "stem": "O estol de uma asa ocorre sempre que o aerofólio:",
+    "options": [
+      "Atinge velocidade indicada igual a zero.",
+      "Ultrapassa o ângulo de ataque crítico (ou de estol), independentemente da velocidade ou atitude do avião.",
+      "Voa com potência do motor em marcha lenta.",
+      "Entra em voo planado com ângulo de ataque negativo."
+    ],
+    "correct": 1,
+    "explanation": "O estol depende exclusivamente da ultrapassagem do ângulo de ataque crítico, podendo ocorrer em qualquer velocidade ou atitude (ex.: estol de alta velocidade em curva).",
+    "referencia_normativa": "Aero Saber ANAC / FAA PHAK Ch. 4",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-02",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Arrasto Induzido vs. Arrasto Parasita",
+    "difficulty": "Banca ANAC",
+    "stem": "Sobre a variação do arrasto induzido em relação à velocidade de voo nivelado, é correto afirmar que o arrasto induzido:",
+    "options": [
+      "É maior em baixas velocidades (grandes ângulos de ataque) e diminui à medida que a velocidade aumenta.",
+      "Aumenta com o quadrado da velocidade aerodinâmica.",
+      "Independe da produção de sustentação e dos vórtices de ponta de asa.",
+      "Só existe em velocidades supersônicas."
+    ],
+    "correct": 0,
+    "explanation": "O arrasto induzido é subproduto da geração de sustentação (vórtices de ponta de asa). Em baixa velocidade é necessário maior ângulo de ataque, gerando maior arrasto induzido.",
+    "referencia_normativa": "Aero Saber ANAC — Arrasto Induzido",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-03",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Fator de Carga e Velocidade de Estol em Curva",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave executa uma curva nivelada coordenada com 60° de inclinação (bank angle). Nessa condição, o fator de carga (n) e o comportamento da velocidade de estol são:",
+    "options": [
+      "Fator de carga de 1,0 G e a velocidade de estol permanece igual.",
+      "Fator de carga de 2,0 G e a velocidade de estol aumenta em aproximadamente 41%.",
+      "Fator de carga de 1,5 G e a velocidade de estol diminui 20%.",
+      "Fator de carga de 4,0 G e a velocidade de estol dobra."
+    ],
+    "correct": 1,
+    "explanation": "Para 60° de inclinação, n = 1 / cos(60°) = 1 / 0,5 = 2 G. A velocidade de estol varia com a raiz quadrada de n (√2 ≈ 1,414), aumentando ~41%.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Load Factors",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-04",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Dispositivos Hipersustentadores (Flapes)",
+    "difficulty": "Essencial",
+    "stem": "A deflexão dos flapes durante a aproximação para pouso tem como efeitos aerodinâmicos principais:",
+    "options": [
+      "Aumentar tanto o coeficiente de sustentação máximo (CLmáx) quanto o arrasto, permitindo razão de descida mais acentuada com menor velocidade de toque.",
+      "Reduzir o arrasto parasita e aumentar a velocidade de estol.",
+      "Diminuir a curvatura do aerofólio para economizar combustível em cruzeiro.",
+      "Anular o efeito solo durante o arredondamento."
+    ],
+    "correct": 0,
+    "explanation": "Os flapes aumentam a curvatura (cambra) do perfil, elevando o CLmáx (menor velocidade de estol) e o arrasto (rampa de aproximação mais íngreme sem embalar).",
+    "referencia_normativa": "Aero Saber ANAC — Dispositivos Hipersustentadores",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-05",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Efeito Solo (Ground Effect)",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando uma aeronave voa muito próxima ao solo (altura inferior a uma envergadura de asa), o chamado \"Efeito Solo\" provoca:",
+    "options": [
+      "Redução dos vórtices de ponta de asa e consequente diminuição do arrasto induzido, gerando tendência de flutuação no pouso.",
+      "Aumento severo do arrasto induzido e perda brusca de sustentação.",
+      "Aumento do ângulo de ataque induzido pelo solo.",
+      "Travamento aerodinâmico do profundor."
+    ],
+    "correct": 0,
+    "explanation": "A proximidade do solo restringe o downwash e os vórtices de ponta de asa, reduzindo drasticamente o arrasto induzido e fazendo a aeronave flutuar se estiver acima da velocidade recomendada.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Ground Effect",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-06",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Estabilidade Longitudinal e Centro de Gravidade (CG)",
+    "difficulty": "Banca ANAC",
+    "stem": "Se uma aeronave for carregada com o Centro de Gravidade (CG) excessivamente atrasado (além do limite traseiro do fabricante), ela apresentará:",
+    "options": [
+      "Excesso de estabilidade longitudinal e comandos muito pesados.",
+      "Redução da estabilidade longitudinal, comandos de arfagem muito leves e dificuldade de recuperação de estol ou parafuso.",
+      "Impossibilidade de levantar o nariz na corrida de decolagem.",
+      "Aumento expressivo da velocidade de estol devido ao peso extra da cauda."
+    ],
+    "correct": 1,
+    "explanation": "Um CG além do limite traseiro reduz o braço de alavanca do estabilizador horizontal, tornando o avião longitudinalmente instável e perigoso na recuperação de estol/parafuso.",
+    "referencia_normativa": "FAA PHAK Ch. 5 & 10 — Stability and CG",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-07",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Forças em Voo Reto e Nivelado",
+    "difficulty": "Essencial",
+    "stem": "Em um voo reto, nivelado e com velocidade aerodinâmica constante (voo não acelerado), qual é a relação de equilíbrio entre as quatro forças fundamentais que atuam sobre o avião?",
+    "options": [
+      "Sustentação maior que o Peso e Tração maior que o Arrasto.",
+      "Sustentação igual ao Peso e Tração igual ao Arrasto.",
+      "Tração igual ao Peso e Sustentação igual ao Arrasto.",
+      "Arrasto igual a zero e Sustentação igual ao dobro do Peso."
+    ],
+    "correct": 1,
+    "explanation": "Sem aceleração vertical nem horizontal (voo reto, nivelado e uniforme), a soma das forças é nula: Sustentação (L) = Peso (W) e Tração (T) = Arrasto (D).",
+    "referencia_normativa": "Aero Saber ANAC — As Quatro Forças do Voo",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-08",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Princípio de Bernoulli e Vento Relativo",
+    "difficulty": "Essencial",
+    "stem": "Pelo Princípio de Bernoulli aplicado ao escoamento de ar ao redor de um aerofólio em voo subsônico, no extradorso (parte superior da asa), onde o fluxo acelera:",
+    "options": [
+      "A pressão estática aumenta e a pressão dinâmica diminui.",
+      "A pressão estática diminui em relação ao intradorso, contribuindo para a força resultante de sustentação para cima.",
+      "A densidade do ar duplica instantaneamente.",
+      "A velocidade do ar cai para zero."
+    ],
+    "correct": 1,
+    "explanation": "Em escoamento subcrítico ao longo de uma linha de corrente, onde a velocidade aumenta (extradorso), a pressão estática cai (combinando-se à deflexão do ar para baixo — 3ª Lei de Newton).",
+    "referencia_normativa": "FAA PHAK Ch. 4 — Bernoulli's Principle",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-09",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Ângulo de Ataque vs. Ângulo de Incidência",
+    "difficulty": "Essencial",
+    "stem": "Qual a diferença conceitual entre Ângulo de Ataque e Ângulo de Incidência de uma asa fixa convencional?",
+    "options": [
+      "São sinônimos e ambos variam com o movimento do manche.",
+      "Ângulo de Ataque é o ângulo entre a corda do aerofólio e o vento relativo (variável em voo); Ângulo de Incidência é o ângulo fixo entre a corda da asa e o eixo longitudinal da fuselagem.",
+      "Ângulo de Incidência é medido entre o eixo vertical e o horizonte.",
+      "Ângulo de Ataque é fixo de fábrica e não muda durante o voo."
+    ],
+    "correct": 1,
+    "explanation": "O ângulo de incidência é construtivo (fixo na montagem da asa na fuselagem); o ângulo de ataque varia a todo instante em função do vento relativo.",
+    "referencia_normativa": "Aero Saber ANAC — Geometria do Aerofólio",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-10",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Fórmula da Sustentação",
+    "difficulty": "Banca ANAC",
+    "stem": "Considerando a equação da sustentação L = ½ · ρ · V² · S · CL, se a velocidade aerodinâmica (V) de uma aeronave dobrar mantendo constantes a densidade (ρ), área (S) e coeficiente (CL), a força de sustentação:",
+    "options": [
+      "Dobrará (2×).",
+      "Quadruplicará (4×).",
+      "Permanecerá constante.",
+      "Cairá pela metade."
+    ],
+    "correct": 1,
+    "explanation": "A sustentação varia com o quadrado da velocidade (V²). Dobrando V (2V), temos (2V)² = 4V², quadruplicando a sustentação.",
+    "referencia_normativa": "Aero Saber ANAC — Equação da Sustentação",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-11",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Arrasto Parasita e Velocidade de Arrasto Mínimo",
+    "difficulty": "Banca ANAC",
+    "stem": "Na curva de arrasto total versus velocidade de voo nivelado, o ponto de menor arrasto total (correspondente à melhor razão sustentação/arrasto — L/Dmáx e melhor velocidade de planeio) ocorre exatamente quando:",
+    "options": [
+      "O arrasto induzido é igual a zero.",
+      "O arrasto induzido é igual ao arrasto parasita.",
+      "O arrasto parasita é o dobro do peso da aeronave.",
+      "A aeronave atinge a VNE."
+    ],
+    "correct": 1,
+    "explanation": "O arrasto total (Induzido + Parasita) é mínimo no ponto onde as duas curvas se cruzam (Induzido = Parasita), fornecendo o máximo alcance em planeio (L/Dmáx).",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Total Drag Curve",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-12",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Guinada Adversa (Adverse Yaw)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao iniciar uma curva para a direita usando apenas os ailerons, o nariz do avião tende inicialmente a guinar ligeiramente para a esquerda. Esse fenômeno, chamado Guinada Adversa, é causado por:",
+    "options": [
+      "Torque do motor atuando exclusivamente para a esquerda.",
+      "Maior arrasto induzido gerado na asa esquerda (que sobe devido ao aileron esquerdo defletido para baixo produzindo mais sustentação).",
+      "Ação automática do compensador do profundor.",
+      "Perda de sustentação na empenagem vertical."
+    ],
+    "correct": 1,
+    "explanation": "O aileron abaixado na asa externa (esquerda) gera mais sustentação e, consequentemente, mais arrasto induzido, puxando o nariz para o lado oposto à curva — corrigido com pedal coordenado (ou ailerons diferenciais/Frise).",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Adverse Yaw",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-13",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Estabilidade Lateral e Diedro Positivo",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual característica construtiva das asas contribui primariamente para a estabilidade lateral (tendência da aeronave nivelar as asas após uma glissada causada por rajada)?",
+    "options": [
+      "Enflechamento negativo exagerado.",
+      "Ângulo de diedro positivo (pontas das asas mais altas que a raiz).",
+      "Redução da área da deriva vertical.",
+      "Centro de gravidade atrasado."
+    ],
+    "correct": 1,
+    "explanation": "Quando uma asa abaixa e o avião escorrega (glissa) para o lado da asa baixa, o diedro positivo faz com que a asa baixa receba o vento relativo em maior ângulo de ataque, gerando mais sustentação e nivelando a aeronave.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Lateral Stability and Dihedral",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-14",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Estabilidade Direcional (Efeito Biruta)",
+    "difficulty": "Essencial",
+    "stem": "A estabilidade direcional (em torno do eixo vertical) de uma aeronave convencional é assegurada principalmente pelo efeito \"biruta\" proporcionado:",
+    "options": [
+      "Pelos ailerons na ponta da asa.",
+      "Pelo estabilizador vertical (deriva) localizado atrás do Centro de Gravidade.",
+      "Pelo trem de pouso principal.",
+      "Pelos slats do bordo de ataque."
+    ],
+    "correct": 1,
+    "explanation": "Qualquer guinada expõe a lateral do estabilizador vertical ao vento relativo, criando uma força aerodinâmica atrás do CG que realinha o nariz ao escoamento.",
+    "referencia_normativa": "Aero Saber ANAC — Estabilidade Direcional",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-15",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Fator P (P-Factor) em Aeronaves a Hélice",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aviões monomotores cuja hélice gira no sentido horário (vista da cabine), durante uma subida com alta potência e elevado ângulo de ataque, a tendência de guinada para a esquerda produzida pelo Fator P ocorre porque:",
+    "options": [
+      "A pá que sobe (esquerda) possui maior ângulo de ataque que a pá que desce.",
+      "A pá que desce (do lado direito) atinge o ar com maior ângulo de ataque efetivo e produz mais tração do que a pá que sobe (do lado esquerdo).",
+      "O motor gira ao contrário na subida.",
+      "O vento relativo vem exclusivamente pela direita."
+    ],
+    "correct": 1,
+    "explanation": "Com nariz alto, a pá descendente (lado direito) encontra maior ângulo de ataque e maior velocidade resultante, deslocando o centro de tração para a direita e guinando o nariz para a esquerda.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Left-Turning Tendencies (P-Factor)",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-16",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Alongamento da Asa (Aspect Ratio)",
+    "difficulty": "Banca ANAC",
+    "stem": "Aeronaves projetadas para grande eficiência em planeio ou longo alcance (como planadores e jatos comerciais de longo curso) utilizam asas de elevado alongamento (envergadura grande em relação à corda média) porque isso:",
+    "options": [
+      "Aumenta drasticamente os vórtices de ponta de asa.",
+      "Reduz a intensidade dos vórtices de ponta de asa e diminui significativamente o arrasto induzido.",
+      "Impede o uso de ailerons.",
+      "Dobra o arrasto parasita em baixas velocidades."
+    ],
+    "correct": 1,
+    "explanation": "Maior alongamento (AR = b²/S) reduz a perda de pressão nas pontas da asa, enfraquecendo os vórtices e reduzindo o arrasto induzido (efeito reforçado por winglets).",
+    "referencia_normativa": "Aero Saber ANAC — Alongamento e Winglets",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-17",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Velocidade de Manobra (VA)",
+    "difficulty": "Avançado",
+    "stem": "Sobre a Velocidade de Manobra (VA) de uma aeronave, é correto afirmar que:",
+    "options": [
+      "Ela permanece fixa independentemente do peso da aeronave.",
+      "Diminui quando o peso da aeronave diminui, pois mais leve a aeronave estola em velocidade menor antes de exceder o fator de carga limite sob deflexão brusca de comando.",
+      "Aumenta quando o peso da aeronave diminui.",
+      "É sempre superior à velocidade de nunca exceder (VNE)."
+    ],
+    "correct": 1,
+    "explanation": "VA = VS × √(n_limite). Como a velocidade de estol (VS) cai com a redução de peso, a VA também diminui em aeronaves mais leves.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Maneuvering Speed (VA)",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-18",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Parafuso (Spin) — Condição de Entrada",
+    "difficulty": "Banca ANAC",
+    "stem": "Para que uma aeronave entre em parafuso (spin — autorrotação em torno dos três eixos), quais duas condições precisam ocorrer simultaneamente?",
+    "options": [
+      "Velocidade acima da VNE e voo invertido.",
+      "Estol aerodinâmico de pelo menos uma asa combinado com guinada (voo descoordenado / derrapado ou glissado).",
+      "Deflexão máxima de flapes em voo nivelado rápido.",
+      "Apenas inclinação lateral superior a 45° com bola centrada."
+    ],
+    "correct": 1,
+    "explanation": "Sem estol não há parafuso: o parafuso exige ângulo de ataque acima do crítico somado à assimetria de guinada (uma asa estola mais profundamente que a outra).",
+    "referencia_normativa": "FAA Airplane Flying Handbook Ch. 5 — Spins",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-19",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Estol — Recuperação Padrão",
+    "difficulty": "Essencial",
+    "stem": "Qual é a primeira e mais essencial ação de comando de voo para recuperar qualquer aeronave de um estol aerodinâmico?",
+    "options": [
+      "Puxar o manche totalmente para trás para parar a perda de altura.",
+      "Reduzir o ângulo de ataque (ceder o manche à frente) para restabelecer o escoamento laminar sobre as asas, aplicando potência conforme aplicável e nivelando as asas.",
+      "Aplicar aileron total para o lado da asa caída antes de aliviar o ângulo de ataque.",
+      "Baixar imediatamente o trem de pouso."
+    ],
+    "correct": 1,
+    "explanation": "Como o estol ocorre por exceder o ângulo de ataque crítico, a recuperação começa sempre pela redução imediata do ângulo de ataque (manche à frente), evitando ailerons excessivos durante o estol.",
+    "referencia_normativa": "FAA Airplane Flying Handbook Ch. 5 — Stall Recovery",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-20",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Velocidades VX e VY",
+    "difficulty": "Banca ANAC",
+    "stem": "Na subida após a decolagem, qual é a diferença operacional entre as velocidades VX e VY?",
+    "options": [
+      "VX proporciona a maior razão de subida (ganho de altura por tempo) e VY o maior ângulo de subida.",
+      "VX proporciona o melhor ângulo de subida (maior ganho de altura por distância horizontal — útil para livrar obstáculos próximos) e VY proporciona a melhor razão de subida (maior ganho de altura por tempo).",
+      "VX é sempre maior do que VY ao nível do mar.",
+      "VY só se aplica a voos planados sem motor."
+    ],
+    "correct": 1,
+    "explanation": "VX (menor velocidade) maximiza excesso de tração -> maior ângulo de subida; VY maximiza excesso de potência -> maior razão de subida (pés por minuto). Ambas convergem no teto absoluto.",
+    "referencia_normativa": "FAA PHAK Ch. 11 — Climb Performance (VX and VY)",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-21",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Efeito do Peso no Alcance em Planeio",
+    "difficulty": "Avançado",
+    "stem": "Em voo planado sem motor com ar calmo, mantendo a velocidade ótima de melhor planeio para o peso atual, o aumento de peso da aeronave:",
+    "options": [
+      "Reduz drasticamente a distância máxima de planeio horizontal.",
+      "Não altera a distância máxima de planeio (pois L/Dmáx independe do peso), mas exige velocidade de planeio maior, resultando em maior razão de descida (chega ao solo mais rápido).",
+      "Aumenta a razão L/Dmáx em 50%.",
+      "Diminui a velocidade de melhor planeio."
+    ],
+    "correct": 1,
+    "explanation": "O ângulo de planeio depende apenas da razão L/D aerodinâmica: mais peso mantém o mesmo alcance máximo de planeio, porém numa velocidade maior (e portanto maior taxa de descida).",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Gliding Flight",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-22",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Slats e Slots (Bordo de Ataque)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é o efeito aerodinâmico dos slats (fendas móveis no bordo de ataque da asa) durante a decolagem e aproximação em baixas velocidades?",
+    "options": [
+      "Reduzir o ângulo de ataque crítico para antecipar o estol.",
+      "Reenergizar a camada limite sobre o extradorso, atrasando o descolamento do escoamento e permitindo ângulos de ataque críticos mais elevados sem estolar.",
+      "Substituir o estabilizador vertical em curvas.",
+      "Diminuir a área alar durante o pouso."
+    ],
+    "correct": 1,
+    "explanation": "Slats/slots canalizam ar de alta energia do intradorso para o extradorso, mantendo a camada limite aderida em maiores ângulos de ataque (aumentando o ângulo de estol e o CLmáx).",
+    "referencia_normativa": "Aero Saber ANAC — Hipersustentadores de Bordo de Ataque",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-23",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Torção Geométrica da Asa (Washout)",
+    "difficulty": "Banca ANAC",
+    "stem": "Muitos aviões possuem torção negativa na asa (washout — ângulo de incidência ligeiramente menor na ponta do que na raiz). Esse recurso de projeto visa garantir que:",
+    "options": [
+      "A ponta da asa estole primeiro para travar os ailerons.",
+      "A raiz da asa estole antes das pontas, preservando a efetividade dos ailerons no início do estol e evitando rolamento abrupto.",
+      "A velocidade de cruzeiro exceda Mach 1.",
+      "Os flapes não precisem ser utilizados."
+    ],
+    "correct": 1,
+    "explanation": "Com washout, as pontas operam em menor ângulo de ataque que a raiz; assim o estol começa na raiz (gerando aviso/buffet) enquanto os ailerons nas pontas ainda têm autoridade.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Wing Twist (Washout)",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-24",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA", "DOV"],
+    "topic": "Aerodinâmica de Alta Velocidade — Número Mach",
+    "difficulty": "Banca ANAC",
+    "stem": "O Número Mach (M) em voo de alta velocidade é definido pela razão entre a Velocidade Aerodinâmica Verdadeira (TAS) e a velocidade local do som (LSS). A velocidade local do som na atmosfera depende fundamentalmente:",
+    "options": [
+      "Apenas da pressão atmosférica QNH.",
+      "Da temperatura absoluta do ar (quanto mais frio o ar em altitude, menor a velocidade do som).",
+      "Do peso máximo de decolagem da aeronave.",
+      "Apenas da umidade relativa."
+    ],
+    "correct": 1,
+    "explanation": "A velocidade do som varia proporcionalmente à raiz quadrada da temperatura absoluta (a = 38,967 × √T em nós/Kelvin). Em altitudes mais frias na troposfera, a LSS diminui.",
+    "referencia_normativa": "Aero Saber ANAC / FAA PHAK Ch. 5 — High-Speed Aerodynamics",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-25",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA", "DOV"],
+    "topic": "Mach Crítico (Mcrit)",
+    "difficulty": "Avançado",
+    "stem": "Na aerodinâmica transônica de aeronaves a jato, o Número de Mach Crítico (Mcrit) corresponde à velocidade de voo na qual:",
+    "options": [
+      "Toda a aeronave ultrapassa Mach 2,0.",
+      "O escoamento acelerado sobre algum ponto do extradorso da asa atinge pela primeira vez a velocidade local do som (Mach 1,0), iniciando fenômenos de compressibilidade.",
+      "O motor apaga por falta de oxigênio.",
+      "A aeronave entra em estol de baixa velocidade."
+    ],
+    "correct": 1,
+    "explanation": "Mesmo com o avião voando abaixo de Mach 1 (ex.: M 0,78), o ar acelerado no extradorso atinge localmente Mach 1,0 no Mcrit, marco inicial do regime transônico.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Critical Mach Number",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-26",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA", "DOV"],
+    "topic": "Asas Enflechadas (Swept Wings)",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que aeronaves comerciais de alta velocidade utilizam asas enflechadas para trás (sweptback)?",
+    "options": [
+      "Para reduzir a velocidade de estol em pistas de terra.",
+      "Para elevar o Mach Crítico (Mcrit) e atrasar o surgimento de ondas de choque e o aumento brusco do arrasto de compressibilidade.",
+      "Para eliminar a estabilidade lateral em cruzeiro.",
+      "Para aumentar o arrasto induzido em cruzeiro."
+    ],
+    "correct": 1,
+    "explanation": "O enflechamento reduz a componente efetiva de velocidade perpendicular ao bordo de ataque, atrasando a formação de ondas de choque e permitindo cruzeiro mais veloz.",
+    "referencia_normativa": "Aero Saber ANAC — Asas Enflechadas",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-27",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA"],
+    "topic": "Dutch Roll e Yaw Damper",
+    "difficulty": "Avançado",
+    "stem": "Em jatos com asas enflechadas (que possuem forte estabilidade lateral em relação à estabilidade direcional), o movimento oscilatório combinado de rolamento e guinada fora de fase chama-se:",
+    "options": [
+      "Estabilidade fugoide.",
+      "Dutch Roll (rolamento holandês), normalmente amortecido automaticamente pelo Yaw Damper.",
+      "Efeito solo reverso.",
+      "Mach Tuck estático."
+    ],
+    "correct": 1,
+    "explanation": "Asas enflechadas elevam o efeito diedro (estabilidade lateral > direcional), favorecendo o Dutch Roll, que é neutralizado pelo sistema Yaw Damper no leme.",
+    "referencia_normativa": "FAA Airplane Flying Handbook — High-Speed Flight",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-28",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA"],
+    "topic": "Mach Tuck",
+    "difficulty": "Avançado",
+    "stem": "O fenômeno transônico denominado \"Mach Tuck\" (tendência de o nariz picar para baixo em velocidades próximas/acima de Mcrit) ocorre devido ao:",
+    "options": [
+      "Deslocamento do Centro de Pressão (CP) para trás com a formação de ondas de choque na asa, gerando momento picador.",
+      "Deslocamento do Centro de Gravidade para a cauda.",
+      "Aumento súbito da sustentação da empenagem.",
+      "Desligamento dos spoilers."
+    ],
+    "correct": 0,
+    "explanation": "À medida que ondas de choque se formam e o escoamento se separa no extradorso, o centro de pressão recua, criando tendência picadora (Mach Tuck), corrigida pelo Mach Trim.",
+    "referencia_normativa": "FAA Airplane Flying Handbook — Mach Tuck",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-29",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA", "DOV"],
+    "topic": "Coffin Corner (Voo em Grande Altitude)",
+    "difficulty": "Avançado",
+    "stem": "Em altitudes muito elevadas próximas ao teto operacional de jatos, a faixa entre a velocidade de estol de baixa velocidade (que aumenta em TAS/Mach com a altitude) e o limite de Mach máximo (MMO/estol de alta velocidade) torna-se muito estreita. Essa região crítica denomina-se:",
+    "options": [
+      "Zona de Efeito Solo.",
+      "Coffin Corner (ou Q-Corner).",
+      "Arco Branco Operacional.",
+      "Perna Base Estendida."
+    ],
+    "correct": 1,
+    "explanation": "No Coffin Corner, tanto reduzir quanto aumentar ligeiramente a velocidade provoca buffet (estol de baixa ou de alta velocidade/compressibilidade), exigindo controle rigoroso de velocidade e fator de carga.",
+    "referencia_normativa": "FAA Airplane Flying Handbook — High Altitude Operations",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-30",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Estabilidade Estática vs. Dinâmica",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando uma aeronave afastada de sua atitude de equilíbrio tende inicialmente a retornar à posição original (estabilidade estática positiva), porém suas oscilações aumentam de amplitude a cada ciclo ao longo do tempo, ela apresenta:",
+    "options": [
+      "Estabilidade estática positiva e estabilidade dinâmica negativa.",
+      "Estabilidade estática negativa e estabilidade dinâmica positiva.",
+      "Estabilidade estática neutra e dinâmica positiva.",
+      "Equilíbrio perfeito sem amortecimento necessário."
+    ],
+    "correct": 0,
+    "explanation": "Estabilidade estática refere-se à tendência inicial; estabilidade dinâmica refere-se ao comportamento das oscilações ao longo do tempo (positiva = amortece; neutra = mantém amplitude; negativa = diverge).",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Static and Dynamic Stability",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-31",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Categorias de Certificação e Fator de Carga",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com os padrões de aeronavegabilidade (RBAC 23), quais são os fatores de carga limites positivo e negativo para aviões certificados na Categoria Normal (flapes recolhidos)?",
+    "options": [
+      "+6,0 G a -3,0 G.",
+      "+3,8 G a -1,52 G.",
+      "+4,4 G a -1,76 G.",
+      "+2,0 G a -0,5 G."
+    ],
+    "correct": 1,
+    "explanation": "RBAC 23: Categoria Normal = +3,8 G a -1,52 G; Utilidade = +4,4 G a -1,76 G; Acrobática = +6,0 G a -3,0 G.",
+    "referencia_normativa": "RBAC 23 / FAA PHAK Ch. 5 — Load Factor Categories",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-32",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Curva Coordenada, Glissada e Derrapagem",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma curva para a esquerda, o piloto aplica pedal esquerdo em excesso (mais leme do que o necessário para a inclinação), fazendo a bolinha do inclinômetro deslocar-se para a direita (lado externo da curva). Essa condição descoordenada denomina-se:",
+    "options": [
+      "Glissada (Slip).",
+      "Derrapagem (Skid), especialmente perigosa em baixa velocidade próxima ao solo por facilitar entrada em parafuso.",
+      "Curva padrão coordenada.",
+      "Voo reto nivelado."
+    ],
+    "correct": 1,
+    "explanation": "Na derrapagem (skid), a força centrífuga supera a componente horizontal da sustentação (bolinha cai para fora da curva); se estolar derrapando (ex.: curva base-final), a asa interna cai abruptamente em parafuso.",
+    "referencia_normativa": "FAA Airplane Flying Handbook — Skidding vs. Slipping Turns",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-33",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Fatores que Afetam o Raio de Curva",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma curva nivelada coordenada com ângulo de inclinação (bank angle) fixo, caso a Velocidade Aerodinâmica Verdadeira (TAS) seja aumentada:",
+    "options": [
+      "O raio de curva diminui e a razão de curva aumenta.",
+      "O raio de curva aumenta (proporcionalmente ao quadrado da velocidade) e a razão de curva (graus/segundo) diminui.",
+      "O raio de curva permanece idêntico.",
+      "O fator de carga aumenta mesmo mantendo o mesmo bank angle."
+    ],
+    "correct": 1,
+    "explanation": "Raio = V² / (g · tan θ) e Razão = (g · tan θ) / V. Maior velocidade para o mesmo bank aumenta o raio e diminui a taxa de curva.",
+    "referencia_normativa": "FAA PHAK Ch. 5 — Turning Flight",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-34",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA"],
+    "topic": "Voo Monomotor em Multimotor — VMC",
+    "difficulty": "Avançado",
+    "stem": "Em aviões multimotores convencionais, a Velocidade Mínima de Controle no Ar (VMC — linha radial vermelha no velocímetro) é definida como a menor velocidade calibrada na qual ainda é possível manter controle direcional com o motor crítico inoperante. Sobre a VMC, é correto afirmar que ela:",
+    "options": [
+      "Aumenta à medida que a altitude densidade sobe.",
+      "Diminui com o aumento da altitude densidade (pois o motor operante perde potência com o ar rarefeito, reduzindo a assimetria de empuxo), aproximando-se da velocidade de estol.",
+      "É sempre igual à VNE.",
+      "Aumenta quando o motor operante reduz potência."
+    ],
+    "correct": 1,
+    "explanation": "Em motores naturalmente aspirados, maior altitude densidade reduz a potência do motor remanescente, diminuindo a força assimétrica e reduzindo a VMC (enquanto VS permanece constante em IAS).",
+    "referencia_normativa": "FAA Airplane Flying Handbook Ch. 13 — VMC",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-35",
+    "subject": "TSV",
+    "carreiras": ["PC", "PLA"],
+    "topic": "Motor Crítico em Bimotor",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um bimotor convencional cujas duas hélices giram no sentido horário (vistas da cabine), qual é o motor crítico (aquele cuja pane mais prejudica o controle direcional) e por quê?",
+    "options": [
+      "O motor direito, porque fica mais próximo da porta de carga.",
+      "O motor esquerdo, porque devido ao Fator P a tração do motor direito operante atua mais distante do eixo longitudinal, gerando maior braço de momento guinador para a esquerda.",
+      "Nenhum, pois ambos possuem braços idênticos em alto ângulo de ataque.",
+      "Sempre o motor traseiro."
+    ],
+    "correct": 1,
+    "explanation": "Com ambas as hélices girando no sentido horário, a pá descendente (mais tração em ângulo de ataque elevado) do motor direito fica mais afastada da fuselagem do que a do esquerdo; perdendo o esquerdo, o braço assimétrico do direito é maior.",
+    "referencia_normativa": "FAA Airplane Flying Handbook Ch. 13 — Critical Engine",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-36",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Geradores de Vórtice (Vortex Generators)",
+    "difficulty": "Banca ANAC",
+    "stem": "Pequenas aletas instaladas em fileira sobre o extradorso da asa ou empenagem, chamadas Geradores de Vórtice (VGs), têm como função aerodinâmica:",
+    "options": [
+      "Criar turbulência severa na cabine.",
+      "Misturar ar de alta energia do escoamento livre na camada limite próxima à superfície, atrasando a separação do fluxo e reduzindo a velocidade de estol / melhorando eficiência de comandos.",
+      "Substituir o tubo de Pitot.",
+      "Aumentar o peso vazio básico."
+    ],
+    "correct": 1,
+    "explanation": "Os VGs criam microvórtices energéticos que mantêm a camada limite aderida em altos ângulos de ataque ou em regime transônico, retardando o descolamento da camada limite.",
+    "referencia_normativa": "Aero Saber ANAC — Controle da Camada Limite",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-37",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Aerodinâmica de Helicópteros — Autorrotação",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um helicóptero (PPH/PCH), durante uma pane total de motor em voo, o procedimento que permite realizar um pouso controlado usando o fluxo de ar ascendente através do disco rotor para mantê-lo girando denomina-se:",
+    "options": [
+      "Estol de pá em recuo.",
+      "Autorrotação (com redução imediata do passo coletivo para manter a RPM do rotor dentro da faixa operacional).",
+      "Ressonância no solo.",
+      "Efeito de cone invertido."
+    ],
+    "correct": 1,
+    "explanation": "Na autorrotação, a energia potencial (altitude) é convertida em fluxo ascendente através do rotor principal (desacoplado pela roda-livre), mantendo a rotação para amortecer o toque no flare final.",
+    "referencia_normativa": "FAA Helicopter Flying Handbook Ch. 11 — Autorotation",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-38",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Aerodinâmica de Helicópteros — Dissimetria de Sustentação",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o voo translacional (para frente) de um helicóptero, a pá que avança experimenta maior velocidade relativa do ar do que a pá que recua (dissimetria de sustentação). Esse desequilíbrio é compensado principalmente pelo:",
+    "options": [
+      "Aumento da potência do rotor de cauda.",
+      "Batimento das pás (flapping — a pá que avança sobe reduzindo seu ângulo de ataque efetivo e a que recua desce aumentando o seu) combinado ao comando cíclico.",
+      "Travamento rígido das pás sem articulação.",
+      "Desligamento do motor em cruzeiro."
+    ],
+    "correct": 1,
+    "explanation": "O batimento (flapping) iguala a sustentação entre o lado que avança e o que recua ao alterar o ângulo de ataque efetivo de cada pá durante o ciclo.",
+    "referencia_normativa": "FAA Helicopter Flying Handbook Ch. 2 — Dissymmetry of Lift",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-39",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Winglets nas Pontas das Asas",
+    "difficulty": "Essencial",
+    "stem": "Qual o principal benefício aerodinâmico dos winglets instalados nas pontas das asas de aeronaves modernas?",
+    "options": [
+      "Aumentar o ruído durante a decolagem.",
+      "Dificultar a passagem do ar de alta pressão do intradorso para o extradorso na ponta da asa, enfraquecendo o vórtice e reduzindo o arrasto induzido e o consumo de combustível.",
+      "Substituir os freios das rodas no pouso.",
+      "Eliminar a necessidade de flapes."
+    ],
+    "correct": 1,
+    "explanation": "Os winglets atuam como barreira aerodinâmica que reduz a intensidade dos vórtices de ponta de asa, diminuindo o arrasto induzido e ampliando o alcance.",
+    "referencia_normativa": "Aero Saber ANAC — Winglets e Vórtices",
+    "origem": "autoral"
+  },
+  {
+    "id": "TSV-40",
+    "subject": "TSV",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Efeito da Contaminação de Gelo / Geada na Asa",
+    "difficulty": "Banca ANAC",
+    "stem": "Mesmo uma fina camada de geada (frost) ou rugosidade de gelo sobre o extradorso de uma asa limpa antes da decolagem pode causar:",
+    "options": [
+      "Nenhum efeito mensurável na sustentação.",
+      "Perturbação precoce da camada limite, redução significativa do CLmáx (até 30% ou mais), aumento do arrasto e estol prematuro em ângulos de ataque bem menores que o normal.",
+      "Redução da distância de corrida de decolagem.",
+      "Diminuição da velocidade de estol."
+    ],
+    "correct": 1,
+    "explanation": "Pelo conceito de 'asa limpa' (Clean Aircraft Concept), qualquer geada ou gelo aumenta a rugosidade superficial, antecipando o descolamento do fluxo e podendo impedir a aeronave de decolar.",
+    "referencia_normativa": "RBAC 91.527 / FAA PHAK Ch. 5",
+    "origem": "autoral"
+  }
+]

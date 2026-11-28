@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RPA-01",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Mínimos Meteorológicos VFR",
+    "difficulty": "Banca ANAC",
+    "stem": "Para que um avião possa realizar um voo VFR diurno dentro de uma Zona de Controle (CTR — Espaço Aéreo Classe C ou D), o teto e a visibilidade no aeródromo não devem ser inferiores a:",
+    "options": [
+      "1.000 pés de teto e 3.000 metros de visibilidade.",
+      "1.500 pés de teto e 5.000 metros de visibilidade.",
+      "2.000 pés de teto e 8.000 metros de visibilidade.",
+      "500 pés de teto e 1.500 metros de visibilidade."
+    ],
+    "correct": 1,
+    "explanation": "Segundo a ICA 100-12, para operação VFR em aeródromo controlado (dentro de CTR/ATZ), os mínimos são teto de 1.500 ft (450m) e visibilidade de 5 km.",
+    "referencia_normativa": "ICA 100-12 (Regras do Ar - DECEA)",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-02",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Direito de Passagem e Precedência",
+    "difficulty": "Essencial",
+    "stem": "Quando duas aeronaves do mesmo tipo se aproximam de frente, ou quase de frente, em altitudes equivalentes e com risco de colisão, qual deve ser a ação dos pilotos?",
+    "options": [
+      "Ambas devem alterar seus rumos para a direita.",
+      "A aeronave mais rápida deve subir 500 pés e a mais lenta descer.",
+      "Ambas devem alterar seus rumos para a esquerda.",
+      "A aeronave que avistar primeiro mantém o rumo."
+    ],
+    "correct": 0,
+    "explanation": "Em aproximação frontal com risco de abalroamento, ambas as aeronaves devem guinar para a direita.",
+    "referencia_normativa": "ICA 100-12 — Prevenção de Colisões",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-03",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Níveis de Cruzeiro VFR",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um voo VFR em rota no rumo magnético 240°, acima de 3.000 pés AGL, qual dos níveis de voo abaixo é apropriado segundo a tabela de semicírculos da ICA 100-12?",
+    "options": [
+      "FL055",
+      "FL065",
+      "FL070",
+      "FL080"
+    ],
+    "correct": 1,
+    "explanation": "Para rumos magnéticos entre 180° e 359°, utilizam-se níveis pares mais 500 pés para voos VFR (FL045, FL065, FL085, FL105, FL125, FL145).",
+    "referencia_normativa": "ICA 100-12 — Tabela de Níveis de Cruzeiro",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-04",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Circuito de Tráfego Padrão",
+    "difficulty": "Banca ANAC",
+    "stem": "No circuito de tráfego padrão para aeronaves a reação ou a hélice, todas as curvas são efetuadas para a esquerda. A trajetória paralela à pista em uso e no sentido oposto ao do pouso é chamada de:",
+    "options": [
+      "Perna contra o vento.",
+      "Perna de través.",
+      "Perna do vento.",
+      "Perna base."
+    ],
+    "correct": 2,
+    "explanation": "A perna do vento é o segmento paralelo à pista de pouso, porém voado no sentido contrário ao da aterrissagem.",
+    "referencia_normativa": "ICA 100-12 / ICA 100-37",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-05",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Classificação dos Espaços Aéreos",
+    "difficulty": "Avançado",
+    "stem": "Qual classe de espaço aéreo ATS permite apenas voos IFR (proibindo voos VFR normais), estando todas as aeronaves sujeitas ao serviço de controle de tráfego aéreo e separadas entre si?",
+    "options": [
+      "Classe A.",
+      "Classe C.",
+      "Classe D.",
+      "Classe G."
+    ],
+    "correct": 0,
+    "explanation": "No espaço aéreo Classe A só são permitidos voos IFR; todos recebem serviço de controle de tráfego aéreo e são separados entre si.",
+    "referencia_normativa": "ICA 100-37 — Classificação dos Espaços Aéreos ATS",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-06",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Códigos Transponder de Emergência",
+    "difficulty": "Essencial",
+    "stem": "Durante um voo controlado, o piloto sofre falha total de comunicações bilaterais de rádio. Qual código transponder deve ser selecionado para alertar o órgão ATC?",
+    "options": [
+      "7500",
+      "7600",
+      "7700",
+      "2000"
+    ],
+    "correct": 1,
+    "explanation": "7500 = Interferência ilícita; 7600 = Falha de comunicação; 7700 = Emergência geral.",
+    "referencia_normativa": "ICA 100-37 — Códigos SSR de Emergência",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-07",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Direito de Passagem — Convergência",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando duas aeronaves da mesma categoria convergem aproximadamente no mesmo nível, qual delas deve ceder passagem?",
+    "options": [
+      "A que tem a outra à sua esquerda.",
+      "A que tem a outra à sua direita.",
+      "A aeronave de maior peso máximo de decolagem sempre tem prioridade.",
+      "Ambas devem descer 1.000 pés."
+    ],
+    "correct": 1,
+    "explanation": "Na convergência entre aeronaves da mesma categoria, aquela que tiver a outra à sua direita cederá passagem (a aeronave à direita tem prioridade).",
+    "referencia_normativa": "ICA 100-12 — Direito de Passagem",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-08",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "topic": "Precedência por Categoria de Aeronave",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo a ordem de precedência da ICA 100-12 entre categorias distintas de aeronaves em convergência, qual das alternativas apresenta a prioridade correta (da maior para a menor)?",
+    "options": [
+      "Aviões > Planadores > Dirigíveis > Balões.",
+      "Balões > Planadores > Dirigíveis > Aeronaves propulsadas mecanicamente (aviões/helicópteros).",
+      "Helicópteros > Aviões > Balões > Planadores.",
+      "Dirigíveis > Balões > Aviões > Planadores."
+    ],
+    "correct": 1,
+    "explanation": "A aeronave menos manobrável tem prioridade: Balões > Planadores > Dirigíveis > Aeronaves motorizadas (ressalvando que aeronaves rebocando têm prioridade sobre motorizadas sem reboque).",
+    "referencia_normativa": "ICA 100-12 — Prioridade de Passagem",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-09",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Ultrapassagem em Voo",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave que está ultrapassando outra em voo (aproximando-se por trás sob ângulo inferior a 70° em relação ao plano de simetria da ultrapassada) deve desviar seu rumo para:",
+    "options": [
+      "A esquerda da aeronave ultrapassada.",
+      "A direita da aeronave ultrapassada, mantendo-se afastada até concluir totalmente a ultrapassagem.",
+      "Cima da aeronave ultrapassada, passando exatamente na vertical.",
+      "Baixo da aeronave ultrapassada, reduzindo velocidade."
+    ],
+    "correct": 1,
+    "explanation": "A aeronave ultrapassada tem direito de passagem; a ultrapassadora deve alterar seu rumo para a direita mantendo distância segura até livrá-la completamente.",
+    "referencia_normativa": "ICA 100-12 — Ultrapassagem",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-10",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Alturas Mínimas VFR",
+    "difficulty": "Banca ANAC",
+    "stem": "Exceto quando necessário para pouso ou decolagem, qual é a altura mínima para voo VFR sobre áreas densamente povoadas (cidades, vilas ou aglomerações de pessoas ao ar livre) segundo a ICA 100-12?",
+    "options": [
+      "500 pés acima do mais alto obstáculo num raio de 600 m.",
+      "1.000 pés acima do mais alto obstáculo existente num raio de 600 metros em torno da aeronave.",
+      "2.000 pés acima do nível do mar sempre.",
+      "300 pés acima das edificações."
+    ],
+    "correct": 1,
+    "explanation": "Sobre áreas densamente povoadas: mínimo 1.000 ft acima do obstáculo mais alto num raio de 600 m. Em áreas não povoadas: mínimo 500 ft sobre o terreno ou água.",
+    "referencia_normativa": "ICA 100-12 — Alturas Mínimas VFR",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-11",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Limites do Voo VFR no Brasil",
+    "difficulty": "Banca ANAC",
+    "stem": "No espaço aéreo brasileiro, sem autorização especial, os voos sob Regras de Voo Visual (VFR) estão limitados ao teto máximo de nível de voo:",
+    "options": [
+      "FL100 inclusive.",
+      "FL145 inclusive (abaixo do FL150, onde se inicia o Espaço Aéreo Superior Classe A).",
+      "FL200 inclusive.",
+      "FL290 inclusive."
+    ],
+    "correct": 1,
+    "explanation": "No Brasil, o Espaço Aéreo Superior começa no FL245 (Classe A), e voos VFR são proibidos acima do FL145 (nível máximo VFR é FL145).",
+    "referencia_normativa": "ICA 100-12 — Limites do Voo VFR",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-12",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Velocidade Máxima Abaixo do FL100",
+    "difficulty": "Banca ANAC",
+    "stem": "De modo geral, qual é a velocidade indicada máxima permitida para voos VFR e IFR abaixo do FL100 (10.000 ft) em espaços aéreos Classes C, D, E, F e G, salvo autorização ATC?",
+    "options": [
+      "200 kt IAS.",
+      "250 kt IAS.",
+      "300 kt IAS.",
+      "180 kt IAS."
+    ],
+    "correct": 1,
+    "explanation": "A velocidade limite padrão abaixo do FL100 é de 250 kt IAS em espaços aéreos Classes C, D, E, F e G (salvo características operacionais mínimas da aeronave autorizadas).",
+    "referencia_normativa": "ICA 100-12 / ICA 100-37",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-13",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Sinais Luminosos da Torre de Controle",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave em voo com falha de rádio aproxima-se do aeródromo e recebe da Torre de Controle (TWR) uma luz VERDE CONTÍNUA apontada pela pistola de sinais. Isso significa:",
+    "options": [
+      "Dê passagem à outra aeronave e continue no circuito.",
+      "Autorizado a pousar.",
+      "Regresse para pouso posterior.",
+      "Aeródromo impraticável, não pouse."
+    ],
+    "correct": 1,
+    "explanation": "Em voo: Verde contínua = Autorizado a pousar; Verde intermitente = Regresse para pousar; Vermelha contínua = Dê passagem e continue no circuito; Vermelha intermitente = Aeródromo impraticável, não pouse.",
+    "referencia_normativa": "ICA 100-12 — Apêndice de Sinais Luminosos",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-14",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Sinais Luminosos em Solo",
+    "difficulty": "Banca ANAC",
+    "stem": "Para uma aeronave no solo aguardando próximo à pista com falha de comunicações, qual sinal luminoso da Torre indica \"Autorizado a taxiar\"?",
+    "options": [
+      "Luz verde contínua.",
+      "Luz verde intermitente.",
+      "Luz vermelha intermitente.",
+      "Luz branca intermitente."
+    ],
+    "correct": 1,
+    "explanation": "No solo: Verde contínua = Autorizado a decolar; Verde intermitente = Autorizado a taxiar; Vermelha contínua = Mantenha posição; Vermelha intermitente = Afaste-se da pista em uso; Branca intermitente = Regresse ao estacionamento.",
+    "referencia_normativa": "ICA 100-12 — Sinais Luminosos de Controle",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-15",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Luzes de Navegação da Aeronave",
+    "difficulty": "Essencial",
+    "stem": "As luzes de posição (navegação) obrigatórias em voos noturnos são instaladas na ponta da asa esquerda, ponta da asa direita e cauda nas seguintes cores, respectivamente:",
+    "options": [
+      "Verde, vermelha e branca.",
+      "Vermelha, verde e branca.",
+      "Branca, vermelha e verde.",
+      "Âmbar, verde e vermelha."
+    ],
+    "correct": 1,
+    "explanation": "Padrão internacional ICAO: asa esquerda (bombordo) = vermelha (110°); asa direita (estibordo) = verde (110°); cauda = branca (140°).",
+    "referencia_normativa": "ICA 100-12 / RBAC 91.209",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-16",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Plano de Voo (ICA 100-11)",
+    "difficulty": "Banca ANAC",
+    "stem": "Com qual antecedência mínima antes da Hora Estimada de Calços Fora (EOBT) deve ser apresentado um Plano de Voo Completo (PVC) para um voo IFR ou controlado segundo a ICA 100-11?",
+    "options": [
+      "15 minutos antes da EOBT.",
+      "45 minutos antes da EOBT.",
+      "2 horas antes da EOBT.",
+      "10 minutos antes da decolagem."
+    ],
+    "correct": 1,
+    "explanation": "Segundo a ICA 100-11, o PVC deve ser apresentado com antecedência mínima de 45 minutos antes da EOBT (e o Plano Simplificado NTV/AFIL segue regras próprias).",
+    "referencia_normativa": "ICA 100-11 (Plano de Voo - DECEA)",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-17",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Validade do Plano de Voo",
+    "difficulty": "Banca ANAC",
+    "stem": "Um Plano de Voo Completo (PVC) apresentado sem mensagem de atraso (DLA) mantém sua validade por quanto tempo após a Hora Estimada de Calços Fora (EOBT)?",
+    "options": [
+      "15 minutos.",
+      "45 minutos.",
+      "60 minutos.",
+      "120 minutos."
+    ],
+    "correct": 1,
+    "explanation": "Na ICA 100-11, o plano de voo permanece válido por 45 minutos além da EOBT; caso o atraso supere esse prazo, deve ser enviada mensagem DLA ou novo plano.",
+    "referencia_normativa": "ICA 100-11 — Validade e Mensagem DLA",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-18",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Reserva de Combustível VFR (RBAC 91)",
+    "difficulty": "Banca ANAC",
+    "stem": "Conforme o RBAC 91 (91.151), para iniciar um voo VFR em avião durante o período DIURNO, a aeronave deve possuir combustível suficiente para voar até o primeiro ponto de pouso pretendido e, após isso, manter voo em velocidade normal de cruzeiro por pelo menos:",
+    "options": [
+      "15 minutos.",
+      "30 minutos.",
+      "45 minutos.",
+      "60 minutos."
+    ],
+    "correct": 1,
+    "explanation": "RBAC 91.151: reserva mínima VFR para aviões é de 30 minutos durante o dia e 45 minutos durante a noite (20 min para helicópteros).",
+    "referencia_normativa": "RBAC 91.151 — Requisitos de Combustível VFR",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-19",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Reserva de Combustível IFR (RBAC 91)",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com o RBAC 91.167, para um voo IFR com avião exigindo aeródromo de alternativa, o combustível mínimo requerido deve permitir voar até o destino, prosseguir até o aeródromo de alternativa e ainda voar em velocidade normal de cruzeiro por mais:",
+    "options": [
+      "30 minutos.",
+      "45 minutos.",
+      "60 minutos.",
+      "15 minutos."
+    ],
+    "correct": 1,
+    "explanation": "RBAC 91.167 exige para aviões sob IFR: combustível até o destino + até a alternativa (quando aplicável) + 45 minutos em velocidade normal de cruzeiro.",
+    "referencia_normativa": "RBAC 91.167 — Requisitos de Combustível IFR",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-20",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Níveis de Cruzeiro IFR",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um voo IFR em rota abaixo do FL290 mantendo rumo magnético 085°, qual dos níveis de voo abaixo corresponde à regra semicircular (000° a 179°)?",
+    "options": [
+      "FL060",
+      "FL070",
+      "FL075",
+      "FL080"
+    ],
+    "correct": 1,
+    "explanation": "Para voos IFR no semicírculo 000° a 179° (rumos para Leste), utilizam-se níveis ímpares cheios (FL050, FL070, FL090, FL110...).",
+    "referencia_normativa": "ICA 100-12 — Tabela de Níveis IFR",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-21",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Separação Vertical RVSM",
+    "difficulty": "Avançado",
+    "stem": "No espaço aéreo RVSM (Reduced Vertical Separation Minimum), compreendido entre o FL290 e o FL410 inclusive, a separação vertical mínima entre aeronaves homologadas voando em sentidos opostos é reduzida de 2.000 pés para:",
+    "options": [
+      "500 pés.",
+      "1.000 pés.",
+      "1.500 pés.",
+      "300 pés."
+    ],
+    "correct": 1,
+    "explanation": "O espaço aéreo RVSM (FL290 a FL410 inclusive) aplica separação vertical mínima de 1.000 ft entre tráfegos opostos certificados RVSM, dobrando os níveis utilizáveis.",
+    "referencia_normativa": "ICA 100-37 / RBAC 91 Apêndice G",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-22",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Espaços Aéreos Classe C vs. Classe D",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um Espaço Aéreo Classe C (comum em TMAs e CTRs movimentadas no Brasil), qual é o serviço de separação prestado pelo órgão ATC?",
+    "options": [
+      "Separa apenas voos IFR de outros voos IFR.",
+      "Separa IFR de IFR e também IFR de VFR, fornecendo informação de tráfego entre voos VFR.",
+      "Não presta controle a voos VFR.",
+      "Proíbe qualquer voo VFR mesmo com autorização."
+    ],
+    "correct": 1,
+    "explanation": "Na Classe C, o ATC separa IFR×IFR e IFR×VFR; voos VFR recebem informação de tráfego em relação a outros VFR. Na Classe D, o ATC separa apenas IFR×IFR.",
+    "referencia_normativa": "ICA 100-37 — Tabela de Classes de Espaço Aéreo",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-23",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Espaço Aéreo Classe G",
+    "difficulty": "Essencial",
+    "stem": "No Espaço Aéreo Classe G (espaço aéreo não controlado), quais serviços ATS são providos às aeronaves VFR e IFR?",
+    "options": [
+      "Serviço de Controle de Tráfego Aéreo completo com separação radar.",
+      "Apenas Serviço de Informação de Voo (FIS) e Serviço de Alerta.",
+      "Somente serviço de assessoramento obrigatório com autorização de decolagem.",
+      "Nenhum serviço, sendo proibida a fonia na frequência livre."
+    ],
+    "correct": 1,
+    "explanation": "A Classe G é espaço aéreo não controlado: voos IFR e VFR são permitidos e recebem Serviço de Informação de Voo (quando solicitado/disponível) e Serviço de Alerta.",
+    "referencia_normativa": "ICA 100-37 — Espaço Aéreo Classe G",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-24",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Áreas Proibidas, Restritas e Perigosas",
+    "difficulty": "Banca ANAC",
+    "stem": "Nas cartas aeronáuticas brasileiras, os códigos SBP, SBR e SBD identificam respectivamente espaços aéreos condicionados como:",
+    "options": [
+      "Área Perigosa (SBP), Área Restrita (SBR) e Área Proibida (SBD).",
+      "Área Proibida (SBP), Área Restrita (SBR) e Área Perigosa (SBD).",
+      "Área de Proteção (SBP), Área Radar (SBR) e Área de Descida (SBD).",
+      "Área Particular (SBP), Área Regional (SBR) e Área Doméstica (SBD)."
+    ],
+    "correct": 1,
+    "explanation": "SB = indicativo do Brasil; P = Proibida (Prohibited), R = Restrita (Restricted), D = Perigosa (Danger).",
+    "referencia_normativa": "ICA 100-12 / AIP Brasil ENR 5.1",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-25",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Fraseologia de Emergência e Urgência",
+    "difficulty": "Essencial",
+    "stem": "Na fraseologia aeronáutica internacional (MCA 100-16), as expressões de radiotelefonia repetidas três vezes para declarar PERIGO IMINENTE (socorro) e URGÊNCIA (sem risco imediato de vida, mas requerendo prioridade) são, respectivamente:",
+    "options": [
+      "\"PAN-PAN\" e \"MAYDAY\".",
+      "\"MAYDAY\" e \"PAN-PAN\".",
+      "\"SECURITÉ\" e \"MAYDAY\".",
+      "\"SOS\" e \"ALERTA\"."
+    ],
+    "correct": 1,
+    "explanation": "MAYDAY (3×) declara condição de socorro (distress — perigo grave e iminente); PAN-PAN (3×) declara condição de urgência.",
+    "referencia_normativa": "MCA 100-16 (Fraseologia de Tráfego Aéreo - DECEA)",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-26",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Cotejamento Obrigatório (Readback)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo o MCA 100-16 e a ICA 100-37, quais das instruções ATC abaixo exigem cotejamento obrigatório (readback) integral pelo piloto?",
+    "options": [
+      "Apenas informações de temperatura e hora certa.",
+      "Autorizações de rota, pista em uso, ingresso/cruzamento/alinhamento em pista, níveis/altitudes, proas, velocidades, ajustes de altímetro, códigos SSR e frequências.",
+      "Somente a autorização final de pouso.",
+      "Nenhuma, bastando responder 'Ciente' (Roger)."
+    ],
+    "correct": 1,
+    "explanation": "Itens críticos de segurança (pista, hold short, decolagem/pouso, nível, proa, QNH, transponder, frequência e autorizações de rota) exigem cotejamento obrigatório.",
+    "referencia_normativa": "MCA 100-16 / ICA 100-37",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-27",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Voo VFR Especial",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma CTR ou ATZ com condições meteorológicas abaixo dos mínimos VFR normais, um voo VFR Especial pode ser autorizado pelo órgão ATC (no período diurno) desde que a visibilidade no aeródromo não seja inferior a:",
+    "options": [
+      "1.500 metros.",
+      "3.000 metros (ou conforme regulamentação específica da localidade/helicóptero) e teto não inferior a 1.000 ft.",
+      "500 metros.",
+      "8.000 metros."
+    ],
+    "correct": 1,
+    "explanation": "Conforme a ICA 100-12 para aviões no Brasil, o VFR Especial em CTR/ATZ exige mínimo de 3.000 m de visibilidade (1.500 m apenas para helicópteros sob condições específicas) e teto mínimo de 1.000 ft.",
+    "referencia_normativa": "ICA 100-12 — Voo VFR Especial",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-28",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Altitude de Transição (TA) e Nível de Transição (TL)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao subir após a decolagem e cruzar a Altitude de Transição (TA), o piloto deve ajustar a subescala do altímetro de:",
+    "options": [
+      "QNE para QNH.",
+      "QNH para o ajuste padrão QNE (1013,2 hPa).",
+      "QNH para QFE.",
+      "QFE para QNH."
+    ],
+    "correct": 1,
+    "explanation": "Na subida, ao cruzar a Altitude de Transição (TA), muda-se de QNH para QNE (1013,2 hPa), passando a voar em Níveis de Voo (FL). Na descida, muda-se de QNE para QNH no Nível de Transição (TL).",
+    "referencia_normativa": "ICA 100-12 — Procedimentos de Ajuste de Altímetro",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-29",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Falha de Comunicação em Voo IFR (VMC vs IMC)",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave sob plano de voo IFR sofre falha total de comunicações bilaterais enquanto voa em Condições Meteorológicas Visuais (VMC). Segundo a ICA 100-12, qual procedimento deve adotar?",
+    "options": [
+      "Prosseguir obrigatoriamente em IMC até o destino original independente do tempo.",
+      "Prosseguir voando em VMC, pousar no aeródromo adequado mais próximo e informar a chegada ao órgão ATC pelo meio mais rápido.",
+      "Subir imediatamente para o FL350 mantendo o último rumo.",
+      "Desligar o transponder para economizar bateria."
+    ],
+    "correct": 1,
+    "explanation": "Em falha de comunicação em VMC (mesmo com plano IFR), deve-se manter VMC, pousar no aeródromo adequado mais próximo e notificar o ATC assim que possível.",
+    "referencia_normativa": "ICA 100-12 — Falha de Comunicações",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-30",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Falha de Comunicação em IMC",
+    "difficulty": "Avançado",
+    "stem": "Se uma aeronave sofrer falha total de comunicações em condições IMC (voo IFR controlado), quanto tempo deve manter a última velocidade e nível atribuídos (ou altitude mínima de voo, se mais alta) antes de ajustar conforme o plano de voo preenchido?",
+    "options": [
+      "5 minutos em espaço aéreo sem vigilância radar.",
+      "7 minutos em espaço aéreo com vigilância radar (ou 20 minutos sem vigilância radar, conforme ICA 100-12).",
+      "60 minutos antes de qualquer mudança.",
+      "Deve iniciar descida imediata sem aguardar."
+    ],
+    "correct": 1,
+    "explanation": "Conforme a ICA 100-12 (padrão ICAO), em falha de comunicações em IMC, mantém-se o último nível/velocidade atribuídos por 7 minutos com vigilância ATS (ou 20 minutos sem vigilância) antes de seguir o plano preenchido.",
+    "referencia_normativa": "ICA 100-12 — Falha de Comunicações em IMC",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-31",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "INV"],
+    "topic": "Licenças e Habilitações (RBAC 61)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo o RBAC 61, qual é a idade mínima exigida para a concessão das licenças de Piloto Privado (PP) e Piloto Comercial (PC), respectivamente?",
+    "options": [
+      "16 anos para PP e 18 anos para PC.",
+      "18 anos para PP e 18 anos para PC.",
+      "18 anos para PP e 21 anos para PC.",
+      "21 anos para PP e 23 anos para PC."
+    ],
+    "correct": 1,
+    "explanation": "Pelo RBAC 61, a idade mínima para concessão tanto de PP quanto de PC é de 18 anos (18 anos para PP/PC; 21 anos para PLA).",
+    "referencia_normativa": "RBAC 61 (61.75 e 61.95 - ANAC)",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-32",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Prerrogativas do Piloto Privado (RBAC 61)",
+    "difficulty": "Essencial",
+    "stem": "Em relação às prerrogativas previstas no RBAC 61, um piloto titular exclusivamente da licença de Piloto Privado (PP):",
+    "options": [
+      "Pode atuar como piloto em comando em voos de táxi aéreo remunerados com até 4 passageiros.",
+      "Não pode receber remuneração pelos serviços de pilotagem nem atuar em operações comerciais remuneradas de transporte aéreo.",
+      "Pode ministrar instrução remunerada de voo em aeroclubes.",
+      "Pode voar IFR sem possuir a habilitação específica IFR."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 61.83 veda ao Piloto Privado atuar mediante remuneração em operações de transporte aéreo comercial ou serviços aéreos especializados.",
+    "referencia_normativa": "RBAC 61.83 — Prerrogativas de Piloto Privado",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-33",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Autoridade do Piloto em Comando (RBAC 91)",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com o RBAC 91.3, em uma situação de emergência em voo que exija ação imediata para garantir a segurança da aeronave e das pessoas a bordo, o Piloto em Comando (PIC):",
+    "options": [
+      "Nunca pode desviar-se de qualquer regra de tráfego aéreo sem autorização prévia escrita da ANAC.",
+      "Pode desviar-se de qualquer regra do RBAC 91 na extensão necessária para atender à emergência, devendo reportar à autoridade se solicitado.",
+      "Deve transferir o comando ao órgão ATC em solo.",
+      "Só pode desviar-se em voos internacionais."
+    ],
+    "correct": 1,
+    "explanation": "O PIC é a autoridade final pela operação da aeronave e pode desviar-se de regras em emergência na medida necessária para preservar a segurança (RBAC 91.3).",
+    "referencia_normativa": "RBAC 91.3 — Responsabilidade e Autoridade do PIC",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-34",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "PLA", "INV"],
+    "topic": "Álcool e Substâncias Psicoativas (RBAC 91)",
+    "difficulty": "Banca ANAC",
+    "stem": "Conforme o RBAC 91.17, nenhuma pessoa pode atuar ou tentar atuar como tripulante de aeronave civil dentro de quantas horas após o consumo de bebida alcoólica?",
+    "options": [
+      "4 horas.",
+      "8 horas (e sob nenhuma hipótese estando sob efeito do álcool ou com teor acima do limite zero operacional/regulamentar).",
+      "2 horas.",
+      "24 horas apenas para voos noturnos."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 91.17 estabelece o prazo mínimo absoluto de 8 horas após o consumo de álcool, além da proibição de atuar sob influência ou acima do limite legal.",
+    "referencia_normativa": "RBAC 91.17 — Álcool e Drogas",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-35",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Interceptação de Aeronaves",
+    "difficulty": "Banca ANAC",
+    "stem": "Caso uma aeronave civil seja interceptada por aeronave militar em voo, qual frequência internacional de emergência deve ser imediatamente sintonizada pelo piloto interceptado e qual sinal visual da interceptadora indica \"Siga-me\"?",
+    "options": [
+      "123.45 MHz e piscar farol de táxi.",
+      "121.5 MHz; a interceptadora balança as asas (e à noite pisca luzes de navegação irregularmente) à frente e ligeiramente acima/esquerda, iniciando curva lenta para a proa desejada.",
+      "118.0 MHz e arremeter na vertical.",
+      "122.8 MHz e baixar o trem de pouso imediatamente."
+    ],
+    "correct": 1,
+    "explanation": "Em interceptação: seguir instruções da interceptadora, sintonizar 121.5 MHz, selecionar transponder 7700 (se possível) e responder balançando as asas ao sinal 'Siga-me'.",
+    "referencia_normativa": "ICA 100-12 — Interceptação de Aeronaves Civis",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-36",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Separação de Esteira de Turbulência",
+    "difficulty": "Banca ANAC",
+    "stem": "Na classificação de esteira de turbulência da ICAO/DECEA, uma aeronave com Peso Máximo Certificado de Decolagem (PMD) de 136.000 kg ou mais (exceto categoria Super) é classificada como:",
+    "options": [
+      "Leve (L).",
+      "Média (M).",
+      "Pesada (H — Heavy).",
+      "Utilitária (U)."
+    ],
+    "correct": 2,
+    "explanation": "Categorias ICAO de esteira: Leve (L) <= 7.000 kg; Média (M) > 7.000 kg e < 136.000 kg; Pesada (H) >= 136.000 kg (além de Super/J para A380/AN-225).",
+    "referencia_normativa": "ICA 100-37 — Esteira de Turbulência",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-37",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Serviço de Alerta — Fases de Emergência",
+    "difficulty": "Banca ANAC",
+    "stem": "No Serviço de Alerta (ALS) prestado pelos órgãos ATS, quais são as três fases progressivas de emergência declaradas quando há dúvida ou certeza sobre a segurança de uma aeronave?",
+    "options": [
+      "PAN, MAYDAY e SAR.",
+      "INCERFA (Incerteza), ALERFA (Alerta) e DETRESFA (Perigo).",
+      "ATENÇÃO, CRÍTICA e RESGATE.",
+      "VFR, IMC e EMERGÊNCIA."
+    ],
+    "correct": 1,
+    "explanation": "As três fases oficiais do Serviço de Alerta são INCERFA (dúvida), ALERFA (apreensão) e DETRESFA (certeza razoável de perigo grave e iminente).",
+    "referencia_normativa": "ICA 100-37 — Serviço de Alerta",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-38",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "topic": "Documentos Obrigatórios a Bordo (RBAC 91)",
+    "difficulty": "Banca ANAC",
+    "stem": "Conforme o RBAC 91.203, quais documentos da aeronave devem estar obrigatoriamente a bordo para que um voo civil possa ser operado regularmente no Brasil?",
+    "options": [
+      "Apenas a nota fiscal de compra da aeronave.",
+      "Certificado de Matrícula (CM), Certificado de Aeronavegabilidade (CA), Ficha de Peso e Balanceamento, Manual de Voo (AFM/POH), Diário de Bordo e apólice de seguro RETA vigente.",
+      "Somente o plano de voo impresso e a carta WAC.",
+      "Apenas o certificado de matrícula, sendo o CA dispensado em voos domésticos."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 91.203 enumera os documentos obrigatórios a bordo (CM, CA, AFM, Ficha de Peso e Balanceamento, Diário de Bordo, Licença de Estação/ANATEL, seguro RETA, entre outros aplicáveis).",
+    "referencia_normativa": "RBAC 91.203 — Documentação a Bordo",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-39",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Operação em Aeródromos Sem Órgão ATC (FCA)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao aproximar-se de um aeródromo desprovido de Torre de Controle ou AFIS no Brasil, o piloto deve realizar chamadas às cegas informando posição e intenções na:",
+    "options": [
+      "Frequência de emergência 121.5 MHz.",
+      "Frequência de Coordenação entre Aeronaves (FCA) — 123.45 MHz (ou frequência específica publicada no ROTAER/AIP para a localidade).",
+      "Frequência do VOR mais próximo.",
+      "Frequência de 108.0 MHz."
+    ],
+    "correct": 1,
+    "explanation": "Em aeródromos sem órgão ATS, utiliza-se a FCA (123.45 MHz ou frequência específica publicada no ROTAER/Carta) para coordenação entre aeronaves.",
+    "referencia_normativa": "ICA 100-12 / AIP Brasil / ROTAER",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-40",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Mínimos de Alternativa IFR (RBAC 91)",
+    "difficulty": "Avançado",
+    "stem": "Pelo RBAC 91.169, em regra geral, um aeródromo de destino pode dispensar a indicação de aeródromo de alternativa no plano IFR se houver procedimento de aproximação por instrumentos publicado e a previsão meteorológica (1h antes até 1h depois da ETA) indicar pelo menos:",
+    "options": [
+      "Teto de 1.000 ft e visibilidade de 3.000 m.",
+      "Teto de pelo menos 2.000 ft acima da elevação do aeródromo e visibilidade de pelo menos 5 km (regra 1-2-5).",
+      "Teto de 500 ft e visibilidade de 1.500 m.",
+      "Nunca é permitido dispensar alternativa em voos RBAC 91."
+    ],
+    "correct": 1,
+    "explanation": "Regra 1-2-5 do RBAC 91.169: ±1 hora da ETA, teto >= 2.000 ft e visibilidade >= 5 km (3 SM), havendo procedimento IFR publicado no destino.",
+    "referencia_normativa": "RBAC 91.169 — Plano de Voo IFR e Alternativa",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-41",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "Altitudes Mínimas IFR (MOCA / MEA / MSA)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em cartas de navegação IFR em rota, a sigla \"MEA\" (Minimum En-route Altitude) garante à aeronave:",
+    "options": [
+      "Apenas separação contra obstáculos, sem garantia de recepção dos auxílios rádio.",
+      "Separação mínima contra obstáculos E recepção adequada dos sinais de navegação rádio e comunicações ao longo do segmento da aerovia.",
+      "Somente cobertura de radar secundário.",
+      "Altura livre de formação de gelo."
+    ],
+    "correct": 1,
+    "explanation": "A MEA assegura tanto margem de franqueamento de obstáculos quanto recepção de auxílios à navegação; já a MOCA garante obstáculos ao longo do segmento e recepção rádio apenas até 22 NM do VOR.",
+    "referencia_normativa": "ICA 100-37 / AIP Brasil ENR",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-42",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "topic": "Serviço de Controle de Aproximação (APP) vs. ACC",
+    "difficulty": "Essencial",
+    "stem": "Qual órgão ATS é responsável por prover controle de tráfego aéreo às aeronaves em voo controlado nas Áreas de Controle Terminal (TMA) e Zonas de Controle (CTR) durante subidas e descidas?",
+    "options": [
+      "Estação Rádio AFIS.",
+      "Controle de Aproximação (APP).",
+      "Centro de Busca e Salvamento (SALVAERO).",
+      "Sala AIS."
+    ],
+    "correct": 1,
+    "explanation": "TWR controla circuito/pista/solo; APP controla chegadas e saídas na TMA/CTR; ACC controla o tráfego em rota dentro da FIR/CTA.",
+    "referencia_normativa": "ICA 100-37 — Órgãos dos Serviços de Tráfego Aéreo",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-43",
+    "subject": "RPA",
+    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "topic": "NOTAM e Informações Aeronáuticas (AIS)",
+    "difficulty": "Banca ANAC",
+    "stem": "O aviso distribuído por telecomunicação contendo informações relativas ao estabelecimento, condição ou modificação de qualquer instalação, serviço, procedimento ou perigo aeronáutico cujo conhecimento oportuno é essencial ao pessoal de operações de voo denomina-se:",
+    "options": [
+      "METAR.",
+      "NOTAM (Notice to Airmen / Notice to Air Missions).",
+      "SIGMET.",
+      "ROTAER anual."
+    ],
+    "correct": 1,
+    "explanation": "NOTAM divulga alterações temporárias ou urgentes de pistas, auxílios rádio, espaços aéreos restritos e procedimentos operacionais essenciais ao planejamento pré-voo.",
+    "referencia_normativa": "ICA 53-1 (NOTAM - DECEA)",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-44",
+    "subject": "RPA",
+    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "topic": "Sinais de Pista e Posição de Espera",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao taxiar para a cabeceira de decolagem, o piloto encontra pintada no pavimento da pista de táxi uma marcação composta por duas linhas contínuas e duas linhas tracejadas amarelas perpendiculares à taxiway. Esse sinal indica:",
+    "options": [
+      "Local autorizado para estacionamento prolongado.",
+      "Posição de espera de pista (Holding Position): a aeronave NÃO pode cruzar o lado das linhas contínuas sem autorização expressa da Torre.",
+      "Fim da área pavimentada utilizável.",
+      "Área exclusiva para pouso de helicópteros."
+    ],
+    "correct": 1,
+    "explanation": "As duas linhas contínuas voltadas para a taxiway proíbem o ingresso na pista sem autorização ATC; as duas tracejadas ficam voltadas para o lado da pista (saída livre).",
+    "referencia_normativa": "RBAC 154 — Sinalização Horizontal de Aeródromos",
+    "origem": "autoral"
+  },
+  {
+    "id": "RPA-45",
+    "subject": "RPA",
+    "carreiras": ["PC", "PLA", "INV", "DOV"],
+    "topic": "Experiência Recente para Transporte de Passageiros (RBAC 61)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo o RBAC 61.21, para atuar como piloto em comando transportando passageiros em uma aeronave da mesma categoria/classe, o piloto deve ter realizado, nos últimos 90 dias, no mínimo:",
+    "options": [
+      "1 decolagem e 1 pouso.",
+      "3 decolagens e 3 pousos (sendo com parada total à noite, se o voo for noturno).",
+      "10 horas de voo por instrumentos.",
+      "5 pousos apenas em simulador."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 61.21 exige experiência recente mínima de 3 decolagens e 3 pousos nos últimos 90 dias (com parada completa no período noturno para voos noturnos com passageiros).",
+    "referencia_normativa": "RBAC 61.21 — Experiência Recente",
+    "origem": "autoral"
+  }
+]
