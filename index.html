@@ -297,8 +297,10 @@
         <section class="card-panel simulado-config-card" id="simuladoConfigCard">
           <div class="panel-header">
             <h2>Simulado Personalizado</h2>
-            <p>Monte seu treino por matérias e quantidade de questões.</p>
+            <p>Adapte matérias, quantidade de questões e tempo dentro dos limites da sua área na ANAC.</p>
           </div>
+
+          <div class="sim-career-rule-info" id="simCareerRuleInfo" role="note"></div>
 
           <div class="sim-config-group">
             <span class="field-label">Matérias incluídas</span>
@@ -309,25 +311,28 @@
 
           <div class="form-row-2">
             <div class="form-group">
-              <label for="simCountSelect">Quantidade de questões</label>
-              <select id="simCountSelect">
-                <option value="10">10 questões</option>
-                <option value="15" selected>15 questões</option>
-                <option value="20">20 questões</option>
-                <option value="30">30 questões</option>
-              </select>
+              <label for="simCountInput">Quantidade de questões</label>
+              <input type="number" id="simCountInput" min="5" max="100" step="1" value="20">
+              <div class="sim-preset-row" id="simCountPresets"></div>
+              <small class="sim-field-helper" id="simCountHelper">Mínimo: 5 • Máximo: 100 questões</small>
             </div>
-            <div class="form-group sim-timer-option">
-              <label class="sim-toggle-label" for="simTimerToggle">
-                <input type="checkbox" id="simTimerToggle" checked>
-                <span>Ativar cronômetro</span>
-              </label>
+            <div class="form-group">
+              <div class="sim-timer-header">
+                <label for="simTimeInput">Tempo do simulado (minutos)</label>
+                <label class="sim-inline-toggle" for="simTimerToggle">
+                  <input type="checkbox" id="simTimerToggle" checked>
+                  <span>Ativar cronômetro</span>
+                </label>
+              </div>
+              <input type="number" id="simTimeInput" min="5" max="180" step="1" value="36">
+              <div class="sim-preset-row" id="simTimePresets"></div>
+              <small class="sim-field-helper" id="simTimeHelper">Limite da área: 5 a 180 min</small>
             </div>
           </div>
 
           <div class="form-actions">
             <button type="button" class="btn btn-primary" id="startCustomSimuladoBtn">Iniciar Simulado</button>
-            <button type="button" class="btn btn-secondary" id="startLevelingBtn">Refazer Nivelamento (30q)</button>
+            <button type="button" class="btn btn-secondary" id="startLevelingBtn">Refazer Nivelamento</button>
           </div>
         </section>
 

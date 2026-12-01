@@ -12,6 +12,7 @@ const {
   SUBJECT_NAMES,
   CARREIRA_MATERIAS,
   getSubjectsForCareer,
+  getExamConfigForCareer,
 } = require("./data/catalog");
 const {
   VALID_STATUSES,
@@ -104,13 +105,16 @@ function parseSubjectsQuery(raw, allowedSubjects = VALID_SUBJECTS) {
   return selected.length > 0 ? selected : null;
 }
 
-function parseQuantityQuery(raw) {
+function parseQuantityQuery(raw, examCfg = { minQuestoes: 5, maxQuestoes: 100, padraoQuestoes: 20 }) {
+  const minQ = Number.isInteger(examCfg.minQuestoes) ? examCfg.minQuestoes : 5;
+  const maxQ = Number.isInteger(examCfg.maxQuestoes) ? examCfg.maxQuestoes : 100;
+  const defaultQ = Math.min(maxQ, Math.max(minQ, Number.isInteger(examCfg.padraoQuestoes) ? examCfg.padraoQuestoes : 20));
   if (raw === undefined || raw === null || String(raw).trim() === "") {
-    return 10;
+    return defaultQ;
   }
   const parsed = Number.parseInt(String(raw), 10);
-  if (!Number.isFinite(parsed)) return 10;
-  return Math.min(50, Math.max(5, parsed));
+  if (!Number.isFinite(parsed)) return defaultQ;
+  return Math.min(maxQ, Math.max(minQ, parsed));
 }
 
 function isValidOptionIndex(value) {
@@ -881,7 +885,7 @@ function createApp(options = {}) {
     }
   });
 
-  // Simulado de nivelamento: 30 questões equilibradas entre as matérias da carreira selecionada
+  // Simulado de nivelamento: questões equilibradas entre as matérias da carreira selecionada (30 padrão; 20 para INV)
   app.get("/simulado", async (req, res, next) => {
     try {
       const rawCarreira = req.query.carreira !== undefined ? String(req.query.carreira).trim().toUpperCase() : "";
@@ -891,6 +895,8 @@ function createApp(options = {}) {
       }
 
       const subjects = getSubjectsForCareer(carreira);
+      const examCfg = getExamConfigForCareer(carreira);
+      const targetTotal = examCfg.nivelamentoQuestoes || 30;
       const { rows } = await db.query(
         `SELECT * FROM (
            SELECT q.*, ROW_NUMBER() OVER (PARTITION BY q.materia_sigla ORDER BY RANDOM()) AS rn
@@ -901,7 +907,7 @@ function createApp(options = {}) {
         [carreira, subjects]
       );
 
-      const balanced = balanceExamRows(rows, subjects, 30);
+      const balanced = balanceExamRows(rows, subjects, targetTotal);
       res.json(balanced.map(publica));
     } catch (e) {
       next(e);
@@ -912,11 +918,12 @@ function createApp(options = {}) {
     try {
       const carreira = req.user.carreira;
       const careerSubjects = getSubjectsForCareer(carreira);
+      const examCfg = getExamConfigForCareer(carreira);
       const materias = parseSubjectsQuery(req.query.materias, careerSubjects);
       if (!materias) {
         return res.status(400).json({ erro: "Nenhuma matéria válida selecionada para sua área." });
       }
-      const quantidade = parseQuantityQuery(req.query.quantidade);
+      const quantidade = parseQuantityQuery(req.query.quantidade, examCfg);
       const { rows } = await db.query(
         `SELECT q.*
          FROM questoes q
@@ -959,7 +966,8 @@ function createApp(options = {}) {
 
   app.post("/simulado/corrigir", requireAuth, async (req, res, next) => {
     try {
-      const { respostas, questoes, tipo } = req.body || {};
+      const { respostas, questoes, tipo, tempo_limite_min } = req.body || {};
+      const examCfg = getExamConfigForCareer(req.user.carreira);
       if (!VALID_EXAM_TYPES.includes(tipo)) {
         return res.status(400).json({ erro: "Tipo de simulado inválido." });
       }
@@ -970,23 +978,38 @@ function createApp(options = {}) {
         return res.status(400).json({ erro: "Lista de questões inválida." });
       }
 
+      if (tempo_limite_min !== undefined && tempo_limite_min !== null) {
+        if (
+          !Number.isInteger(tempo_limite_min) ||
+          tempo_limite_min < examCfg.minTempoMin ||
+          tempo_limite_min > examCfg.maxTempoMin
+        ) {
+          return res.status(400).json({
+            erro: `Tempo limite inválido. Para ${req.user.carreira}, escolha entre ${examCfg.minTempoMin} e ${examCfg.maxTempoMin} minutos.`,
+          });
+        }
+      }
+
       const codigos = [
         ...new Set(questoes.filter((c) => typeof c === "string").map((c) => c.trim()).filter(Boolean)),
       ];
-      if (codigos.length === 0 || codigos.length > 50) {
-        return res.status(400).json({ erro: "Lista de questões deve conter entre 1 e 50 códigos." });
+      if (codigos.length === 0 || codigos.length > examCfg.maxQuestoes) {
+        return res.status(400).json({
+          erro: `Lista de questões deve conter entre 1 e ${examCfg.maxQuestoes} códigos para a área ${req.user.carreira}.`,
+        });
       }
 
+      const levelingTarget = examCfg.nivelamentoQuestoes || 30;
       if (tipo === "nivelamento") {
-        if (codigos.length !== 30) {
-          return res.status(400).json({ erro: "O simulado de nivelamento exige exatamente 30 questões." });
+        if (codigos.length !== levelingTarget) {
+          return res.status(400).json({ erro: `O simulado de nivelamento exige exatamente ${levelingTarget} questões.` });
         }
         const allAnswered = codigos.every((codigo) => {
           const ans = Object.prototype.hasOwnProperty.call(respostas, codigo) ? respostas[codigo] : undefined;
           return isValidOptionIndex(ans);
         });
         if (!allAnswered) {
-          return res.status(400).json({ erro: "Todas as 30 questões do nivelamento devem ser respondidas." });
+          return res.status(400).json({ erro: `Todas as ${levelingTarget} questões do nivelamento devem ser respondidas.` });
         }
       }
 
@@ -994,8 +1017,8 @@ function createApp(options = {}) {
       if (rows.length === 0) {
         return res.status(400).json({ erro: "Nenhuma questão válida encontrada." });
       }
-      if (tipo === "nivelamento" && rows.length !== 30) {
-        return res.status(400).json({ erro: "O simulado de nivelamento exige 30 questões válidas." });
+      if (tipo === "nivelamento" && rows.length !== levelingTarget) {
+        return res.status(400).json({ erro: `O simulado de nivelamento exige ${levelingTarget} questões válidas.` });
       }
 
       const { totalQuestoes, totalAcertos, percentual, porMateria, detalhesDb, gabaritoErros } = scoreExam(

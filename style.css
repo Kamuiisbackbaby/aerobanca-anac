@@ -1372,6 +1372,96 @@ body.leveling-locked #mobileBottomNav {
   align-items: flex-end;
 }
 
+.sim-career-rule-info {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  color: var(--blue-900);
+  font-size: 0.84rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.sim-career-rule-info span {
+  color: var(--text-secondary);
+}
+
+.sim-timer-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.sim-timer-header label {
+  margin-bottom: 0;
+}
+
+.sim-inline-toggle {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem !important;
+  font-weight: 600 !important;
+  color: var(--text-secondary) !important;
+  cursor: pointer;
+}
+
+.sim-inline-toggle input {
+  width: 16px !important;
+  min-height: auto !important;
+  height: 16px !important;
+  accent-color: var(--blue-600);
+}
+
+.sim-preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.sim-preset-btn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-body);
+  color: var(--blue-900);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.sim-preset-btn:hover:not(:disabled) {
+  border-color: var(--blue-400);
+  background: var(--blue-50);
+}
+
+.sim-preset-btn.active {
+  background: var(--blue-600);
+  border-color: var(--blue-600);
+  color: #ffffff;
+}
+
+.sim-preset-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.sim-field-helper {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
 .sim-toggle-label {
   display: flex !important;
   align-items: center;

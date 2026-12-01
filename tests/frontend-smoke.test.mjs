@@ -267,7 +267,13 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
     },
   });
   byId.set('simSubjectChecks', simSubjectChecksContainer);
-  reg('select', 'simCountSelect', [], { value: '15' });
+  reg('div', 'simCareerRuleInfo', ['sim-career-rule-info']);
+  reg('input', 'simCountInput', [], { type: 'number', value: '20', min: '5', max: '100' });
+  reg('div', 'simCountPresets', ['sim-preset-row']);
+  reg('small', 'simCountHelper', ['sim-field-helper']);
+  reg('input', 'simTimeInput', [], { type: 'number', value: '36', min: '5', max: '180' });
+  reg('div', 'simTimePresets', ['sim-preset-row']);
+  reg('small', 'simTimeHelper', ['sim-field-helper']);
   reg('input', 'simTimerToggle', [], { type: 'checkbox', checked: true });
   reg('button', 'startCustomSimuladoBtn');
   reg('button', 'startLevelingBtn');
@@ -470,8 +476,14 @@ test('index.html, admin.html, config.js, and vercel.json implement preparatory U
     'metricsContent',
     'refreshMetricsBtn',
     'simuladoConfigCard',
+    'simCareerRuleInfo',
     'simSubjectChecks',
-    'simCountSelect',
+    'simCountInput',
+    'simCountPresets',
+    'simCountHelper',
+    'simTimeInput',
+    'simTimePresets',
+    'simTimeHelper',
     'simTimerToggle',
     'startCustomSimuladoBtn',
     'startLevelingBtn',
@@ -1359,7 +1371,7 @@ test('runtime: post-exam error review renders escaped errors, subject filters, a
   ];
 
   const env = buildDomHarness({
-    initialToken: 'tok.review',
+    initialToken: 'tok.perfect',
     fetchHandler: async (url) => {
       if (url.endsWith('/auth/me')) {
         return {
@@ -1517,3 +1529,200 @@ test('runtime: post-exam error review renders escaped errors, subject filters, a
   assert.equal(perfectHtml.includes('Nenhum erro neste simulado!'), true);
   assert.equal(perfectHtml.includes('data-error-card="true"'), false);
 });
+
+test('runtime: career-adapted question and timer limits, proportional calculation, and custom overrides', async () => {
+  let activeCareer = 'PP';
+  let requestedCustomUrl = '';
+  let submittedPayload = null;
+
+  const env = buildDomHarness({
+    initialToken: 'tok.limits',
+    fetchHandler: async (url, opts) => {
+      if (url.endsWith('/auth/me')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            user: { id: 20, nome: 'Piloto Limite', email: 'lim@anac.br', carreira: activeCareer, nivelamento_concluido: true },
+          }),
+        };
+      }
+      if (url.endsWith('/auth/career')) {
+        activeCareer = JSON.parse(opts.body).carreira;
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            user: { id: 20, nome: 'Piloto Limite', email: 'lim@anac.br', carreira: activeCareer, nivelamento_concluido: true },
+          }),
+        };
+      }
+      if (url.includes('/questoes') && !url.includes('/responder')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => [
+            { id: 'MET-01', subject: 'MET', topic: 'Altimetria', difficulty: 'Banca ANAC', stem: 'Q1?', options: ['A', 'B', 'C', 'D'] },
+            { id: 'DID-01', subject: 'DID', topic: 'Briefing', difficulty: 'Essencial', stem: 'Q2?', options: ['A', 'B', 'C', 'D'] },
+          ],
+        };
+      }
+      if (url.endsWith('/metricas')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            resumo: { totalSimulados: 0, totalQuestoes: 0, totalAcertos: 0, aproveitamentoGeral: 0, materiasAprovadas: 0, totalMaterias: 5, materiaCritica: null },
+            porMateria: {},
+            pontosFracos: [],
+            historico: [],
+          }),
+        };
+      }
+      if (url.includes('/simulado/personalizado')) {
+        requestedCustomUrl = url;
+        return {
+          ok: true,
+          status: 200,
+          json: async () => [
+            { id: 'MET-01', subject: 'MET', topic: 'Altimetria', difficulty: 'Banca ANAC', stem: 'Q1?', options: ['A', 'B', 'C', 'D'] },
+          ],
+        };
+      }
+      if (url.endsWith('/simulado/corrigir')) {
+        submittedPayload = JSON.parse(opts.body);
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            tentativaId: 77,
+            tipo: 'personalizado',
+            carreira: activeCareer,
+            total_questoes: 1,
+            total_acertos: 1,
+            percentual: 100,
+            nivelamento_concluido: true,
+            porMateria: { MET: { total: 1, acertos: 1, percentual: 100, erradas: [] } },
+            gabaritoErros: [],
+          }),
+        };
+      }
+      return { ok: true, status: 200, json: async () => ({}) };
+    },
+  });
+
+  await env.boot();
+
+  // Check formatTimer (>= 3600s displays HH:MM:SS; < 3600s displays MM:SS)
+  assert.equal(env.window.formatTimer(5400), '01:30:00');
+  assert.equal(env.window.formatTimer(1800), '30:00');
+
+  // PP bounds: max 100q / 180 min, recommended for 20q = 36 min
+  assert.equal(env.byId.get('simCountInput').max, '100');
+  assert.equal(env.byId.get('simTimeInput').max, '180');
+  assert.equal(env.byId.get('simCountInput').value, '20');
+  assert.equal(env.byId.get('simTimeInput').value, '36');
+  assert.equal(env.byId.get('startLevelingBtn').textContent.includes('30q • 54 min'), true);
+
+  // Out-of-range count (> 100) and time (> 180) for PP must be blocked without API call
+  const callsBeforeBadPP = env.fetchCalls.length;
+  env.byId.get('simCountInput').value = '120';
+  await env.byId.get('startCustomSimuladoBtn').click();
+  assert.equal(env.fetchCalls.length, callsBeforeBadPP);
+
+  env.byId.get('simCountInput').value = '40';
+  env.byId.get('simTimeInput').value = '200';
+  await env.byId.get('startCustomSimuladoBtn').click();
+  assert.equal(env.fetchCalls.length, callsBeforeBadPP);
+
+  // Switch to INV: max 20q / 30 min, leveling 20q / 30 min
+  env.byId.get('careerQuickSelect').value = 'INV';
+  await env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
+  assert.equal(env.byId.get('simCountInput').max, '20');
+  assert.equal(env.byId.get('simTimeInput').max, '30');
+  assert.equal(env.byId.get('simCountInput').value, '20');
+  assert.equal(env.byId.get('simTimeInput').value, '30');
+  assert.equal(env.byId.get('startLevelingBtn').textContent.includes('20q • 30 min'), true);
+
+  // Out-of-range for INV (25q or 35min) must be blocked
+  const callsBeforeBadInv = env.fetchCalls.length;
+  env.byId.get('simCountInput').value = '25';
+  await env.byId.get('startCustomSimuladoBtn').click();
+  assert.equal(env.fetchCalls.length, callsBeforeBadInv);
+
+  // Valid custom values inside INV bounds (10q, 22min) start exam with exact timer and send tempo_limite_min
+  env.byId.get('simCountInput').value = '10';
+  env.byId.get('simTimeInput').value = '22';
+  await env.byId.get('startCustomSimuladoBtn').click();
+  assert.match(requestedCustomUrl, /quantidade=10/);
+  assert.equal(env.byId.get('examTimer').textContent, '22:00');
+  env.context.selectExamOption(1);
+  await env.byId.get('finishExamBtn').click();
+  assert.equal(submittedPayload.tempo_limite_min, 22);
+
+  // Switch to PLA: max 80q / 240 min -> user picks 80q & 150 min -> HH:MM:SS display
+  env.byId.get('careerQuickSelect').value = 'PLA';
+  await env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
+  assert.equal(env.byId.get('simCountInput').max, '80');
+  assert.equal(env.byId.get('simTimeInput').max, '240');
+  env.byId.get('simCountInput').value = '80';
+  env.byId.get('simTimeInput').value = '150';
+  await env.byId.get('startCustomSimuladoBtn').click();
+  assert.match(requestedCustomUrl, /quantidade=80/);
+  assert.equal(env.byId.get('examTimer').textContent, '02:30:00');
+});
+
+test('runtime: INV mandatory leveling enforces 20 questions and 30:00 timer', async () => {
+  const mockInv20 = Array.from({ length: 20 }, (_, i) => ({
+    id: `DID-${String(i + 1).padStart(2, '0')}`,
+    subject: i < 4 ? 'DID' : i < 8 ? 'RPA' : i < 12 ? 'MET' : i < 16 ? 'NAV' : 'TSV',
+    topic: `Topic ${i + 1}`,
+    difficulty: 'Banca ANAC',
+    stem: `Questão INV ${i + 1}?`,
+    options: ['A', 'B', 'C', 'D'],
+  }));
+
+  const env = buildDomHarness({
+    fetchHandler: async (url) => {
+      if (url.endsWith('/auth/login')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            token: 'tok.inv',
+            user: { id: 30, nome: 'Instrutor', email: 'inva@anac.br', carreira: 'INV', nivelamento_concluido: false },
+          }),
+        };
+      }
+      if (url.includes('/simulado') && !url.includes('/corrigir')) {
+        return { ok: true, status: 200, json: async () => mockInv20 };
+      }
+      if (url.includes('/questoes')) {
+        return { ok: true, status: 200, json: async () => mockInv20 };
+      }
+      if (url.endsWith('/metricas')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            resumo: { totalSimulados: 0, totalQuestoes: 0, totalAcertos: 0, aproveitamentoGeral: 0, materiasAprovadas: 0, totalMaterias: 5, materiaCritica: null },
+            porMateria: {},
+            pontosFracos: [],
+            historico: [],
+          }),
+        };
+      }
+      return { ok: true, status: 200, json: async () => ({}) };
+    },
+  });
+
+  await env.boot();
+  await env.careerBtns[4].click(); // INV
+  env.byId.get('authEmailInput').value = 'inva@anac.br';
+  env.byId.get('authPasswordInput').value = 'Senha123';
+  await env.byId.get('authForm').dispatchEvent({ type: 'submit' });
+
+  assert.equal(env.byId.get('examQuestionCounter').textContent, '1 / 20');
+  assert.equal(env.byId.get('examTimer').textContent, '30:00');
+});
+

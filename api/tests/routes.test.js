@@ -583,6 +583,10 @@ test('health, catalog, public routes, career filtering, N:N question sharing, CO
   assert.equal(catalogo.status, 200);
   assert.equal(catalogo.body.carreiras.length, 8);
   assert.equal(catalogo.body.materias.length, 15);
+  assert.equal(catalogo.body.carreiras.find((c) => c.sigla === 'PP').exame.maxQuestoes, 100);
+  assert.equal(catalogo.body.carreiras.find((c) => c.sigla === 'PP').exame.maxTempoMin, 180);
+  assert.equal(catalogo.body.carreiras.find((c) => c.sigla === 'INV').exame.maxQuestoes, 20);
+  assert.equal(catalogo.body.carreiras.find((c) => c.sigla === 'INV').exame.maxTempoMin, 30);
 
   const corsPreflight = await api('/auth/career', {
     method: 'OPTIONS',
@@ -628,10 +632,10 @@ test('health, catalog, public routes, career filtering, N:N question sharing, CO
   const badCareerQuery = await api('/questoes?carreira=INVALID');
   assert.equal(badCareerQuery.status, 400);
 
-  for (const career of ['PP', 'CMS', 'MMA']) {
+  for (const [career, expectedCount] of [['PP', 30], ['CMS', 30], ['MMA', 30], ['INV', 20]]) {
     const sim = await api(`/simulado?carreira=${career}`);
     assert.equal(sim.status, 200);
-    assert.equal(sim.body.length, 30, `GET /simulado?carreira=${career} must return 30 questions`);
+    assert.equal(sim.body.length, expectedCount, `GET /simulado?carreira=${career} must return ${expectedCount} questions`);
     for (const q of sim.body) {
       assert.equal('correct' in q, false);
       assert.equal('explanation' in q, false);
@@ -942,11 +946,60 @@ test('GET /simulado/personalizado scopes by user career and POST /questoes/:codi
 
   const defaultCustom = await api('/simulado/personalizado', { token });
   assert.equal(defaultCustom.status, 200);
-  assert.equal(defaultCustom.body.length, 10);
+  assert.equal(defaultCustom.body.length, 20);
 
   const clampedMin = await api('/simulado/personalizado?quantidade=1', { token });
   assert.equal(clampedMin.status, 200);
   assert.equal(clampedMin.body.length, 5);
+
+  const fullPP = await api('/simulado/personalizado?quantidade=120', { token });
+  assert.equal(fullPP.status, 200);
+  assert.equal(fullPP.body.length, 100);
+
+  // Career-specific clamp & corrigir limits for INV (max 20q, max 30min) vs PP (max 100q, max 180min)
+  const invReg = await api('/auth/register', {
+    method: 'POST',
+    body: { nome: 'Instrutor', email: 'inv@anac.br', senha: 'Senha123', carreira: 'INV', aceite_privacidade: true },
+  });
+  const invToken = invReg.body.token;
+  const invClamped = await api('/simulado/personalizado?quantidade=50', { token: invToken });
+  assert.equal(invClamped.status, 200);
+  assert.equal(invClamped.body.length, 20);
+
+  const invOverLimit = await api('/simulado/corrigir', {
+    method: 'POST',
+    token: invToken,
+    body: {
+      tipo: 'personalizado',
+      questoes: fullPP.body.slice(0, 21).map((q) => q.id),
+      respostas: {},
+    },
+  });
+  assert.equal(invOverLimit.status, 400);
+
+  const invInvalidTime = await api('/simulado/corrigir', {
+    method: 'POST',
+    token: invToken,
+    body: {
+      tipo: 'personalizado',
+      questoes: ['DID-01'],
+      respostas: { 'DID-01': 1 },
+      tempo_limite_min: 45,
+    },
+  });
+  assert.equal(invInvalidTime.status, 400);
+
+  const invOk = await api('/simulado/corrigir', {
+    method: 'POST',
+    token: invToken,
+    body: {
+      tipo: 'personalizado',
+      questoes: ['DID-01'],
+      respostas: { 'DID-01': 1 },
+      tempo_limite_min: 25,
+    },
+  });
+  assert.equal(invOk.status, 200);
 
   const custom = await api('/simulado/personalizado?materias=MET,NAV&quantidade=8', { token });
   assert.equal(custom.status, 200);

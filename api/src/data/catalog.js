@@ -6,6 +6,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Pilotagem",
     ordem: 1,
     materias: ["MET", "NAV", "RPA", "CT", "TSV"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 100,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 180,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 54,
+      presetsQuestoes: Object.freeze([10, 20, 30, 50, 100]),
+      resumoRegra: "Prova ANAC PP: até 100 questões (5×20) • até 3h00 (180 min)",
+    }),
   },
   {
     sigla: "PC",
@@ -14,6 +25,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Pilotagem",
     ordem: 2,
     materias: ["MET", "NAV", "RPA", "CT", "TSV", "PPB"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 100,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 225,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 68,
+      presetsQuestoes: Object.freeze([10, 20, 30, 50, 100]),
+      resumoRegra: "Prova ANAC PC: até 100 questões (5×20) • até 3h45 (225 min)",
+    }),
   },
   {
     sigla: "IFR",
@@ -22,6 +44,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Pilotagem",
     ordem: 3,
     materias: ["MET", "NAV", "RPA"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 60,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 165,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 83,
+      presetsQuestoes: Object.freeze([10, 20, 30, 60]),
+      resumoRegra: "Prova ANAC IFR: até 60 questões (3×20) • até 2h45 (165 min)",
+    }),
   },
   {
     sigla: "PLA",
@@ -30,6 +63,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Pilotagem",
     ordem: 4,
     materias: ["MET", "NAV", "RPA", "CT", "TSV", "PPB"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 80,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 240,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 90,
+      presetsQuestoes: Object.freeze([10, 20, 40, 80]),
+      resumoRegra: "Prova ANAC PLA: até 80 questões • até 4h00 (240 min)",
+    }),
   },
   {
     sigla: "INV",
@@ -38,6 +82,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Instrução",
     ordem: 5,
     materias: ["DID", "RPA", "MET", "NAV", "TSV"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 20,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 30,
+      nivelamentoQuestoes: 20,
+      nivelamentoTempoMin: 30,
+      presetsQuestoes: Object.freeze([5, 10, 15, 20]),
+      resumoRegra: "Prova ANAC INV: até 20 questões • até 30 min",
+    }),
   },
   {
     sigla: "CMS",
@@ -46,6 +101,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Tripulação de Cabine",
     ordem: 6,
     materias: ["ESS", "LEGA", "PSS", "CGA"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 80,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 120,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 45,
+      presetsQuestoes: Object.freeze([10, 20, 40, 80]),
+      resumoRegra: "Prova ANAC CMS: até 80 questões (4×20) • até 2h00 (120 min)",
+    }),
   },
   {
     sigla: "MMA",
@@ -54,6 +120,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Manutenção",
     ordem: 7,
     materias: ["BAS", "CEL", "GMP", "AVI"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 80,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 120,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 45,
+      presetsQuestoes: Object.freeze([10, 20, 40, 80]),
+      resumoRegra: "Prova ANAC MMA: até 80 questões (4 módulos × 20) • até 2h00 (120 min)",
+    }),
   },
   {
     sigla: "DOV",
@@ -62,6 +139,17 @@ const CARREIRAS = Object.freeze([
     grupo: "Operações",
     ordem: 8,
     materias: ["MET", "NAV", "RPA", "PPB", "TSV"],
+    exame: Object.freeze({
+      minQuestoes: 5,
+      maxQuestoes: 100,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 240,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 72,
+      presetsQuestoes: Object.freeze([10, 20, 30, 50, 100]),
+      resumoRegra: "Prova ANAC DOV: até 100 questões (Mód. 1) • até 4h00 (240 min)",
+    }),
   },
 ]);
 
@@ -206,6 +294,23 @@ function getDefaultCareersForSubject(sigla) {
   return SUBJECT_DEFAULT_CAREERS[sigla] ? [...SUBJECT_DEFAULT_CAREERS[sigla]] : [];
 }
 
+function getExamConfigForCareer(carreira) {
+  const found = CARREIRAS.find((c) => c.sigla === carreira);
+  return found ? found.exame : CARREIRAS[0].exame;
+}
+
+function getRecommendedTimeMinutes(carreira, quantidade) {
+  const cfg = getExamConfigForCareer(carreira);
+  const parsed = Number.parseInt(String(quantidade), 10);
+  const qty = Number.isFinite(parsed)
+    ? Math.min(cfg.maxQuestoes, Math.max(cfg.minQuestoes, parsed))
+    : cfg.padraoQuestoes;
+  return Math.min(
+    cfg.maxTempoMin,
+    Math.max(cfg.minTempoMin, Math.round((qty / cfg.maxQuestoes) * cfg.maxTempoMin))
+  );
+}
+
 module.exports = {
   CARREIRAS,
   MATERIAS,
@@ -216,4 +321,6 @@ module.exports = {
   SUBJECT_DEFAULT_CAREERS,
   getSubjectsForCareer,
   getDefaultCareersForSubject,
+  getExamConfigForCareer,
+  getRecommendedTimeMinutes,
 };

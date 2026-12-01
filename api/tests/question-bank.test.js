@@ -1,10 +1,10 @@
 // api/tests/question-bank.test.js
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { CARREIRAS, MATERIAS, VALID_CAREERS, VALID_SUBJECTS } = require('../src/data/catalog');
+const { CARREIRAS, MATERIAS, VALID_CAREERS, VALID_SUBJECTS, getRecommendedTimeMinutes } = require('../src/data/catalog');
 const { loadQuestionBank } = require('../src/data/questions');
 
-test('catalog defines all 8 ANAC careers and 15 subjects coherently', () => {
+test('catalog defines all 8 ANAC careers, exam rules, and 15 subjects coherently', () => {
   assert.deepEqual(VALID_CAREERS, ['PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV']);
   assert.equal(CARREIRAS.length, 8);
   assert.equal(MATERIAS.length, 15);
@@ -13,6 +13,14 @@ test('catalog defines all 8 ANAC careers and 15 subjects coherently', () => {
     for (const sigla of carreira.materias) {
       assert.equal(VALID_SUBJECTS.includes(sigla), true, `Unknown subject ${sigla} in career ${carreira.sigla}`);
     }
+    const ex = carreira.exame;
+    assert.ok(ex && typeof ex === 'object', `${carreira.sigla} must define exame rules`);
+    assert.ok(ex.minQuestoes >= 1 && ex.minQuestoes <= ex.padraoQuestoes && ex.padraoQuestoes <= ex.maxQuestoes);
+    assert.ok(ex.minTempoMin >= 1 && ex.minTempoMin <= ex.nivelamentoTempoMin && ex.nivelamentoTempoMin <= ex.maxTempoMin);
+    assert.ok(ex.nivelamentoQuestoes >= ex.minQuestoes && ex.nivelamentoQuestoes <= 30);
+    assert.ok(Array.isArray(ex.presetsQuestoes) && ex.presetsQuestoes.length >= 3);
+    const rec = getRecommendedTimeMinutes(carreira.sigla, ex.maxQuestoes);
+    assert.equal(rec, ex.maxTempoMin);
   }
 });
 
@@ -66,8 +74,11 @@ test('question bank has at least 500 unique original authorial questions across 
     assert.ok(count >= 30, `Subject ${subject} must have at least 30 questions, found ${count}`);
   }
 
-  for (const career of VALID_CAREERS) {
-    const count = careerCounts.get(career) || 0;
-    assert.ok(count >= 30, `Career ${career} must have at least 30 accessible questions, found ${count}`);
+  for (const carreira of CARREIRAS) {
+    const count = careerCounts.get(carreira.sigla) || 0;
+    assert.ok(
+      count >= carreira.exame.maxQuestoes,
+      `Career ${carreira.sigla} must have at least ${carreira.exame.maxQuestoes} accessible questions for full exam, found ${count}`
+    );
   }
 });

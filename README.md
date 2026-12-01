@@ -8,14 +8,14 @@ Plataforma web *mobile-first* e independente de estudos, prática comentada e si
 
 - **Propósito educacional:** Preparar candidatos de todas as principais áreas teóricas da aviação civil com foco na **meta de aprovação de 70% (`PASSING_THRESHOLD = 70`) por matéria**, oferecendo diagnóstico inicial (30 questões), simulados personalizados, gabarito comentado com revisão de erros pós-prova e métricas salvas no PostgreSQL.
 - **8 Áreas de Foco (Carreiras) e 15 Matérias:**
-  - `PP` (**Piloto Privado**): `MET`, `NAV`, `RPA`, `CT`, `TSV`
-  - `PC` (**Piloto Comercial**): `MET`, `NAV`, `RPA`, `CT`, `TSV`, `PPB`
-  - `IFR` (**Voo por Instrumentos**): `MET`, `NAV`, `RPA`
-  - `PLA` (**Piloto de Linha Aérea**): `MET`, `NAV`, `RPA`, `CT`, `TSV`, `PPB`
-  - `INV` (**Instrutor de Voo**): `DID`, `RPA`, `MET`, `NAV`, `TSV`
-  - `CMS` (**Comissário de Voo**): `ESS`, `LEGA`, `PSS`, `CGA`
-  - `MMA` (**Mecânico de Manutenção Aeronáutica**): `BAS`, `CEL`, `GMP`, `AVI`
-  - `DOV` (**Despachante Operacional de Voo**): `MET`, `NAV`, `RPA`, `PPB`, `TSV`
+  - `PP` (**Piloto Privado**): `MET`, `NAV`, `RPA`, `CT`, `TSV` — até **100 questões** (5×20) • até **180 min** (3h00)
+  - `PC` (**Piloto Comercial**): `MET`, `NAV`, `RPA`, `CT`, `TSV`, `PPB` — até **100 questões** (5×20) • até **225 min** (3h45)
+  - `IFR` (**Voo por Instrumentos**): `MET`, `NAV`, `RPA` — até **60 questões** (3×20) • até **165 min** (2h45)
+  - `PLA` (**Piloto de Linha Aérea**): `MET`, `NAV`, `RPA`, `CT`, `TSV`, `PPB` — até **80 questões** • até **240 min** (4h00)
+  - `INV` (**Instrutor de Voo**): `DID`, `RPA`, `MET`, `NAV`, `TSV` — até **20 questões** • até **30 min**
+  - `CMS` (**Comissário de Voo**): `ESS`, `LEGA`, `PSS`, `CGA` — até **80 questões** (4×20) • até **120 min** (2h00)
+  - `MMA` (**Mecânico de Manutenção Aeronáutica**): `BAS`, `CEL`, `GMP`, `AVI` — até **80 questões** (4×20) • até **120 min** (2h00)
+  - `DOV` (**Despachante Operacional de Voo**): `MET`, `NAV`, `RPA`, `PPB`, `TSV` — até **100 questões** • até **240 min** (4h00)
 - **Banco inicial autoral (`>= 500` questões — 550 questões em `api/src/data/questions/*.json`):**
   - Todas as 550 questões têm origem **autoral**, foram redigidas originalmente a partir de normas e publicações oficiais públicas isentas de proteção autoral (Lei nº 9.610/1998, Art. 8º, IV: RBACs da ANAC, ICA/MCA/FCA do DECEA, Lei nº 7.565/1986 CBAer, Lei nº 13.475/2017, CENIPA e manuais FAA em domínio público segundo 17 U.S.C. § 105) e carregam `referencia_normativa`. Nenhuma questão real sigilosa de prova ou banco de terceiros é utilizada.
   - O relacionamento `questao_carreiras` (`N:N`) no PostgreSQL permite que questões de matérias em comum (ex.: `MET`, `NAV`, `RPA`, `TSV`, `CT`, `PPB`) sejam compartilhadas entre múltiplas carreiras sem duplicação.
@@ -30,11 +30,11 @@ Plataforma web *mobile-first* e independente de estudos, prática comentada e si
    - Na tela de acesso, o aluno escolhe obrigatoriamente sua área do dia. Todas as questões, matérias, simulados e indicadores passam a refletir apenas as disciplinas da rota escolhida.
    - Após autenticado, a troca rápida na barra lateral (`#careerQuickSelect`) atualiza `usuarios.carreira` via `PATCH /auth/career` e recarrega questões e métricas para a nova área.
 3. **Simulado de Nivelamento Obrigatório (`nivelamento_concluido === false`):**
-   - Contas novas entram no modo travado (`body.leveling-locked`) e iniciam um simulado diagnóstico de 30 questões equilibradas entre as matérias da área selecionada (`GET /simulado?carreira=...`).
+   - Contas novas entram no modo travado (`body.leveling-locked`) e iniciam um simulado diagnóstico equilibrado entre as matérias da área selecionada (`GET /simulado?carreira=...`, padrão de 30 questões com tempo proporcional ou 20 questões / 30 min para `INV`).
 4. **Painel, Métricas & Simulado Personalizado (`#view-dashboard`, `#view-metrics`, `#view-simulado`):**
    - **Painel & Matérias:** prática comentada por matéria da carreira ativa com verificação imediata via `POST /questoes/:codigo/responder`.
    - **Métricas:** histórico unificado da conta e desempenho detalhado nas matérias da carreira ativa (`GET /metricas`).
-   - **Simulado Personalizado:** seleção dinâmica das matérias da área ativa, cronômetro opcional, mapa de prova colapsável e **Gabarito dos Seus Erros** ao final (`POST /simulado/corrigir`).
+   - **Simulado Personalizado:** seleção dinâmica das matérias da área ativa, quantidade de questões e duração do cronômetro configuráveis livremente dentro do mínimo (`5q` / `5 min`) e do teto ANAC de cada carreira (com presets rápidos e cálculo proporcional sugerido), mapa de prova colapsável e **Gabarito dos Seus Erros** ao final (`POST /simulado/corrigir`).
 
 ---
 

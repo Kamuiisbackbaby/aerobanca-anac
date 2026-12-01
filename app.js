@@ -3,14 +3,134 @@
 // ============================================================================
 
 const CAREER_CATALOG = [
-  { code: 'PP', name: 'Piloto Privado', subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV'] },
-  { code: 'PC', name: 'Piloto Comercial', subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV', 'PPB'] },
-  { code: 'IFR', name: 'Voo por Instrumentos', subjects: ['MET', 'NAV', 'RPA'] },
-  { code: 'PLA', name: 'Linha Aérea', subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV', 'PPB'] },
-  { code: 'INV', name: 'Instrutor de Voo', subjects: ['DID', 'RPA', 'MET', 'NAV', 'TSV'] },
-  { code: 'CMS', name: 'Comissário de Voo', subjects: ['ESS', 'LEGA', 'PSS', 'CGA'] },
-  { code: 'MMA', name: 'Mecânico MMA', subjects: ['BAS', 'CEL', 'GMP', 'AVI'] },
-  { code: 'DOV', name: 'Despachante DOV', subjects: ['MET', 'NAV', 'RPA', 'PPB', 'TSV'] }
+  {
+    code: 'PP',
+    name: 'Piloto Privado',
+    subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 100,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 180,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 54,
+      presetsQuestoes: [10, 20, 30, 50, 100],
+      resumoRegra: 'Prova ANAC PP: até 100 questões (5×20) • até 3h00 (180 min)'
+    }
+  },
+  {
+    code: 'PC',
+    name: 'Piloto Comercial',
+    subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV', 'PPB'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 100,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 225,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 68,
+      presetsQuestoes: [10, 20, 30, 50, 100],
+      resumoRegra: 'Prova ANAC PC: até 100 questões (5×20) • até 3h45 (225 min)'
+    }
+  },
+  {
+    code: 'IFR',
+    name: 'Voo por Instrumentos',
+    subjects: ['MET', 'NAV', 'RPA'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 60,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 165,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 83,
+      presetsQuestoes: [10, 20, 30, 60],
+      resumoRegra: 'Prova ANAC IFR: até 60 questões (3×20) • até 2h45 (165 min)'
+    }
+  },
+  {
+    code: 'PLA',
+    name: 'Linha Aérea',
+    subjects: ['MET', 'NAV', 'RPA', 'CT', 'TSV', 'PPB'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 80,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 240,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 90,
+      presetsQuestoes: [10, 20, 40, 80],
+      resumoRegra: 'Prova ANAC PLA: até 80 questões • até 4h00 (240 min)'
+    }
+  },
+  {
+    code: 'INV',
+    name: 'Instrutor de Voo',
+    subjects: ['DID', 'RPA', 'MET', 'NAV', 'TSV'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 20,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 30,
+      nivelamentoQuestoes: 20,
+      nivelamentoTempoMin: 30,
+      presetsQuestoes: [5, 10, 15, 20],
+      resumoRegra: 'Prova ANAC INV: até 20 questões • até 30 min'
+    }
+  },
+  {
+    code: 'CMS',
+    name: 'Comissário de Voo',
+    subjects: ['ESS', 'LEGA', 'PSS', 'CGA'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 80,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 120,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 45,
+      presetsQuestoes: [10, 20, 40, 80],
+      resumoRegra: 'Prova ANAC CMS: até 80 questões (4×20) • até 2h00 (120 min)'
+    }
+  },
+  {
+    code: 'MMA',
+    name: 'Mecânico MMA',
+    subjects: ['BAS', 'CEL', 'GMP', 'AVI'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 80,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 120,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 45,
+      presetsQuestoes: [10, 20, 40, 80],
+      resumoRegra: 'Prova ANAC MMA: até 80 questões (4 módulos × 20) • até 2h00 (120 min)'
+    }
+  },
+  {
+    code: 'DOV',
+    name: 'Despachante DOV',
+    subjects: ['MET', 'NAV', 'RPA', 'PPB', 'TSV'],
+    exam: {
+      minQuestoes: 5,
+      maxQuestoes: 100,
+      padraoQuestoes: 20,
+      minTempoMin: 5,
+      maxTempoMin: 240,
+      nivelamentoQuestoes: 30,
+      nivelamentoTempoMin: 72,
+      presetsQuestoes: [10, 20, 30, 50, 100],
+      resumoRegra: 'Prova ANAC DOV: até 100 questões (Mód. 1) • até 4h00 (240 min)'
+    }
+  }
 ];
 
 const ALL_SUBJECTS = [
@@ -752,6 +872,32 @@ function getActiveCareerSubjects(careerCode = getActiveCareer()) {
   return career.subjects.map((sigla) => getSubjectMeta(sigla)).filter(Boolean);
 }
 
+function getActiveCareerExamConfig(careerCode = getActiveCareer()) {
+  return getCareerMeta(careerCode).exam;
+}
+
+function getRecommendedTimeMinutes(careerCode, count) {
+  const cfg = getActiveCareerExamConfig(careerCode);
+  const parsed = Number.parseInt(String(count), 10);
+  const qty = Number.isFinite(parsed)
+    ? Math.min(cfg.maxQuestoes, Math.max(cfg.minQuestoes, parsed))
+    : cfg.padraoQuestoes;
+  return Math.min(
+    cfg.maxTempoMin,
+    Math.max(cfg.minTempoMin, Math.round((qty / cfg.maxQuestoes) * cfg.maxTempoMin))
+  );
+}
+
+function formatDurationLabel(minutes) {
+  const m = Math.max(0, Math.round(Number(minutes) || 0));
+  if (m >= 60) {
+    const h = Math.floor(m / 60);
+    const rem = String(m % 60).padStart(2, '0');
+    return `${h}h${rem} (${m} min)`;
+  }
+  return `${m} min`;
+}
+
 function esc(value) {
   if (value === null || value === undefined) return '';
   return String(value)
@@ -795,10 +941,14 @@ function isApiEnabled() {
 }
 
 function formatTimer(seconds) {
-  const safe = Math.max(0, Number(seconds) || 0);
-  const mins = String(Math.floor(safe / 60)).padStart(2, '0');
-  const secs = String(safe % 60).padStart(2, '0');
-  return `${mins}:${secs}`;
+  const safe = Math.max(0, Math.floor(Number(seconds) || 0));
+  const hours = Math.floor(safe / 3600);
+  const mins = Math.floor((safe % 3600) / 60);
+  const secs = safe % 60;
+  if (hours > 0) {
+    return `${String(hours).padStart(2, '0')}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+  }
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 }
 
 function formatDatePt(iso) {
@@ -842,6 +992,7 @@ let currentView = 'dashboard';
 
 let examFeedbackEl = null;
 let simuladoConfigFeedbackEl = null;
+let simTimeManuallyEdited = false;
 
 let welcomeSplashTimer = null;
 let welcomeHideTimer = null;
@@ -1275,6 +1426,7 @@ async function enterAuthenticatedApp(user) {
   syncUserChrome();
   closeSubjectPractice();
   renderSimuladoSubjectChecks();
+  renderSimuladoExamConfig({ resetValues: true });
 
   if (isLevelingLocked()) {
     document.body.classList.add('leveling-locked');
@@ -1675,6 +1827,7 @@ function setupNavigationListeners() {
           resetSimuladoToConfig();
           renderSimuladoSubjectChecks();
           await Promise.allSettled([loadQuestionsFromApi(), loadMetricsFromApi()]);
+          renderSimuladoExamConfig({ resetValues: true });
           renderDashboardKPIs();
           renderSubjectsDashboard();
           if (currentView === 'metrics' && metricsData) {
@@ -1717,12 +1870,16 @@ function switchView(viewName) {
   const targetSection = document.getElementById(`view-${targetView}`);
   if (targetSection) targetSection.classList.add('active');
 
+  const levelingCfg = getActiveCareerExamConfig();
   const titles = {
     dashboard: ['Painel & Matérias', 'Visão geral e prática por matéria'],
     metrics: ['Métricas & Evolução', 'Histórico real salvo no PostgreSQL'],
     simulado: isLevelingLocked()
-      ? ['Simulado de Nivelamento', 'Avaliação inicial obrigatória de 30 questões']
-      : ['Simulado Personalizado', 'Treino focado por matérias e quantidade']
+      ? [
+          'Simulado de Nivelamento',
+          `Avaliação inicial obrigatória de ${levelingCfg.nivelamentoQuestoes} questões • ${formatDurationLabel(levelingCfg.nivelamentoTempoMin)}`
+        ]
+      : ['Simulado Personalizado', 'Treino focado por matérias, quantidade e tempo configuráveis']
   };
 
   const titleEl = document.getElementById('pageTitle');
@@ -2395,6 +2552,12 @@ function setExamFeedback(message, tone = 'error') {
 function setupSimuladoListeners() {
   const startCustomBtn = document.getElementById('startCustomSimuladoBtn');
   const startLevelingBtn = document.getElementById('startLevelingBtn');
+  const subjectChecks = document.getElementById('simSubjectChecks');
+  const countInput = document.getElementById('simCountInput');
+  const countPresets = document.getElementById('simCountPresets');
+  const timeInput = document.getElementById('simTimeInput');
+  const timePresets = document.getElementById('simTimePresets');
+  const timerToggle = document.getElementById('simTimerToggle');
   const toggleMapBtn = document.getElementById('toggleExamMapBtn');
   const finishBtn = document.getElementById('finishExamBtn');
   const prevBtn = document.getElementById('prevQuestionBtn');
@@ -2406,6 +2569,68 @@ function setupSimuladoListeners() {
 
   if (startCustomBtn) startCustomBtn.addEventListener('click', startCustomSimulado);
   if (startLevelingBtn) startLevelingBtn.addEventListener('click', () => startLevelingExam({ isMandatory: false }));
+
+  if (subjectChecks) {
+    subjectChecks.addEventListener('change', () => {
+      renderSimuladoExamConfig({ resetValues: false });
+    });
+  }
+
+  if (countInput) {
+    const onCountChange = () => {
+      setSimuladoConfigFeedback('');
+      renderSimuladoExamConfig({ resetValues: false });
+    };
+    countInput.addEventListener('input', onCountChange);
+    countInput.addEventListener('change', onCountChange);
+  }
+
+  if (countPresets) {
+    countPresets.addEventListener('click', (event) => {
+      const btn = event.target && typeof event.target.closest === 'function'
+        ? event.target.closest('[data-count-preset]')
+        : null;
+      if (!btn) return;
+      const val = Number.parseInt(btn.getAttribute('data-count-preset'), 10);
+      if (!Number.isInteger(val)) return;
+      if (countInput) countInput.value = String(val);
+      simTimeManuallyEdited = false;
+      setSimuladoConfigFeedback('');
+      renderSimuladoExamConfig({ resetValues: false });
+    });
+  }
+
+  if (timeInput) {
+    const onTimeEdit = () => {
+      simTimeManuallyEdited = true;
+      setSimuladoConfigFeedback('');
+      renderSimuladoExamConfig({ resetValues: false });
+    };
+    timeInput.addEventListener('input', onTimeEdit);
+    timeInput.addEventListener('change', onTimeEdit);
+  }
+
+  if (timePresets) {
+    timePresets.addEventListener('click', (event) => {
+      const btn = event.target && typeof event.target.closest === 'function'
+        ? event.target.closest('[data-time-preset]')
+        : null;
+      if (!btn || btn.disabled) return;
+      const val = Number.parseInt(btn.getAttribute('data-time-preset'), 10);
+      if (!Number.isInteger(val)) return;
+      if (timeInput) timeInput.value = String(val);
+      simTimeManuallyEdited = true;
+      setSimuladoConfigFeedback('');
+      renderSimuladoExamConfig({ resetValues: false });
+    });
+  }
+
+  if (timerToggle) {
+    timerToggle.addEventListener('change', () => {
+      setSimuladoConfigFeedback('');
+      renderSimuladoExamConfig({ resetValues: false });
+    });
+  }
 
   if (toggleMapBtn) {
     toggleMapBtn.addEventListener('click', () => {
@@ -2524,6 +2749,103 @@ function renderSimuladoSubjectChecks() {
     .join('');
 }
 
+function renderSimuladoExamConfig({ resetValues = false } = {}) {
+  const career = getActiveCareer();
+  const cfg = getActiveCareerExamConfig(career);
+
+  const countInput = document.getElementById('simCountInput');
+  const countPresets = document.getElementById('simCountPresets');
+  const countHelper = document.getElementById('simCountHelper');
+  const timeInput = document.getElementById('simTimeInput');
+  const timePresets = document.getElementById('simTimePresets');
+  const timeHelper = document.getElementById('simTimeHelper');
+  const timerToggle = document.getElementById('simTimerToggle');
+  const ruleInfo = document.getElementById('simCareerRuleInfo');
+  const startLevelingBtn = document.getElementById('startLevelingBtn');
+
+  if (resetValues) {
+    simTimeManuallyEdited = false;
+  }
+
+  const allowedSet = new Set(getActiveCareerSubjects(career).map((s) => s.code));
+  const checkedCodes = Array.from(document.querySelectorAll('input[name="simSubject"]:checked')).map((el) => el.value);
+  const countPoolSubjects = checkedCodes.length > 0 ? new Set(checkedCodes) : allowedSet;
+  const availableCount = questionsDB.filter((q) => countPoolSubjects.has(q.subject)).length;
+
+  if (ruleInfo) {
+    ruleInfo.innerHTML = `<strong>${esc(cfg.resumoRegra)}</strong> <span>• Disponíveis nas matérias marcadas: ${availableCount}q</span>`;
+  }
+
+  if (countInput) {
+    countInput.min = String(cfg.minQuestoes);
+    countInput.max = String(cfg.maxQuestoes);
+    if (resetValues) {
+      countInput.value = String(cfg.padraoQuestoes);
+    }
+  }
+
+  const rawCount = countInput ? Number.parseInt(String(countInput.value || ''), 10) : cfg.padraoQuestoes;
+  const effectiveCount = Number.isFinite(rawCount)
+    ? Math.min(cfg.maxQuestoes, Math.max(cfg.minQuestoes, rawCount))
+    : cfg.padraoQuestoes;
+
+  if (countHelper) {
+    countHelper.textContent = `Mínimo: ${cfg.minQuestoes} • Máximo da área (${career}): ${cfg.maxQuestoes} questões`;
+  }
+
+  if (countPresets) {
+    const presets = Array.isArray(cfg.presetsQuestoes) ? cfg.presetsQuestoes : [cfg.padraoQuestoes];
+    countPresets.innerHTML = presets
+      .map((val) => `
+        <button type="button" class="sim-preset-btn ${rawCount === val ? 'active' : ''}" data-count-preset="${val}">${val}q</button>
+      `)
+      .join('');
+  }
+
+  const recommendedTime = getRecommendedTimeMinutes(career, effectiveCount);
+  const timerEnabled = timerToggle ? Boolean(timerToggle.checked) : true;
+
+  if (timeInput) {
+    timeInput.min = String(cfg.minTempoMin);
+    timeInput.max = String(cfg.maxTempoMin);
+    timeInput.disabled = !timerEnabled;
+    if (resetValues || !simTimeManuallyEdited) {
+      timeInput.value = String(recommendedTime);
+    }
+  }
+
+  const rawTime = timeInput ? Number.parseInt(String(timeInput.value || ''), 10) : recommendedTime;
+
+  if (timeHelper) {
+    timeHelper.textContent = timerEnabled
+      ? `Sugerido p/ ${effectiveCount}q: ${formatDurationLabel(recommendedTime)} • Limite (${career}): ${cfg.minTempoMin} a ${cfg.maxTempoMin} min`
+      : 'Cronômetro desativado para este treino livre.';
+  }
+
+  if (timePresets) {
+    const candidates = [
+      recommendedTime,
+      Math.max(cfg.minTempoMin, Math.round(cfg.maxTempoMin / 2)),
+      cfg.maxTempoMin
+    ].filter((v) => v >= cfg.minTempoMin && v <= cfg.maxTempoMin);
+    const uniqueTimes = [...new Set(candidates)].sort((a, b) => a - b);
+    timePresets.innerHTML = uniqueTimes
+      .map((mins) => `
+        <button
+          type="button"
+          class="sim-preset-btn ${timerEnabled && rawTime === mins ? 'active' : ''}"
+          data-time-preset="${mins}"
+          ${timerEnabled ? '' : 'disabled'}
+        >${esc(formatDurationLabel(mins))}</button>
+      `)
+      .join('');
+  }
+
+  if (startLevelingBtn) {
+    startLevelingBtn.textContent = `Refazer Nivelamento (${cfg.nivelamentoQuestoes}q • ${formatDurationLabel(cfg.nivelamentoTempoMin)})`;
+  }
+}
+
 function resetSimuladoToConfig() {
   stopExamTimer();
   activeExam = null;
@@ -2531,9 +2853,11 @@ function resetSimuladoToConfig() {
   lastExamResult = null;
   lastExamSnapshot = null;
   activeErrorReviewFilter = 'ALL';
+  simTimeManuallyEdited = false;
   setSimuladoConfigFeedback('');
   setExamFeedback('');
   renderSimuladoSubjectChecks();
+  renderSimuladoExamConfig({ resetValues: true });
 
   const configCard = document.getElementById('simuladoConfigCard');
   const activeContainer = document.getElementById('examActiveContainer');
@@ -2559,7 +2883,9 @@ async function startCustomSimulado() {
   if (isLevelingLocked()) return;
   setSimuladoConfigFeedback('');
 
-  const allowedSubjects = getActiveCareerSubjects();
+  const career = getActiveCareer();
+  const cfg = getActiveCareerExamConfig(career);
+  const allowedSubjects = getActiveCareerSubjects(career);
   const checked = Array.from(document.querySelectorAll('input[name="simSubject"]:checked'))
     .map((el) => el.value)
     .filter((v) => allowedSubjects.some((s) => s.code === v) || ALL_SUBJECTS.some((s) => s.code === v));
@@ -2569,12 +2895,35 @@ async function startCustomSimulado() {
     return;
   }
 
-  const countSelect = document.getElementById('simCountSelect');
+  const countInput = document.getElementById('simCountInput');
+  const timeInput = document.getElementById('simTimeInput');
   const timerToggle = document.getElementById('simTimerToggle');
   const startBtn = document.getElementById('startCustomSimuladoBtn');
 
-  const count = Math.min(50, Math.max(5, Number.parseInt(countSelect ? countSelect.value : '15', 10) || 15));
+  const rawCountStr = countInput ? String(countInput.value ?? '').trim() : String(cfg.padraoQuestoes);
+  const count = /^\d+$/.test(rawCountStr) ? Number.parseInt(rawCountStr, 10) : NaN;
+  if (!Number.isInteger(count) || count < cfg.minQuestoes || count > cfg.maxQuestoes) {
+    setSimuladoConfigFeedback(
+      `Quantidade inválida para ${career}. Escolha entre ${cfg.minQuestoes} e ${cfg.maxQuestoes} questões.`,
+      'error'
+    );
+    return;
+  }
+
   const timerEnabled = timerToggle ? Boolean(timerToggle.checked) : true;
+  let timeMin = getRecommendedTimeMinutes(career, count);
+  if (timerEnabled) {
+    const rawTimeStr = timeInput ? String(timeInput.value ?? '').trim() : String(timeMin);
+    const parsedTime = /^\d+$/.test(rawTimeStr) ? Number.parseInt(rawTimeStr, 10) : NaN;
+    if (!Number.isInteger(parsedTime) || parsedTime < cfg.minTempoMin || parsedTime > cfg.maxTempoMin) {
+      setSimuladoConfigFeedback(
+        `Tempo inválido para ${career}. Escolha entre ${cfg.minTempoMin} e ${cfg.maxTempoMin} minutos.`,
+        'error'
+      );
+      return;
+    }
+    timeMin = parsedTime;
+  }
 
   if (startBtn) {
     startBtn.disabled = true;
@@ -2609,6 +2958,8 @@ async function startCustomSimulado() {
     tipo: 'personalizado',
     questions,
     timerEnabled,
+    timerSeconds: timeMin * 60,
+    tempoLimiteMin: timerEnabled ? timeMin : null,
     isMandatory: false
   });
 }
@@ -2616,6 +2967,8 @@ async function startCustomSimulado() {
 async function startLevelingExam({ isMandatory = false } = {}) {
   setSimuladoConfigFeedback('');
   const career = getActiveCareer();
+  const cfg = getActiveCareerExamConfig(career);
+  const targetCount = cfg.nivelamentoQuestoes || 30;
   const careerCodes = new Set(getActiveCareerSubjects(career).map((s) => s.code));
 
   let questions = [];
@@ -2626,30 +2979,33 @@ async function startLevelingExam({ isMandatory = false } = {}) {
         handleUnauthorized: false
       });
       if (Array.isArray(fetched) && fetched.length > 0) {
-        questions = fetched.slice(0, 30);
+        questions = fetched.slice(0, targetCount);
       }
     }
   } catch {
     // Fallback para banco local de questões
   }
 
-  if (questions.length < 30) {
+  if (questions.length < targetCount) {
     const seen = new Set(questions.map((q) => q.id));
     const careerMatches = INITIAL_QUESTIONS.filter((q) => !seen.has(q.id) && careerCodes.has(q.subject));
     const others = INITIAL_QUESTIONS.filter((q) => !seen.has(q.id) && !careerCodes.has(q.subject));
-    questions = [...questions, ...careerMatches, ...others].slice(0, 30);
+    questions = [...questions, ...careerMatches, ...others].slice(0, targetCount);
   }
 
   beginExam({
     tipo: 'nivelamento',
     questions,
     timerEnabled: true,
+    timerSeconds: (cfg.nivelamentoTempoMin || 54) * 60,
+    tempoLimiteMin: cfg.nivelamentoTempoMin || 54,
     isMandatory
   });
 }
 
-function beginExam({ tipo, questions, timerEnabled, isMandatory }) {
+function beginExam({ tipo, questions, timerEnabled, timerSeconds, tempoLimiteMin = null, isMandatory }) {
   stopExamTimer();
+  const defaultSeconds = getRecommendedTimeMinutes(getActiveCareer(), questions.length) * 60;
   activeExam = {
     tipo,
     questions,
@@ -2657,7 +3013,8 @@ function beginExam({ tipo, questions, timerEnabled, isMandatory }) {
     answers: {},
     flagged: {},
     timerEnabled: Boolean(timerEnabled),
-    timerSeconds: questions.length * 90,
+    timerSeconds: Number.isFinite(timerSeconds) && timerSeconds > 0 ? timerSeconds : defaultSeconds,
+    tempoLimiteMin: Number.isInteger(tempoLimiteMin) ? tempoLimiteMin : null,
     isMandatory: Boolean(isMandatory),
     submitting: false
   };
@@ -2867,13 +3224,17 @@ async function submitActiveExam() {
   }
 
   try {
+    const submitBody = {
+      respostas,
+      questoes,
+      tipo: examTipo
+    };
+    if (activeExam.tempoLimiteMin !== null) {
+      submitBody.tempo_limite_min = activeExam.tempoLimiteMin;
+    }
     const result = await apiFetch('/simulado/corrigir', {
       method: 'POST',
-      body: JSON.stringify({
-        respostas,
-        questoes,
-        tipo: examTipo
-      })
+      body: JSON.stringify(submitBody)
     });
 
     stopExamTimer();
@@ -3276,6 +3637,10 @@ window.switchView = switchView;
 window.isLevelingLocked = isLevelingLocked;
 window.renderSubjectsDashboard = renderSubjectsDashboard;
 window.renderSimuladoSubjectChecks = renderSimuladoSubjectChecks;
+window.renderSimuladoExamConfig = renderSimuladoExamConfig;
+window.getActiveCareerExamConfig = getActiveCareerExamConfig;
+window.getRecommendedTimeMinutes = getRecommendedTimeMinutes;
+window.formatTimer = formatTimer;
 window.openSubjectPractice = openSubjectPractice;
 window.answerPracticeQuestion = answerPracticeQuestion;
 window.loadAndRenderMetrics = loadAndRenderMetrics;
