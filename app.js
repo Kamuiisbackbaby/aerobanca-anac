@@ -1139,7 +1139,10 @@ function resetSessionState() {
   if (nameEl) nameEl.textContent = 'Aluno';
   if (emailEl) emailEl.textContent = '—';
   if (careerSelect) careerSelect.value = 'PP';
-  if (badgeEl) badgeEl.textContent = 'PP';
+  if (badgeEl) {
+    badgeEl.textContent = 'PP';
+    badgeEl.title = getCareerDisplayName('PP');
+  }
 
   renderDashboardKPIs();
 }
@@ -1222,22 +1225,32 @@ async function bootstrapApp() {
   setupMetricsListeners();
   setupSimuladoListeners();
 
-  const token = getUserToken();
-  if (!token) {
-    showAuthScreen('');
-    return;
-  }
-
+  showLoadingOverlay('Recarregando sistema');
+  const startedAt = Date.now();
   try {
-    const data = await apiFetch('/auth/me');
-    if (data && data.user) {
-      await enterAuthenticatedApp(data.user);
-    } else {
-      handleSessionExpired('');
+    const token = getUserToken();
+    if (!token) {
+      showAuthScreen('');
+      return;
     }
-  } catch (err) {
-    if (err && err.status === 401) return;
-    showAuthScreen('Não foi possível validar sua sessão. Entre novamente.', 'error');
+
+    try {
+      const data = await apiFetch('/auth/me');
+      if (data && data.user) {
+        await enterAuthenticatedApp(data.user);
+      } else {
+        handleSessionExpired('');
+      }
+    } catch (err) {
+      if (err && err.status === 401) return;
+      showAuthScreen('Não foi possível validar sua sessão. Entre novamente.', 'error');
+    }
+  } finally {
+    const elapsed = Date.now() - startedAt;
+    if (elapsed < 450) {
+      await new Promise((resolve) => setTimeout(resolve, 450 - elapsed));
+    }
+    hideCareerLoading();
   }
 }
 
@@ -1459,8 +1472,12 @@ function syncUserChrome() {
 
   if (nameEl) nameEl.textContent = currentUser.nome || 'Aluno';
   if (emailEl) emailEl.textContent = currentUser.email || '—';
-  if (careerSelect) careerSelect.value = currentUser.carreira || 'PP';
-  if (badgeEl) badgeEl.textContent = currentUser.carreira || 'PP';
+  const activeCareer = currentUser.carreira || 'PP';
+  if (careerSelect) careerSelect.value = activeCareer;
+  if (badgeEl) {
+    badgeEl.textContent = activeCareer;
+    badgeEl.title = getCareerDisplayName(activeCareer);
+  }
 }
 
 async function logoutUser() {
@@ -1815,6 +1832,8 @@ function setupNavigationListeners() {
       if (!VALID_CAREERS.includes(nextCareer) || nextCareer === currentUser.carreira) return;
 
       careerSelect.disabled = true;
+      showCareerLoading(nextCareer);
+      const startedAt = Date.now();
       try {
         const res = await apiFetch('/auth/career', {
           method: 'PATCH',
@@ -1837,6 +1856,11 @@ function setupNavigationListeners() {
       } catch {
         if (currentUser) careerSelect.value = currentUser.carreira;
       } finally {
+        const elapsed = Date.now() - startedAt;
+        if (elapsed < 450) {
+          await new Promise((resolve) => setTimeout(resolve, 450 - elapsed));
+        }
+        hideCareerLoading();
         careerSelect.disabled = false;
       }
     });
@@ -1844,6 +1868,33 @@ function setupNavigationListeners() {
 
   if (logoutBtn) logoutBtn.addEventListener('click', logoutUser);
   if (topbarLogoutBtn) topbarLogoutBtn.addEventListener('click', logoutUser);
+}
+
+function getCareerDisplayName(careerCode) {
+  const careerInfo = CAREER_CATALOG.find((c) => c.code === careerCode);
+  return careerInfo ? `${careerInfo.name} (${careerInfo.code})` : careerCode;
+}
+
+function showLoadingOverlay(message) {
+  const overlay = document.getElementById('careerLoadingOverlay');
+  const textEl = document.getElementById('careerLoadingText');
+  if (textEl) {
+    textEl.textContent = message;
+  }
+  if (overlay) {
+    overlay.classList.remove('hidden');
+  }
+}
+
+function showCareerLoading(careerCode) {
+  showLoadingOverlay(`Carregando ${getCareerDisplayName(careerCode)}...`);
+}
+
+function hideCareerLoading() {
+  const overlay = document.getElementById('careerLoadingOverlay');
+  if (overlay) {
+    overlay.classList.add('hidden');
+  }
 }
 
 function switchView(viewName) {
@@ -1873,13 +1924,13 @@ function switchView(viewName) {
   const levelingCfg = getActiveCareerExamConfig();
   const titles = {
     dashboard: ['Painel & Matérias', 'Visão geral e prática por matéria'],
-    metrics: ['Métricas & Evolução', 'Histórico real salvo no PostgreSQL'],
+    metrics: ['Métricas & Evolução', ''],
     simulado: isLevelingLocked()
       ? [
           'Simulado de Nivelamento',
           `Avaliação inicial obrigatória de ${levelingCfg.nivelamentoQuestoes} questões • ${formatDurationLabel(levelingCfg.nivelamentoTempoMin)}`
         ]
-      : ['Simulado Personalizado', 'Treino focado por matérias, quantidade e tempo configuráveis']
+      : ['Simulado Personalizado', '']
   };
 
   const titleEl = document.getElementById('pageTitle');
@@ -2336,7 +2387,7 @@ async function loadAndRenderMetrics(forceReload = true) {
   if (metricsData) {
     renderMetricsView(metricsData);
   } else {
-    container.innerHTML = '<div class="card-panel"><p class="section-desc">Carregando métricas do PostgreSQL...</p></div>';
+    container.innerHTML = '<div class="card-panel"><p class="section-desc">Carregando suas métricas...</p></div>';
   }
 
   if (!metricsData || forceReload) {
@@ -2760,20 +2811,10 @@ function renderSimuladoExamConfig({ resetValues = false } = {}) {
   const timePresets = document.getElementById('simTimePresets');
   const timeHelper = document.getElementById('simTimeHelper');
   const timerToggle = document.getElementById('simTimerToggle');
-  const ruleInfo = document.getElementById('simCareerRuleInfo');
   const startLevelingBtn = document.getElementById('startLevelingBtn');
 
   if (resetValues) {
     simTimeManuallyEdited = false;
-  }
-
-  const allowedSet = new Set(getActiveCareerSubjects(career).map((s) => s.code));
-  const checkedCodes = Array.from(document.querySelectorAll('input[name="simSubject"]:checked')).map((el) => el.value);
-  const countPoolSubjects = checkedCodes.length > 0 ? new Set(checkedCodes) : allowedSet;
-  const availableCount = questionsDB.filter((q) => countPoolSubjects.has(q.subject)).length;
-
-  if (ruleInfo) {
-    ruleInfo.innerHTML = `<strong>${esc(cfg.resumoRegra)}</strong> <span>• Disponíveis nas matérias marcadas: ${availableCount}q</span>`;
   }
 
   if (countInput) {

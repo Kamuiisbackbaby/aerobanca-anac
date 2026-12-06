@@ -199,6 +199,8 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('div', 'welcomeSplash', ['welcome-splash', 'hidden']);
   reg('h2', 'welcomeSplashTitle', ['welcome-splash-title']);
   reg('p', 'welcomeSplashSub', ['welcome-splash-sub']);
+  reg('div', 'careerLoadingOverlay', ['career-loading-overlay', 'hidden']);
+  reg('p', 'careerLoadingText', ['career-loading-text']);
 
   const appShell = reg('div', 'appShell', ['app-layout', 'hidden']);
   reg('div', 'sidebarBackdrop', ['sidebar-backdrop']);
@@ -476,7 +478,6 @@ test('index.html, admin.html, config.js, and vercel.json implement preparatory U
     'metricsContent',
     'refreshMetricsBtn',
     'simuladoConfigCard',
-    'simCareerRuleInfo',
     'simSubjectChecks',
     'simCountInput',
     'simCountPresets',
@@ -606,7 +607,11 @@ test('app.js implements required API endpoints, 8 careers, XSS escaping, and rem
 
 test('runtime: bootstrap without token shows authScreen and blocks submit without career selection', async () => {
   const env = buildDomHarness();
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
 
   assert.equal(env.authScreen.classList.contains('hidden'), false);
   assert.equal(env.appShell.classList.contains('hidden'), true);
@@ -705,7 +710,11 @@ test('runtime: login with nivelamento_concluido=false enforces mandatory levelin
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
   await env.careerBtns[0].click(); // PP
   env.byId.get('authEmailInput').value = 'carlos@anac.br';
   env.byId.get('authPasswordInput').value = 'Senha123';
@@ -756,7 +765,11 @@ test('runtime: login with nivelamento_concluido=false enforces mandatory levelin
 
 test('runtime: desktop sidebar collapse persists in localStorage cleanly without hidden admin', async () => {
   const env = buildDomHarness({ innerWidth: 1280 });
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
 
   // Desktop sidebar collapse toggle
   await env.byId.get('toggleSidebarBtn').click();
@@ -973,7 +986,11 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
   assert.equal(env.authScreen.classList.contains('hidden'), true);
   assert.equal(env.appShell.classList.contains('hidden'), false);
   assert.equal(env.byId.get('kpiOverallPct').textContent, '75%');
@@ -1030,8 +1047,13 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
 
   // Career quick switch to CMS and MMA dynamically updates subjects, KPIs, and checkboxes
   env.byId.get('careerQuickSelect').value = 'CMS';
-  await env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
+  const switchPromise = env.byId.get('careerQuickSelect').dispatchEvent({ type: 'change' });
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.match(env.byId.get('careerLoadingText').textContent, /CMS/);
+  await switchPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
   assert.equal(env.byId.get('topbarCareerBadge').textContent, 'CMS');
+  assert.equal(env.byId.get('topbarCareerBadge').title, 'Comissário de Voo (CMS)');
   assert.equal(env.byId.get('kpiPassedSubjects').textContent, '0 / 4');
   assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('ESS'), true);
   assert.equal(env.byId.get('subjectsGrid').innerHTML.includes('LEGA'), true);
@@ -1236,7 +1258,11 @@ test('runtime: welcome splash greets by time of day on login and celebrates on r
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
 
   assert.equal(env.window.getWelcomeGreeting('login', 8), 'Bom dia, seja bem vindo');
   assert.equal(env.window.getWelcomeGreeting('login', 14), 'Boa tarde, seja bem vindo');
@@ -1311,7 +1337,11 @@ test('runtime: LGPD modals allow reading privacy policy, rectifying profile, exp
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
 
   // Open privacy modal from account modal
   await env.byId.get('openAccountPrivacyBtn').click();
@@ -1472,7 +1502,11 @@ test('runtime: post-exam error review renders escaped errors, subject filters, a
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
   await env.navButtons[2].click();
   await env.byId.get('startCustomSimuladoBtn').click();
 
@@ -1611,7 +1645,11 @@ test('runtime: career-adapted question and timer limits, proportional calculatio
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
 
   // Check formatTimer (>= 3600s displays HH:MM:SS; < 3600s displays MM:SS)
   assert.equal(env.window.formatTimer(5400), '01:30:00');
@@ -1716,7 +1754,11 @@ test('runtime: INV mandatory leveling enforces 20 questions and 30:00 timer', as
     },
   });
 
-  await env.boot();
+  const bootPromise = env.boot();
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), false);
+  assert.equal(env.byId.get('careerLoadingText').textContent, 'Recarregando sistema');
+  await bootPromise;
+  assert.equal(env.byId.get('careerLoadingOverlay').classList.contains('hidden'), true);
   await env.careerBtns[4].click(); // INV
   env.byId.get('authEmailInput').value = 'inva@anac.br';
   env.byId.get('authPasswordInput').value = 'Senha123';

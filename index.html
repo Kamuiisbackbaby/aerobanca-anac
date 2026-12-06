@@ -144,6 +144,22 @@
     </div>
   </div>
 
+  <!-- Career Switch Loading Overlay -->
+  <div class="career-loading-overlay hidden" id="careerLoadingOverlay" role="status" aria-live="polite" aria-atomic="true">
+    <div class="career-loading-card">
+      <div class="career-loading-logo" aria-hidden="true">
+        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+          <rect width="64" height="64" rx="16" fill="#07132c"/>
+          <path d="M13 38 A19 19 0 0 1 51 38" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+          <path d="M12 42 H20 M44 42 H52" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.8"/>
+          <path d="M32 13 L17 46 L32 38.5 Z" fill="#ffffff"/>
+          <path d="M32 13 L47 46 L32 38.5 Z" fill="#38bdf8"/>
+        </svg>
+      </div>
+      <p class="career-loading-text" id="careerLoadingText">Alterando área de foco...</p>
+    </div>
+  </div>
+
   <!-- Authenticated Application Shell -->
   <div class="app-layout hidden" id="appShell">
     <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
@@ -231,7 +247,7 @@
           </div>
         </div>
         <div class="topbar-right">
-          <span class="career-pill" id="topbarCareerBadge">PP</span>
+          <span class="career-pill" id="topbarCareerBadge" title="Piloto Privado (PP)">PP</span>
           <button type="button" class="btn btn-secondary btn-sm topbar-logout-btn" id="topbarLogoutBtn">Sair</button>
         </div>
       </header>
@@ -293,11 +309,7 @@
 
       <!-- MODULE 2: MÉTRICAS -->
       <main class="view-section" id="view-metrics">
-        <div class="section-header">
-          <div>
-            <h2>Métricas &amp; Evolução</h2>
-            <p class="section-desc">Histórico real salvo no PostgreSQL.</p>
-          </div>
+        <div class="section-header" style="justify-content: flex-end;">
           <button type="button" class="btn btn-secondary btn-sm" id="refreshMetricsBtn">Atualizar</button>
         </div>
 
@@ -309,13 +321,6 @@
       <!-- MODULE 3: SIMULADO PERSONALIZADO & NIVELAMENTO -->
       <main class="view-section" id="view-simulado">
         <section class="card-panel simulado-config-card" id="simuladoConfigCard">
-          <div class="panel-header">
-            <h2>Simulado Personalizado</h2>
-            <p>Adapte matérias, quantidade de questões e tempo dentro dos limites da sua área na ANAC.</p>
-          </div>
-
-          <div class="sim-career-rule-info" id="simCareerRuleInfo" role="note"></div>
-
           <div class="sim-config-group">
             <span class="field-label">Matérias incluídas</span>
             <div class="sim-subject-checks" id="simSubjectChecks">
@@ -457,7 +462,7 @@
         </section>
         <section class="lgpd-doc-block">
           <h4>4. Armazenamento Local e Infraestrutura</h4>
-          <p>Utilizamos apenas armazenamento estritamente necessário no navegador (<code>sessionStorage</code> para sessão ativa e <code>localStorage</code> para preferência de barra lateral e cache local de questões), sem cookies de publicidade ou rastreamento de terceiros. A hospedagem da aplicação e do banco de dados utiliza serviços em nuvem (Vercel e Railway), o que pode envolver transferência internacional de dados conforme os termos e políticas de privacidade desses provedores (Art. 33 da LGPD).</p>
+          <p>Utilizamos apenas armazenamento estritamente necessário no navegador (<code>sessionStorage</code> para sessão ativa e <code>localStorage</code> para preferência de barra lateral e cache local de questões), sem cookies de publicidade ou rastreamento de terceiros. A hospedagem da aplicação e dos seus dados utiliza serviços em nuvem (Vercel e Railway), o que pode envolver transferência internacional de dados conforme os termos e políticas de privacidade desses provedores (Art. 33 da LGPD).</p>
         </section>
         <section class="lgpd-doc-block">
           <h4>5. Retenção e Seus Direitos (Art. 18)</h4>
