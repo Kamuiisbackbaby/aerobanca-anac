@@ -101,15 +101,39 @@ CREATE TABLE IF NOT EXISTS usuarios (
   token_version         INTEGER NOT NULL DEFAULT 1,
   privacidade_aceita_em TIMESTAMPTZ,
   privacidade_versao    VARCHAR(20),
+  pago_em               TIMESTAMPTZ,
+  acesso_ate            TIMESTAMPTZ,
   ultimo_acesso_em      TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   criado_em             TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS token_version INTEGER NOT NULL DEFAULT 1;
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS privacidade_aceita_em TIMESTAMPTZ;
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS privacidade_versao VARCHAR(20);
+ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS pago_em TIMESTAMPTZ;
+ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS acesso_ate TIMESTAMPTZ;
 ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS ultimo_acesso_em TIMESTAMPTZ NOT NULL DEFAULT NOW();
 ALTER TABLE usuarios DROP CONSTRAINT IF EXISTS usuarios_carreira_check;
 ALTER TABLE usuarios ADD CONSTRAINT usuarios_carreira_check CHECK (carreira IN ('PP', 'PC', 'IFR', 'PLA', 'INV', 'CMS', 'MMA', 'DOV'));
+CREATE OR REPLACE FUNCTION fn_usuarios_calcula_acesso_ate()
+RETURNS TRIGGER AS $$
+BEGIN
+  IF NEW.pago_em IS NOT NULL THEN
+    IF TG_OP = 'INSERT' AND NEW.acesso_ate IS NULL THEN
+      NEW.acesso_ate := NEW.pago_em + INTERVAL '30 days';
+    ELSIF TG_OP = 'UPDATE'
+      AND NEW.pago_em IS DISTINCT FROM OLD.pago_em
+      AND NEW.acesso_ate IS NOT DISTINCT FROM OLD.acesso_ate THEN
+      NEW.acesso_ate := NEW.pago_em + INTERVAL '30 days';
+    END IF;
+  END IF;
+  RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+DROP TRIGGER IF EXISTS trg_usuarios_calcula_acesso_ate ON usuarios;
+CREATE TRIGGER trg_usuarios_calcula_acesso_ate
+  BEFORE INSERT OR UPDATE ON usuarios
+  FOR EACH ROW
+  EXECUTE FUNCTION fn_usuarios_calcula_acesso_ate();
 CREATE TABLE IF NOT EXISTS tentativas_simulado (
   id                SERIAL PRIMARY KEY,
   usuario_id        INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,

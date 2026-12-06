@@ -62,3 +62,10 @@ test('init runs SCHEMA and idempotently syncs 8 carreiras, 15 materias, >=500 qu
   assert.ok(insertedQuestionCodes.size >= 500, `Expected >= 500 seeded questions, got ${insertedQuestionCodes.size}`);
   assert.ok(insertedCareerLinks.size > insertedQuestionCodes.size, 'Expected N:N career sharing links > question count');
 });
+
+test('SCHEMA defines pago_em, acesso_ate and trg_usuarios_calcula_acesso_ate on usuarios', () => {
+  assert.match(SCHEMA, /ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS pago_em TIMESTAMPTZ/i);
+  assert.match(SCHEMA, /ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS acesso_ate TIMESTAMPTZ/i);
+  assert.match(SCHEMA, /CREATE OR REPLACE FUNCTION fn_usuarios_calcula_acesso_ate/i);
+  assert.match(SCHEMA, /CREATE TRIGGER trg_usuarios_calcula_acesso_ate/i);
+});
