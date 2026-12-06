@@ -366,13 +366,13 @@ function createMockPool() {
       }
 
       // Select user with senha_hash by email
-      if (/^SELECT id, nome, email, senha_hash, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em FROM usuarios WHERE email = \$1$/i.test(sql)) {
+      if (/^SELECT id, nome, email, senha_hash, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate FROM usuarios WHERE email = \$1$/i.test(sql)) {
         const user = state.usuarios.find((u) => u.email === params[0]);
         return { rows: user ? [{ ...user }] : [] };
       }
 
       // Select user by id (requireAuth)
-      if (/^SELECT id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em FROM usuarios WHERE id = \$1$/i.test(sql)) {
+      if (/^SELECT id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate FROM usuarios WHERE id = \$1$/i.test(sql)) {
         const user = state.usuarios.find((u) => u.id === params[0]);
         if (!user) return { rows: [] };
         return { rows: [{ ...user }] };
@@ -413,6 +413,8 @@ function createMockPool() {
           token_version: 1,
           privacidade_aceita_em: now,
           privacidade_versao,
+          pago_em: null,
+          acesso_ate: null,
           ultimo_acesso_em: now,
           criado_em: now,
         };
@@ -573,7 +575,7 @@ function buildAll30Answers(questoes, overrides = {}) {
 }
 
 test('health, catalog, public routes, career filtering, N:N question sharing, CORS, and admin CRUD', async (t) => {
-  const { api } = await startServer(t);
+  const { api, pool } = await startServer(t);
 
   const health = await api('/health');
   assert.equal(health.status, 200);
@@ -600,7 +602,17 @@ test('health, catalog, public routes, career filtering, N:N question sharing, CO
   assert.match(corsPreflight.headers.get('access-control-allow-methods') || '', /PATCH/);
   assert.match(corsPreflight.headers.get('access-control-allow-headers') || '', /Authorization/i);
 
-  const list = await api('/questoes?materia=MET');
+  const qAuth = await api('/auth/register', {
+    method: 'POST',
+    body: { nome: 'Leitor Ativo', email: 'leitor@anac.br', senha: 'Senha123', carreira: 'PP', aceite_privacidade: true },
+  });
+  pool.state.usuarios.find((u) => u.email === 'leitor@anac.br').acesso_ate = new Date(Date.now() + 30 * 86400000);
+  const qToken = qAuth.body.token;
+
+  const unauthQuestoes = await api('/questoes?materia=MET');
+  assert.equal(unauthQuestoes.status, 401);
+
+  const list = await api('/questoes?materia=MET', { token: qToken });
   assert.equal(list.status, 200);
   assert.ok(list.body.length >= 30);
   for (const q of list.body) {
@@ -612,24 +624,24 @@ test('health, catalog, public routes, career filtering, N:N question sharing, CO
   }
 
   // Career filtering + shared subject verification
-  const cmsList = await api('/questoes?carreira=CMS');
+  const cmsList = await api('/questoes?carreira=CMS', { token: qToken });
   assert.equal(cmsList.status, 200);
   assert.ok(cmsList.body.length >= 100);
   assert.equal(cmsList.body.every((q) => ['ESS', 'LEGA', 'PSS', 'CGA'].includes(q.subject)), true);
 
-  const mmaList = await api('/questoes?carreira=MMA');
+  const mmaList = await api('/questoes?carreira=MMA', { token: qToken });
   assert.equal(mmaList.status, 200);
   assert.ok(mmaList.body.length >= 100);
   assert.equal(mmaList.body.every((q) => ['BAS', 'CEL', 'GMP', 'AVI'].includes(q.subject)), true);
 
-  const dovMet = await api('/questoes?carreira=DOV&materia=MET');
-  const ppMet = await api('/questoes?carreira=PP&materia=MET');
+  const dovMet = await api('/questoes?carreira=DOV&materia=MET', { token: qToken });
+  const ppMet = await api('/questoes?carreira=PP&materia=MET', { token: qToken });
   assert.equal(dovMet.status, 200);
   assert.equal(ppMet.status, 200);
   assert.ok(dovMet.body.some((q) => q.id === 'MET-01'));
   assert.ok(ppMet.body.some((q) => q.id === 'MET-01'));
 
-  const badCareerQuery = await api('/questoes?carreira=INVALID');
+  const badCareerQuery = await api('/questoes?carreira=INVALID', { token: qToken });
   assert.equal(badCareerQuery.status, 400);
 
   for (const [career, expectedCount] of [['PP', 30], ['CMS', 30], ['MMA', 30], ['INV', 20]]) {
@@ -937,11 +949,12 @@ test('protected routes reject missing, malformed, tampered, and expired Bearer t
 });
 
 test('GET /simulado/personalizado scopes by user career and POST /questoes/:codigo/responder validates answers', async (t) => {
-  const { api } = await startServer(t);
+  const { api, pool } = await startServer(t);
   const reg = await api('/auth/register', {
     method: 'POST',
     body: { nome: 'Aluno', email: 'aluno@anac.br', senha: 'Senha123', carreira: 'PP', aceite_privacidade: true },
   });
+  pool.state.usuarios[0].acesso_ate = new Date(Date.now() + 30 * 86400000);
   const token = reg.body.token;
 
   const defaultCustom = await api('/simulado/personalizado', { token });
@@ -961,6 +974,7 @@ test('GET /simulado/personalizado scopes by user career and POST /questoes/:codi
     method: 'POST',
     body: { nome: 'Instrutor', email: 'inv@anac.br', senha: 'Senha123', carreira: 'INV', aceite_privacidade: true },
   });
+  pool.state.usuarios[1].acesso_ate = new Date(Date.now() + 30 * 86400000);
   const invToken = invReg.body.token;
   const invClamped = await api('/simulado/personalizado?quantidade=50', { token: invToken });
   assert.equal(invClamped.status, 200);
@@ -1058,6 +1072,7 @@ test('POST /simulado/corrigir enforces nivelamento integrity and counts blank pe
     method: 'POST',
     body: { nome: 'Cadete', email: 'cadete@anac.br', senha: 'Senha123', carreira: 'PP', aceite_privacidade: true },
   });
+  pool.state.usuarios[0].acesso_ate = new Date(Date.now() + 30 * 86400000);
   const token = reg.body.token;
   const all30 = getBalancedPP30(pool);
   const all30Codes = all30.map((q) => q.codigo);
@@ -1159,12 +1174,14 @@ test('GET /metricas scopes porMateria by career, keeps unified historico, and ca
     method: 'POST',
     body: { nome: 'Piloto A', email: 'a@anac.br', senha: 'Senha123', carreira: 'PP', aceite_privacidade: true },
   });
+  pool.state.usuarios[0].acesso_ate = new Date(Date.now() + 30 * 86400000);
   const tokenA = userAReg.body.token;
 
   const userBReg = await api('/auth/register', {
     method: 'POST',
     body: { nome: 'Comissario B', email: 'b@anac.br', senha: 'Senha123', carreira: 'CMS', aceite_privacidade: true },
   });
+  pool.state.usuarios[1].acesso_ate = new Date(Date.now() + 30 * 86400000);
   const tokenB = userBReg.body.token;
 
   const emptyMetrics = await api('/metricas', { token: tokenA });
@@ -1275,6 +1292,7 @@ test('LGPD Art. 18 rights: profile rectification, password change, export, serve
     },
   });
   assert.equal(reg.status, 201);
+  pool.state.usuarios[0].acesso_ate = new Date(Date.now() + 30 * 86400000);
   let token = reg.body.token;
 
   await api('/simulado/corrigir', {
@@ -1360,12 +1378,13 @@ test('LGPD Art. 18 rights: profile rectification, password change, export, serve
 });
 
 test('POST /simulado/corrigir returns ordered gabaritoErros with user choices, blank nulls, and commentary', async (t) => {
-  const { api } = await startServer(t);
+  const { api, pool } = await startServer(t);
   const reg = await api('/auth/register', {
     method: 'POST',
     body: { nome: 'Gabarito Tester', email: 'gabarito@anac.br', senha: 'Senha123', carreira: 'PP', aceite_privacidade: true },
   });
   assert.equal(reg.status, 201);
+  pool.state.usuarios[0].acesso_ate = new Date(Date.now() + 30 * 86400000);
   const token = reg.body.token;
 
   const resWithErrors = await api('/simulado/corrigir', {
@@ -1427,4 +1446,87 @@ test('POST /simulado/corrigir returns ordered gabaritoErros with user choices, b
   assert.equal(resPerfect.body.total_acertos, 3);
   assert.equal(resPerfect.body.percentual, 100);
   assert.deepEqual(resPerfect.body.gabaritoErros, []);
+});
+
+test('monthly access gating: allows leveling exam and metrics without payment, blocks paid routes with 402 until active', async (t) => {
+  const { api, pool } = await startServer(t);
+
+  const reg = await api('/auth/register', {
+    method: 'POST',
+    body: { nome: 'Aluno Novo', email: 'novo@aerobanca.test', senha: 'password123', carreira: 'PP', aceite_privacidade: true },
+  });
+  assert.equal(reg.status, 201, JSON.stringify(reg.body));
+  assert.equal(reg.body.user.acesso_ativo, false);
+  assert.equal(reg.body.user.dias_restantes, null);
+  const token = reg.body.token;
+
+  // Unpaid user can still fetch leveling exam, submit leveling exam, and view metrics
+  const sim = await api('/simulado?carreira=PP');
+  assert.equal(sim.status, 200);
+  assert.equal(sim.body.length, 30);
+
+  const levelingAnswers = {};
+  for (const q of sim.body) levelingAnswers[q.id] = 0;
+  const corrLeveling = await api('/simulado/corrigir', {
+    method: 'POST',
+    token,
+    body: {
+      tipo: 'nivelamento',
+      questoes: sim.body.map((q) => q.id),
+      respostas: levelingAnswers,
+    },
+  });
+  assert.equal(corrLeveling.status, 200);
+
+  const metrics = await api('/metricas', { token });
+  assert.equal(metrics.status, 200);
+
+  // Unpaid user is blocked on paid routes with HTTP 402
+  const blockedQuestoes = await api('/questoes?materia=MET', { token });
+  assert.equal(blockedQuestoes.status, 402);
+  assert.equal(blockedQuestoes.body.codigo, 'PAGAMENTO_PENDENTE_OU_EXPIRADO');
+  assert.equal(blockedQuestoes.body.erro, 'Espere seu pagamento ser validado em até 24 horas.');
+  assert.equal(blockedQuestoes.body.valor_mensal, '16,90');
+
+  const blockedCustom = await api('/simulado/personalizado?materias=MET&quantidade=5', { token });
+  assert.equal(blockedCustom.status, 402);
+
+  const blockedAnswer = await api('/questoes/MET-01/responder', {
+    method: 'POST',
+    token,
+    body: { alternativa: 1 },
+  });
+  assert.equal(blockedAnswer.status, 402);
+
+  const blockedCustomGrade = await api('/simulado/corrigir', {
+    method: 'POST',
+    token,
+    body: { tipo: 'personalizado', questoes: ['MET-01'], respostas: { 'MET-01': 1 } },
+  });
+  assert.equal(blockedCustomGrade.status, 402);
+
+  // Simulate manual Railway activation for 5 days from now
+  const userRow = pool.state.usuarios.find((u) => u.email === 'novo@aerobanca.test');
+  userRow.pago_em = new Date(Date.now() - 25 * 86400000);
+  userRow.acesso_ate = new Date(Date.now() + 5 * 86400000 - 1000);
+
+  const meActive = await api('/auth/me', { token });
+  assert.equal(meActive.status, 200);
+  assert.equal(meActive.body.user.acesso_ativo, true);
+  assert.equal(meActive.body.user.dias_restantes, 5);
+
+  const allowedQuestoes = await api('/questoes?materia=MET', { token });
+  assert.equal(allowedQuestoes.status, 200);
+  const allowedCustom = await api('/simulado/personalizado?materias=MET&quantidade=5', { token });
+  assert.equal(allowedCustom.status, 200);
+
+  // Simulate expired access in the past
+  userRow.acesso_ate = new Date(Date.now() - 60000);
+  const meExpired = await api('/auth/me', { token });
+  assert.equal(meExpired.status, 200);
+  assert.equal(meExpired.body.user.acesso_ativo, false);
+  assert.equal(meExpired.body.user.dias_restantes, 0);
+
+  const expiredCustom = await api('/simulado/personalizado?materias=MET&quantidade=5', { token });
+  assert.equal(expiredCustom.status, 402);
 });

@@ -36,6 +36,35 @@ const PASSING_THRESHOLD = 70;
 const VALID_EXAM_TYPES = ["nivelamento", "personalizado"];
 const MAX_BULK_ITEMS = 500;
 const CAREERS_LIST_TEXT = VALID_CAREERS.join(", ");
+const MONTHLY_PRICE_DISPLAY = "16,90";
+const ACCESS_BLOCKED_PAYLOAD = {
+  erro: "Espere seu pagamento ser validado em até 24 horas.",
+  codigo: "PAGAMENTO_PENDENTE_OU_EXPIRADO",
+  valor_mensal: MONTHLY_PRICE_DISPLAY,
+};
+
+function computeAccessStatus(row, nowMs = Date.now()) {
+  const pagoEm = row && row.pago_em ? new Date(row.pago_em) : null;
+  const acessoAte = row && row.acesso_ate ? new Date(row.acesso_ate) : null;
+  const pagoIso = pagoEm && !Number.isNaN(pagoEm.getTime()) ? pagoEm.toISOString() : null;
+  const acessoIso = acessoAte && !Number.isNaN(acessoAte.getTime()) ? acessoAte.toISOString() : null;
+
+  if (!acessoIso) {
+    return { pago_em: pagoIso, acesso_ate: null, acesso_ativo: false, dias_restantes: null };
+  }
+
+  const diffMs = acessoAte.getTime() - nowMs;
+  if (diffMs > 0) {
+    return {
+      pago_em: pagoIso,
+      acesso_ate: acessoIso,
+      acesso_ativo: true,
+      dias_restantes: Math.max(0, Math.ceil(diffMs / 86400000)),
+    };
+  }
+
+  return { pago_em: pagoIso, acesso_ate: acessoIso, acesso_ativo: false, dias_restantes: 0 };
+}
 
 // Nunca envia o gabarito ao público
 const publica = (r) => ({
@@ -67,15 +96,19 @@ const adminQuestaoDto = (r) => ({
 });
 
 // Nunca expõe senha_hash nem token_version ao cliente
-const sanitizeUser = (row) => ({
-  id: row.id,
-  nome: row.nome,
-  email: row.email,
-  carreira: row.carreira,
-  nivelamento_concluido: Boolean(row.nivelamento_concluido),
-  privacidade_versao: row.privacidade_versao || null,
-  privacidade_aceita_em: row.privacidade_aceita_em || null,
-});
+const sanitizeUser = (row) => {
+  const access = computeAccessStatus(row);
+  return {
+    id: row.id,
+    nome: row.nome,
+    email: row.email,
+    carreira: row.carreira,
+    nivelamento_concluido: Boolean(row.nivelamento_concluido),
+    privacidade_versao: row.privacidade_versao || null,
+    privacidade_aceita_em: row.privacidade_aceita_em || null,
+    ...access,
+  };
+};
 
 // Registro estruturado de auditoria LGPD (sem armazenar dados pessoais em texto claro)
 async function recordAudit(db, { usuarioId = null, ator = "usuario", acao, detalhes = null }) {
@@ -483,7 +516,7 @@ function createApp(options = {}) {
         return res.status(401).json({ erro: "Token inválido ou expirado" });
       }
       const { rows } = await db.query(
-        "SELECT id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em FROM usuarios WHERE id = $1",
+        "SELECT id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate FROM usuarios WHERE id = $1",
         [payload.uid]
       );
       if (rows.length === 0) {
@@ -498,6 +531,13 @@ function createApp(options = {}) {
     } catch (e) {
       next(e);
     }
+  }
+
+  function requireActiveAccess(req, res, next) {
+    if (!req.user || !req.user.acesso_ativo) {
+      return res.status(402).json(ACCESS_BLOCKED_PAYLOAD);
+    }
+    next();
   }
 
   // ---- Rotas Públicas & Saúde ----
@@ -570,7 +610,7 @@ function createApp(options = {}) {
       const { rows } = await db.query(
         `INSERT INTO usuarios (nome, email, senha_hash, carreira, privacidade_aceita_em, privacidade_versao, ultimo_acesso_em)
          VALUES ($1, $2, $3, $4, NOW(), $5, NOW())
-         RETURNING id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em`,
+         RETURNING id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate`,
         [nomeTrim, emailNorm, senhaHash, carreira, PRIVACY_VERSION]
       );
       const user = sanitizeUser(rows[0]);
@@ -607,7 +647,7 @@ function createApp(options = {}) {
       }
 
       const { rows } = await db.query(
-        "SELECT id, nome, email, senha_hash, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em FROM usuarios WHERE email = $1",
+        "SELECT id, nome, email, senha_hash, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate FROM usuarios WHERE email = $1",
         [emailNorm]
       );
       if (rows.length === 0 || !verifyPassword(senha, rows[0].senha_hash)) {
@@ -617,7 +657,7 @@ function createApp(options = {}) {
       let current = rows[0];
       if (current.carreira !== carreira) {
         const updated = await db.query(
-          "UPDATE usuarios SET carreira = $1, ultimo_acesso_em = NOW() WHERE id = $2 RETURNING id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em",
+          "UPDATE usuarios SET carreira = $1, ultimo_acesso_em = NOW() WHERE id = $2 RETURNING id, nome, email, carreira, nivelamento_concluido, token_version, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate",
           [carreira, current.id]
         );
         current = updated.rows[0];
@@ -689,7 +729,7 @@ function createApp(options = {}) {
       const { rows } = await db.query(
         `UPDATE usuarios SET nome = $1, email = $2
          WHERE id = $3
-         RETURNING id, nome, email, carreira, nivelamento_concluido, privacidade_versao, privacidade_aceita_em`,
+         RETURNING id, nome, email, carreira, nivelamento_concluido, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate`,
         [nextNome, nextEmail, req.user.id]
       );
       if (rows.length === 0) {
@@ -824,7 +864,7 @@ function createApp(options = {}) {
         return res.status(400).json({ erro: `Carreira inválida. Selecione uma das opções: ${CAREERS_LIST_TEXT}.` });
       }
       const { rows } = await db.query(
-        "UPDATE usuarios SET carreira = $1 WHERE id = $2 RETURNING id, nome, email, carreira, nivelamento_concluido, privacidade_versao, privacidade_aceita_em",
+        "UPDATE usuarios SET carreira = $1 WHERE id = $2 RETURNING id, nome, email, carreira, nivelamento_concluido, privacidade_versao, privacidade_aceita_em, pago_em, acesso_ate",
         [carreira, req.user.id]
       );
       if (rows.length === 0) {
@@ -837,7 +877,7 @@ function createApp(options = {}) {
   });
 
   // ---- Questões & Simulados (Filtrados por Rota de Carreira) ----
-  app.get("/questoes", async (req, res, next) => {
+  app.get("/questoes", requireAuth, requireActiveAccess, async (req, res, next) => {
     try {
       const carreira = String(req.query.carreira || "").trim().toUpperCase();
       const materia = String(req.query.materia || "").trim().toUpperCase();
@@ -914,7 +954,7 @@ function createApp(options = {}) {
     }
   });
 
-  app.get("/simulado/personalizado", requireAuth, async (req, res, next) => {
+  app.get("/simulado/personalizado", requireAuth, requireActiveAccess, async (req, res, next) => {
     try {
       const carreira = req.user.carreira;
       const careerSubjects = getSubjectsForCareer(carreira);
@@ -939,7 +979,7 @@ function createApp(options = {}) {
     }
   });
 
-  app.post("/questoes/:codigo/responder", requireAuth, async (req, res, next) => {
+  app.post("/questoes/:codigo/responder", requireAuth, requireActiveAccess, async (req, res, next) => {
     try {
       const codigo = typeof req.params.codigo === "string" ? req.params.codigo.trim() : "";
       const alternativa = req.body ? req.body.alternativa : undefined;
@@ -970,6 +1010,9 @@ function createApp(options = {}) {
       const examCfg = getExamConfigForCareer(req.user.carreira);
       if (!VALID_EXAM_TYPES.includes(tipo)) {
         return res.status(400).json({ erro: "Tipo de simulado inválido." });
+      }
+      if (tipo === "personalizado" && !req.user.acesso_ativo) {
+        return res.status(402).json(ACCESS_BLOCKED_PAYLOAD);
       }
       if (!respostas || typeof respostas !== "object" || Array.isArray(respostas)) {
         return res.status(400).json({ erro: "Respostas inválidas." });
