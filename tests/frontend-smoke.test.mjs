@@ -217,6 +217,15 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('span', 'topbarCareerBadge');
   reg('button', 'topbarLogoutBtn');
 
+  reg('div', 'accessCountdownBanner', ['access-countdown-banner', 'hidden']);
+  reg('span', 'accessCountdownText');
+  reg('button', 'accessCountdownRenewBtn', ['btn', 'btn-primary', 'btn-sm']);
+  reg('div', 'paymentGateModal', ['lgpd-modal-overlay', 'hidden']);
+  reg('button', 'closePaymentGateBtn');
+  reg('p', 'paymentGateMessage', ['payment-gate-message']);
+  reg('a', 'paymentGatePayLink', ['btn', 'btn-primary', 'hidden']);
+  reg('p', 'paymentGateNoLinkHint', ['field-hint', 'hidden']);
+
   const navButtons = ['dashboard', 'metrics', 'simulado'].map((v, i) =>
     createMockElement('button', '', i === 0 ? ['nav-item', 'active'] : ['nav-item'], { 'data-view': v })
   );
@@ -827,7 +836,7 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
           status: 201,
           json: async () => ({
             token: 'reg.token.123',
-            user: { id: 2, nome: 'Piloto Teste', email: 'novo@anac.br', carreira: 'PC', nivelamento_concluido: true },
+            user: { id: 2, nome: 'Piloto Teste', email: 'novo@anac.br', carreira: 'PC', nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -881,7 +890,7 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: activeServerCareer, nivelamento_concluido: true },
+            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: activeServerCareer, nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -892,7 +901,7 @@ test('runtime: register mode, token bootstrap, career switch, Module 1 practice,
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: activeServerCareer, nivelamento_concluido: true },
+            user: { id: 3, nome: 'Ana <img src=x>', email: 'ana@anac.br', carreira: activeServerCareer, nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -1121,7 +1130,7 @@ test('runtime: offline/null-response practice fallback, <30 leveling merge, and 
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 4, nome: 'Piloto', email: 'p@anac.br', carreira: 'PP', nivelamento_concluido: true },
+            user: { id: 4, nome: 'Piloto', email: 'p@anac.br', carreira: 'PP', nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -1408,7 +1417,7 @@ test('runtime: post-exam error review renders escaped errors, subject filters, a
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 12, nome: 'Piloto Review', email: 'rev@anac.br', carreira: 'PP', nivelamento_concluido: true },
+            user: { id: 12, nome: 'Piloto Review', email: 'rev@anac.br', carreira: 'PP', nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -1577,7 +1586,7 @@ test('runtime: career-adapted question and timer limits, proportional calculatio
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 20, nome: 'Piloto Limite', email: 'lim@anac.br', carreira: activeCareer, nivelamento_concluido: true },
+            user: { id: 20, nome: 'Piloto Limite', email: 'lim@anac.br', carreira: activeCareer, nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -1587,7 +1596,7 @@ test('runtime: career-adapted question and timer limits, proportional calculatio
           ok: true,
           status: 200,
           json: async () => ({
-            user: { id: 20, nome: 'Piloto Limite', email: 'lim@anac.br', carreira: activeCareer, nivelamento_concluido: true },
+            user: { id: 20, nome: 'Piloto Limite', email: 'lim@anac.br', carreira: activeCareer, nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
           }),
         };
       }
@@ -1767,4 +1776,88 @@ test('runtime: INV mandatory leveling enforces 20 questions and 30:00 timer', as
   assert.equal(env.byId.get('examQuestionCounter').textContent, '1 / 20');
   assert.equal(env.byId.get('examTimer').textContent, '30:00');
 });
+
+test('runtime: unpaid user sees 24h validation message when opening paid modules and active user sees 7-day countdown', async () => {
+  let mockUser = {
+    id: 42,
+    nome: 'Aluno Pendente',
+    email: 'pendente@anac.br',
+    carreira: 'PP',
+    nivelamento_concluido: true,
+    acesso_ativo: false,
+    dias_restantes: null,
+  };
+
+  const env = buildDomHarness({
+    initialToken: 'tok-pay',
+    fetchHandler: async (url) => {
+      if (url.endsWith('/auth/me')) {
+        return { ok: true, status: 200, json: async () => ({ user: mockUser }) };
+      }
+      if (url.includes('/questoes') && !url.includes('/responder')) {
+        if (!mockUser.acesso_ativo) {
+          return {
+            ok: false,
+            status: 402,
+            json: async () => ({
+              erro: 'Espere seu pagamento ser validado em até 24 horas.',
+              codigo: 'PAGAMENTO_PENDENTE_OU_EXPIRADO',
+              valor_mensal: '16,90',
+            }),
+          };
+        }
+        return {
+          ok: true,
+          status: 200,
+          json: async () => [
+            { id: 'MET-01', subject: 'MET', topic: 'Nuvens', difficulty: 'Fácil', stem: 'Q1', options: ['A', 'B', 'C', 'D'] },
+          ],
+        };
+      }
+      if (url.endsWith('/metricas')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            resumo: { totalSimulados: 1, totalQuestoes: 30, totalAcertos: 24, aproveitamentoGeral: 80, materiasAprovadas: 5, totalMaterias: 5, materiaCritica: null },
+            porMateria: {},
+            pontosFracos: [],
+            historico: [],
+          }),
+        };
+      }
+      return { ok: true, status: 200, json: async () => ({}) };
+    },
+  });
+
+  await env.boot();
+
+  // Countdown hidden when unpaid
+  const countdown = env.byId.get('accessCountdownBanner');
+  assert.ok(countdown, 'accessCountdownBanner element must exist');
+  assert.equal(countdown.classList.contains('hidden'), true);
+
+  // Clicking Module 3 (Simulado Personalizado) start button when unpaid shows 24h validation gate
+  await env.byId.get('startCustomSimuladoBtn').click();
+  const payModal = env.byId.get('paymentGateModal');
+  assert.ok(payModal, 'paymentGateModal element must exist');
+  assert.equal(payModal.classList.contains('hidden'), false);
+  assert.match(env.byId.get('paymentGateMessage').textContent, /Espere seu pagamento ser validado em até 24 horas/i);
+  assert.match(env.byId.get('accessCountdownRenewBtn').textContent, /16,90/);
+  await env.byId.get('closePaymentGateBtn').click();
+  assert.equal(payModal.classList.contains('hidden'), true);
+
+  // Active user with 5 days remaining sees 7-day countdown banner
+  mockUser = { ...mockUser, acesso_ativo: true, dias_restantes: 5 };
+  await env.boot();
+  assert.equal(countdown.classList.contains('hidden'), false);
+  assert.match(env.byId.get('accessCountdownText').textContent, /5 dias/i);
+  assert.match(env.byId.get('accessCountdownText').textContent, /16,90/);
+
+  // Active user with 20 days remaining keeps countdown hidden
+  mockUser = { ...mockUser, acesso_ativo: true, dias_restantes: 20 };
+  await env.boot();
+  assert.equal(countdown.classList.contains('hidden'), true);
+});
+
 

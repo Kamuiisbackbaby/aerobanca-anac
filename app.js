@@ -1100,6 +1100,92 @@ function isLevelingLocked() {
   return Boolean(currentUser && currentUser.nivelamento_concluido === false);
 }
 
+function hasActiveAccess() {
+  if (!isApiEnabled()) return true;
+  return Boolean(currentUser && currentUser.acesso_ativo === true);
+}
+
+function getPaymentUrl() {
+  return typeof window.AEROBANCA_PAYMENT_URL === 'string' ? window.AEROBANCA_PAYMENT_URL.trim() : '';
+}
+
+function getMonthlyPrice() {
+  return typeof window.AEROBANCA_MONTHLY_PRICE === 'string' && window.AEROBANCA_MONTHLY_PRICE.trim()
+    ? window.AEROBANCA_MONTHLY_PRICE.trim()
+    : '16,90';
+}
+
+function renderAccessStatus() {
+  const banner = document.getElementById('accessCountdownBanner');
+  const textEl = document.getElementById('accessCountdownText');
+  const renewBtn = document.getElementById('accessCountdownRenewBtn');
+  if (!banner || !textEl) return;
+
+  const price = getMonthlyPrice();
+  if (renewBtn) {
+    renewBtn.textContent = `Atualizar pagamento (R$ ${price})`;
+  }
+
+  if (
+    currentUser &&
+    currentUser.acesso_ativo === true &&
+    typeof currentUser.dias_restantes === 'number' &&
+    currentUser.dias_restantes <= 7
+  ) {
+    const dias = Math.max(0, currentUser.dias_restantes);
+    const prazoTexto =
+      dias === 0
+        ? 'Seu acesso expira hoje!'
+        : dias === 1
+          ? 'Seu acesso expira em 1 dia!'
+          : `Seu acesso expira em ${dias} dias!`;
+    textEl.textContent = `${prazoTexto} Atualize sua assinatura mensal de R$ ${price} para manter o acesso.`;
+    banner.classList.remove('hidden');
+  } else {
+    banner.classList.add('hidden');
+  }
+}
+
+function openPaymentGateModal(customMessage) {
+  const overlay = document.getElementById('paymentGateModal');
+  const msgEl = document.getElementById('paymentGateMessage');
+  const payLink = document.getElementById('paymentGatePayLink');
+  const noLinkHint = document.getElementById('paymentGateNoLinkHint');
+  const price = getMonthlyPrice();
+
+  if (msgEl) {
+    msgEl.textContent =
+      typeof customMessage === 'string' && customMessage.trim()
+        ? customMessage.trim()
+        : 'Espere seu pagamento ser validado em até 24 horas.';
+  }
+
+  const url = getPaymentUrl();
+  if (payLink) {
+    if (url) {
+      payLink.href = url;
+      payLink.textContent = `Pagar R$ ${price} (Mercado Pago)`;
+      payLink.classList.remove('hidden');
+      if (noLinkHint) noLinkHint.classList.add('hidden');
+    } else {
+      payLink.href = '#';
+      payLink.classList.add('hidden');
+      if (noLinkHint) noLinkHint.classList.remove('hidden');
+    }
+  }
+
+  if (overlay) {
+    overlay.classList.remove('hidden');
+  }
+}
+
+function closePaymentGateModal() {
+  const overlay = document.getElementById('paymentGateModal');
+  if (overlay) {
+    overlay.classList.add('hidden');
+  }
+}
+
 function resetSessionState() {
   currentUser = null;
   metricsData = null;
@@ -1201,6 +1287,9 @@ async function apiFetch(path, options = {}) {
   }
 
   if (!response.ok) {
+    if (response.status === 402) {
+      openPaymentGateModal(data && data.erro);
+    }
     const err = new Error((data && data.erro) || `Erro na API (${response.status}).`);
     err.status = response.status;
     err.data = data;
@@ -1437,6 +1526,7 @@ async function enterAuthenticatedApp(user) {
   if (appShell) appShell.classList.remove('hidden');
 
   syncUserChrome();
+  renderAccessStatus();
   closeSubjectPractice();
   renderSimuladoSubjectChecks();
   renderSimuladoExamConfig({ resetValues: true });
@@ -1746,6 +1836,17 @@ function setupPrivacyAndAccountListeners() {
     });
   }
 
+  const renewCountdownBtn = document.getElementById('accessCountdownRenewBtn');
+  const closePaymentBtn = document.getElementById('closePaymentGateBtn');
+  const paymentModal = document.getElementById('paymentGateModal');
+  if (renewCountdownBtn) renewCountdownBtn.addEventListener('click', () => openPaymentGateModal());
+  if (closePaymentBtn) closePaymentBtn.addEventListener('click', closePaymentGateModal);
+  if (paymentModal) {
+    paymentModal.addEventListener('click', (e) => {
+      if (e.target === paymentModal) closePaymentGateModal();
+    });
+  }
+
   if (profileForm) profileForm.addEventListener('submit', handleProfileUpdate);
   if (passwordForm) passwordForm.addEventListener('submit', handlePasswordUpdate);
   if (exportBtn) exportBtn.addEventListener('click', handleExportMyData);
@@ -1975,7 +2076,9 @@ async function loadQuestionsFromApi() {
   }
 
   try {
-    const response = await fetch(`${getApiUrl()}/questoes?carreira=${encodeURIComponent(career)}`);
+    const token = getUserToken();
+    const headers = token ? { Authorization: `Bearer ${token}` } : {};
+    const response = await fetch(`${getApiUrl()}/questoes?carreira=${encodeURIComponent(career)}`, { headers });
     if (!response.ok) return questionsDB;
     const cloudQuestions = await response.json();
     if (Array.isArray(cloudQuestions)) {
@@ -2158,6 +2261,10 @@ function getDashboardStatsGrid() {
 }
 
 function openSubjectPractice(subjectCode) {
+  if (!hasActiveAccess()) {
+    openPaymentGateModal();
+    return;
+  }
   const sub = getSubjectMeta(subjectCode);
   if (!sub) return;
 
@@ -2922,6 +3029,10 @@ function pickLocalQuestions(subjects, limit) {
 
 async function startCustomSimulado() {
   if (isLevelingLocked()) return;
+  if (!hasActiveAccess()) {
+    openPaymentGateModal();
+    return;
+  }
   setSimuladoConfigFeedback('');
 
   const career = getActiveCareer();

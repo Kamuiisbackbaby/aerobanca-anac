@@ -252,6 +252,14 @@
         </div>
       </header>
 
+      <div class="access-countdown-banner hidden" id="accessCountdownBanner" role="status">
+        <div class="access-countdown-info">
+          <span class="access-countdown-badge">Renovação</span>
+          <span id="accessCountdownText"></span>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="accessCountdownRenewBtn">Atualizar pagamento (R$ 16,90)</button>
+      </div>
+
       <!-- MODULE 1: PAINEL & MATÉRIAS -->
       <main class="view-section active" id="view-dashboard">
         <section class="stats-grid" aria-label="Indicadores principais">
@@ -545,6 +553,30 @@
             <button type="submit" class="btn btn-danger btn-sm" id="deleteAccountBtn">Excluir minha conta permanentemente</button>
           </form>
         </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Pagamento Mensal & Validação em até 24h -->
+  <div class="lgpd-modal-overlay hidden" id="paymentGateModal" role="dialog" aria-modal="true" aria-labelledby="paymentGateTitle">
+    <div class="lgpd-modal-card">
+      <div class="lgpd-modal-header">
+        <div>
+          <span class="eyebrow">ACESSO MENSAL • R$ 16,90</span>
+          <h2 id="paymentGateTitle">Validação de Pagamento</h2>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="closePaymentGateBtn" aria-label="Fechar aviso de pagamento">✕</button>
+      </div>
+      <div class="lgpd-modal-body">
+        <p class="payment-gate-message" id="paymentGateMessage">Espere seu pagamento ser validado em até 24 horas.</p>
+        <div class="payment-gate-plan-box">
+          <strong>Plano Mensal AeroBanca: R$ 16,90 / mês</strong>
+          <p class="field-hint">Após realizar o pagamento pelo Mercado Pago, a liberação do seu acesso é feita em até 24 horas.</p>
+        </div>
+        <div class="payment-gate-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary hidden" id="paymentGatePayLink">Pagar R$ 16,90 (Mercado Pago)</a>
+          <p class="field-hint hidden" id="paymentGateNoLinkHint">Utilize o link de pagamento informado pelo administrador para concluir sua assinatura de R$ 16,90.</p>
+        </div>
       </div>
     </div>
   </div>
