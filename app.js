@@ -2480,6 +2480,7 @@ async function loadMetricsFromApi() {
     metricsData = data;
     renderDashboardKPIs();
     renderSubjectsDashboard();
+    renderSimuladoSummary();
     return data;
   } catch (err) {
     if (err && err.status === 401) throw err;
@@ -2716,6 +2717,7 @@ function setupSimuladoListeners() {
   const timeInput = document.getElementById('simTimeInput');
   const timePresets = document.getElementById('simTimePresets');
   const timerToggle = document.getElementById('simTimerToggle');
+  const focusWeakBtn = document.getElementById('simFocusWeakBtn');
   const toggleMapBtn = document.getElementById('toggleExamMapBtn');
   const finishBtn = document.getElementById('finishExamBtn');
   const prevBtn = document.getElementById('prevQuestionBtn');
@@ -2786,6 +2788,18 @@ function setupSimuladoListeners() {
   if (timerToggle) {
     timerToggle.addEventListener('change', () => {
       setSimuladoConfigFeedback('');
+      renderSimuladoExamConfig({ resetValues: false });
+    });
+  }
+
+  if (focusWeakBtn) {
+    focusWeakBtn.addEventListener('click', () => {
+      const weak = getWeakSubjectsForActiveCareer();
+      const targetSet = new Set(weak.map((w) => w.code));
+      if (targetSet.size === 0) return;
+      document.querySelectorAll('input[name="simSubject"]').forEach((el) => {
+        el.checked = targetSet.has(el.value);
+      });
       renderSimuladoExamConfig({ resetValues: false });
     });
   }
@@ -3000,6 +3014,96 @@ function renderSimuladoExamConfig({ resetValues = false } = {}) {
 
   if (startLevelingBtn) {
     startLevelingBtn.textContent = `Refazer Nivelamento (${cfg.nivelamentoQuestoes}q • ${formatDurationLabel(cfg.nivelamentoTempoMin)})`;
+  }
+
+  renderSimuladoSummary({ effectiveCount, effectiveTime: rawTime, timerEnabled });
+}
+
+function getWeakSubjectsForActiveCareer() {
+  const career = getActiveCareer();
+  const subjects = getActiveCareerSubjects(career);
+  const porMateria = metricsData && metricsData.porMateria ? metricsData.porMateria : null;
+  if (!porMateria) return [];
+  return subjects
+    .map((s) => {
+      const stat = porMateria[s.code];
+      const resp = stat && Number.isFinite(stat.respondidas) ? stat.respondidas : 0;
+      const pct = stat && Number.isFinite(stat.percentual) ? stat.percentual : null;
+      return { code: s.code, name: s.name, respondidas: resp, percentual: pct };
+    })
+    .filter((item) => item.respondidas > 0 && item.percentual !== null && item.percentual < 70);
+}
+
+function renderSimuladoSummary(opts = {}) {
+  const subjectsEl = document.getElementById('simSummarySubjects');
+  const distEl = document.getElementById('simSummaryDist');
+  const paceEl = document.getElementById('simSummaryPace');
+  const targetEl = document.getElementById('simSummaryTarget');
+  const focusTextEl = document.getElementById('simSummaryFocusText');
+  const focusBtn = document.getElementById('simFocusWeakBtn');
+  if (!subjectsEl && !targetEl) return;
+
+  const career = getActiveCareer();
+  const cfg = getActiveCareerExamConfig(career);
+  const allSubjects = getActiveCareerSubjects(career);
+  const checkedCount = Array.from(document.querySelectorAll('input[name="simSubject"]:checked')).length;
+
+  const countInput = document.getElementById('simCountInput');
+  const rawCount = countInput ? Number.parseInt(String(countInput.value || ''), 10) : cfg.padraoQuestoes;
+  const effectiveCount = Number.isFinite(opts.effectiveCount)
+    ? opts.effectiveCount
+    : Number.isFinite(rawCount)
+      ? Math.min(cfg.maxQuestoes, Math.max(cfg.minQuestoes, rawCount))
+      : cfg.padraoQuestoes;
+
+  const timerToggle = document.getElementById('simTimerToggle');
+  const timerEnabled = opts.timerEnabled !== undefined ? opts.timerEnabled : timerToggle ? Boolean(timerToggle.checked) : true;
+  const timeInput = document.getElementById('simTimeInput');
+  const rawTime = Number.isFinite(opts.effectiveTime)
+    ? opts.effectiveTime
+    : timeInput
+      ? Number.parseInt(String(timeInput.value || ''), 10)
+      : getRecommendedTimeMinutes(career, effectiveCount);
+
+  if (subjectsEl) {
+    subjectsEl.textContent = `${checkedCount} / ${allSubjects.length}`;
+  }
+  if (distEl) {
+    if (checkedCount === 0) {
+      distEl.textContent = 'Selecione ao menos 1 matéria para iniciar';
+    } else {
+      const approx = Math.max(1, Math.round(effectiveCount / checkedCount));
+      distEl.textContent = `~${approx} questão(ões) por matéria (${effectiveCount} no total)`;
+    }
+  }
+  if (paceEl) {
+    if (!timerEnabled || !Number.isFinite(rawTime) || rawTime <= 0) {
+      paceEl.textContent = 'Treino livre (sem cronômetro)';
+    } else {
+      const secPerQ = Math.round((rawTime * 60) / Math.max(1, effectiveCount));
+      const min = Math.floor(secPerQ / 60);
+      const sec = secPerQ % 60;
+      paceEl.textContent = min > 0 ? `${min}m ${String(sec).padStart(2, '0')}s / questão` : `${sec}s / questão`;
+    }
+  }
+  if (targetEl) {
+    const goal = Math.ceil(effectiveCount * 0.7);
+    targetEl.textContent = `${goal} de ${effectiveCount} acertos`;
+  }
+
+  const weak = getWeakSubjectsForActiveCareer();
+  if (focusTextEl) {
+    if (!metricsData || !metricsData.resumo || !metricsData.resumo.totalSimulados) {
+      focusTextEl.textContent = 'Conclua o nivelamento ou um simulado para liberar recomendações automáticas.';
+      if (focusBtn) focusBtn.classList.add('hidden');
+    } else if (weak.length > 0) {
+      const list = weak.map((w) => `${w.code} (${w.percentual}%)`).join(', ');
+      focusTextEl.textContent = `Abaixo de 70%: ${list}. Recomendamos treinar essas matérias.`;
+      if (focusBtn) focusBtn.classList.remove('hidden');
+    } else {
+      focusTextEl.textContent = 'Todas as matérias avaliadas estão com ≥ 70%. Mantenha a revisão geral!';
+      if (focusBtn) focusBtn.classList.add('hidden');
+    }
   }
 }
 

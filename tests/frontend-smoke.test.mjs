@@ -288,6 +288,13 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('input', 'simTimerToggle', [], { type: 'checkbox', checked: true });
   reg('button', 'startCustomSimuladoBtn');
   reg('button', 'startLevelingBtn');
+  reg('aside', 'simuladoSummaryCard', ['card-panel', 'simulado-summary-card']);
+  reg('strong', 'simSummarySubjects');
+  reg('span', 'simSummaryDist');
+  reg('strong', 'simSummaryPace');
+  reg('strong', 'simSummaryTarget');
+  reg('p', 'simSummaryFocusText');
+  reg('button', 'simFocusWeakBtn', ['btn', 'btn-secondary', 'btn-sm']);
 
   const examActiveContainer = reg('section', 'examActiveContainer', ['exam-active-container', 'hidden']);
   const examLayout = createMockElement('div', '', ['exam-layout']);
@@ -1962,6 +1969,54 @@ test('runtime: last question shows Concluir a Prova, opens map and blinks missin
   await nextBtn.click();
   assert.equal(submitted, true);
 });
+
+test('runtime: simulado summary updates live and Focus Weak button selects only subjects below 70%', async () => {
+  const env = buildDomHarness({
+    initialToken: 'tok-summary',
+    fetchHandler: async (url) => {
+      if (url.endsWith('/auth/me')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            user: { id: 60, nome: 'Piloto', email: 's@anac.br', carreira: 'PP', nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
+          }),
+        };
+      }
+      if (url.endsWith('/metricas')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            resumo: { totalSimulados: 1, totalQuestoes: 30, totalAcertos: 21, aproveitamentoGeral: 70, materiasAprovadas: 4, totalMaterias: 5, materiaCritica: 'MET' },
+            porMateria: {
+              MET: { respondidas: 6, acertos: 3, percentual: 50 },
+              NAV: { respondidas: 6, acertos: 5, percentual: 83 },
+              RPA: { respondidas: 6, acertos: 5, percentual: 83 },
+              CT: { respondidas: 6, acertos: 4, percentual: 67 },
+              TSV: { respondidas: 6, acertos: 4, percentual: 67 },
+            },
+            pontosFracos: ['MET', 'CT', 'TSV'],
+            historico: [],
+          }),
+        };
+      }
+      if (url.includes('/questoes')) return { ok: true, status: 200, json: async () => [] };
+      return { ok: true, status: 200, json: async () => ({}) };
+    },
+  });
+
+  await env.boot();
+  assert.equal(env.byId.get('simSummaryTarget').textContent, '14 de 20 acertos');
+  assert.match(env.byId.get('simSummaryFocusText').textContent, /MET/);
+
+  await env.byId.get('simFocusWeakBtn').click();
+  const checks = env.document.querySelectorAll('input[name="simSubject"]');
+  const checkedCodes = checks.filter((c) => c.checked).map((c) => c.value);
+  assert.deepEqual(checkedCodes, ['MET', 'CT', 'TSV']);
+  assert.equal(env.byId.get('simSummarySubjects').textContent, '3 / 5');
+});
+
 
 
 
