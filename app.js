@@ -2923,10 +2923,8 @@ function renderSimuladoExamConfig({ resetValues = false } = {}) {
 
   const countInput = document.getElementById('simCountInput');
   const countPresets = document.getElementById('simCountPresets');
-  const countHelper = document.getElementById('simCountHelper');
   const timeInput = document.getElementById('simTimeInput');
   const timePresets = document.getElementById('simTimePresets');
-  const timeHelper = document.getElementById('simTimeHelper');
   const timerToggle = document.getElementById('simTimerToggle');
   const startLevelingBtn = document.getElementById('startLevelingBtn');
 
@@ -2946,10 +2944,6 @@ function renderSimuladoExamConfig({ resetValues = false } = {}) {
   const effectiveCount = Number.isFinite(rawCount)
     ? Math.min(cfg.maxQuestoes, Math.max(cfg.minQuestoes, rawCount))
     : cfg.padraoQuestoes;
-
-  if (countHelper) {
-    countHelper.textContent = `Mínimo: ${cfg.minQuestoes} • Máximo da área (${career}): ${cfg.maxQuestoes} questões`;
-  }
 
   if (countPresets) {
     const presets = Array.isArray(cfg.presetsQuestoes) ? cfg.presetsQuestoes : [cfg.padraoQuestoes];
@@ -2973,12 +2967,6 @@ function renderSimuladoExamConfig({ resetValues = false } = {}) {
   }
 
   const rawTime = timeInput ? Number.parseInt(String(timeInput.value || ''), 10) : recommendedTime;
-
-  if (timeHelper) {
-    timeHelper.textContent = timerEnabled
-      ? `Sugerido p/ ${effectiveCount}q: ${formatDurationLabel(recommendedTime)} • Limite (${career}): ${cfg.minTempoMin} a ${cfg.maxTempoMin} min`
-      : 'Cronômetro desativado para este treino livre.';
-  }
 
   if (timePresets) {
     const candidates = [
