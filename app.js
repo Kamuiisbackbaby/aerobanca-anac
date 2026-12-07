@@ -2812,10 +2812,19 @@ function setupSimuladoListeners() {
 
   if (nextBtn) {
     nextBtn.addEventListener('click', () => {
-      if (!activeExam || activeExam.currentIndex >= activeExam.questions.length - 1) return;
-      activeExam.currentIndex += 1;
-      renderExamQuestion();
-      renderExamMap();
+      if (!activeExam) return;
+      if (activeExam.currentIndex < activeExam.questions.length - 1) {
+        activeExam.currentIndex += 1;
+        renderExamQuestion();
+        renderExamMap();
+        return;
+      }
+      const missingIndices = getMissingExamIndices();
+      if (missingIndices.length > 0) {
+        openAndHighlightMissingExamMap(missingIndices.length);
+        return;
+      }
+      submitActiveExam();
     });
   }
 
@@ -3285,13 +3294,41 @@ function renderExamQuestion() {
   }
 
   if (prevBtn) prevBtn.disabled = idx === 0;
-  if (nextBtn) nextBtn.disabled = idx >= total - 1;
+  if (nextBtn) {
+    const isLast = idx >= total - 1;
+    nextBtn.disabled = false;
+    nextBtn.textContent = isLast ? 'Concluir a Prova' : 'Próxima →';
+  }
   if (flagBtn) flagBtn.textContent = activeExam.flagged[idx] ? '⚑ Dúvida Marcada' : '⚑ Dúvida';
+}
+
+function getMissingExamIndices() {
+  if (!activeExam) return [];
+  return activeExam.questions
+    .map((_, idx) => (Number.isInteger(activeExam.answers[idx]) ? -1 : idx))
+    .filter((idx) => idx !== -1);
+}
+
+function openAndHighlightMissingExamMap(missingCount) {
+  if (!activeExam) return;
+  activeExam.highlightMissing = true;
+  const mapCard = document.getElementById('examMapCard');
+  const toggleMapBtn = document.getElementById('toggleExamMapBtn');
+  if (mapCard) mapCard.classList.remove('map-collapsed');
+  if (toggleMapBtn) toggleMapBtn.setAttribute('aria-expanded', 'true');
+  setExamFeedback(
+    `Responda todas as ${activeExam.questions.length} questões antes de concluir (faltam ${missingCount}).`,
+    'error'
+  );
+  renderExamMap();
 }
 
 function selectExamOption(optIndex) {
   if (!activeExam || !Number.isInteger(optIndex) || optIndex < 0 || optIndex > 3) return;
   activeExam.answers[activeExam.currentIndex] = optIndex;
+  if (activeExam.highlightMissing && getMissingExamIndices().length === 0) {
+    activeExam.highlightMissing = false;
+  }
   setExamFeedback('');
   renderExamQuestion();
   renderExamMap();
@@ -3319,6 +3356,9 @@ function renderExamMap() {
       if (qIdx === activeExam.currentIndex) classes.push('current');
       if (Number.isInteger(activeExam.answers[qIdx])) classes.push('answered');
       if (activeExam.flagged[qIdx]) classes.push('flagged');
+      if (activeExam.highlightMissing && !Number.isInteger(activeExam.answers[qIdx])) {
+        classes.push('missing-blink');
+      }
       return `<button type="button" class="${classes.join(' ')}" data-jump-index="${qIdx}">${qIdx + 1}</button>`;
     }).join('');
 
@@ -3343,10 +3383,7 @@ async function submitActiveExam() {
       .filter((idx) => idx !== -1);
 
     if (missingIndices.length > 0) {
-      setExamFeedback(
-        `Responda todas as ${questions.length} questões antes de concluir o nivelamento (faltam ${missingIndices.length}).`,
-        'error'
-      );
+      openAndHighlightMissingExamMap(missingIndices.length);
       jumpToExamQuestion(missingIndices[0]);
       return;
     }

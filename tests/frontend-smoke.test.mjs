@@ -1860,4 +1860,108 @@ test('runtime: unpaid user sees 24h validation message when opening paid modules
   assert.equal(countdown.classList.contains('hidden'), true);
 });
 
+test('runtime: last question shows Concluir a Prova, opens map and blinks missing questions, and finishes when all answered', async () => {
+  let submitted = false;
+  const mock5 = Array.from({ length: 5 }, (_, i) => ({
+    id: `MET-0${i + 1}`,
+    subject: 'MET',
+    topic: `Topic ${i + 1}`,
+    difficulty: 'Banca ANAC',
+    stem: `Questão ${i + 1}?`,
+    options: ['A', 'B', 'C', 'D'],
+  }));
+
+  const env = buildDomHarness({
+    initialToken: 'tok-finish',
+    fetchHandler: async (url) => {
+      if (url.endsWith('/auth/me')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            user: { id: 50, nome: 'Piloto', email: 'f@anac.br', carreira: 'PP', nivelamento_concluido: true, acesso_ativo: true, dias_restantes: 25 },
+          }),
+        };
+      }
+      if (url.includes('/simulado/personalizado')) {
+        return { ok: true, status: 200, json: async () => mock5 };
+      }
+      if (url.endsWith('/simulado/corrigir')) {
+        submitted = true;
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            tentativaId: 1,
+            tipo: 'personalizado',
+            carreira: 'PP',
+            total_questoes: 5,
+            total_acertos: 5,
+            percentual: 100,
+            nivelamento_concluido: true,
+            porMateria: {},
+            gabaritoErros: [],
+          }),
+        };
+      }
+      if (url.includes('/questoes')) return { ok: true, status: 200, json: async () => mock5 };
+      if (url.endsWith('/metricas')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            resumo: { totalSimulados: 0, totalQuestoes: 0, totalAcertos: 0, aproveitamentoGeral: 0, materiasAprovadas: 0, totalMaterias: 5, materiaCritica: null },
+            porMateria: {},
+            pontosFracos: [],
+            historico: [],
+          }),
+        };
+      }
+      return { ok: true, status: 200, json: async () => ({}) };
+    },
+  });
+
+  await env.boot();
+  env.byId.get('simCountInput').value = '5';
+  await env.byId.get('startCustomSimuladoBtn').click();
+
+  const nextBtn = env.byId.get('nextQuestionBtn');
+  assert.equal(nextBtn.textContent, 'Próxima →');
+  assert.equal(nextBtn.disabled, false);
+
+  // Collapse map to simulate mobile/closed map
+  env.byId.get('examMapCard').classList.add('map-collapsed');
+
+  // Answer Q1, skip Q2, answer Q3, skip Q4, go to Q5 and answer Q5
+  await env.context.selectExamOption(0); // Q1
+  await nextBtn.click(); // -> Q2
+  await nextBtn.click(); // -> Q3
+  await env.context.selectExamOption(1); // Q3
+  await nextBtn.click(); // -> Q4
+  await nextBtn.click(); // -> Q5
+  assert.equal(nextBtn.textContent, 'Concluir a Prova');
+  assert.equal(nextBtn.disabled, false);
+  await env.context.selectExamOption(2); // Q5
+
+  // Click "Concluir a Prova" with Q2 and Q4 missing -> opens map, blinks missing, does not submit
+  await nextBtn.click();
+  assert.equal(submitted, false);
+  assert.equal(env.byId.get('examMapCard').classList.contains('map-collapsed'), false);
+  assert.equal(env.byId.get('toggleExamMapBtn').getAttribute('aria-expanded'), 'true');
+  const mapHtml = env.byId.get('examMapGroups').innerHTML;
+  assert.match(mapHtml, /missing-blink" data-jump-index="1"/);
+  assert.match(mapHtml, /missing-blink" data-jump-index="3"/);
+  assert.doesNotMatch(mapHtml, /missing-blink" data-jump-index="0"/);
+
+  // Answer Q2 and Q4, return to Q5 and click "Concluir a Prova" -> submits
+  env.context.jumpToExamQuestion(1);
+  await env.context.selectExamOption(0);
+  env.context.jumpToExamQuestion(3);
+  await env.context.selectExamOption(0);
+  env.context.jumpToExamQuestion(4);
+  await nextBtn.click();
+  assert.equal(submitted, true);
+});
+
+
 
