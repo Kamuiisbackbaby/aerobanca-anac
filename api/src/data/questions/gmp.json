@@ -2,7 +2,9 @@
   {
     "id": "GMP-01",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ciclo Otto 4 Tempos — Tempos e Válvulas",
     "difficulty": "Essencial",
     "stem": "Em um motor aeronáutico alternativo de quatro tempos (ciclo Otto), em qual tempo ambas as válvulas (admissão e escapamento) devem estar fechadas enquanto o pistão se desloca do Ponto Morto Inferior (PMI) ao Ponto Morto Superior (PMS)?",
@@ -20,7 +22,9 @@
   {
     "id": "GMP-02",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Cruzamento de Válvulas (Valve Overlap) e Avanço de Ignição",
     "difficulty": "Banca ANAC",
     "stem": "Qual é o objetivo do \"cruzamento de válvulas\" (valve overlap — quando a válvula de admissão abre antes do PMS ao final do escapamento e a de escapamento fecha logo após o PMS)?",
@@ -38,7 +42,9 @@
   {
     "id": "GMP-03",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Teste de Compressão Diferencial em Cilindros",
     "difficulty": "Banca ANAC",
     "stem": "Ao realizar o teste de compressão diferencial em um motor a pistão com pressão aplicada de 80 psi e leitura no cilindro de 58/80, escutando-se chiado nítido de vazamento de ar pelo tubo de escapamento, o defeito localizado é:",
@@ -56,7 +62,9 @@
   {
     "id": "GMP-04",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Segurança no Teste de Compressão — Choque de Hélice",
     "difficulty": "Essencial",
     "stem": "Durante a execução de um teste de compressão diferencial com ar comprimido a 80 psi aplicado ao cilindro, qual cuidado de segurança é indispensável antes de pressurizar o cilindro?",
@@ -74,7 +82,9 @@
   {
     "id": "GMP-05",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Tuchos Hidráulicos (Hydraulic Lifters) vs Tuchos Sólidos",
     "difficulty": "Banca ANAC",
     "stem": "Em motores a pistão equipados com tuchos hidráulicos (hydraulic valve lifters) alimentados pelo óleo lubrificante do motor, qual vantagem operacional e de manutenção eles oferecem em relação aos tuchos mecânicos sólidos?",
@@ -92,7 +102,9 @@
   {
     "id": "GMP-06",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Anéis de Segmento e Espaçamento das Pontas",
     "difficulty": "Banca ANAC",
     "stem": "Na montagem de pistões em um cilindro durante revisão de topo (top overhaul), por que as aberturas (gaps) dos anéis de compressão e controle de óleo devem ser escalonadas e nunca alinhadas em uma mesma reta vertical?",
@@ -110,7 +122,9 @@
   {
     "id": "GMP-07",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Lubrificação — Cárter Seco (Dry Sump) vs Cárter Úmido",
     "difficulty": "Essencial",
     "stem": "Como se distingue um sistema de lubrificação de cárter seco (dry sump) de um sistema de cárter úmido (wet sump) na aviação?",
@@ -128,7 +142,9 @@
   {
     "id": "GMP-08",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Detecção de Limalha (Chip Detector) e Análise de Filtro",
     "difficulty": "Banca ANAC",
     "stem": "Durante uma inspeção programada, ao cortar e abrir o elemento de filtro de óleo plissado (ou inspecionar o detector magnético de partículas — chip detector), o mecânico encontra escamas metálicas brilhantes e cavacos ferrosos acumulados. Qual é a conduta técnica correta?",
@@ -146,7 +162,9 @@
   {
     "id": "GMP-09",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Sistema de Ignição por Magnetos — Conceito de E-Gap",
     "difficulty": "Banca ANAC",
     "stem": "Na sincronização interna (internal timing) de um magneto de alta tensão para motores a pistão, o que define o ângulo conhecido como \"E-Gap\"?",
@@ -164,7 +182,9 @@
   {
     "id": "GMP-10",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Circuito P-Lead de Magnetos — Risco de Fio Rompido",
     "difficulty": "Essencial",
     "stem": "Qual risco grave surge se o fio de aterramento primário de um magneto (fio \"P\" / P-lead que liga o magneto à chave seletora na cabine) se romper ou ficar desconectado com o motor parado?",
@@ -182,7 +202,9 @@
   {
     "id": "GMP-11",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Acoplamento de Impulso vs Retardador de Partida (Shower of Sparks)",
     "difficulty": "Banca ANAC",
     "stem": "Para que serve o acoplamento de impulso (impulse coupling) ou sistema vibrador de partida (shower of sparks) nos magnetos durante o giro lento do motor de partida?",
@@ -200,7 +222,9 @@
   {
     "id": "GMP-12",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Teste de Cheque de Magnetos e Queda de RPM",
     "difficulty": "Banca ANAC",
     "stem": "Durante a corrida de verificação de motor no solo (run-up), ao selecionar a chave de magnetos de BOTH para LEFT (ou RIGHT), não ocorre absolutamente nenhuma queda de RPM (0 RPM drop). O que isso indica ao mecânico?",
@@ -218,7 +242,9 @@
   {
     "id": "GMP-13",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Combustível — Carburação vs Injeção Contínua (Fuel Injection)",
     "difficulty": "Banca ANAC",
     "stem": "Em comparação com o carburador de boia tradicional, qual é uma vantagem operacional característica do sistema de injeção contínua de combustível (como Bendix RSA / Continental) em motores a pistão aeronáuticos?",
@@ -236,7 +262,9 @@
   {
     "id": "GMP-14",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Arrefecimento de Motores a Pistão — Defletores (Baffles) e Cowl Flaps",
     "difficulty": "Essencial",
     "stem": "Nos motores aeronáuticos refrigerados a ar de cilindros opostos, qual é a função essencial dos defletores metálicos e borrachas vedadoras internas do capô (baffles & seals)?",
@@ -254,7 +282,9 @@
   {
     "id": "GMP-15",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Turboalimentação e Válvula Wastegate",
     "difficulty": "Banca ANAC",
     "stem": "Em um motor alternativo turboalimentado, qual componente controla a velocidade da turbina (e consequentemente a pressão de admissão — manifold pressure — entregue pelo compressor) desviando parte dos gases de escape ao redor da roda da turbina?",
@@ -272,7 +302,9 @@
   {
     "id": "GMP-16",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Motores a Turbina — Ciclo Termodinâmico Brayton",
     "difficulty": "Essencial",
     "stem": "O funcionamento dos motores aeronáuticos a turbina a gás (turbojato, turbofan e turboélice) baseia-se no ciclo termodinâmico aberto de combustão contínua a pressão aproximadamente constante, conhecido como:",
@@ -290,7 +322,9 @@
   {
     "id": "GMP-17",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Arquitetura de Motores a Turbina — Seção Fria e Seção Quente",
     "difficulty": "Essencial",
     "stem": "Em um motor turbofan de alta razão de bypass (High-Bypass Turbofan) típico de jatos comerciais modernos, de onde provém a maior parcela do empuxo total gerado?",
@@ -308,7 +342,9 @@
   {
     "id": "GMP-18",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Compressor Axial — Rotores, Estatores e Estol de Compressor",
     "difficulty": "Banca ANAC",
     "stem": "Em um compressor axial de múltiplos estágios de motor a reação, qual é a função conjunta de cada par Rotor + Estator subsequente?",
@@ -326,7 +362,9 @@
   {
     "id": "GMP-19",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Prevenção de Estol/Surge de Compressor — Bleed Valves e VSV",
     "difficulty": "Avançado",
     "stem": "Em baixas rotações ou acelerações rápidas de um motor a turbina multi-eixo, quais dispositivos evitam o descolamento aerodinâmico nas palhetas dianteiras e o sufocamento traseiro (estol/surge de compressor)?",
@@ -344,7 +382,9 @@
   {
     "id": "GMP-20",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Câmara de Combustão — Divisão do Ar Primário e Secundário",
     "difficulty": "Banca ANAC",
     "stem": "Em uma câmara de combustão de motor a jato, por que apenas cerca de 25% do ar proveniente do compressor participa diretamente da queima na zona primária, enquanto cerca de 75% constitui o ar secundário e de diluição?",
@@ -362,7 +402,9 @@
   {
     "id": "GMP-21",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Estatores (Nozzle Guide Vanes) e Rotores da Turbina",
     "difficulty": "Banca ANAC",
     "stem": "Na seção de turbina de um motor a reação, qual peça estacionária precede imediatamente as palhetas rotativas da turbina e tem papel análogo a um bocal convergente acelerador?",
@@ -380,7 +422,9 @@
   {
     "id": "GMP-22",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Tipos de Turbinas — Turbina Livre (Free Turbine)",
     "difficulty": "Banca ANAC",
     "stem": "Em um motor turboélice ou turboeixo do tipo \"turbina livre\" (como o PT6A), como o conjunto gerador de gases (compressor + turbina do compressor) se conecta ao conjunto da hélice/caixa de redução?",
@@ -398,7 +442,9 @@
   {
     "id": "GMP-23",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Partida de Motores a Turbina — Hot Start e Hung Start",
     "difficulty": "Banca ANAC",
     "stem": "Durante a partida de um motor a reação no solo, quais sintomas caracterizam respectivamente um \"Hot Start\" (partida quente) e um \"Hung Start\" (partida presa/suspensa)?",
@@ -416,7 +462,9 @@
   {
     "id": "GMP-24",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Medição de Temperatura de Gases — Termopares de EGT/ITT (Cromel-Alumel)",
     "difficulty": "Banca ANAC",
     "stem": "Os sensores de temperatura instalados na seção quente de motores a turbina (EGT / ITT / TIT) geram um sinal milivolt proporcional à temperatura pelo efeito Seebeck usando pares metálicos padronizados (Tipo K), compostos por:",
@@ -434,7 +482,9 @@
   {
     "id": "GMP-25",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Controle de Combustível — FCU Hidromecânica vs FADEC",
     "difficulty": "Banca ANAC",
     "stem": "Qual parâmetro um sistema FADEC (Full Authority Digital Engine Control) moderno monitora continuamente para dosar o fluxo de combustível sem exceder limites estruturais e térmicos do motor a turbina?",
@@ -452,7 +502,9 @@
   {
     "id": "GMP-26",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ignição de Alta Energia — Segurança em Capacitores de Turbinas",
     "difficulty": "Essencial",
     "stem": "Por que o mecânico deve aguardar o tempo mínimo especificado no manual (frequentemente 1 a 5 minutos após desligar o disjuntor/interruptor) e descarregar adequadamente o cabo antes de desconectar uma caixa excitadora de ignição ou vela ignitora de motor a reação?",
@@ -470,7 +522,9 @@
   {
     "id": "GMP-27",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Reversores de Empuxo (Thrust Reversers) — Manutenção",
     "difficulty": "Banca ANAC",
     "stem": "Ao executar testes ou serviços de manutenção em reversores de empuxo (tipo cascata ou concha/clamshell) no hangar, qual medida de segurança impede abertura ou fechamento acidental que poderia prensar técnicos ou danificar a nacele?",
@@ -488,7 +542,9 @@
   {
     "id": "GMP-28",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Hélices — Ângulo da Pá vs Estação da Pá",
     "difficulty": "Essencial",
     "stem": "Por que uma pá de hélice apresenta torção geométrica ao longo de seu comprimento (maior ângulo de pá próximo ao cubo/raiz e menor ângulo próximo à ponta)?",
@@ -506,7 +562,9 @@
   {
     "id": "GMP-29",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Hélices de Velocidade Constante — Operação em Monomotores",
     "difficulty": "Banca ANAC",
     "stem": "Em uma hélice hidráulica de velocidade constante de ação simples instalada em monomotores típicos (não embandeirável), qual mecanismo leva as pás para o passo mínimo (alta RPM) em caso de perda de pressão de óleo do governador?",
@@ -524,7 +582,9 @@
   {
     "id": "GMP-30",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Hélices de Bimotores — Embandeiramento Automático por Perda de Óleo",
     "difficulty": "Banca ANAC",
     "stem": "Diferentemente de monomotores, em aeronaves multimotoras equipadas com hélices de passo variável e embandeiramento (feathering), o que acontece quando há perda total da pressão de óleo do governador?",
@@ -542,7 +602,9 @@
   {
     "id": "GMP-31",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Inspeção e Reparo de Cortes/Mossas em Pás de Hélice Metálica",
     "difficulty": "Banca ANAC",
     "stem": "Ao encontrar um pequeno entalhe ou mossa (nick/gouge) no bordo de ataque de uma pá de hélice de liga de alumínio durante inspeção de rotina, qual é o reparo autorizado dentro dos limites do manual/AC 43.13-1B?",
@@ -560,7 +622,9 @@
   {
     "id": "GMP-32",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Verificação de Alinhamento de Pás (Propeller Tracking)",
     "difficulty": "Banca ANAC",
     "stem": "O que o mecânico verifica ao realizar o procedimento de \"Blade Tracking\" em uma hélice instalada no motor?",
@@ -578,7 +642,9 @@
   {
     "id": "GMP-33",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Proteção contra Fogo em Motores — Detectores Térmicos (Fenwal vs Kidde/Systron)",
     "difficulty": "Banca ANAC",
     "stem": "Como opera um detector contínuo de superaquecimento/fogo de loop contínuo capacitivo/resistivo (tipo Kidde ou Fenwal) instalado em naceles de motores a reação?",
@@ -596,7 +662,9 @@
   {
     "id": "GMP-34",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Inspeção Interna por Boroscopia (Borescope Inspection)",
     "difficulty": "Essencial",
     "stem": "Qual é a grande vantagem da inspeção boroscópica em motores a turbina e motores a pistão durante a manutenção em linha?",
@@ -614,7 +682,9 @@
   {
     "id": "GMP-35",
     "subject": "GMP",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Parada Brusca (Prop Strike / Sudden Stoppage)",
     "difficulty": "Essencial",
     "stem": "Se a hélice de uma aeronave a pistão ou turboélice toca o solo durante o táxi ou pouso causando parada brusca (sudden stoppage / prop strike), o que o mecânico e o operador devem providenciar conforme diretivas da ANAC/fabricante antes de liberar a aeronave?",
@@ -627,6 +697,846 @@
     "correct": 1,
     "explanation": "Impacto de hélice transmite torques torcionais extremos podendo trincar virabrequim, cisalhar pinos de engrenagens e causar fadiga oculta nas pás; exige inspeção rigorosa do fabricante (e AD/DA aplicáveis).",
     "referencia_normativa": "RBAC 43 / Boletins Lycoming, Continental, Pratt & Whitney",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-36",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Pistão — Ordem de Ignição e Cilindros Opostos",
+    "difficulty": "Essencial",
+    "stem": "Em um motor aeronáutico alternativo de quatro cilindros horizontalmente opostos (como o Lycoming O-320 ou Continental O-200), qual é a sequência típica de ordem de ignição (firing order) adotada para equilibrar os pulsos de potência ao longo do virabrequim?",
+    "options": [
+      "1 – 3 – 2 – 4",
+      "1 – 2 – 3 – 4",
+      "1 – 4 – 3 – 2",
+      "1 – 3 – 4 – 2"
+    ],
+    "correct": 0,
+    "explanation": "Nos motores de quatro cilindros opostos mais comuns na aviação leve (Lycoming e Continental), a ordem de ignição padrão é 1-3-2-4, garantindo que os tempos motores ocorram alternadamente entre os lados direito e esquerdo para reduzir vibrações torcionais.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Reciprocating Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-37",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Sistema de Combustível — Válvula Seletora e Suspiro dos Tanques (Tank Vent)",
+    "difficulty": "Essencial",
+    "stem": "Qual sintoma operacional ocorre em voo caso o suspiro externo ('vent') de um tanque de combustível rígido ou de asa fique completamente obstruído por gelo, lama ou insetos?",
+    "options": [
+      "Os magnetos entram em curto-circuito por falta de ventilação elétrica.",
+      "O motor acelera espontaneamente acima da rotação máxima permitida (overspeed).",
+      "A pressão de óleo lubrificante dobra instantaneamente no manômetro.",
+      "À medida que o combustível é consumido, forma-se pressão negativa (vácuo parcial) dentro do tanque, podendo interromper o fluxo de combustível para o motor (apagamento por inanição) e até deformar estruturalmente o tanque."
+    ],
+    "correct": 3,
+    "explanation": "Os suspiros mantêm a pressão atmosférica (ou leve pressão positiva dinâmica) acima do combustível; se obstruídos, a saída de líquido cria vácuo interno que bloqueia a alimentação (fuel starvation) e pode colapsar o reservatório.",
+    "referencia_normativa": "FAA-H-8083-31 / Manual GMP ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-38",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ignição — Velas de Ignição (Alcance Térmico)",
+    "difficulty": "Essencial",
+    "stem": "Na seleção e manutenção de velas de ignição para motores aeronáuticos a pistão, o que caracteriza uma vela classificada como \"vela fria\" (cold spark plug)?",
+    "options": [
+      "Possui isolador cerâmico mais longo, retendo mais calor na ponta para evitar acúmulo de óleo.",
+      "Opera exclusivamente em sistemas de ignição de baixa tensão sem uso de magnetos.",
+      "Possui caminho térmico curto entre o eletrodo central e a carcaça, dissipando rapidamente o calor para o cabeçote do cilindro.",
+      "É fabricada sem eletrodo massa para trabalhar apenas durante a partida do motor."
+    ],
+    "correct": 2,
+    "explanation": "Uma vela \"fria\" tem ponta isoladora curta, o que facilita a rápida transferência de calor do eletrodo para o cabeçote do cilindro. Ela é indicada para motores de alta potência/alta taxa de compressão, evitando que a ponta fique incandescente e cause pré-ignição.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 4 — Engine Ignition and Electrical Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-39",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Sistema de Indução — Filtro de Ar e Porta de Ar Alternado (Alternate Air)",
+    "difficulty": "Essencial",
+    "stem": "Nos motores aeronáuticos a pistão com injeção de combustível (sem carburador), qual é a finalidade da porta de ar alternado ('alternate air door') instalada no sistema de admissão após o filtro de ar principal?",
+    "options": [
+      "Permitir que o motor admita ar não filtrado do interior aquecido da nacele caso o filtro externo de impacto fique bloqueado por gelo, neve ou detritos, evitando apagamento por falta de ar.",
+      "Injetar combustível extra diretamente nos canos de escapamento durante a decolagem.",
+      "Pressurizar a cabine de passageiros em aeronaves monomotoras leves.",
+      "Resfriar as velas de ignição inferiores durante o táxi prolongado."
+    ],
+    "correct": 0,
+    "explanation": "Se o filtro de ar de impacto obstruir (por ex., gelo de impacto), a porta de ar alternado abre-se (por sucção/mola ou comando manual) admitindo ar aquecido do compartimento do motor, com ligeira queda de pressão de admissão devido ao ar menos denso.",
+    "referencia_normativa": "FAA-H-8083-32 (Powerplant) / Manual GMP ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-40",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Lubrificação — Válvula Reguladora de Pressão de Óleo",
+    "difficulty": "Essencial",
+    "stem": "Em um sistema de lubrificação de motor a pistão, qual componente tem a função direta de limitar a pressão máxima do óleo enviado às galerias principais do motor, desviando o excesso de volta para a entrada da bomba ou para o cárter?",
+    "options": [
+      "Válvula reguladora (alívio) de pressão de óleo.",
+      "Válvula termostática (Vernatherm).",
+      "Bomba de recalque (scavenge pump).",
+      "Detector magnético de limalha (chip detector)."
+    ],
+    "correct": 0,
+    "explanation": "A válvula reguladora de pressão (oil pressure relief valve), composta geralmente por uma esfera ou êmbolo tensionado por mola ajustável, abre quando a pressão excede o valor nominal do projeto, mantendo a pressão estável nas galerias independentemente da rotação ou viscosidade.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 6 — Engine Lubrication and Cooling Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-41",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Compressor Centrífugo",
+    "difficulty": "Essencial",
+    "stem": "Em motores a turbina de pequeno e médio porte (como certos turboélices e APUs) que utilizam compressor centrífugo, como o fluxo de ar é acelerado e convertido em pressão?",
+    "options": [
+      "O ar entra pela periferia do rotor e é comprimido em direção ao centro do eixo antes de seguir para o escapamento.",
+      "O ar entra axialmente no centro do impelidor (inducer), é arremessado radialmente pela força centrífuga até a periferia e desacelera no difusor, convertendo velocidade em pressão estática.",
+      "O compressor centrífugo comprime o ar exclusivamente por meio de estágios alternados de palhetas axiais sem uso de difusor.",
+      "A compressão ocorre após a câmara de combustão, aproveitando a expansão dos gases quentes."
+    ],
+    "correct": 1,
+    "explanation": "No compressor centrífugo, o impelidor rotativo acelera o ar radialmente para fora (aumentando energia cinética), e o difusor estacionário divergente reduz essa velocidade, transformando energia cinética em aumento de pressão estática.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-42",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Razão de Bypass (Bypass Ratio)",
+    "difficulty": "Essencial",
+    "stem": "Em um motor turbofan, o que expressa o conceito de \"razão de bypass\" (bypass ratio)?",
+    "options": [
+      "A razão entre a temperatura dos gases na entrada da turbina (TIT) e a temperatura ambiente.",
+      "A relação entre a rotação do eixo de baixa pressão (N1) e a rotação do eixo de alta pressão (N2).",
+      "A razão entre a massa de ar que contorna o núcleo do motor (fluxo frio pelo fan) e a massa de ar que atravessa o núcleo gerador de gás (fluxo quente).",
+      "A proporção de combustível desviada pelo retorno da FCU para o tanque da asa."
+    ],
+    "correct": 2,
+    "explanation": "A razão de bypass (BPR) é a relação entre o fluxo mássico de ar secundário (que passa apenas pelo fan e duto de bypass) e o fluxo mássico de ar primário (que passa pelo compressor de alta, câmara de combustão e turbinas).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-43",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hélices — Passo Geométrico vs Passo Efetivo",
+    "difficulty": "Essencial",
+    "stem": "Na teoria de hélices aeronáuticas, qual é a diferença entre o \"passo geométrico\" (geometric pitch) e o \"passo efetivo\" (effective pitch)?",
+    "options": [
+      "O passo geométrico é medido em graus na raiz da pá, e o passo efetivo é medido em RPM no tacômetro.",
+      "O passo geométrico aplica-se apenas a hélices de passo fixo, e o passo efetivo apenas a hélices embandeiráveis.",
+      "O passo efetivo é sempre maior que o passo geométrico durante o voo nivelado de cruzeiro.",
+      "O passo geométrico é a distância teórica que a hélice avançaria em uma volta sem deslizamento, enquanto o passo efetivo é a distância real que a aeronave avança no ar em uma rotação."
+    ],
+    "correct": 3,
+    "explanation": "O passo geométrico é o avanço teórico por revolução determinado pelo ângulo da pá (como um parafuso em meio sólido). O passo efetivo é o avanço real no ar fluido; a diferença entre os dois denomina-se recuo ou deslizamento (propeller slip).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 7 — Propellers",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-44",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hélices — Definição de Embandeiramento (Feathering)",
+    "difficulty": "Essencial",
+    "stem": "O que significa colocar uma hélice aeronáutica na posição de \"embandeiramento\" (feather) em voo?",
+    "options": [
+      "Girar as pás para um ângulo próximo a 90° em relação ao plano de rotação (alinhadas ao vento relativo), interrompendo a rotação e minimizando o arrasto de um motor inoperante.",
+      "Ajustar o ângulo das pás para passo mínimo (chato) visando obter máxima tração na arremetida.",
+      "Inverter o passo das pás para ângulo negativo a fim de gerar empuxo reverso após o toque na pista.",
+      "Desacoplar mecanicamente o cubo da hélice do eixo de manivelas sem alterar o ângulo das pás."
+    ],
+    "correct": 0,
+    "explanation": "Embandeirar a hélice consiste em girar as pás até ficarem praticamente paralelas ao fluxo de ar (passo máximo extremo), eliminando a tendência de moinho (windmilling) e reduzindo drasticamente o arrasto parasita e o dano ao motor em pane.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 7 — Propellers",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-45",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Combustível — Identificação por Cores (AVGAS vs Jet A-1)",
+    "difficulty": "Essencial",
+    "stem": "Na inspeção de drenagem dos tanques (sumps) antes da partida, quais são as cores características da gasolina de aviação 100LL (AVGAS) e do querosene de aviação (Jet A / Jet A-1), respectivamente?",
+    "options": [
+      "Verde e vermelho.",
+      "Azul e incolor a amarelo-palha.",
+      "Vermelho e azul.",
+      "Roxo e verde-esmeralda."
+    ],
+    "correct": 1,
+    "explanation": "A gasolina de aviação grau 100LL (Low Lead) possui corante azul para fácil identificação visual, enquanto o querosene de aviação Jet A / Jet A-1 não recebe corante, apresentando aspecto incolor a levemente amarelo-palha.",
+    "referencia_normativa": "FAA-H-8083-30B / FAA-H-8083-32B — Aviation Fuels",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-46",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Proteção contra Fogo — Agentes Extintores em Motores",
+    "difficulty": "Essencial",
+    "stem": "Qual é o agente extintor gasoso tradicionalmente empregado nas garrafas de extinção de incêndio instaladas nos compartimentos de motores aeronáuticos devido à sua alta eficiência química e por não deixar resíduos corrosivos?",
+    "options": [
+      "Água pressurizada com anticongelante.",
+      "Espuma mecânica AFFF.",
+      "Halon 1301 (bromotrifluormetano).",
+      "Pó químico seco à base de bicarbonato de sódio."
+    ],
+    "correct": 2,
+    "explanation": "O Halon 1301 (CF3Br) é amplamente utilizado em sistemas fixos de extinção de fogo em motores aeronáuticos porque interrompe a reação em cadeia da combustão em baixas concentrações, é eletricamente não condutor e não deixa resíduos abrasivos ou corrosivos.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 9 — Engine Fire Protection Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-47",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Instrumentos de Motor — Pressão de Admissão (Manifold Pressure)",
+    "difficulty": "Essencial",
+    "stem": "Em um motor a pistão normalmente aspirado (sem turboalimentador), o que o manômetro de pressão de admissão (Manifold Pressure - MAP) deve indicar com o motor desligado?",
+    "options": [
+      "Zero absoluto (0 inHg), pois não há fluxo de ar no coletor.",
+      "O dobro da pressão de óleo medida na linha principal.",
+      "Exatamente 14,7 inHg independentemente da altitude do aeródromo.",
+      "A pressão atmosférica barométrica local aproximada (cerca de 29,92 inHg ao nível do mar)."
+    ],
+    "correct": 3,
+    "explanation": "Com o motor parado, não há sucção dos pistões nem restrição de fluxo pela borboleta; portanto, o coletor de admissão equaliza-se com o ar externo e o instrumento de MAP indica a pressão barométrica ambiente local (em polegadas de mercúrio, inHg).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 5 — Engine Indicating Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-48",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Eixos N1 e N2",
+    "difficulty": "Essencial",
+    "stem": "Em um motor turbofan de eixo duplo (twin-spool), o que representam as indicações N1 e N2 na cabine de comando?",
+    "options": [
+      "N1 indica a rotação percentual do conjunto de baixa pressão (fan e compressor de baixa), e N2 indica a rotação percentual do conjunto de alta pressão (núcleo/compressor de alta).",
+      "N1 indica a temperatura dos gases de escapamento e N2 indica a pressão de combustível.",
+      "N1 indica a rotação do motor esquerdo e N2 indica a rotação do motor direito.",
+      "N1 indica a velocidade do ar na entrada da nacela e N2 indica o empuxo reverso."
+    ],
+    "correct": 0,
+    "explanation": "Em motores twin-spool, os rotores giram concentricamente em velocidades independentes: N1 refere-se à RPM percentual do rotor de baixa pressão (LP — fan/LPC acionados pela LPT) e N2 refere-se à RPM percentual do rotor de alta pressão (HP — HPC acionado pela HPT).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 e Cap. 5 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-49",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Operação e Inspeção — Manuais e Diretrizes de Aeronavegabilidade",
+    "difficulty": "Essencial",
+    "stem": "Ao realizar manutenção em um motor aeronáutico certificado no Brasil, qual documento emitido pela autoridade aeronáutica possui cumprimento obrigatório nos prazos estabelecidos para corrigir uma condição insegura identificada em serviço?",
+    "options": [
+      "Catálogo Ilustrado de Peças (IPC).",
+      "Diretriz de Aeronavegabilidade (DA / AD).",
+      "Folheto comercial do fabricante da aeronave.",
+      "Diário de bordo preenchido pelo piloto."
+    ],
+    "correct": 1,
+    "explanation": "Nos termos do RBAC 39, as Diretrizes de Aeronavegabilidade (DA / AD) são regulamentos de cumprimento mandatório que estabelecem inspeções, modificações ou limitações necessárias para manter a aeronavegabilidade do produto.",
+    "referencia_normativa": "RBAC 39 — Diretrizes de Aeronavegabilidade",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-50",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Pistão — Detonação vs Pré-ignição",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a diferença fundamental entre os fenômenos anormais de combustão conhecidos como \"detonação\" e \"pré-ignição\" em motores alternativos?",
+    "options": [
+      "A detonação ocorre antes da centelha da vela devido a pontos quentes; a pré-ignição ocorre apenas no tempo de escapamento.",
+      "Ambos os fenômenos ocorrem exclusivamente quando se utiliza mistura excessivamente rica em marcha lenta.",
+      "Na detonação, a mistura explode instantaneamente após a centelha normal por excesso de pressão/temperatura; na pré-ignição, a mistura inflama-se antes da centelha devido a um ponto incandescente na câmara.",
+      "A pré-ignição não eleva a CHT, enquanto a detonação reduz drasticamente a pressão de combustão."
+    ],
+    "correct": 2,
+    "explanation": "A detonação é a combustão explosiva e descontrolada da carga restante após o início normal da chama pela vela. Já a pré-ignição é a ignição prematura da mistura antes do disparo da centelha, provocada por depósitos de carvão incandescentes, eletrodos superaquecidos ou válvulas de escape muito quentes.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Reciprocating Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-51",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Combustível — Efeito do Ajuste de Mistura na EGT e CHT",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o ajuste manual de mistura em voo de cruzeiro em um motor a pistão, ao empobrecer gradualmente a mistura a partir de \"rica total\" (full rich), como se comporta a temperatura dos gases de escapamento (EGT) até atingir a relação estequiométrica?",
+    "options": [
+      "A EGT diminui continuamente desde o início do empobrecimento até o corte do motor.",
+      "A EGT oscila aleatoriamente, sendo impossível utilizá-la como referência de mistura.",
+      "A EGT permanece constante independentemente da posição da alavanca de mistura.",
+      "A EGT aumenta progressivamente até atingir um valor máximo (pico de EGT), passando a cair se a mistura continuar sendo empobrecida além desse ponto (lean of peak)."
+    ],
+    "correct": 3,
+    "explanation": "À medida que a mistura é empobrecida a partir de rica, há menos combustível excedente absorvendo calor e a combustão torna-se mais eficiente, elevando a EGT até o pico (próximo à estequiometria). Empobrecer ainda mais (lean of peak) reduz a energia liberada e faz a EGT cair.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 2 e Cap. 5",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-52",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ignição — Falha de Velas por Chumbo e Teste de Magnetos",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o cheque de magnetos no solo (run-up), observa-se queda excessiva de RPM e aspereza acentuada apenas em um dos magnetos (por exemplo, LEFT), enquanto o outro (RIGHT) opera normalmente. Qual é a causa mais provável a ser investigada inicialmente?",
+    "options": [
+      "Vela(s) suja(s)/encharcada(s) de chumbo ou óleo, cabo de alta tensão defeituoso ou platinado desregulado no sistema desse magneto específico.",
+      "Falta de combustível nos tanques da aeronave.",
+      "Quebra do eixo de comando de válvulas do motor.",
+      "Obstrução total do filtro de ar da admissão."
+    ],
+    "correct": 0,
+    "explanation": "Como os dois sistemas de ignição são independentes, uma falha isolada em apenas um magneto durante o run-up aponta para componentes exclusivos daquele circuito: vela(s) conectadas àquele magneto (frequentemente empastamento por chumbo ou óleo), cabo de ignição ou ajuste interno do magneto.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 4 — Engine Ignition Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-53",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Lubrificação — Válvula Termostática (Vernatherm) no Radiador de Óleo",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a função da válvula termostática de controle de fluxo (Vernatherm / oil cooler bypass valve) instalada no circuito de lubrificação de motores a pistão?",
+    "options": [
+      "Bloquear totalmente a passagem de óleo para os mancais quando a temperatura do motor ultrapassar 100 °C.",
+      "Permitir que o óleo frio contorne o radiador na partida para aquecer rapidamente e, ao atingir a temperatura de operação, fechar o bypass forçando o óleo a passar pelo radiador.",
+      "Injetar óleo lubrificante diretamente no coletor de admissão durante partidas a frio.",
+      "Aumentar a pressão da bomba de recalque quando o óleo estiver muito quente."
+    ],
+    "correct": 1,
+    "explanation": "Com o óleo frio e viscoso, a válvula termostática permanece aberta no canal de desvio (bypass), permitindo que o óleo retorne ao motor sem passar pelo radiador (evitando sobrepressão e acelerando o aquecimento). Ao aquecer, o elemento expansivo fecha o bypass, direcionando o óleo através da colmeia do radiador.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 6 — Engine Lubrication Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-54",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hélices — Governador de Velocidade Constante (Condição Overspeed)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma hélice de velocidade constante de ação simples (típica de monomotores, onde a pressão de óleo do governador aumenta o passo), o que ocorre no governador se a aeronave entrar em um mergulho e a RPM tender a subir acima do valor selecionado (condição de overspeed)?",
+    "options": [
+      "Os contrapesos do governador fecham-se para dentro, a válvula piloto desce e drena o óleo do cubo da hélice para diminuir o passo.",
+      "A mola de velocidade comprime os contrapesos e trava o eixo da hélice mecanicamente.",
+      "A força centrífuga abre os contrapesos para fora vencendo a mola de velocidade, levantando a válvula piloto para enviar óleo sob pressão ao cubo e aumentar o passo das pás.",
+      "O governador desliga automaticamente o magneto esquerdo para reduzir a potência do motor."
+    ],
+    "correct": 2,
+    "explanation": "Na condição de overspeed (RPM acima da selecionada), a maior força centrífuga faz os contrapesos (flyweights) abrirem-se para fora, erguendo a válvula piloto. Isso direciona óleo pressurizado pela bomba do governador para o cubo da hélice, aumentando o ângulo das pás (passo maior) e trazendo a RPM de volta ao valor ajustado.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 7 — Propellers",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-55",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Bocal Propulsor Convergente vs Convergente-Divergente",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que motores turbojato/turbofan subsônicos utilizam bocal de escapamento convergente, enquanto aeronaves supersônicas com pós-combustão empregam bocais convergentes-divergentes (de geometria variável)?",
+    "options": [
+      "Porque o bocal convergente-divergente serve exclusivamente para direcionar o empuxo reverso para frente.",
+      "Porque o bocal convergente-divergente reduz a temperatura dos gases a 0 °C antes de saírem da aeronave.",
+      "Porque motores subsônicos não possuem seção de turbina e precisam do bocal convergente para girar o fan.",
+      "Porque no bocal convergente o fluxo atinge no máximo velocidade sônica (Mach 1) na garganta; para acelerar os gases a velocidades supersônicas na saída, é necessária uma seção divergente após a garganta."
+    ],
+    "correct": 3,
+    "explanation": "Em escoamentos compressíveis, um duto convergente acelera o fluxo subsônico até no máximo Mach 1 na saída (garganta engasgada/choked). Para expandir e acelerar ainda mais gases de alta energia a velocidades supersônicas (> Mach 1), é indispensável uma seção divergente a jusante da garganta.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-56",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Arrefecimento de Palhetas de Turbina",
+    "difficulty": "Banca ANAC",
+    "stem": "Em motores a turbina modernos de alta temperatura, como é possível que as palhetas da turbina de alta pressão (HPT) operem em um fluxo de gases cuja temperatura excede o ponto de fusão da liga metálica?",
+    "options": [
+      "Mediante sangria de ar mais frio do compressor conduzida por passagens internas das palhetas e expelida por microfuros (film cooling) formando uma camada isolante na superfície.",
+      "Utilizando óleo lubrificante circulando por dentro do bordo de ataque das palhetas.",
+      "Aplicando tinta térmica simples sobre palhetas de liga de alumínio fundido.",
+      "Desligando alternadamente metade dos injetores de combustível em voo de cruzeiro."
+    ],
+    "correct": 0,
+    "explanation": "Além de superligas monocristalinas e revestimentos de barreira térmica (TBC), as palhetas e estatores de HPT recebem ar sangrado do compressor (compressor discharge air) que escoa por canais internos (convecção/impingement) e sai por micro-orifícios criando uma película protetora de ar (film cooling).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-57",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Vedação por Labirinto (Labyrinth Seals)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a função dos selos de labirinto (labyrinth seals) pressurizados por ar de sangria no interior de motores a turbina a gás?",
+    "options": [
+      "Fixar as palhetas do fan ao disco frontal substituindo os pinos de travamento.",
+      "Reter o óleo lubrificante nos compartimentos dos rolamentos (sumps) e controlar a passagem de ar ou gases quentes entre seções rotativas e estacionárias sem contato direto de atrito.",
+      "Filtrar partículas metálicas no retorno do óleo sintético para o tanque.",
+      "Medir a rotação N2 por meio de pulsos eletromagnéticos."
+    ],
+    "correct": 1,
+    "explanation": "Os selos de labirinto possuem série de cristas (knife-edges) com folga mínima contra uma superfície macia (honeycomb ou material abrasível), criando sucessivas quedas de pressão que impedem o vazamento de óleo dos sumps e a migração de gases quentes sem gerar atrito sólido.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 e Cap. 6 — Turbine Engine Lubrication",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-58",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Combustível — Trocador de Calor Combustível-Óleo (FCOC)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é o duplo benefício do trocador de calor combustível-óleo (Fuel-Cooled Oil Cooler — FCOC) instalado em motores a turbina?",
+    "options": [
+      "Misturar óleo sintético ao querosene para lubrificar os bicos injetores e aumentar o empuxo.",
+      "Separar água livre do combustível por centrifugação e drená-la para o cárter.",
+      "Resfriar o óleo lubrificante quente do motor e, simultaneamente, aquecer o combustível antes do filtro/FCU para prevenir a formação de cristais de gelo.",
+      "Resfriar o ar de sangria enviado para a pressurização da cabine."
+    ],
+    "correct": 2,
+    "explanation": "O FCOC transfere calor do óleo quente do motor para o combustível frio proveniente dos tanques das asas: isso mantém a temperatura do óleo dentro dos limites e aquece o combustível acima de 0 °C antes do filtro principal, evitando obstrução por gelo.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 2 e Cap. 6",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-59",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Pistão — Folga de Válvulas e Tuchos Sólidos",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um motor a pistão equipado com tuchos sólidos (sem compensação hidráulica), o que pode acontecer se a folga de válvulas (valve clearance) for ajustada muito menor que a especificada pelo manual do fabricante?",
+    "options": [
+      "As válvulas abrirão com atraso excessivo em altas rotações, aumentando a compressão do cilindro.",
+      "A pressão de óleo cairá a zero imediatamente após a partida.",
+      "O motor terá ganho de potência por aumentar o tempo de fechamento total.",
+      "Com a dilatação térmica do motor quente, a válvula pode não assentar completamente em sua sede, causando perda de compressão e queima da válvula/sede."
+    ],
+    "correct": 3,
+    "explanation": "A folga especificada a frio existe para compensar a dilatação térmica das hastes e do trem de válvulas. Se a folga for insuficiente, ao aquecer a haste expande e mantém a válvula ligeiramente aberta (riding the valve), provocando vazamento de gases quentes e queima da sede/válvula.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 e Cap. 8 — Engine Maintenance",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-60",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Combustível — Bomba Aceleradora em Carburadores",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que os carburadores aeronáuticos de boia possuem uma bomba aceleradora (accelerator pump) acionada mecanicamente pela haste da manete de potência?",
+    "options": [
+      "Para fornecer um jato extra de combustível durante a abertura rápida da manete, evitando o empobrecimento momentâneo (engasgo) causado pela maior inércia do combustível em relação ao ar.",
+      "Para empobrecer a mistura automaticamente acima de 5.000 pés de altitude.",
+      "Para manter a pressão do tanque de combustível quando a bomba elétrica falha.",
+      "Para desligar o motor ao puxar a manete de mistura para corte."
+    ],
+    "correct": 0,
+    "explanation": "Quando a borboleta é aberta subitamente, o ar (menos denso) acelera quase de imediato pelo venturi, enquanto o combustível líquido (mais denso) sofre atraso por inércia. A bomba aceleradora injeta combustível adicional na garganta para evitar falha ou tiro no carburador (backfire).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 2 — Engine Fuel and Fuel Metering Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-61",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Operação e Inspeção — Lavagem de Compressor (Compressor Wash)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é o objetivo técnico da realização periódica de lavagem de compressor (desalination / performance recovery wash) em motores a turbina?",
+    "options": [
+      "Lubrificar as palhetas do compressor com óleo mineral para reduzir o ruído aerodinâmico.",
+      "Remover depósitos de sal, poeira e resíduos oleosos das palhetas dos rotores e estatores, recuperando a eficiência aerodinâmica (EGT/consumo) e prevenindo corrosão.",
+      "Aumentar a folga entre as pontas das palhetas e a carcaça do compressor.",
+      "Limpar os depósitos de carvão exclusivamente na saída do bocal de escapamento."
+    ],
+    "correct": 1,
+    "explanation": "Contaminantes aderidos aos aerofólios do compressor degradam o perfil aerodinâmico, reduzindo fluxo de ar e pressão, o que eleva a EGT e o consumo específico, além de acelerar corrosão (especialmente em ambientes marinhos). A lavagem restaura a limpeza e a margem térmica.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 8 — Engine Maintenance and Operation",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-62",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hélices — Sistema de Degelo e Antigelo Elétrico",
+    "difficulty": "Banca ANAC",
+    "stem": "Como é conduzida a energia elétrica da estrutura fixa do motor até as mantas aquecedoras (de-icer boots) coladas no bordo de ataque das pás de uma hélice em rotação?",
+    "options": [
+      "Por meio de cabos flexíveis enrolados ao redor do eixo da hélice.",
+      "Por indução magnética gerada exclusivamente pelos magnetos do motor.",
+      "Através de um conjunto de escovas fixas (brush block) que deslizam sobre anéis coletores (slip rings) montados na parte traseira do cubo da hélice.",
+      "Através do fluido hidráulico condutor no interior do governador."
+    ],
+    "correct": 2,
+    "explanation": "Nos sistemas elétricos de proteção contra gelo de hélices, um bloco de escovas de carvão estacionário mantém contato contínuo com anéis coletores rotativos (slip rings) na traseira do cubo, transferindo corrente temporizada para os elementos resistivos das pás.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 7 — Propellers",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-63",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Operação e Inspeção — Amaciamento de Cilindros (Engine Break-in)",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante as primeiras horas de operação após a instalação de cilindros novos ou retificados (amaciamento/break-in) em um motor a pistão, qual prática recomendada pelos fabricantes favorece o correto assentamento dos anéis de segmento?",
+    "options": [
+      "Manter o motor em marcha lenta prolongada no solo por várias horas utilizando óleo aditivado sintético desde a primeira partida.",
+      "Remover o filtro de óleo durante as primeiras 25 horas para não restringir a vazão.",
+      "Realizar voos curtos em altitudes elevadas com potência abaixo de 40% para evitar pressão nos anéis.",
+      "Operar em potência de cruzeiro relativamente alta (ex.: 65% a 75% de potência), com mistura adequada e CHT controlada, usando o óleo mineral especificado pelo fabricante para o período de amaciamento."
+    ],
+    "correct": 3,
+    "explanation": "Altas pressões médias efetivas na câmara de combustão (obtidas em regimes de ~65% a 75% de potência) pressionam os anéis contra a parede brunida do cilindro, promovendo o microdesgaste controlado e a vedação perfeita. O uso de óleo mineral (não dispersante/sem aditivos antifricção excessivos, conforme manual) evita o espelhamento (glazing) das paredes.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 8 / Manuais Lycoming e Continental",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-64",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Lubrificação — Óleos Sintéticos em Turbinas e Cuidados de Segurança",
+    "difficulty": "Avançado",
+    "stem": "Os motores a turbina utilizam óleos lubrificantes sintéticos (como padrão MIL-PRF-23699) em vez de óleos minerais. Qual característica físico-química e de manutenção é crítica ao manusear esses óleos sintéticos?",
+    "options": [
+      "Possuem elevada estabilidade térmica em altas temperaturas, porém atacam tintas, plásticos e certos elastômeros (exigindo vedantes compatíveis como Viton/fluorocarbono) e requerem proteção pessoal contra contato com a pele.",
+      "São totalmente compatíveis com qualquer borracha natural e podem ser misturados livremente com óleo mineral SAE 50 de motores a pistão.",
+      "Devem ser drenados após cada voo de 1 hora devido à oxidação instantânea em contato com o ar de sangria.",
+      "Apresentam viscosidade tão alta a frio que exigem diluição com querosene Jet A-1 antes de cada partida."
+    ],
+    "correct": 0,
+    "explanation": "Os óleos sintéticos à base de ésteres (MIL-PRF-23699 / MIL-PRF-7808) resistem a altas temperaturas sem coqueificar facilmente, mas são solventes agressivos para tintas, certas vedações (exigindo fluorocarbonos como Viton) e contêm aditivos potencialmente tóxicos/irritantes (como tricresil fosfato), além de jamais deverem ser misturados a óleos minerais.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 6 — Turbine Engine Lubrication",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-65",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Arranque Pneumático (Air Turbine Starter)",
+    "difficulty": "Avançado",
+    "stem": "Em um motor turbofan de grande porte equipado com starter pneumático (Air Turbine Starter — ATS), qual é a função da válvula de corte automático (cutout switch / speed switch) ou da lógica do FADEC ao atingir a rotação de autosustentação do motor?",
+    "options": [
+      "Inverter a rotação do starter para frear o eixo N2 imediatamente após o acendimento da câmara.",
+      "Fechar a válvula de controle de partida (Starter Air Valve — SAV) interrompendo o suprimento de ar comprimido ao starter assim que o motor atinge a velocidade de corte especificada (starter cutout).",
+      "Desengatar as engrenagens da caixa de acessórios (AGB) permanentemente até a próxima revisão geral.",
+      "Abrir o reversor de empuxo para aliviar a pressão na entrada do fan."
+    ],
+    "correct": 1,
+    "explanation": "Durante a partida, o ATS acelera o rotor N2 até que a combustão garanta aceleração própria. Ao atingir a RPM de starter cutout (tipicamente ~45% a 55% de N2), a válvula SAV fecha, evitando sobrevelocidade e desgaste prematuro da turbina do starter e de sua embreagem unidirecional (sprag clutch).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 4 — Engine Starting Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-66",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Pistão — Cilindros Nitretados vs Cromados e Anéis Compatíveis",
+    "difficulty": "Avançado",
+    "stem": "Na revisão ou substituição de componentes de um motor a pistão, por que é terminantemente proibido instalar anéis de segmento cromados em um cilindro com parede cromada (channel chrome)?",
+    "options": [
+      "Porque o cromo dos anéis reage quimicamente com a gasolina 100LL gerando explosão no cárter.",
+      "Porque anéis cromados só podem ser usados em motores radiais refrigerados a líquido.",
+      "Porque superfícies de cromo contra cromo têm coeficiente de desgaste incompatível e não assentam, provocando riscamento severo (scuffing/galling) e alto consumo de óleo; cilindros cromados exigem anéis de ferro fundido ou aço sem revestimento de cromo.",
+      "Porque a folga entre pontas (ring gap) torna-se negativa quando ambos são cromados."
+    ],
+    "correct": 2,
+    "explanation": "Para que haja assentamento adequado sem escoriação (galling), os materiais em atrito devem ser dissimilares: cilindros de aço liso ou nitretados aceitam anéis cromados, enquanto cilindros com parede cromada requerem anéis de ferro fundido comum (plain cast iron).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 e Cap. 8 — Reciprocating Engine Overhaul",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-67",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Ajuste de Desempenho (Engine Trimming)",
+    "difficulty": "Avançado",
+    "stem": "Em motores a turbina dotados de Unidade de Controle de Combustível (FCU) hidromecânica, qual é a finalidade do procedimento de \"trimagem\" (engine trimming) executado em corrida no solo após troca de motor ou FCU?",
+    "options": [
+      "Esmerilhar as pontas das palhetas da turbina para reduzir a vibração do eixo.",
+      "Regular a folga dos platinados do sistema de ignição de alta energia.",
+      "Recortar o bocal de escapamento para igualar a EGT entre os motores esquerdo e direito.",
+      "Ajustar mecanicamente os parafusos de marcha lenta (idle) e de rotação máxima (max RPM / part power) na FCU para que o motor atinja os valores exatos de empuxo/EPR/RPM previstos nas curvas de temperatura e pressão ambiente."
+    ],
+    "correct": 3,
+    "explanation": "O engine trimming calibra a FCU hidromecânica em função das condições atmosféricas do dia (OAT e pressão barométrica) usando tabelas/curvas do manual, garantindo que o motor desenvolva o empuxo nominal sem exceder limites de RPM ou EGT. (Em motores FADEC modernos, esse ajuste é feito eletronicamente via plugue de calibração/software).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 2 e Cap. 8 — Turbine Engine Trimming",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-68",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hélices — Sincronização e Sincrofasamento (Synchrophaser)",
+    "difficulty": "Avançado",
+    "stem": "Em aeronaves multimotoras equipadas com sistema de sincrofasamento de hélices (propeller synchrophaser), qual é a diferença funcional entre sincronizar e sincrofasar?",
+    "options": [
+      "A sincronização iguala a velocidade de rotação (RPM) entre as hélices; o sincrofasamento, além de igualar a RPM, mantém um ângulo de fase constante entre as pás de um motor em relação às do outro para minimizar ruído e vibração na cabine.",
+      "A sincronização iguala apenas a temperatura EGT dos motores; o sincrofasamento iguala o consumo de combustível.",
+      "O sincrofasamento atua apenas no solo durante o reverso, enquanto a sincronização atua apenas na decolagem.",
+      "Não há diferença técnica; ambos os termos designam o embandeiramento automático simultâneo."
+    ],
+    "correct": 0,
+    "explanation": "O sincronizador iguala as rotações (RPM) ajustando o governador do(s) motor(es) escravo(s) ao motor mestre. O sincrofasador vai além: controla também a posição angular relativa (fase) entre as pás das hélices, reduzindo drasticamente as ondas de batimento acústico e a vibração estrutural.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 7 — Propellers",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-69",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Operação e Inspeção — Análise Espectrométrica de Óleo (SOAP)",
+    "difficulty": "Avançado",
+    "stem": "Qual é o princípio e a utilidade prática do programa de Análise Espectrométrica de Óleo (SOAP — Spectrometric Oil Analysis Program) na manutenção preditiva de motores aeronáuticos?",
+    "options": [
+      "Medir a cor do óleo a olho nu para determinar a octanagem do combustível usado no último abastecimento.",
+      "Identificar e quantificar, em partes por milhão (ppm), metais microscópicos em suspensão no óleo (como ferro, cobre, prata, alumínio, cromo), permitindo detectar desgaste anormal de componentes internos específicos antes de uma falha catastrófica.",
+      "Filtrar partículas maiores que 100 mícrons e devolvê-las ao tanque de óleo.",
+      "Substituir a inspeção boroscópica obrigatória da câmara de combustão."
+    ],
+    "correct": 1,
+    "explanation": "A análise SOAP utiliza espectrometria de emissão ou absorção atômica para rastrear a tendência de concentração de elementos metálicos específicos ligados a certas ligas do motor (ex.: prata de gaiolas de rolamento, cobre/estanho de bronzinas, ferro/cromo de engrenagens e anéis), antecipando falhas incipientes.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 6 e Cap. 8 — Engine Maintenance",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-70",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Monitoramento de Vibração e Unidades AVM",
+    "difficulty": "Avançado",
+    "stem": "Nos modernos motores turbofan, o sistema eletrônico de monitoramento de vibração (AVM — Airborne Vibration Monitoring) utiliza acelerômetros piezelétricos na carcaça combinados aos sinais taquométricos de N1 e N2 para:",
+    "options": [
+      "Cortar automaticamente o combustível na decolagem diante de qualquer turbulência atmosférica leve.",
+      "Filtrar por faixa de frequência (tracking filter) a vibração global, isolando se um eventual desbalanceamento provém do rotor de baixa pressão (N1/Fan) ou do rotor de alta pressão (N2), sem confundir com vibrações da célula.",
+      "Medir a octanagem do querosene Jet A-1 dentro dos tanques das asas.",
+      "Substituir os termopares de EGT no controle térmico da partida."
+    ],
+    "correct": 1,
+    "explanation": "O AVM cruza o sinal dos sensores piezelétricos com a frequência exata de rotação dos eixos N1 e N2 usando filtros passa-banda rastreadores, permitindo identificar precisamente qual conjunto rotativo apresenta desbalanceamento ou dano de palheta.",
+    "referencia_normativa": "FAA-H-8083-32 Cap. 5 (Engine Instrument Systems) / ATA 77",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-71",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Pistão — Turbocompressor Normalizador vs Boosted",
+    "difficulty": "Avançado",
+    "stem": "Qual é a característica operacional de um sistema de \"turboalimentação normalizadora\" (turbonormalizing) em um motor aeronáutico a pistão?",
+    "options": [
+      "Elevar a pressão de admissão muito acima de 40 inHg ao nível do mar para dobrar a potência de decolagem.",
+      "Operar exclusivamente acionado por correia acoplada ao virabrequim.",
+      "Resfriar os gases de escapamento antes que atinjam o silenciador, sem comprimir o ar de admissão.",
+      "Manter a pressão de admissão próxima à pressão padrão ao nível do mar (~29,92 inHg) durante a subida até a altitude crítica, compensando a rarefação do ar sem sobrecarregar estruturalmente o motor."
+    ],
+    "correct": 3,
+    "explanation": "Um motor turbonormalizado conserva a mesma taxa de compressão de um motor aspirado e limita a pressão de admissão máxima a cerca de 29,92 inHg (nível do mar), mantendo a potência nominal disponível até altitudes elevadas (altitude crítica) sem aumentar o estresse mecânico máximo.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 3 — Induction and Exhaust Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-72",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ignição — Centelhamento em Altitude e Magnetos Pressurizados",
+    "difficulty": "Avançado",
+    "stem": "Por que motores a pistão turboalimentados que voam em grandes altitudes (acima de 20.000 pés) utilizam magnetos pressurizados com ar sangrado do turbocompressor?",
+    "options": [
+      "Porque a baixa densidade do ar em altitude reduz a rigidez dielétrica, facilitando o centelhamento interno (flashover/arcing) entre os contatos de alta tensão dentro do distribuidor do magneto.",
+      "Para resfriar os platinados com combustível vaporizado em grandes altitudes.",
+      "Para aumentar a velocidade de rotação do rotor magnético do magneto.",
+      "Para impedir a formação de gelo no interior do cárter do motor."
+    ],
+    "correct": 0,
+    "explanation": "Em grandes altitudes, o ar rarefeito perde capacidade isolante (rigidez dielétrica). Pressurizando a carcaça do magneto com ar filtrado da descarga do turbocompressor, mantém-se a densidade interna próxima à do nível do mar, prevenindo arcos elétricos indesejados (flashover) no bloco distribuidor.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 4 — Engine Ignition Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-73",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hélices — Balanceamento Estático vs Balanceamento Dinâmico",
+    "difficulty": "Avançado",
+    "stem": "Qual é a distinção técnica entre o balanceamento estático e o balanceamento dinâmico de um conjunto de hélice aeronáutica?",
+    "options": [
+      "O balanceamento estático verifica apenas o ângulo de passo; o dinâmico verifica apenas o alinhamento (tracking).",
+      "O balanceamento estático corrige o desequilíbrio do centro de gravidade em relação ao eixo de rotação (hélice parada em cavalete), enquanto o balanceamento dinâmico mede e corrige forças vibratórias geradas pelo conjunto girando no motor (massa fora do plano de rotação ou assimetrias aerodinâmicas).",
+      "O balanceamento dinâmico só pode ser feito em hélices de madeira de passo fixo.",
+      "O balanceamento estático exige que o motor esteja em potência máxima de decolagem."
+    ],
+    "correct": 1,
+    "explanation": "No balanceamento estático (em bancada/faca ou esfera), garante-se que o centro de gravidade coincida com o eixo. No balanceamento dinâmico (com acelerômetro e tacômetro óptico no motor em funcionamento), corrigem-se conjugados de forças e vibrações no plano rotacional usando pesos no spinner ou flange.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 7 — Propellers",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-74",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Tipos de Câmaras de Combustão (Anular vs Can-Anular)",
+    "difficulty": "Avançado",
+    "stem": "Qual vantagem estrutural e termodinâmica explica a preferência pelas câmaras de combustão do tipo anular (annular combustor) em motores turbofan modernos em comparação às antigas câmaras de tubos individuais (can-type)?",
+    "options": [
+      "Eliminam a necessidade de bicos injetores de combustível e velas de ignição.",
+      "Permitem que cada cilindro de combustão funcione em ciclo Otto de quatro tempos.",
+      "Oferecem distribuição de temperatura mais uniforme na entrada da turbina, menor queda de pressão, menor peso e melhor relação entre comprimento e área frontal.",
+      "Impedem totalmente a ocorrência de flameout mesmo sem suprimento de combustível."
+    ],
+    "correct": 2,
+    "explanation": "A câmara anular única contorna o eixo com um único tubo de chama contínuo, proporcionando mistura e perfil térmico mais homogêneos para os estatores da turbina, menor perda de carga aerodinâmica, estrutura mais compacta e maior durabilidade em relação às múltiplas latas (can-type).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-75",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Operação e Inspeção — Preservação de Motores Inativos",
+    "difficulty": "Avançado",
+    "stem": "Quando uma aeronave equipada com motor a pistão permanece fora de operação por um período prolongado (ex.: acima de 30 dias em região úmida), qual procedimento é prescrito pelos manuais para evitar corrosão interna nos cilindros e cames?",
+    "options": [
+      "Girar a hélice manualmente todos os dias sem ligar o motor para espalhar o óleo residual.",
+      "Encher completamente os cilindros com gasolina 100LL.",
+      "Drenar todo o óleo do cárter e deixar o bujão aberto para ventilar o interior do motor.",
+      "Aplicar óleo preservativo (anticorrosivo) nos cilindros e no sistema de lubrificação, instalar tampões dessecantes de sílica-gel nas aberturas das velas e vedar entradas de ar e escapamento conforme o manual."
+    ],
+    "correct": 3,
+    "explanation": "Girar a hélice a frio com o motor parado apenas raspa a película protetora de óleo dos anéis e cames, agravando o desgaste e a corrosão. A preservação correta exige óleo inibidor de corrosão, tampões desidratadores (silica gel) nos furos das velas e selagem das admissões/escapamentos.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 8 / AC 43.13-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-76",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Motores a Turbina — Estol de Compressor vs Surge",
+    "difficulty": "Avançado",
+    "stem": "Na operação de motores a turbina, qual é a diferença conceitual entre um \"estol rotativo de compressor\" (rotating stall) localizado e um \"surge\" de compressor?",
+    "options": [
+      "O estol de compressor é a separação da camada limite em algumas palhetas/estágios reduzindo localmente a compressão; o surge é uma instabilidade severa de todo o compressor com reversão violenta do fluxo de ar para frente acompanhada de explosões (bangs) e pico de EGT.",
+      "O estol ocorre apenas na turbina livre, enquanto o surge ocorre apenas no bocal propulsor.",
+      "O surge é desejável durante a decolagem para aumentar o empuxo máximo.",
+      "Não existe diferença aerodinâmica; ambos ocorrem somente quando o reversor é acionado."
+    ],
+    "correct": 0,
+    "explanation": "Um estol localizado afeta parte dos aerofólios de um ou mais estágios (muitas vezes imperceptível ou causando leve vibração). Quando a perda de razão de pressão se estende a toda a seção do compressor, o ar de alta pressão a jusante reflui violentamente pela admissão, caracterizando o surge.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Cap. 1 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "GMP-77",
+    "subject": "GMP",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Operação e Inspeção — Ensaios Não Destrutivos (END) em Peças de Motor",
+    "difficulty": "Avançado",
+    "stem": "Durante a revisão geral (overhaul) de um motor a pistão, quais métodos de Ensaio Não Destrutivo (END) são respectivamente adequados para detectar trincas superficiais no virabrequim de aço ferromagnético e na carcaça/cabeçote de liga de alumínio não magnético?",
+    "options": [
+      "Líquido penetrante para o virabrequim de aço e partículas magnéticas para o cabeçote de alumínio.",
+      "Partículas magnéticas (Magnaflux) para o virabrequim de aço ferromagnético e líquido penetrante (Zyglo / dye penetrant) para o cabeçote de alumínio.",
+      "Ultrassom para a tinta externa e radiografia apenas para os anéis de borracha.",
+      "Teste de compressão diferencial para o virabrequim e boroscopia para os parafusos."
+    ],
+    "correct": 1,
+    "explanation": "O ensaio por partículas magnéticas aplica-se exclusivamente a materiais ferromagnéticos (como virabrequins, bielas e engrenagens de aço), revelando descontinuidades superficiais e subsuperficiais próximas. Já ligas não magnéticas (como alumínio de cabeçotes e cárteres) são inspecionadas por líquido penetrante ou correntes parasitas (eddy current).",
+    "referencia_normativa": "FAA-H-8083-30B / FAA-H-8083-32B Cap. 8 — Nondestructive Testing",
     "origem": "autoral"
   }
 ]

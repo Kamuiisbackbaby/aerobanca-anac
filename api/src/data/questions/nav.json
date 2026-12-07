@@ -2,7 +2,14 @@
   {
     "id": "NAV-01",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Magnetismo Terrestre e Proas",
     "difficulty": "Banca ANAC",
     "stem": "Uma aeronave mantém Rumo Verdadeiro (RV) = 120° em uma região onde a Declinação Magnética (Dmg) é 18°W. Sabendo que não há vento, qual será a Proa Magnética (PM)?",
@@ -20,7 +27,12 @@
   {
     "id": "NAV-02",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Escalas e Cartas Aeronáuticas",
     "difficulty": "Essencial",
     "stem": "Em uma carta aeronáutica World Aeronautical Chart (WAC) na escala 1:1.000.000, uma distância medida com régua de 11,12 centímetros equivale no terreno a aproximadamente:",
@@ -38,7 +50,14 @@
   {
     "id": "NAV-03",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Velocidades (VI, VA, VS)",
     "difficulty": "Banca ANAC",
     "stem": "Uma aeronave voa com Velocidade Aerodinâmica (VA/TAS) de 140 kt sob efeito de um vento de proa direto de 25 kt. Qual é a sua Velocidade em relação ao Solo (VS/GS) e o tempo para percorrer 230 NM?",
@@ -56,7 +75,14 @@
   {
     "id": "NAV-04",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Fusos Horários e Hora UTC",
     "difficulty": "Banca ANAC",
     "stem": "Um avião decola de um aeródromo na longitude 045°W às 14:20 HLE (Hora Legal). Considerando 2h 30min de voo até o destino, qual será a hora UTC estimada de pouso?",
@@ -74,7 +100,12 @@
   {
     "id": "NAV-05",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Coordenadas Geográficas",
     "difficulty": "Essencial",
     "stem": "O arco de meridiano compreendido entre a Linha do Equador e um determinado ponto na superfície da Terra, medido de 00° a 90° para Norte ou Sul, denomina-se:",
@@ -92,7 +123,14 @@
   {
     "id": "NAV-06",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Radionavegação (NDB / VOR)",
     "difficulty": "Avançado",
     "stem": "O equipamento de bordo que sintoniza estações na faixa VHF (108,0 a 117,95 MHz) fornecendo marcações magnéticas livres de interferências atmosféricas estáticas (raios) é o:",
@@ -110,7 +148,12 @@
   {
     "id": "NAV-07",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Linhas de Posição e Círculos Máximos",
     "difficulty": "Banca ANAC",
     "stem": "Na navegação aérea sobre a esfera terrestre, a menor distância entre dois pontos distintos sobre a superfície da Terra é representada por um arco de círculo máximo, denominado rota:",
@@ -128,7 +171,12 @@
   {
     "id": "NAV-08",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Linhas Isogônicas e Agônicas",
     "difficulty": "Essencial",
     "stem": "Nas cartas aeronáuticas, as linhas que unem pontos de igual Declinação Magnética (Dmg) e a linha especial onde a Declinação Magnética é zero (0°) chamam-se, respectivamente:",
@@ -146,7 +194,14 @@
   {
     "id": "NAV-09",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Magnetismo e Desvio de Bússola",
     "difficulty": "Banca ANAC",
     "stem": "Considerando Proa Magnética (PM) = 250° e Desvio de Bússola (Db) = 4°E, qual deve ser a Proa Bússola (PB) mantida pelo piloto no instrumento?",
@@ -164,7 +219,13 @@
   {
     "id": "NAV-10",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Triângulo de Vento e Correção de Deriva",
     "difficulty": "Banca ANAC",
     "stem": "Uma aeronave deseja manter Rumo Magnético (RM) = 090°. Durante o voo, observa-se uma deriva de 8° para a direita (vento soprando da esquerda/Norte). Qual deve ser a Proa Magnética (PM) para manter o rumo desejado?",
@@ -182,7 +243,12 @@
   {
     "id": "NAV-11",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Conversão de Unidades",
     "difficulty": "Essencial",
     "stem": "Na aviação civil, a Milha Náutica (NM) utilizada para navegação e distâncias horizontais equivale a quantos metros e a qual arco terrestre?",
@@ -200,7 +266,12 @@
   {
     "id": "NAV-12",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Cálculo de Latitude Média e DLO",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a Diferença de Longitude (DLO) entre os pontos A (015° 30' W) e B (010° 15' E)?",
@@ -218,7 +289,13 @@
   {
     "id": "NAV-13",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Combustível e Autonomia",
     "difficulty": "Banca ANAC",
     "stem": "Um avião possui 240 litros de combustível utilizável nos tanques e consumo horário de 48 litros/hora. Voando com Velocidade no Solo (VS) de 120 kt, qual é a autonomia total e o alcance máximo sem vento reserva?",
@@ -236,7 +313,13 @@
   {
     "id": "NAV-14",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Relação entre VI e VA com Altitude",
     "difficulty": "Banca ANAC",
     "stem": "Mantendo a Velocidade Indicada (VI/IAS) constante durante uma subida em atmosfera padrão sem vento, a Velocidade Aerodinâmica (VA/TAS) tende a:",
@@ -254,7 +337,12 @@
   {
     "id": "NAV-15",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Projeções Cartográficas",
     "difficulty": "Banca ANAC",
     "stem": "A projeção cônica conforme utilizada na maioria das cartas aeronáuticas de navegação visual (WAC/ONC) e em rota de médias latitudes, onde os meridianos convergem para o polo e uma linha reta aproxima um círculo máximo, é a projeção de:",
@@ -272,7 +360,13 @@
   {
     "id": "NAV-16",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Erros da Bússola Magnética",
     "difficulty": "Avançado",
     "stem": "Pelo comportamento do erro de aceleração da bússola magnética em latitudes do Hemisfério Sul, quando uma aeronave no rumo Leste (090°) ou Oeste (270°) acelera rapidamente, a bússola indica momentaneamente um desvio aparente para o:",
@@ -290,7 +384,12 @@
   {
     "id": "NAV-17",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Radionavegação VOR — CDI",
     "difficulty": "Banca ANAC",
     "stem": "No indicador VOR convencional (OBS/CDI), cada ponto (dot) de deflexão lateral da barra de desvio de curso (CDI) representa normalmente quantos graus de afastamento da radial selecionada?",
@@ -308,7 +407,12 @@
   {
     "id": "NAV-18",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Radionavegação VOR — TO / FROM",
     "difficulty": "Banca ANAC",
     "stem": "Uma aeronave está ao Sul de uma estação VOR (sobre a radial 180°) voando com Proa Magnética 360° em direção à estação. Para centralizar o CDI com indicação \"TO\", o piloto deve girar o seletor OBS para:",
@@ -326,7 +430,12 @@
   {
     "id": "NAV-19",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Equipamento DME",
     "difficulty": "Banca ANAC",
     "stem": "A distância indicada pelo equipamento DME (Distance Measuring Equipment) instalado no painel da aeronave corresponde à:",
@@ -344,25 +453,35 @@
   {
     "id": "NAV-20",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
-    "topic": "Radionavegação ADF / NDB",
-    "difficulty": "Banca ANAC",
-    "stem": "Um avião voa na Proa Magnética (PM) = 060° e o ponteiro do instrumento RBI (ADF de cartão fixo) marca uma Marcação Relativa (MR) = 040°. Qual é a Marcação Magnética (QDM) para a estação NDB?",
-    "options": [
-      "020°",
-      "100°",
-      "280°",
-      "040°"
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
     ],
-    "correct": 1,
-    "explanation": "Pela equação fundamental do ADF: QDM = PM + MR (subtraindo 360° se exceder). Logo: QDM = 060° + 040° = 100°.",
-    "referencia_normativa": "Aero Saber ANAC — Radionavegação ADF",
+    "topic": "Marcações NDB/ADF (QDM e QDR) e Posicionamento Espacial",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave mantém Proa Magnética (PM) = 068° enquanto o ponteiro de seu instrumento RBI (ADF de limbo fixo) aponta Marcação Relativa (MR) = 047°. Qual é a marcação magnética para aproar a estação (QDM) e em qual setor magnético a aeronave se encontra em relação ao auxílio NDB?",
+    "options": [
+      "QDM = 021°, situando a aeronave a Sudoeste da estação NDB.",
+      "QDM = 295°, situando a aeronave a Sudeste da estação NDB.",
+      "QDM = 115°, indicando que a aeronave encontra-se no setor Oeste-Noroeste (QDR 295°) em relação à estação NDB.",
+      "QDM = 115°, indicando que a aeronave já bloqueou a estação e afasta-se na marcação 115°."
+    ],
+    "correct": 2,
+    "explanation": "QDM = PM + MR = 068° + 047° = 115° (rumo magnético da aeronave PARA a estação). O QDR (da estação PARA a aeronave) é o recíproco: 115° + 180° = 295° (setor Oeste-Noroeste da estação).",
+    "referencia_normativa": "FAA-H-8083-15B / Manual de Navegação Aérea ANAC",
     "origem": "autoral"
   },
   {
     "id": "NAV-21",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Radionavegação ADF / NDB",
     "difficulty": "Banca ANAC",
     "stem": "Na radionavegação em NDB/ADF, os códigos Q \"QDM\" e \"QDR\" indicam respectivamente:",
@@ -380,7 +499,12 @@
   {
     "id": "NAV-22",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Navegação por Satélite (GNSS / RNAV)",
     "difficulty": "Banca ANAC",
     "stem": "A função interna do receptor GPS/GNSS certificado que monitora continuamente a integridade dos sinais dos satélites e alerta o piloto caso um satélite apresente erro fora de tolerância denomina-se:",
@@ -398,7 +522,12 @@
   {
     "id": "NAV-23",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "PBN — RNAV vs. RNP",
     "difficulty": "Avançado",
     "stem": "Na Navegação Baseada em Performance (PBN), a principal diferença conceitual entre uma especificação RNAV e uma especificação RNP (ex.: RNP APCH) é que a RNP exige:",
@@ -416,7 +545,12 @@
   {
     "id": "NAV-24",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Sistema ILS (Instrument Landing System)",
     "difficulty": "Banca ANAC",
     "stem": "Em uma aproximação de precisão ILS, quais são os dois subsistemas primários que fornecem orientação lateral (alinhamento com o eixo da pista) e orientação vertical (rampa de planeio)?",
@@ -434,43 +568,61 @@
   {
     "id": "NAV-25",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
-    "topic": "Razão de Descida e Regra 3:1",
-    "difficulty": "Banca ANAC",
-    "stem": "Aplicando a regra prática de razão de descida para manter uma rampa de 3° (aprox. 300 pés por milha náutica), uma aeronave voando com Velocidade no Solo (VS) de 120 kt necessita de qual razão de descida (VSI)?",
-    "options": [
-      "300 pés/min.",
-      "600 pés/min.",
-      "900 pés/min.",
-      "1.200 pés/min."
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
     ],
-    "correct": 1,
-    "explanation": "Para rampa de 3°, Razão de Descida ≈ VS × 5 (ou metade da VS × 10): 120 × 5 = 600 ft/min.",
-    "referencia_normativa": "FAA Instrument Flying Handbook — Descent Planning",
+    "topic": "Rampa de 3°, Razão de Descida (VSI) e Efeito de Vento na Final",
+    "difficulty": "Banca ANAC",
+    "stem": "Para manter uma trajetória de aproximação estabilizada de 3° (aprox. 300 pés/NM), uma aeronave com Velocidade no Solo (VS) de 136 kt ajusta sua razão de descida ideal. Caso um vento de cauda em altitude eleve a VS para 154 kt e o piloto não corrija o VSI, qual era a razão inicial e o que ocorrerá com o perfil vertical?",
+    "options": [
+      "Razão inicial de 680 pés/min; sem reajustar para cerca de 770 pés/min quando a VS sobe a 154 kt, a aeronave ficará progressivamente alta acima da rampa ideal.",
+      "Razão inicial de 680 pés/min; o aumento da VS para 154 kt fará a aeronave afundar abaixo da rampa de 3°.",
+      "Razão inicial de 540 pés/min; a rampa geométrica em relação ao solo independe da velocidade no solo.",
+      "Razão inicial de 816 pés/min; com VS maior deve-se reduzir a razão para 600 pés/min."
+    ],
+    "correct": 0,
+    "explanation": "Pela regra prática VSI ≈ VS × 5: a 136 kt, VSI = 680 ft/min; a 154 kt, seria necessário 154 × 5 = 770 ft/min. Mantendo apenas 680 ft/min com maior avanço horizontal, o avião passa acima da rampa.",
+    "referencia_normativa": "Doc 8168 OACI (PANS-OPS) / Navegação Aérea ANAC",
     "origem": "autoral"
   },
   {
     "id": "NAV-26",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
-    "topic": "Início da Descida (TOD)",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Cálculo do Ponto de Início de Descida (TOD) e Influência do Vento",
     "difficulty": "Banca ANAC",
-    "stem": "Uma aeronave cruza o FL110 (11.000 ft) e precisa descer para a altitude do circuito de tráfego a 2.000 ft (diferença de 9.000 ft) na razão de 500 ft/min, mantendo VS = 150 kt. A que distância aproximada antes do destino deve iniciar a descida?",
+    "stem": "Em voo de cruzeiro no FL135 (13.500 pés), o piloto planeja cruzar um fixo de aproximação inicial nivelado a 2.700 pés utilizando um perfil padrão de 3° (regra prática 3:1). A que distância antes do fixo deve iniciar a descida em ar calmo, e como um forte vento de proa durante a descida afeta o TOD ideal?",
     "options": [
-      "18 NM",
-      "45 NM",
-      "27 NM",
-      "60 NM"
+      "36,0 NM antes do fixo; com vento de proa deve-se antecipar o TOD para mais longe do fixo.",
+      "32,4 NM antes do fixo em ar calmo; sob forte vento de proa (menor VS), para uma mesma razão vertical, o início da descida deve ser retardado (iniciado mais próximo do fixo).",
+      "27,0 NM antes do fixo; o vento só altera a proa, nunca o gradiente de descida em relação ao solo.",
+      "40,5 NM antes do fixo; sob vento de proa a aeronave percorre mais milhas por minuto."
     ],
     "correct": 1,
-    "explanation": "Tempo de descida = 9.000 / 500 = 18 minutos (0,3 h). Distância = VS × tempo = 150 × 0,3 = 45 NM.",
-    "referencia_normativa": "Aero Saber ANAC — Planejamento de Descida",
+    "explanation": "Altitude a perder = 13.500 - 2.700 = 10.800 ft (10,8 milhares × 3 = 32,4 NM). Com vento de proa, a VS diminui: mantendo a mesma razão de descida em ft/min, perde-se mais altitude por milha voada, exigindo iniciar a descida mais tarde (mais perto do fixo).",
+    "referencia_normativa": "FAA-H-8083-15B / Planejamento de Navegação ANAC",
     "origem": "autoral"
   },
   {
     "id": "NAV-27",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Pé-de-Galinha e Correção de Rota",
     "difficulty": "Banca ANAC",
     "stem": "Após percorrer 60 NM de uma perna de 180 NM, o piloto identifica um fixo visual que o coloca a 4 NM à direita da rota planejada. Usando a regra 1-em-60, qual é o erro angular de rota (Drift Error) e a correção total aproximada para interceptar o destino?",
@@ -488,7 +640,11 @@
   {
     "id": "NAV-28",
     "subject": "NAV",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Ponto de Não Retorno (PNR)",
     "difficulty": "Avançado",
     "stem": "Na navegação comercial e despacho operacional, o Ponto de Não Retorno (PNR — Point of Safe Return) define o ponto máximo ao longo da rota a partir do qual:",
@@ -506,7 +662,11 @@
   {
     "id": "NAV-29",
     "subject": "NAV",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Ponto Equitemporal (PET)",
     "difficulty": "Avançado",
     "stem": "O Ponto Equitemporal (PET / ETP) em uma travessia sobre o oceano ou região remota corresponde ao ponto da rota onde:",
@@ -524,7 +684,14 @@
   {
     "id": "NAV-30",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Escalas e Alcance VHF",
     "difficulty": "Banca ANAC",
     "stem": "Como as ondas de rádio na faixa VHF (usadas em fonia ATC e VOR) propagam-se por visada direta (linha de visada), a distância máxima aproximada de recepção de uma estação em solo aumenta quando:",
@@ -542,7 +709,12 @@
   {
     "id": "NAV-31",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Fusos Horários e Linha Internacional de Data",
     "difficulty": "Banca ANAC",
     "stem": "Cada fuso horário teórico sobre a superfície terrestre abrange uma faixa de longitude de quantos graus, correspondendo a 1 hora de diferença solar média?",
@@ -560,7 +732,12 @@
   {
     "id": "NAV-32",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
     "topic": "Escalas Cartográficas",
     "difficulty": "Banca ANAC",
     "stem": "Em uma Carta Terminal (ARC / REA) na escala 1:250.000, uma distância gráfica de 4 centímetros corresponde na superfície real a:",
@@ -578,7 +755,13 @@
   {
     "id": "NAV-33",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Antípodas",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a coordenada geográfica do ponto antípoda (diametralmente oposto na Terra) da posição 20° 00' S / 045° 00' W?",
@@ -596,7 +779,12 @@
   {
     "id": "NAV-34",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Indicador HSI (Horizontal Situation Indicator)",
     "difficulty": "Banca ANAC",
     "stem": "Em uma aeronave equipada com HSI (Horizontal Situation Indicator), qual vantagem operacional esse instrumento oferece em relação ao indicador VOR convencional?",
@@ -614,7 +802,12 @@
   {
     "id": "NAV-35",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Cartas de Aproximação (IAC) — MDA vs DA",
     "difficulty": "Banca ANAC",
     "stem": "Em uma carta de aproximação por instrumentos (IAC), a sigla \"DA\" (Decision Altitude) aplica-se a aproximações de precisão (como ILS), significando que ao atingi-la sem referência visual:",
@@ -632,7 +825,12 @@
   {
     "id": "NAV-36",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Órbita de Espera (Holding)",
     "difficulty": "Avançado",
     "stem": "Segundo os critérios do Doc 8168 (PANS-OPS) da ICAO e do DECEA para procedimentos de entrada em órbita de espera (holding), os três setores de entrada — Setor 1 (Paralela), Setor 2 (Deslocada/Gota) e Setor 3 (Direta) — abrangem, respectivamente, arcos angulares de:",
@@ -650,7 +848,12 @@
   {
     "id": "NAV-37",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Órbita de Espera — Tempo de Perna",
     "difficulty": "Banca ANAC",
     "stem": "Em uma órbita de espera convencional sem restrição de distância DME, qual é o tempo padrão da perna de aproximação (inbound) até o FL140 (inclusive) e acima do FL140, respectivamente?",
@@ -668,7 +871,12 @@
   {
     "id": "NAV-38",
     "subject": "NAV",
-    "carreiras": ["PC", "IFR", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Cartas SID e STAR",
     "difficulty": "Banca ANAC",
     "stem": "Na navegação em áreas terminais movimentadas (TMA), as cartas padronizadas publicadas pelo DECEA denominadas \"SID\" e \"STAR\" correspondem respectivamente a:",
@@ -686,7 +894,14 @@
   {
     "id": "NAV-39",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "IFR", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Fuso Horário e Mudança de Data",
     "difficulty": "Banca ANAC",
     "stem": "Uma aeronave decola de Brasília (fuso -3 / 045°W) às 22:30 HLE do dia 10 de abril para um voo de 3 horas de duração. Qual será a hora e a data UTC do pouso?",
@@ -704,7 +919,13 @@
   {
     "id": "NAV-40",
     "subject": "NAV",
-    "carreiras": ["PP", "PC", "PLA", "INV", "DOV"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
     "topic": "Cálculo de Distância em Arco de Meridiano",
     "difficulty": "Banca ANAC",
     "stem": "Duas cidades estão situadas sobre o mesmo meridiano (048°W), sendo a cidade A na latitude 12° 30' S e a cidade B na latitude 15° 00' S. Qual é a distância ortodrômica em Milhas Náuticas entre elas?",
@@ -717,6 +938,975 @@
     "correct": 1,
     "explanation": "Diferença de latitude = 15°00' - 12°30' = 2°30' = 150 minutos de arco. Como 1' de meridiano = 1 NM, a distância é 150 NM.",
     "referencia_normativa": "Aero Saber ANAC — Coordenadas e Distâncias",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-41",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Coordenadas Geográficas — Longitude",
+    "difficulty": "Essencial",
+    "stem": "Na navegação aérea, o arco do Equador compreendido entre o Meridiano de Greenwich e o meridiano que passa por um determinado ponto da superfície terrestre denomina-se:",
+    "options": [
+      "Longitude, variando de 0° a 180° para Leste (E) ou Oeste (W).",
+      "Latitude, variando de 0° a 90° para Norte (N) ou Sul (S).",
+      "Colatitude, variando de 0° a 90° a partir dos polos geográficos.",
+      "Azimute verdadeiro, variando de 0° a 360° no sentido horário."
+    ],
+    "correct": 0,
+    "explanation": "A Longitude é o arco do Equador (ou ângulo no polo) medido a partir do Meridiano Principal (Greenwich, 000°) até 180° para Leste (E) ou para Oeste (W).",
+    "referencia_normativa": "ICA 100-12 / Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-42",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Linhas Isoclínicas e Inclinação Magnética (Magnetic Dip)",
+    "difficulty": "Essencial",
+    "stem": "No estudo do geomagnetismo aplicado à navegação aérea, como se denominam as linhas traçadas em cartas magnéticas que unem pontos de igual inclinação magnética vertical (magnetic dip), e onde o equador magnético apresenta inclinação nula?",
+    "options": [
+      "Linhas isogônicas, com inclinação nula nos polos geográficos.",
+      "Linhas isóbaras, com inclinação máxima ao nível do mar.",
+      "Linhas isoclínicas (sendo a linha de inclinação zero denominada linha aclínica ou equador magnético).",
+      "Linhas isotermas, utilizadas para calibrar o velocímetro."
+    ],
+    "correct": 2,
+    "explanation": "Enquanto isogônicas unem igual declinação horizontal, as linhas isoclínicas unem pontos de mesmo ângulo de inclinação vertical do campo magnético terrestre (dip), sendo zero na linha aclínica.",
+    "referencia_normativa": "FAA-H-8083-25 / Manual de Navegação Aérea ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-43",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Fusos Horários e Hora UTC",
+    "difficulty": "Essencial",
+    "stem": "Na aviação civil internacional, o horário padrão adotado nos planos de voo, boletins meteorológicos (METAR/TAF) e comunicações com órgãos ATS é:",
+    "options": [
+      "A Hora Legal (HLE) do aeródromo de partida.",
+      "A Hora Local (HLO) do aeródromo de destino.",
+      "A Hora Universal Coordenada (UTC / Z).",
+      "O Horário de Verão do país sobrevoado."
+    ],
+    "correct": 2,
+    "explanation": "A Hora Universal Coordenada (UTC, também designada pela letra Z — Zulu) é o padrão mundial da OACI para padronizar operações aéreas, planos de voo e meteorologia.",
+    "referencia_normativa": "ICA 100-11 / Doc 4444 ICAO",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-44",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV"
+    ],
+    "topic": "Velocidades — VI (IAS)",
+    "difficulty": "Essencial",
+    "stem": "A velocidade lida diretamente no mostrador do velocímetro da aeronave, sem aplicação de correções de erro de instrumento, de posição ou de compressibilidade, é conhecida como:",
+    "options": [
+      "Velocidade Calibrada (VC / CAS).",
+      "Velocidade Aerodinâmica (VA / TAS).",
+      "Velocidade no Solo (VS / GS).",
+      "Velocidade Indicada (VI / IAS)."
+    ],
+    "correct": 3,
+    "explanation": "A Velocidade Indicada (VI / IAS) é a leitura bruta obtida diretamente no instrumento de bordo a partir da pressão dinâmica do tubo de Pitot.",
+    "referencia_normativa": "FAA-H-8083-25B / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-45",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Velocidade no Solo (VS), Tempo de Etapa e Consumo Previsto",
+    "difficulty": "Essencial",
+    "stem": "Uma aeronave mantém Velocidade Aerodinâmica (VA/TAS) de 135 kt e consumo médio de 32 litros/hora em uma perna de 243 NM sob vento de cauda alinhado de 27 kt. Qual será a Velocidade no Solo (VS), o tempo da etapa e o volume consumido exclusivamente nesse trecho?",
+    "options": [
+      "VS de 108 kt, tempo de 2h 15min e consumo de 72 litros.",
+      "VS de 162 kt, tempo de 1h 50min e consumo de 58,6 litros.",
+      "VS de 162 kt, completando o trecho em 1h 30min com consumo previsto de 48 litros.",
+      "VS de 135 kt, tempo de 1h 48min e consumo de 57,6 litros."
+    ],
+    "correct": 2,
+    "explanation": "Com vento de cauda alinhado, VS = 135 + 27 = 162 kt. Tempo = 243 / 162 = 1,5 h (1h 30min). Combustível da etapa = 1,5 h × 32 L/h = 48 litros.",
+    "referencia_normativa": "Manual de Navegação Aérea PP/PC ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-46",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "INV"
+    ],
+    "topic": "Radionavegação — Faixa de Frequência NDB",
+    "difficulty": "Essencial",
+    "stem": "Os radiofaróis não direcionais (NDB — Non-Directional Beacon) transmitem sinais omnidirecionais utilizados pelo equipamento ADF de bordo nas faixas de frequência:",
+    "options": [
+      "LF e MF (190 a 1.750 kHz).",
+      "VHF (108,0 a 117,95 MHz).",
+      "UHF (962 a 1.213 MHz).",
+      "SHF (5.000 a 5.090 MHz)."
+    ],
+    "correct": 0,
+    "explanation": "Os NDBs operam em baixas e médias frequências (LF/MF), tipicamente entre 190 e 1.750 kHz, propagando-se por ondas terrestres e celestes.",
+    "referencia_normativa": "Anexo 10 ICAO / ICA 100-12",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-47",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Radionavegação VOR — Cone de Silêncio",
+    "difficulty": "Essencial",
+    "stem": "Ao cruzar diretamente a vertical de uma estação VOR em voo nivelado, o piloto observará no indicador convencional (CDI) a seguinte indicação típica:",
+    "options": [
+      "Deflexão máxima permanente para a direita sem alteração do indicador TO/FROM.",
+      "Aparecimento momentâneo da bandeira de alarme (flag OFF) e inversão da indicação TO para FROM.",
+      "Travamento do ponteiro na posição horizontal indicando perda de sinal DME.",
+      "Mudança automática da frequência sintonizada no painel de áudio."
+    ],
+    "correct": 1,
+    "explanation": "Na vertical da estação VOR existe o chamado cone de confusão (ou silêncio), onde o sinal oscila, a bandeira OFF pode aparecer momentaneamente e a indicação muda de TO para FROM.",
+    "referencia_normativa": "FAA-H-8083-15B — Instrument Flying Handbook",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-48",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Cartas Aeronáuticas — Carta de Aeródromo (ADC)",
+    "difficulty": "Essencial",
+    "stem": "Qual carta aeronáutica publicada no AIP Brasil pelo DECEA apresenta a planta detalhada das pistas de pouso, pistas de táxi, pátios de estacionamento e elevação do aeródromo?",
+    "options": [
+      "ENRC (Enroute Chart).",
+      "STAR (Standard Terminal Arrival Route).",
+      "ADC (Aerodrome Chart).",
+      "WAC (World Aeronautical Chart)."
+    ],
+    "correct": 2,
+    "explanation": "A Carta de Aeródromo (ADC) fornece a representação detalhada da área de movimento em solo (pistas, taxiways, pátios, elevação e coordenadas de referência).",
+    "referencia_normativa": "ICA 100-12 / AIP Brasil DECEA",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-49",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Magnetismo — Desvio de Bússola",
+    "difficulty": "Essencial",
+    "stem": "A diferença angular entre o Norte Magnético (NM) e o Norte da Bússola (NB), provocada pelas massas metálicas e campos elétricos da própria aeronave, denomina-se:",
+    "options": [
+      "Declinação Magnética (Dmg).",
+      "Desvio de Bússola (Db).",
+      "Inclinação Magnética (Img).",
+      "Ângulo de Deriva (AD)."
+    ],
+    "correct": 1,
+    "explanation": "O Desvio de Bússola (Db) é o erro residual da bússola magnética causado por interferências magnéticas internas da aeronave, registrado no cartão de correção.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-50",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Conversão de Unidades — Nós para km/h",
+    "difficulty": "Essencial",
+    "stem": "Uma aeronave realiza voo de cruzeiro com velocidade de 100 nós (kt). Essa velocidade corresponde, aproximadamente, em quilômetros por hora (km/h) a:",
+    "options": [
+      "100,0 km/h.",
+      "160,9 km/h.",
+      "185,2 km/h.",
+      "215,0 km/h."
+    ],
+    "correct": 2,
+    "explanation": "Como 1 nó equivale a 1 Milha Náutica por hora e 1 NM = 1,852 km, temos: 100 kt × 1,852 = 185,2 km/h.",
+    "referencia_normativa": "Anexo 5 ICAO — Units of Measurement",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-51",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Publicações de Informação Aeronáutica — Ciclo AIRAC",
+    "difficulty": "Essencial",
+    "stem": "Para garantir que bancos de dados de navegação (FMS/GPS) e cartas aeronáuticas no mundo inteiro sejam atualizados de forma sincronizada na mesma data efetiva, o sistema internacional AIRAC adota intervalos regulares de:",
+    "options": [
+      "28 dias.",
+      "45 dias úteis.",
+      "90 dias fixos nos solstícios e equinócios.",
+      "15 dias (sempre nos dias 1º e 15 de cada mês)."
+    ],
+    "correct": 0,
+    "explanation": "O ciclo AIRAC (Aeronautical Information Regulation and Control — Anexo 15 da OACI / ICA 53-1) entra em vigor mundialmente sempre às quintas-feiras a cada 28 dias exatos.",
+    "referencia_normativa": "ICA 53-1 (DECEA) / Anexo 15 OACI — Ciclo AIRAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-52",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Cartas de Aproximação — MSA",
+    "difficulty": "Essencial",
+    "stem": "Em uma Carta de Aproximação por Instrumentos (IAC), a Altitude Mínima de Setor (MSA) garante uma separação vertical mínima de obstáculos de 1.000 pés dentro de um raio padrão de:",
+    "options": [
+      "5 NM do auxílio de referência.",
+      "10 NM do auxílio de referência.",
+      "25 NM do auxílio de referência.",
+      "50 NM do auxílio de referência."
+    ],
+    "correct": 2,
+    "explanation": "Por padrão ICAO/DECEA, a MSA provê ao menos 1.000 ft (300 m) de folga sobre obstáculos dentro de um raio de 25 NM centrado no auxílio ou fixo de referência.",
+    "referencia_normativa": "Doc 8168 ICAO (PANS-OPS) / ICA 100-12",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-53",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV"
+    ],
+    "topic": "Rosa dos Ventos — Pontos Colaterais",
+    "difficulty": "Essencial",
+    "stem": "Na rosa dos ventos utilizada na navegação aérea, os pontos colaterais Nordeste (NE), Sudeste (SE), Sudoeste (SW) e Noroeste (NW) correspondem, respectivamente, aos rumos:",
+    "options": [
+      "045°, 135°, 225° e 315°.",
+      "090°, 180°, 270° e 360°.",
+      "030°, 120°, 210° e 300°.",
+      "060°, 150°, 240° e 330°."
+    ],
+    "correct": 0,
+    "explanation": "Os pontos colaterais situam-se exatamente a meio caminho dos pontos cardeais (000°, 090°, 180°, 270°), correspondendo a 045° (NE), 135° (SE), 225° (SW) e 315° (NW).",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-54",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Auxílios Visuais Luminosos — Farol Rotativo de Aeródromo (Aerodrome Beacon)",
+    "difficulty": "Essencial",
+    "stem": "Durante um voo noturno, o piloto avista à distância um farol rotativo de aeródromo emitindo flashes alternados nas cores VERDE e BRANCA. Esse sinal luminoso identifica um:",
+    "options": [
+      "Aeródromo exclusivamente militar (que emite dois flashes brancos rápidos alternados com verde).",
+      "Aeródromo civil terrestre.",
+      "Heliporto marítimo em plataforma de petróleo interditada.",
+      "Obstáculo isolado de linha de transmissão de alta tensão."
+    ],
+    "correct": 1,
+    "explanation": "Nos faróis de aeródromo terrestre civil, a emissão alternada é de flashes branco e verde (RBAC 154 / Anexo 14 OACI).",
+    "referencia_normativa": "RBAC 154 (Projeto de Aeródromos) / Anexo 14 OACI",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-55",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Magnetismo e Proas — PV para PB",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave mantém Proa Verdadeira (PV) = 045° em uma região onde a Declinação Magnética (Dmg) é 20°W e o Desvio de Bússola (Db) é 3°E. Qual é a Proa Bússola (PB)?",
+    "options": [
+      "022°.",
+      "028°.",
+      "062°.",
+      "068°."
+    ],
+    "correct": 2,
+    "explanation": "PM = PV + DmgW = 045° + 20° = 065°. Como Db é East (E), subtrai-se da PM: PB = PM - DbE = 065° - 3° = 062°.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-56",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Magnetismo e Proas — PB para PV",
+    "difficulty": "Banca ANAC",
+    "stem": "Um piloto observa na bússola magnética a Proa Bússola (PB) = 350°. Sabendo que o Desvio de Bússola (Db) para essa proa é 4°W e a Declinação Magnética (Dmg) local é 16°W, qual é a Proa Verdadeira (PV)?",
+    "options": [
+      "330°.",
+      "338°.",
+      "002°.",
+      "010°."
+    ],
+    "correct": 0,
+    "explanation": "Na conversão inversa (PB → PM → PV), o sinal inverte (West subtrai): PM = PB - DbW = 350° - 4° = 346°; PV = PM - DmgW = 346° - 16° = 330°.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-57",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Fusos Horários — Hora Local (HLO)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a Hora Local (HLO) em uma localidade situada na longitude 052° 30' W quando em Greenwich forem exatamente 18:00 UTC?",
+    "options": [
+      "14:00 HLO.",
+      "14:30 HLO.",
+      "15:00 HLO.",
+      "21:30 HLO."
+    ],
+    "correct": 1,
+    "explanation": "Cada 15° equivale a 1 hora (e 1° equivale a 4 minutos). Logo, 52° 30' = 52,5° / 15 = 3,5 horas = 03h30. Como é Oeste (W), subtrai-se da UTC: 18:00 - 03:30 = 14:30 HLO.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-58",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Fusos Horários — Voo Internacional para Leste",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave decola de Londres (fuso 0 / UTC) às 20:00 UTC com destino a Tóquio (fuso +9 / 135°E) em um voo com duração de 11 horas e 30 minutos. Qual será a Hora Legal (HLE) de pouso em Tóquio?",
+    "options": [
+      "07:30 HLE do dia seguinte.",
+      "16:30 HLE do dia seguinte.",
+      "18:30 HLE do mesmo dia.",
+      "22:30 HLE do dia seguinte."
+    ],
+    "correct": 1,
+    "explanation": "Pouso em UTC: 20:00 + 11:30 = 07:30 UTC do dia seguinte. Aplicando o fuso de Tóquio (+9h): 07:30 + 09:00 = 16:30 HLE do dia seguinte.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-59",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Triângulo de Vento — Correção de Deriva e Desvio de Rota",
+    "difficulty": "Banca ANAC",
+    "stem": "Para seguir o Rumo Magnético (RM) = 180° mantendo Velocidade Aerodinâmica (VA) = 150 kt, o piloto recebe vento de 240° (magnético) com 30 kt (adote sen 60° ≈ 0,87). Qual deve ser a Proa Magnética (PM) aproximada para manter o rumo e o que aconteceria se mantivesse PM = 180°?",
+    "options": [
+      "PM ≈ 170°; caso mantivesse PM = 180°, derivaria para Oeste da aerovia.",
+      "PM ≈ 190° (aproando 10° contra o vento à direita); caso mantivesse PM = 180°, derivaria continuamente para Leste da rota desejada.",
+      "PM ≈ 200°; caso mantivesse PM = 180°, ficaria apenas com menor velocidade sem sair do eixo.",
+      "PM ≈ 186°; o vento de 240° empurra a aeronave para Sudoeste."
+    ],
+    "correct": 1,
+    "explanation": "O vento de 240° incide 60° pela direita do rumo 180°, gerando vento cruzado ≈ 30 × 0,87 ≈ 26 kt da direita para a esquerda (empurrando para Leste/090°). Pela relação (26 / 150) × 60 ≈ 10,4°, corrige-se ~10° à direita (PM ≈ 190°).",
+    "referencia_normativa": "Manual de Navegação Aérea ANAC — Triângulo de Velocidades",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-60",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Relação entre Velocidade Calibrada (VC) e Aerodinâmica (VA) em Altitude",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave estabilizada no FL110 (11.000 pés) em condições ISA mantém Velocidade Calibrada (VC/CAS) de 160 kt. Aplicando a regra prática de incremento de 2% por 1.000 pés, qual é a Velocidade Aerodinâmica (VA/TAS) aproximada e qual dessas duas velocidades governa o cálculo do tempo de etapa?",
+    "options": [
+      "VA ≈ 125 kt; o cálculo de tempo de voo baseia-se sempre na VC lida no velocímetro.",
+      "VA ≈ 176 kt; tanto o estol quanto a velocidade no solo dependem exclusivamente da VC.",
+      "VA ≈ 195 kt; enquanto as margens aerodinâmicas de estol referenciam-se na velocidade indicada/calibrada, o avanço na massa de ar (e a VS após aplicar o vento) depende dessa VA maior.",
+      "VA ≈ 212 kt; em grandes altitudes a pressão dinâmica aumenta na mesma razão da VA."
+    ],
+    "correct": 2,
+    "explanation": "No FL110 (+22%): VA ≈ 160 × 1,22 = 195,2 kt (~195 kt). O velocímetro reflete pressão dinâmica (proteção de estol/VNE em IAS/CAS), mas o deslocamento real na massa de ar para navegação é dado pela TAS.",
+    "referencia_normativa": "FAA-H-8083-25 / Navegação Aérea ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-61",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Radionavegação ADF — QDM e QDR",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave mantém Proa Magnética (PM) = 210° e o ponteiro do instrumento RBI (ADF de limbo fixo) indica Marcação Relativa (MR) = 070°. Quais são, respectivamente, o QDM e o QDR da aeronave em relação à estação NDB?",
+    "options": [
+      "QDM = 280° e QDR = 100°.",
+      "QDM = 140° e QDR = 320°.",
+      "QDM = 100° e QDR = 280°.",
+      "QDM = 070° e QDR = 250°."
+    ],
+    "correct": 0,
+    "explanation": "QDM = PM + MR = 210° + 070° = 280° (rumo magnético para a estação). O QDR é a recíproca do QDM: 280° - 180° = 100°.",
+    "referencia_normativa": "ICA 100-12 / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-62",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Radionavegação VOR — Posicionamento por Quadrante",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave voa na Proa Magnética 360° com o OBS do VOR ajustado em 090°, apresentando indicação TO e barra do CDI totalmente defletida para a direita. Em qual quadrante da estação VOR a aeronave se encontra?",
+    "options": [
+      "Nordeste (NE).",
+      "Sudeste (SE).",
+      "Sudoeste (SW).",
+      "Noroeste (NW)."
+    ],
+    "correct": 3,
+    "explanation": "O ajuste 090° TO coloca a aeronave do lado Oeste da estação (radial 270°) para ir para Leste. Como o curso desejado está à direita da proa 360° (ou seja, ao Sul da aeronave), a aeronave está ao Norte da linha 270°-090°, portanto no quadrante Noroeste (NW).",
+    "referencia_normativa": "FAA-H-8083-15B — Instrument Flying Handbook",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-63",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Escala Cartográfica em Carta ENRC e Estimado entre Fixos",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma Carta de Rota (ENRC) na escala 1:2.000.000, a distância medida com régua entre dois fixos compulsórios é de 12,96 cm. Sabendo que a aeronave manterá Velocidade no Solo (VS) de 210 kt nesse segmento, quais são a distância real no terreno e o tempo estimado de voo (ETE)?",
+    "options": [
+      "70 NM e tempo estimado de 20 minutos.",
+      "120 NM e tempo estimado de 34 minutos.",
+      "140 NM e tempo estimado de 40 minutos.",
+      "259 NM e tempo estimado de 74 minutos."
+    ],
+    "correct": 2,
+    "explanation": "Na escala 1:2.000.000, 1 cm = 20 km => 12,96 cm = 259,2 km. Convertendo para milhas náuticas: 259,2 / 1,852 = 140 NM. Com VS = 210 kt (3,5 NM/min), ETE = 140 / 3,5 = 40 minutos.",
+    "referencia_normativa": "Manual de Cartografia e Navegação Aérea ANAC / DECEA",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-64",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Cálculo de Tempo Estimado (ETE), Hora de Chegada (ETA) e Limite Diurno VFR",
+    "difficulty": "Banca ANAC",
+    "stem": "Um avião decola às 16:55 UTC para um voo VFR rumo a um aeródromo desprovido de balizamento noturno, distante 168 NM, onde o pôr do sol oficial ocorrerá às 18:15 UTC. Mantendo Velocidade no Solo (VS) média de 144 kt, qual é o ETA e a avaliação operacional correta?",
+    "options": [
+      "ETA às 18:05 UTC (70 min de voo); o pouso está previsto apenas 10 minutos antes do pôr do sol, margem estreita que exige monitorar rigorosamente qualquer aumento de vento de proa.",
+      "ETA às 18:22 UTC (87 min de voo); o voo já é ilegal na partida pois pousará após o pôr do sol.",
+      "ETA às 17:50 UTC (55 min de voo); sobram 25 minutos de folga diurna até o pôr do sol.",
+      "ETA às 18:12 UTC (77 min de voo); aeronaves VFR podem pousar sem balizamento até 30 minutos após o pôr do sol."
+    ],
+    "correct": 0,
+    "explanation": "ETE = (168 / 144) × 60 = 70 min (1h 10min). Decolando às 16:55 UTC, ETA = 18:05 UTC — 10 min antes do pôr do sol (18:15 UTC), viável porém com pouca margem operacional contra atrasos.",
+    "referencia_normativa": "ICA 100-12 (Operação VFR Diurna) / Navegação Aérea ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-65",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Sistema ILS — Marcadores (Marker Beacons)",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma aproximação ILS completa dotada de radiobalizas marcadoras, ao sobrevoar o Marcador Externo (OM — Outer Marker), o piloto identificará no painel e no áudio:",
+    "options": [
+      "Luz azul piscando e traços contínuos em código Morse (aprox. 2 traços/s) em 400 Hz.",
+      "Luz âmbar piscando e pontos e traços alternados em 1.300 Hz.",
+      "Luz branca piscando rapidamente e pontos contínuos em 3.000 Hz.",
+      "Luz verde fixa sem emissão de sinal sonoro em código Morse."
+    ],
+    "correct": 0,
+    "explanation": "O Marcador Externo (OM) emite modulação de 400 Hz em traços contínuos (2 por segundo) e acende a luz azul; o Médio (MM) acende luz âmbar (1.300 Hz); o Interno (IM) acende luz branca (3.000 Hz).",
+    "referencia_normativa": "Anexo 10 ICAO / FAA-H-8083-15B",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-66",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Radionavegação ILS — Falsos Lobos de Glide Slope (False Glide Paths)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao realizar uma aproximação por instrumentos ILS, por que o procedimento padrão determina interceptar a rampa do Glide Slope sempre por baixo (voo nivelado até a agulha descer ao centro) em vez de por cima?",
+    "options": [
+      "Porque o DME passa a indicar distâncias negativas quando interceptado por cima.",
+      "Porque a antena do Localizador apaga automaticamente se a aeronave estiver acima de 3.000 pés.",
+      "Para evitar capturar falsos lobos superiores de radiação UHF (como múltiplos em torno de 6° ou 9°), que levariam a uma razão de descida excessiva e desestabilizada perto da pista.",
+      "Porque o marcador externo (OM) só transmite código Morse abaixo de 500 pés AGL."
+    ],
+    "correct": 2,
+    "explanation": "Antenas de Glide Slope geram lobos harmônicos secundários acima da rampa nominal de ~3° (ex.: ~6° e ~9°); interceptando em voo nivelado por baixo na altitude publicada no FAF, garante-se a captura da rampa verdadeira de 3°.",
+    "referencia_normativa": "FAA-H-8083-15B (Instrument Flying Handbook) / Doc 8168 OACI",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-67",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Coordenadas — DLA e Latitude Média",
+    "difficulty": "Banca ANAC",
+    "stem": "Considerando os pontos A (10° 00' S) e B (22° 00' S), quais são, respectivamente, a Diferença de Latitude (DLA) e a Latitude Média (LM) entre eles?",
+    "options": [
+      "DLA = 12° 00' e LM = 16° 00' S.",
+      "DLA = 32° 00' e LM = 16° 00' S.",
+      "DLA = 12° 00' e LM = 06° 00' S.",
+      "DLA = 16° 00' e LM = 12° 00' S."
+    ],
+    "correct": 0,
+    "explanation": "Como ambos estão no mesmo hemisfério (Sul), subtrai-se para achar a DLA: 22°00' - 10°00' = 12°00'. A Latitude Média é a média aritmética: (10°00' + 22°00') / 2 = 16°00' S.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-68",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Cartas ENRC — MOCA vs MEA",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma Carta de Rota (ENRC), a altitude publicada ao longo de uma aerovia que garante separação mínima de obstáculos em todo o trecho, mas assegura recepção de auxílios rádio apenas dentro de 22 NM da estação VOR, denomina-se:",
+    "options": [
+      "MEA (Minimum Enroute Altitude).",
+      "MOCA (Minimum Obstruction Clearance Altitude).",
+      "MCA (Minimum Crossing Altitude).",
+      "MRA (Minimum Reception Altitude)."
+    ],
+    "correct": 1,
+    "explanation": "A MOCA garante a separação vertical de obstáculos em todo o segmento da aerovia, porém só assegura recepção aceitável dos sinais VOR até 22 NM da estação.",
+    "referencia_normativa": "ICA 100-12 / FAA Aeronautical Information Manual (AIM)",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-69",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Ponto de Não Retorno (PNR / PSR) e Decisão em Fechamento de Destino",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave parte com 3h 30min de autonomia útil (excluídas todas as reservas regulamentares), mantendo VS de ida = 160 kt e VS de eventual retorno = 120 kt. Caso exatamente a 252 NM da origem a tripulação receba informação de que o destino e suas alternativas à frente fecharam totalmente, qual é o PNR e a condição de combustível?",
+    "options": [
+      "PNR a 262,5 NM; a 252 NM a aeronave ainda pode retornar com sobra de 10,5 NM de combustível útil.",
+      "PNR a 240 NM; a 252 NM a aeronave já ultrapassou o limite de retorno seguro em 12 NM, não podendo regressar à origem sem consumir parte das reservas regulamentares.",
+      "PNR a 280 NM; como o retorno tem vento de cauda menor, o raio de ação aumenta além da metade do tempo.",
+      "PNR a 210 NM; após 200 NM qualquer retorno exigiria pouso forçado antes da cabeceira."
+    ],
+    "correct": 1,
+    "explanation": "PNR = (Autonomia × VSi × VSr) / (VSi + VSr) = (3,5 × 160 × 120) / (160 + 120) = 67.200 / 280 = 240 NM. Aos 252 NM, já passou 12 NM além do PNR.",
+    "referencia_normativa": "Manual de Navegação e Planejamento Operacional PC/PLA/DOV ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-70",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Ponto Equitemporal (PET / ETP) e Tomada de Decisão em Emergência",
+    "difficulty": "Avançado",
+    "stem": "Em uma rota de 760 NM entre os aeródromos A e B, uma aeronave tem Velocidade no Solo de ida (VSi) = 210 kt e Velocidade no Solo de retorno (VSr) = 170 kt. Ocorrendo uma emergência médica grave a bordo na marca de 365 NM após A (ambos os aeródromos abertos), onde situa-se o PET e qual decisão leva ao pouso mais rápido?",
+    "options": [
+      "PET a 380 NM (metade exata da rota); estando a 365 NM, retornar para A é mais rápido.",
+      "PET a 420 NM de A; o vento de cauda desloca o PET para frente da metade da rota, devendo retornar a A.",
+      "PET a 340 NM de A; como a aeronave já cruzou o PET aos 365 NM (ajudada pelo vento de cauda na ida), prosseguir até B consumirá menos tempo de voo que retornar a A.",
+      "PET a 340 NM de A; ambos os trajetos a partir de 365 NM levarão exatamente 1h 55min."
+    ],
+    "correct": 2,
+    "explanation": "PET = (D × VSr) / (VSi + VSr) = (760 × 170) / (210 + 170) = 129.200 / 380 = 340 NM (deslocado contra o vento). A 365 NM: ir a B falta 395 NM / 210 kt ≈ 1h 53min; voltar a A leva 365 NM / 170 kt ≈ 2h 09min.",
+    "referencia_normativa": "Manual de Despacho e Navegação Avançada PLA/DOV ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-71",
+    "subject": "NAV",
+    "carreiras": [
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Ortodrômica e Convergência de Meridianos",
+    "difficulty": "Avançado",
+    "stem": "Ao voar ao longo de uma rota ortodrômica (círculo máximo) no Hemisfério Sul, deslocando-se de Oeste para Leste (ex.: de 060°W para 020°W na latitude 40°S), o Rumo Verdadeiro (RV) ao longo da trajetória:",
+    "options": [
+      "Permanece constante em 090° do início ao fim da rota.",
+      "Aumenta continuamente ao longo do trajeto devido à curvatura para o Equador.",
+      "Diminui continuamente ao longo do trajeto, pois a ortodrômica curva-se em direção ao Polo Sul.",
+      "Oscila simetricamente em torno de 180° ao cruzar cada meridiano."
+    ],
+    "correct": 2,
+    "explanation": "No Hemisfério Sul, o círculo máximo curva-se em direção ao Polo Sul. Voando de W para E, a rota inicia com rumo superior a 090° (mais ao Sul) e termina inferior a 090° (mais ao Norte), logo o RV diminui.",
+    "referencia_normativa": "Doc 8168 ICAO / Navegação Polar e Oceânica",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-72",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Projeções Cartográficas — Escala em Lambert",
+    "difficulty": "Avançado",
+    "stem": "Na projeção cônica conforme de Lambert secante (com dois paralelos padrão), a escala nominal impressa na carta é matematicamente exata:",
+    "options": [
+      "Apenas ao longo do Equador.",
+      "Apenas ao longo dos dois paralelos padrão.",
+      "Em toda a extensão entre o Polo e o Equador.",
+      "Somente no meridiano central da folha da carta."
+    ],
+    "correct": 1,
+    "explanation": "Na projeção cônica secante de Lambert, o cone intercepta a esfera terrestre nos dois paralelos padrão, onde a escala é exata (fator de escala = 1); entre eles a escala é ligeiramente reduzida e fora deles é ampliada.",
+    "referencia_normativa": "ICA 100-12 / Cartografia Aeronáutica",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-73",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Erros da Bússola Magnética — Curva no Hemisfério Sul",
+    "difficulty": "Avançado",
+    "stem": "Voando na proa Sul (180°) em latitudes elevadas do Hemisfério Sul, ao iniciar uma curva coordenada pela direita, a bússola magnética convencional apresentará inicialmente:",
+    "options": [
+      "Atraso na indicação (undershoot), podendo girar momentaneamente para valores menores que 180°.",
+      "Adiantamento na indicação (overshoot), saltando rapidamente para valores acima de 210°.",
+      "Estabilidade perfeita, pois o erro de curva só ocorre na proa Leste e Oeste.",
+      "Inversão total de 180° causada pelo efeito de aceleração de Coriolis."
+    ],
+    "correct": 0,
+    "explanation": "No Hemisfério Sul, o polo Sul do imã mergulha para baixo, invertendo a regra do Hemisfério Norte (UNOS): na proa Sul (180°), a bússola atrasa (undershoot) no início da curva; na proa Norte (360°), adianta (overshoot).",
+    "referencia_normativa": "FAA-H-8083-15B / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-74",
+    "subject": "NAV",
+    "carreiras": [
+      "PP",
+      "PC",
+      "IFR",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Pé-de-Galinha — Regra 1 em 60",
+    "difficulty": "Avançado",
+    "stem": "Após percorrer 40 NM de uma perna planejada de 120 NM, o piloto identifica estar deslocado 4 NM à direita da rota. Aplicando a regra de 1 em 60 (1:60), qual deve ser a correção total de proa para convergir diretamente ao destino?",
+    "options": [
+      "3° para a esquerda.",
+      "6° para a esquerda.",
+      "9° para a esquerda.",
+      "12° para a direita."
+    ],
+    "correct": 2,
+    "explanation": "Erro de rota (TE) = (4 / 40) × 60 = 6°. Ângulo de fechamento para os 80 NM restantes (CA) = (4 / 80) × 60 = 3°. Correção total = 6° + 3° = 9° para a esquerda.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Aérea",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-75",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Geometria Oblíqua do DME (Slant Range) em Grande Altitude",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave estabilizada no FL300 (aprox. 5 NM verticais acima da elevação do auxílio) encontra-se a uma distância horizontal real sobre o solo de 12 NM de uma estação DME. Qual distância será exibida no visor DME e qual erro de interpretação ocorreria se o piloto a tomasse como distância horizontal pura?",
+    "options": [
+      "12,0 NM; receptores DME modernos descontam barometricamente a altitude de voo.",
+      "17,0 NM; o sinal UHF soma linearmente a altura vertical à distância horizontal.",
+      "10,9 NM; a curvatura da Terra encurta a distância oblíqua medida pelo transponder.",
+      "13,0 NM; sem considerar a inclinação oblíqua, o piloto acreditaria estar 1,0 NM mais distante horizontalmente da estação do que realmente está."
+    ],
+    "correct": 3,
+    "explanation": "Pelo Teorema de Pitágoras: d_oblíqua = √(12² + 5²) = √(144 + 25) = √169 = 13,0 NM, superestimando em 1,0 NM a distância horizontal real (12 NM).",
+    "referencia_normativa": "FAA-H-8083-15B / Radionavegação IFR ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-76",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "PBN — Limitações de Temperatura no Baro-VNAV",
+    "difficulty": "Avançado",
+    "stem": "Em aproximações RNP APCH com mínimos LNAV/VNAV baseadas em Baro-VNAV sem compensação automática de temperatura, qual condição meteorológica degrada a rampa real e impõe limite mínimo de temperatura na carta?",
+    "options": [
+      "Temperaturas extremamente baixas, pois a altitude verdadeira fica menor que a indicada, tornando a rampa mais rasa.",
+      "Temperaturas extremamente altas, pois a densidade do ar reduz a sustentação e impede a descida.",
+      "Umidade relativa próxima a 100%, que bloqueia os sinais barométricos do sistema estático.",
+      "Pressão atmosférica acima de 1030 hPa, que inverte a leitura do altímetro de precisão."
+    ],
+    "correct": 0,
+    "explanation": "Em ar muito frio (abaixo da ISA), as isóbaras ficam mais comprimidas e a altitude verdadeira é menor que a indicada pelo altímetro barométrico, reduzindo o ângulo real da rampa e a folga sobre obstáculos.",
+    "referencia_normativa": "Doc 8168 ICAO / Doc 9613 PBN Manual",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-77",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Órbita de Espera — Entrada Deslocada (Teardrop)",
+    "difficulty": "Avançado",
+    "stem": "Considere uma órbita de espera padrão (curvas pela direita) cujo Rumo de Aproximação (Inbound) é 360°. Se uma aeronave aproxima-se do fixo mantendo Proa Magnética 160°, qual procedimento de entrada deverá executar segundo o PANS-OPS?",
+    "options": [
+      "Entrada Direta (Setor 3).",
+      "Entrada Paralela (Setor 1).",
+      "Entrada Deslocada / em Gota (Setor 2).",
+      "Aproximação direta sem entrada em órbita."
+    ],
+    "correct": 2,
+    "explanation": "Para órbita padrão (direita) com inbound 360°, o Setor 2 (Entrada Deslocada / Teardrop) abrange proas de chegada entre 110° e 180°. Chegando na proa 160°, executa-se entrada deslocada.",
+    "referencia_normativa": "Doc 8168 ICAO (PANS-OPS) / ICA 100-12",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-78",
+    "subject": "NAV",
+    "carreiras": [
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Fusos Horários — Linha Internacional de Data",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave decola de Sydney (fuso +10 / 150°E) às 10:00 HLE do dia 15 de maio, realizando um voo de 14 horas até Los Angeles (fuso -8 / 120°W). Qual será a hora legal e a data de chegada em Los Angeles?",
+    "options": [
+      "06:00 HLE do dia 15 de maio.",
+      "06:00 HLE do dia 16 de maio.",
+      "18:00 HLE do dia 15 de maio.",
+      "22:00 HLE do dia 14 de maio."
+    ],
+    "correct": 0,
+    "explanation": "Decolagem em UTC: 10:00 - 10:00 = 00:00 UTC de 15/05. Pouso em UTC: 00:00 + 14:00 = 14:00 UTC de 15/05. Em Los Angeles (-8): 14:00 - 08:00 = 06:00 HLE do dia 15 de maio.",
+    "referencia_normativa": "Aero Saber ANAC — Navegação Avançada",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-79",
+    "subject": "NAV",
+    "carreiras": [
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Velocidades — Número de Mach e Temperatura",
+    "difficulty": "Avançado",
+    "stem": "Durante um voo de cruzeiro em alta altitude mantendo o Número de Mach constante, a aeronave ingressa em uma massa de ar significativamente mais quente (aumento de SAT/OAT). O que ocorre com a Velocidade Aerodinâmica (VA/TAS)?",
+    "options": [
+      "Diminui, pois a densidade do ar diminui com o aquecimento.",
+      "Permanece constante, pois o Número de Mach não depende da temperatura.",
+      "Aumenta, pois a velocidade local do som é proporcional à raiz quadrada da temperatura absoluta.",
+      "Reduz-se à metade para compensar o aumento da pressão estática."
+    ],
+    "correct": 2,
+    "explanation": "A velocidade local do som (LSS) aumenta com a temperatura (LSS ≈ 39 × √T_Kelvin). Como TAS = Mach × LSS, mantendo Mach constante em ar mais quente, a TAS aumenta.",
+    "referencia_normativa": "FAA-H-8083-25B / Doc ICAO 9157",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-80",
+    "subject": "NAV",
+    "carreiras": [
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Planejamento — Reserva Final RBAC 121 (Doméstico)",
+    "difficulty": "Avançado",
+    "stem": "Segundo o RBAC 121 (Subparte U), em operações domésticas de aeronaves a reação (turbojato) quando um aeródromo de alternativa é requerido, além do combustível até o destino e até o alternativa, deve haver reserva adicional suficiente para voar por:",
+    "options": [
+      "30 minutos em velocidade de espera a 1.500 ft sobre o alternativa.",
+      "45 minutos em consumo normal de cruzeiro.",
+      "60 minutos em velocidade de máximo alcance.",
+      "15 minutos em regime de potência máxima contínua."
+    ],
+    "correct": 1,
+    "explanation": "Conforme o RBAC 121.639, para operações domésticas de aviões a turbina, exige-se combustível para voar até o destino, depois até o alternativa mais distante e, após isso, por 45 minutos em consumo normal de cruzeiro.",
+    "referencia_normativa": "RBAC 121.639 — Suprimento de Combustível",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-81",
+    "subject": "NAV",
+    "carreiras": [
+      "PC",
+      "IFR",
+      "PLA",
+      "INV"
+    ],
+    "topic": "Radionavegação ADF — Efeito Noturno",
+    "difficulty": "Avançado",
+    "stem": "Durante a navegação por NDB/ADF ao entardecer ou à noite, a reflexão de ondas médias/baixas na ionosfera (onda celeste) interfere com a onda terrestre, provocando oscilações erráticas no ponteiro do ADF. Esse fenômeno denomina-se:",
+    "options": [
+      "Efeito de litoral (Shoreline Effect).",
+      "Efeito noturno (Night Effect).",
+      "Efeito de montanha (Terrain Effect).",
+      "Efeito de quadratura (Quadrantal Error)."
+    ],
+    "correct": 1,
+    "explanation": "O Efeito Noturno ocorre principalmente ao pôr do sol, à noite e ao amanhecer, quando a ionosfera reflete ondas celestes em fase distinta da onda terrestre, causando oscilação do ponteiro do ADF.",
+    "referencia_normativa": "FAA-H-8083-15B / Aero Saber ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "NAV-82",
+    "subject": "NAV",
+    "carreiras": [
+      "IFR",
+      "PLA",
+      "INV",
+      "DOV"
+    ],
+    "topic": "Navegação PBN — Sistemas de Aumentação SBAS vs GBAS (GLS)",
+    "difficulty": "Avançado",
+    "stem": "No contexto da Navegação Baseada em Performance (PBN) e aproximações GNSS de precisão, qual é a diferença arquitetural entre um sistema GBAS (utilizado em aproximações GLS) e um sistema SBAS?",
+    "options": [
+      "Ambos operam na faixa HF de ondas curtas apenas sobre oceanos polares.",
+      "O GBAS funciona exclusivamente por giroscópios mecânicos a vácuo sem usar satélites, enquanto o SBAS usa antenas NDB.",
+      "O SBAS só atende um único aeródromo num raio de 5 NM, enquanto o GBAS usa satélites lunares.",
+      "O GBAS utiliza estações de referência instaladas no próprio aeródromo que transmitem correções diferenciais locais e dados da rampa final via enlace VHF (VDB), enquanto o SBAS difunde correções regionais por satélites geoestacionários."
+    ],
+    "correct": 3,
+    "explanation": "O GBAS (Ground-Based Augmentation System) instala receptores GNSS de posição exata conhecida no aeródromo e transmite correções diferenciais e parâmetros da trajetória final via VHF Data Broadcast (VDB) para aproximações GLS (Cat I/II/III), ao passo que o SBAS (WAAS/EGNOS) cobre áreas continentais via satélites GEO.",
+    "referencia_normativa": "Doc 9613 OACI (PBN Manual) / ICA 100-37 DECEA",
     "origem": "autoral"
   }
 ]

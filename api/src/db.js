@@ -246,6 +246,33 @@ async function seedQuestionsBank(targetPool) {
        ON CONFLICT DO NOTHING`,
       params
     );
+
+    const updateValues = chunk.map((_, idx) => {
+      const base = idx * 11;
+      return `($${base + 1}::text, $${base + 2}::text, $${base + 3}::text, $${base + 4}::text, $${base + 5}::text, $${base + 6}::jsonb, $${base + 7}::smallint, $${base + 8}::text, $${base + 9}::text, $${base + 10}::text, $${base + 11}::text)`;
+    });
+
+    await targetPool.query(
+      `UPDATE questoes AS q
+       SET materia_sigla = v.materia_sigla,
+           subtopico = v.subtopico,
+           dificuldade = v.dificuldade,
+           enunciado = v.enunciado,
+           alternativas = v.alternativas,
+           indice_correta = v.indice_correta,
+           comentario = v.comentario,
+           referencia_normativa = v.referencia_normativa,
+           hash_conteudo = v.hash_conteudo,
+           atualizado_em = NOW()
+       FROM (VALUES ${updateValues.join(", ")}) AS v(codigo, materia_sigla, subtopico, dificuldade, enunciado, alternativas, indice_correta, comentario, referencia_normativa, origem, hash_conteudo)
+       WHERE q.codigo = v.codigo
+         AND q.origem = 'autoral'
+         AND q.hash_conteudo IS DISTINCT FROM v.hash_conteudo
+         AND NOT EXISTS (
+           SELECT 1 FROM questoes q2 WHERE q2.hash_conteudo = v.hash_conteudo AND q2.id <> q.id
+         )`,
+      params
+    );
   }
 
   const pairs = [];

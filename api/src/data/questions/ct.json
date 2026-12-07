@@ -2,7 +2,11 @@
   {
     "id": "CT-01",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Ciclo Otto de 4 Tempos",
     "difficulty": "Essencial",
     "stem": "Em um motor convencional aeronáutico a pistão de quatro tempos, durante o tempo de compressão, como se encontram as válvulas do cilindro?",
@@ -20,7 +24,11 @@
   {
     "id": "CT-02",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema de Ignição e Magnetos",
     "difficulty": "Banca ANAC",
     "stem": "O sistema de ignição dos motores aeronáuticos a pistão utiliza dois magnetos independentes. Caso a bateria e o alternador da aeronave falhem completamente em voo, o motor:",
@@ -38,7 +46,10 @@
   {
     "id": "CT-03",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Carburação e Mistura Ar-Combustível",
     "difficulty": "Banca ANAC",
     "stem": "À medida que uma aeronave equipada com carburador simples sobe para grandes altitudes sem correção manual do manete de mistura (vermelho), a mistura ar-combustível torna-se progressivamente:",
@@ -56,7 +67,11 @@
   {
     "id": "CT-04",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Instrumentos Pitot-Estático",
     "difficulty": "Avançado",
     "stem": "Quais são os três instrumentos primários de voo conectados à tomada de pressão estática do sistema Pitot-Estático, e qual deles utiliza também a pressão total (dinâmica) do tubo de Pitot?",
@@ -74,7 +89,11 @@
   {
     "id": "CT-05",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Anomalias de Combustão (Detonação)",
     "difficulty": "Banca ANAC",
     "stem": "O fenômeno anormal em que a mistura ar-combustível explode violentamente no cilindro em vez de queimar de forma progressiva, podendo ser causado pelo uso de gasolina com octanagem inferior à especificada, é a:",
@@ -92,7 +111,11 @@
   {
     "id": "CT-06",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Controles de Voo Primários",
     "difficulty": "Essencial",
     "stem": "Quando o piloto comanda o manche para a esquerda, o aileron esquerdo sobe e o aileron direito desce, provocando o movimento de:",
@@ -110,7 +133,10 @@
   {
     "id": "CT-07",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Anomalias de Combustão (Pré-ignição)",
     "difficulty": "Banca ANAC",
     "stem": "Diferentemente da detonação, a pré-ignição em um motor a pistão caracteriza-se por:",
@@ -128,7 +154,11 @@
   {
     "id": "CT-08",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Estruturas de Fuselagem",
     "difficulty": "Essencial",
     "stem": "Na estrutura de fuselagem tipo \"semimonocoque\", amplamente empregada em aviões metálicos modernos, os esforços aerodinâmicos e estruturais são suportados em conjunto por:",
@@ -146,7 +176,11 @@
   {
     "id": "CT-09",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Estrutura da Asa",
     "difficulty": "Essencial",
     "stem": "Os elementos estruturais internos da asa responsáveis por dar o formato aerodinâmico (perfil do aerofólio) e transmitir as cargas do revestimento para as longarinas são as:",
@@ -164,7 +198,10 @@
   {
     "id": "CT-10",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Aquecimento do Carburador",
     "difficulty": "Banca ANAC",
     "stem": "Ao acionar o aquecimento do carburador (Carb Heat) no solo durante o cheque de motor, qual é a indicação normal esperada em um motor equipado com hélice de passo fixo?",
@@ -182,7 +219,10 @@
   {
     "id": "CT-11",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Combustível Aeronáutico (AVGAS)",
     "difficulty": "Essencial",
     "stem": "Qual é a coloração padrão internacional da gasolina de aviação AVGAS 100LL (Low Lead), amplamente utilizada em motores aeronáuticos convencionais a pistão?",
@@ -200,7 +240,11 @@
   {
     "id": "CT-12",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema de Lubrificação",
     "difficulty": "Banca ANAC",
     "stem": "Além de reduzir o atrito entre peças metálicas móveis do motor, qual é outra função vital desempenhada pelo óleo lubrificante nos motores aeronáuticos?",
@@ -218,7 +262,11 @@
   {
     "id": "CT-13",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Hélice de Velocidade Constante",
     "difficulty": "Banca ANAC",
     "stem": "Em uma aeronave com motor a pistão e hélice de passo variável / velocidade constante, qual manete comanda a pressão de admissão (Manifold Pressure) e qual controla a rotação (RPM) via governador?",
@@ -236,7 +284,11 @@
   {
     "id": "CT-14",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Obstrução do Sistema Pitot-Estático",
     "difficulty": "Avançado",
     "stem": "Em voo nivelado, caso a tomada de pressão estática seja totalmente obstruída por gelo (mantendo o tubo de Pitot livre) e a aeronave inicie uma subida, o altímetro e o velocímetro indicarão respectivamente:",
@@ -254,7 +306,11 @@
   {
     "id": "CT-15",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Obstrução do Tubo de Pitot e Dreno",
     "difficulty": "Avançado",
     "stem": "Se tanto a entrada frontal do tubo de Pitot quanto o seu orifício de dreno ficarem completamente bloqueados por gelo durante o voo, como o velocímetro (ASI) se comportará ao variar a altitude?",
@@ -272,7 +328,11 @@
   {
     "id": "CT-16",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Instrumentos Giroscópicos",
     "difficulty": "Essencial",
     "stem": "Quais são os dois princípios físicos fundamentais que permitem o funcionamento dos instrumentos giroscópicos de voo (Horizonte Artificial, Giro Direcional e Indicador de Curvas)?",
@@ -290,7 +350,11 @@
   {
     "id": "CT-17",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Alimentação dos Instrumentos Giroscópicos",
     "difficulty": "Banca ANAC",
     "stem": "Em aeronaves convencionais com painel analógico, por que o Indicador de Curvas (Turn Coordinator) costuma ser alimentado eletricamente enquanto o Horizonte Artificial e o Giro Direcional usam bomba de vácuo?",
@@ -308,7 +372,11 @@
   {
     "id": "CT-18",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema Elétrico — Alternador e Bateria",
     "difficulty": "Banca ANAC",
     "stem": "Em uma aeronave operando normalmente em voo com motor acionado, qual componente fornece a energia elétrica principal para as barras e mantém a bateria recarregada?",
@@ -326,7 +394,11 @@
   {
     "id": "CT-19",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema Hidráulico — Princípio de Pascal",
     "difficulty": "Banca ANAC",
     "stem": "Os sistemas hidráulicos aeronáuticos (freios, trem de pouso retrátil, flapes e comandos) baseiam-se no Princípio de Pascal, segundo o qual a pressão aplicada em um fluido incompressível confinado:",
@@ -344,7 +416,10 @@
   {
     "id": "CT-20",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Motores a Reação — Ciclo Brayton",
     "difficulty": "Banca ANAC",
     "stem": "Diferentemente do ciclo Otto (combustão intermitente a volume constante), os motores aeronáuticos a turbina (turbojato, turbofan e turboélice) operam segundo o Ciclo Brayton, caracterizado por:",
@@ -362,7 +437,10 @@
   {
     "id": "CT-21",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Motores Turbofan (Razão de Bypass)",
     "difficulty": "Banca ANAC",
     "stem": "Nos motores turbofan de alta razão de passagem (High Bypass Ratio) utilizados em jatos comerciais modernos, a maior parte do empuxo (tração) é gerada:",
@@ -380,7 +458,10 @@
   {
     "id": "CT-22",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Estol de Compressor em Turbinas",
     "difficulty": "Avançado",
     "stem": "O estol de compressor (Compressor Stall / Surge) em um motor a reação ocorre quando as pás do compressor ultrapassam seu ângulo de ataque crítico, podendo provocar:",
@@ -398,7 +479,10 @@
   {
     "id": "CT-23",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Motor Turboélice",
     "difficulty": "Banca ANAC",
     "stem": "Em um motor turboélice (turboprop), a maior parcela da energia dos gases em expansão na turbina é utilizada para:",
@@ -416,7 +500,10 @@
   {
     "id": "CT-24",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema de Pressurização de Cabine",
     "difficulty": "Banca ANAC",
     "stem": "Como é controlada a pressão interna (altitude de cabine) em uma aeronave comercial pressurizada alimentada por ar sangrado dos motores (bleed air) ou compressores elétricos?",
@@ -434,7 +521,10 @@
   {
     "id": "CT-25",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Válvulas de Segurança de Pressurização",
     "difficulty": "Banca ANAC",
     "stem": "Qual a função da válvula de pressão negativa (Negative Pressure Relief Valve) no sistema de pressurização de uma aeronave?",
@@ -452,7 +542,11 @@
   {
     "id": "CT-26",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Compensadores (Trim Tabs)",
     "difficulty": "Banca ANAC",
     "stem": "Qual é o objetivo principal do compensador (trim tab) instalado no bordo de fuga do profundor?",
@@ -470,7 +564,11 @@
   {
     "id": "CT-27",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Superfícies Secundárias — Spoilers",
     "difficulty": "Banca ANAC",
     "stem": "Os spoilers instalados no extradorso das asas de aeronaves a jato e planadores exercem quais funções principais?",
@@ -488,7 +586,11 @@
   {
     "id": "CT-28",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Marcações Coloridas do Velocímetro",
     "difficulty": "Essencial",
     "stem": "No velocímetro (ASI) de aeronaves leves, o arco BRANCO delimita qual faixa de velocidades operacionais?",
@@ -506,7 +608,11 @@
   {
     "id": "CT-29",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Marcações Coloridas do Velocímetro",
     "difficulty": "Essencial",
     "stem": "No velocímetro, a linha radial VERMELHA no limite superior do arco amarelo representa a:",
@@ -524,7 +630,10 @@
   {
     "id": "CT-30",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Motor a Pistão — Ordem de Queima e Cilindros Opostos",
     "difficulty": "Essencial",
     "stem": "Em um motor aeronáutico convencional de 4 tempos, quantas voltas completas o eixo de manivelas (virabrequim) realiza para completar os 4 tempos (admissão, compressão, expansão e escapamento) em um cilindro?",
@@ -542,7 +651,10 @@
   {
     "id": "CT-31",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Injeção de Combustível vs. Carburador",
     "difficulty": "Banca ANAC",
     "stem": "Qual é uma vantagem operacional importante dos motores a pistão com injeção eletrônica/mecânica de combustível em comparação aos motores com carburador convencional?",
@@ -560,7 +672,11 @@
   {
     "id": "CT-32",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema de Combustível — Drenagem e Água",
     "difficulty": "Essencial",
     "stem": "Por que é obrigatória a drenagem dos tanques e do filtro separador durante a inspeção pré-voo, e onde a água acumulada por condensação tende a se alojar no tanque?",
@@ -578,7 +694,10 @@
   {
     "id": "CT-33",
     "subject": "CT",
-    "carreiras": ["PP", "PC"],
+    "carreiras": [
+      "PP",
+      "PC"
+    ],
     "topic": "Superalimentação e Turbocharger",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a finalidade de um turbocompressor (turbocharger) instalado em um motor aeronáutico a pistão?",
@@ -596,7 +715,10 @@
   {
     "id": "CT-34",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Unidade Auxiliar de Potência (APU)",
     "difficulty": "Banca ANAC",
     "stem": "Em aeronaves comerciais de médio e grande porte, a APU (Auxiliary Power Unit), geralmente localizada no cone de cauda, é uma pequena turbina a gás utilizada principalmente para:",
@@ -614,7 +736,11 @@
   {
     "id": "CT-35",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Proteção contra Gelo — Degelo vs. Antigelo",
     "difficulty": "Banca ANAC",
     "stem": "Na terminologia técnica de sistemas de proteção contra gelo, qual a diferença funcional entre um sistema \"Antigelo\" (Anti-ice) e um sistema \"Degelo\" (De-ice)?",
@@ -632,7 +758,11 @@
   {
     "id": "CT-36",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Trem de Pouso — Amortecedor Óleo-Pneumático",
     "difficulty": "Banca ANAC",
     "stem": "Nos amortecedores óleo-pneumáticos (oleo struts) do trem de pouso de aeronaves, quais dois elementos trabalham em conjunto para absorver o impacto do pouso e suportar o peso em solo?",
@@ -650,7 +780,10 @@
   {
     "id": "CT-37",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistemas Glass Cockpit — ADC e AHRS",
     "difficulty": "Banca ANAC",
     "stem": "Nos painéis eletrônicos modernos (Glass Cockpit / PFD), os módulos ADC (Air Data Computer) e AHRS (Attitude and Heading Reference System) substituem respectivamente:",
@@ -668,7 +801,11 @@
   {
     "id": "CT-38",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Cheque de Magnetos no Solo",
     "difficulty": "Banca ANAC",
     "stem": "Durante o teste de magnetos antes da decolagem, ao passar a chave seletora de \"BOTH\" para \"L\" (Esquerdo) e depois para \"R\" (Direito), a ausência total de queda de RPM em um dos lados indica provável:",
@@ -686,7 +823,10 @@
   {
     "id": "CT-39",
     "subject": "CT",
-    "carreiras": ["PC", "PLA"],
+    "carreiras": [
+      "PC",
+      "PLA"
+    ],
     "topic": "Reversores de Empuxo",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a finalidade dos reversores de empuxo (Thrust Reversers) em aeronaves a reação e em qual fase do voo sua eficiência aerodinâmica de frenagem é máxima?",
@@ -704,7 +844,11 @@
   {
     "id": "CT-40",
     "subject": "CT",
-    "carreiras": ["PP", "PC", "PLA"],
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
     "topic": "Sistema de Freios Antiderrapantes (Antiskid)",
     "difficulty": "Banca ANAC",
     "stem": "O sistema Antiskid presente em aeronaves comerciais e executivas atua durante a frenagem na pista com o objetivo de:",
@@ -717,6 +861,930 @@
     "correct": 1,
     "explanation": "O antiskid monitora a rotação das rodas por sensores e alivia a pressão hidráulica milissegundos antes do travamento, mantendo eficiência máxima de frenagem sem derrapar.",
     "referencia_normativa": "FAA AMT Airframe Handbook — Antiskid Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-41",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Componentes do Motor a Pistão",
+    "difficulty": "Essencial",
+    "stem": "Em um motor aeronáutico convencional a pistão, qual componente tem a função de conectar o pistão ao eixo de manivelas (virabrequim), convertendo o movimento retilíneo alternativo em movimento rotativo?",
+    "options": [
+      "Biela.",
+      "Eixo de comando de válvulas (árvore de cames).",
+      "Anel de segmento.",
+      "Tucho hidráulico."
+    ],
+    "correct": 0,
+    "explanation": "A biela liga o pino do pistão ao moente do virabrequim, transmitindo a força da combustão e transformando o movimento linear do pistão em rotação do eixo.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 1",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-42",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Ciclo Otto — Tempo de Admissão",
+    "difficulty": "Essencial",
+    "stem": "Durante o primeiro tempo (admissão) do ciclo Otto de quatro tempos em um motor aeronáutico a pistão, como ocorre o deslocamento do pistão e a posição das válvulas?",
+    "options": [
+      "O pistão sobe do PMI para o PMS com ambas as válvulas fechadas.",
+      "O pistão desce do PMS para o PMI com a válvula de admissão aberta e a de escapamento fechada.",
+      "O pistão desce do PMS para o PMI com ambas as válvulas abertas.",
+      "O pistão sobe do PMI para o PMS com a válvula de admissão aberta."
+    ],
+    "correct": 1,
+    "explanation": "Na admissão, o pistão desce do Ponto Morto Superior (PMS) ao Ponto Morto Inferior (PMI), criando uma depressão que aspira a mistura ar-combustível pela válvula de admissão aberta.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-43",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema de Arrefecimento a Ar",
+    "difficulty": "Essencial",
+    "stem": "Nos motores aeronáuticos a pistão refrigerados a ar, qual é a finalidade das aletas metálicas fundidas ou usinadas na parte externa dos cilindros?",
+    "options": [
+      "Reduzir o peso total do bloco do motor.",
+      "Direcionar o óleo lubrificante para o cárter.",
+      "Aumentar a área de superfície em contato com o fluxo de ar para dissipar o calor.",
+      "Evitar o congelamento do combustível na câmara de combustão."
+    ],
+    "correct": 2,
+    "explanation": "As aletas aumentam significativamente a área de troca térmica dos cilindros, permitindo que o ar direcionado pelos defletores (baffles) resfrie o motor com eficiência.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Cooling Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-44",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Combustível Aeronáutico (Jet A-1)",
+    "difficulty": "Essencial",
+    "stem": "Qual é o tipo de combustível padrão utilizado em motores aeronáuticos a reação (turbofan, turbojato e turboélice) na aviação civil e qual sua coloração característica?",
+    "options": [
+      "Gasolina de aviação (AVGAS 100LL), de coloração azul.",
+      "Óleo diesel marítimo, de coloração vermelha.",
+      "Álcool etílico hidratado aeronáutico, de coloração verde.",
+      "Querosene de aviação (QAV-1 / Jet A-1), incolor a amarelo-palha."
+    ],
+    "correct": 3,
+    "explanation": "Motores a turbina utilizam querosene de aviação (Jet A / Jet A-1 / QAV-1), que apresenta aspecto límpido, variando de incolor a levemente amarelo-palha.",
+    "referencia_normativa": "ANP / ASTM D1655 / FAA PHAK Ch. 7",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-45",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Instrumentos Pitot-Estático — Altímetro",
+    "difficulty": "Essencial",
+    "stem": "O altímetro barométrico indica a altitude da aeronave com base na variação da pressão atmosférica externa. Qual elemento sensor interno se expande ou contrai com essas variações?",
+    "options": [
+      "Cápsula aneroide selada (evacuada).",
+      "Tubo de Bourdon preenchido com álcool.",
+      "Giroscópio acionado por bomba de vácuo.",
+      "Termopar bimetálico."
+    ],
+    "correct": 0,
+    "explanation": "O altímetro contém cápsulas aneroides seladas e calibradas; quando a pressão estática externa diminui na subida, a cápsula se expande e movimenta os ponteiros por meio de engrenagens.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Flight Instruments",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-46",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Instrumentos Pitot-Estático — VSI (Climb)",
+    "difficulty": "Essencial",
+    "stem": "O Indicador de Velocidade Vertical (VSI ou Climb) mede a razão de subida ou descida em pés por minuto (fpm). Como ele detecta a variação de pressão estática?",
+    "options": [
+      "Comparando a pressão total do Pitot com a temperatura externa.",
+      "Comparando a pressão estática instantânea dentro de um diafragma com a pressão da caixa do instrumento que passa por um orifício calibrado.",
+      "Medindo a rotação de uma pequena hélice externa.",
+      "Utilizando um acelerômetro vertical eletrônico em qualquer painel analógico."
+    ],
+    "correct": 1,
+    "explanation": "No VSI, a pressão estática entra diretamente no diafragma e, simultaneamente, vaza lentamente para a caixa através de um orifício calibrado (capilar). A diferença momentânea entre ambas gera a indicação de razão.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Vertical Speed Indicator",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-47",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Instrumentos Giroscópicos — Horizonte Artificial",
+    "difficulty": "Essencial",
+    "stem": "Quais duas informações primárias de atitude da aeronave em relação ao horizonte real são fornecidas diretamente pelo Horizonte Artificial (Indicador de Atitude)?",
+    "options": [
+      "Proa magnética e velocidade indicada.",
+      "Razão de subida e derrapagem.",
+      "Arfagem (pitch) e inclinação lateral (bank/roll).",
+      "Altitude pressão e ângulo de ataque."
+    ],
+    "correct": 2,
+    "explanation": "O Horizonte Artificial mantém seu plano estabilizado giroscopicamente, permitindo ao piloto ler diretamente os ângulos de arfagem (nariz acima/abaixo) e rolagem/inclinação lateral.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Attitude Indicator",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-48",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Instrumentos Giroscópicos — Giro Direcional",
+    "difficulty": "Essencial",
+    "stem": "Por que o Giro Direcional (Heading Indicator) convencional de aeronaves leves deve ser ajustado periodicamente em voo utilizando a bússola magnética como referência?",
+    "options": [
+      "Porque o giro direcional só funciona durante subidas e descidas.",
+      "Porque a bússola magnética é imune a erros de aceleração e curvas.",
+      "Para corrigir automaticamente a declinação magnética local no altímetro.",
+      "Porque o giro direcional não possui magnetismo próprio e sofre desvios graduais por precessão e atrito."
+    ],
+    "correct": 3,
+    "explanation": "O Giro Direcional não busca o norte magnético; ele apenas mantém uma referência direcional por rigidez no espaço e acumula erro de deriva (precessão aparente e atrito nos mancais), exigindo realinhamento periódico.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Heading Indicator",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-49",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema Elétrico — Bateria e Barramento",
+    "difficulty": "Essencial",
+    "stem": "No sistema elétrico de corrente contínua (DC) de uma aeronave leve, qual é a função principal do barramento elétrico (Bus Bar)?",
+    "options": [
+      "Servir como ponto central de distribuição de energia elétrica da bateria e do alternador para os diversos circuitos e equipamentos.",
+      "Converter corrente alternada em corrente contínua de alta tensão.",
+      "Armazenar carga química para o acionamento do motor de partida.",
+      "Isolar os magnetos da fuselagem durante o voo."
+    ],
+    "correct": 0,
+    "explanation": "O barramento (bus bar) atua como uma barra condutora centralizada à qual são conectados os disjuntores (circuit breakers) ou fusíveis que alimentam aviônicos, luzes e bombas.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Electrical System",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-50",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Trem de Pouso — Triciclo vs. Convencional",
+    "difficulty": "Essencial",
+    "stem": "Em comparação com o trem de pouso convencional (com bequilha traseira), qual é uma vantagem operacional característica do trem de pouso triciclo (com roda de nariz)?",
+    "options": [
+      "Menor arrasto em voo quando o trem é fixo.",
+      "Melhor visibilidade à frente durante o táxi e maior estabilidade direcional no solo devido ao CG à frente do trem principal.",
+      "Maior facilidade para operar em pistas de grama muito irregulares sem danificar a hélice.",
+      "Eliminação da necessidade de freios nas rodas principais."
+    ],
+    "correct": 1,
+    "explanation": "No trem triciclo, o centro de gravidade (CG) fica à frente das rodas principais, reduzindo a tendência ao 'cavalo de pau' (ground loop) e mantendo a fuselagem nivelada com excelente visibilidade frontal.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 3 / Ch. 7 — Landing Gear",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-51",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Instrumentos de Motor — Indicador de Temperatura dos Gases de Escapamento (EGT) vs CHT",
+    "difficulty": "Essencial",
+    "stem": "Em uma aeronave equipada com motor a pistão aspirado, qual é a diferença prática de resposta entre o termômetro de Temperatura da Cabeça do Cilindro (CHT) e o indicador de Temperatura dos Gases de Escapamento (EGT) durante o ajuste da manete de mistura?",
+    "options": [
+      "Ambos medem a temperatura externa do ar estático (OAT) na ponta da asa.",
+      "A CHT varia em milissegundos e serve apenas para medir a pressão de óleo, enquanto o EGT leva 20 minutos para estabilizar.",
+      "O EGT responde quase instantaneamente às variações de mistura (auxiliando a encontrar o pico estequiométrico), enquanto a CHT possui maior inércia térmica e reflete o aquecimento real do metal dos cilindros.",
+      "O EGT só funciona com os magnetos desligados no corte do motor."
+    ],
+    "correct": 2,
+    "explanation": "Os termopares de EGT ficam diretamente no fluxo dos gases de escapamento (resposta rápida para ajuste fino da mistura), enquanto os sensores de CHT ficam na massa metálica da cabeça do cilindro (maior inércia térmica, indicando risco estrutural de superaquecimento).",
+    "referencia_normativa": "FAA-H-8083-25 / Manual de Conhecimentos Técnicos PP/PC ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-52",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema de Combustível — Alimentação",
+    "difficulty": "Essencial",
+    "stem": "Por que aeronaves monomotoras de asa baixa geralmente requerem bombas de combustível (mecânica acionada pelo motor e elétrica auxiliar), diferentemente de muitas aeronaves de asa alta?",
+    "options": [
+      "Para aumentar a octanagem da AVGAS antes da entrada nos cilindros.",
+      "Porque a gasolina de aviação não escoa por gravidade em temperaturas acima de 15 °C.",
+      "Porque aeronaves de asa baixa utilizam apenas querosene de aviação.",
+      "Porque o combustível nos tanques de asa baixa fica posicionado abaixo do nível do carburador/injeção, impedindo a alimentação apenas por gravidade."
+    ],
+    "correct": 3,
+    "explanation": "Em aeronaves de asa baixa, os tanques estão abaixo do motor; portanto, é indispensável o bombeamento ativo (bomba mecânica e bomba elétrica auxiliar/boost) para vencer a diferença de altura.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Fuel Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-53",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Motores a Reação — Seções Principais",
+    "difficulty": "Essencial",
+    "stem": "Em um motor a reação (turbojato/turbofan) básico, qual é a sequência correta das seções principais percorridas pelo fluxo de ar da entrada até a saída?",
+    "options": [
+      "Admissão, Compressor, Câmara de Combustão, Turbina e Escapamento.",
+      "Admissão, Turbina, Câmara de Combustão, Compressor e Escapamento.",
+      "Compressor, Admissão, Escapamento, Câmara de Combustão e Turbina.",
+      "Admissão, Câmara de Combustão, Compressor, Escapamento e Turbina."
+    ],
+    "correct": 0,
+    "explanation": "O ar entra pelo duto de admissão, é comprimido no compressor, recebe combustível e queima na câmara de combustão, expande-se na turbina (que gira o compressor) e acelera no bocal de escapamento.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Turbine Engines",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-54",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema de Proteção contra Fogo",
+    "difficulty": "Essencial",
+    "stem": "Nos compartimentos de motores e APU de aeronaves comerciais, qual é o princípio básico de atuação dos agentes extintores gasosos (como o Halon)?",
+    "options": [
+      "Resfriar o metal do motor com água pressurizada.",
+      "Inibir quimicamente a reação em cadeia da combustão e deslocar o oxigênio na nacela fechada.",
+      "Criar uma camada sólida de cimento refratário sobre as tubulações.",
+      "Aumentar o fluxo de ar de impacto dentro da nacela."
+    ],
+    "correct": 1,
+    "explanation": "Agentes halogenados (como Halon 1301) atuam interrompendo quimicamente a reação de combustão sem deixar resíduos corrosivos ou condutivos nos componentes do motor.",
+    "referencia_normativa": "FAA-H-8083-31B (AMT Airframe Handbook) Ch. 17",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-55",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Ignição e Mistura — Mistura Rica vs. Pobre",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante a decolagem e subida inicial em potência máxima de um motor a pistão, utiliza-se normalmente a mistura ajustada para rica (Full Rich). Além de fornecer potência elevada, qual outro papel importante o excesso de combustível desempenha?",
+    "options": [
+      "Aumentar a velocidade de propagação da chama para provocar detonação controlada.",
+      "Impedir que o óleo lubrificante circule pelo cárter.",
+      "Auxiliar no resfriamento interno das cabeças dos cilindros e válvulas através da vaporização do combustível.",
+      "Reduzir o consumo específico de combustível ao mínimo possível."
+    ],
+    "correct": 2,
+    "explanation": "Em potências altas, o combustível adicional não queimado absorve calor ao vaporizar-se e ajuda a manter a temperatura da cabeça do cilindro (CHT) dentro dos limites seguros, prevenindo detonação.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Mixture Control",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-56",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema de Ignição — Acoplador de Impulso",
+    "difficulty": "Banca ANAC",
+    "stem": "Em muitos motores a pistão, um dos magnetos é equipado com um acoplador de impulso (Impulse Coupling). Qual é a sua dupla função durante a partida do motor?",
+    "options": [
+      "Adiantar a centelha em 25° e reduzir a tensão da bobina secundária.",
+      "Desligar o magneto direito automaticamente após a decolagem.",
+      "Conectar a bateria diretamente às velas de ignição após o motor atingir 1.000 RPM.",
+      "Atrasar o ponto de ignição (para perto do PMS) e acelerar momentaneamente o rotor do magneto por meio de uma mola para gerar centelha forte em baixa RPM."
+    ],
+    "correct": 3,
+    "explanation": "Na baixa rotação da partida, o magneto não geraria tensão suficiente. O acoplador de impulso retém e libera o rotor via mola, girando-o rápido e atrasando a centelha para evitar contragolpe (kickback).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 4",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-57",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Empobrecimento de Mistura e EGT",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao empobrecer gradualmente a mistura ar-combustível em voo de cruzeiro utilizando o indicador de Temperatura dos Gases de Escapamento (EGT), o que ocorre quando se atinge o pico de EGT?",
+    "options": [
+      "O motor atinge a mistura estequiométrica aproximada (queima mais completa e maior temperatura dos gases), servindo de referência para ajustar 'Rich of Peak' ou 'Lean of Peak'.",
+      "A potência do motor cai imediatamente a zero por falta de combustível.",
+      "A temperatura da cabeça dos cilindros (CHT) atinge seu valor mínimo absoluto.",
+      "O motor entra automaticamente em regime de pré-ignição."
+    ],
+    "correct": 0,
+    "explanation": "O pico de EGT corresponde à proporção em que praticamente todo o combustível e oxigênio reagem. A partir desse pico, o manual do motor orienta enriquecer alguns graus (Best Power) ou empobrecer (Best Economy).",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 / Lycoming Flyer",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-58",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Hélice de Velocidade Constante — Governador",
+    "difficulty": "Banca ANAC",
+    "stem": "Em uma aeronave monomotora equipada com hélice de velocidade constante, se a rotação (RPM) tender a aumentar acima do valor selecionado pelo piloto (por exemplo, ao iniciar uma descida), como atua o governador da hélice?",
+    "options": [
+      "Reduz o passo das pás (passo fino) para aumentar a RPM ainda mais.",
+      "Direciona óleo pressurizado para o cubo da hélice a fim de aumentar o ângulo de passo das pás (passo mais grosso), aumentando a carga aerodinâmica e mantendo a RPM constante.",
+      "Corta o fluxo de combustível para o motor temporariamente.",
+      "Aciona o freio hidráulico no eixo do virabrequim."
+    ],
+    "correct": 1,
+    "explanation": "Os contrapesos centrífugos do governador detectam o aumento de RPM e movem a válvula piloto, modulando a pressão de óleo para aumentar o passo das pás e absorver mais potência, estabilizando a RPM.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Constant-Speed Propeller",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-59",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Hélice — Embandeiramento (Feathering)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves multimotoras equipadas com hélices embandeiráveis, qual é o objetivo de colocar a hélice em bandeira (feather) após a falha de um motor em voo?",
+    "options": [
+      "Inverter o sentido de rotação da hélice para gerar empuxo reverso em voo.",
+      "Aumentar a RPM da hélice inoperante para manter o alternador funcionando.",
+      "Alinhar as pás paralelamente ao fluxo de ar relativo (ângulo próximo a 90°), eliminando o efeito de cata-vento e reduzindo drasticamente o arrasto parasita.",
+      "Facilitar o resfriamento rápido do motor em chamas."
+    ],
+    "correct": 2,
+    "explanation": "Uma hélice em cata-vento (windmilling) gera enorme arrasto assimétrico e reduz o desempenho de subida. Embandeirar alinha as pás com o vento relativo, parando o giro e minimizando o arrasto.",
+    "referencia_normativa": "FAA-H-8083-3C (Airplane Flying Handbook) Ch. 13",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-60",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Erros do Altímetro por Pressão",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave voa em altitude indicada constante de 5.000 pés, mantendo o ajuste QNH inicial de 1020 hPa, em direção a uma área onde a pressão atmosférica real ao nível do mar é de 1000 hPa, sem reajustar o altímetro. O que ocorre com a altitude verdadeira da aeronave?",
+    "options": [
+      "A altitude verdadeira será maior do que os 5.000 pés indicados.",
+      "O altímetro passará a indicar automaticamente a altitude densidade.",
+      "A altitude verdadeira permanecerá exatamente igual a 5.000 pés.",
+      "A altitude verdadeira será menor do que os 5.000 pés indicados (cerca de 540 a 600 pés mais baixa)."
+    ],
+    "correct": 3,
+    "explanation": "Pela regra clássica 'High to Low, Look Out Below': ao voar de uma região de alta pressão para baixa pressão sem atualizar o QNH, o altímetro superestima a altitude (1 hPa ≈ 27 a 30 pés; 20 hPa ≈ 540–600 pés abaixo).",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Altimeter Errors",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-61",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema Elétrico — Amperímetro de Centro Zero vs Indicador de Carga (Loadmeter)",
+    "difficulty": "Banca ANAC",
+    "stem": "No painel elétrico de um avião monomotor, caso o instrumento seja um amperímetro do tipo 'centro zero' (conectado em série com a bateria) e o ponteiro permaneça desviado continuamente para o lado negativo (-) durante o voo de cruzeiro, o que isso indica ao piloto?",
+    "options": [
+      "Que o tubo de Pitot sofreu congelamento parcial em voo.",
+      "Que o alternador está recarregando normalmente a bateria com excesso de tensão.",
+      "Que a bateria atingiu 100% de carga e desconectou-se sozinha do avião.",
+      "Que o alternador não está suprindo o barramento e a bateria está se descarregando para alimentar os equipamentos ligados."
+    ],
+    "correct": 3,
+    "explanation": "No amperímetro de centro zero, indicação positiva (+) mostra corrente entrando na bateria (recarga), zero mostra equilíbrio após recarga, e indicação negativa (-) alerta que a bateria está fornecendo corrente ao sistema por falha/insuficiência do alternador.",
+    "referencia_normativa": "FAA-H-8083-25 Cap. 7 (Aircraft Systems — Electrical)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-62",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Bússola Magnética — Desvio Magnético",
+    "difficulty": "Banca ANAC",
+    "stem": "Na leitura da bússola magnética de uma aeronave, o erro causado pelos campos magnéticos locais de equipamentos elétricos, rádios e peças ferrosas da própria estrutura da aeronave denomina-se:",
+    "options": [
+      "Declinação magnética (variação).",
+      "Desvio magnético (compass deviation).",
+      "Precessão aparente.",
+      "Inclinação magnética (magnetic dip)."
+    ],
+    "correct": 1,
+    "explanation": "O desvio magnético decorre das interferências eletromagnéticas e metálicas internas da aeronave e é corrigido por meio de compensação e de um cartão de correção (compass card) próximo à bússola.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Magnetic Compass",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-63",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Motores a Turbina — Limites Térmicos",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o ciclo de partida de um motor a turbina (turbofan ou turboélice), qual é o parâmetro operacional mais crítico a ser monitorado pelo piloto para evitar danos estruturais graves às palhetas da turbina?",
+    "options": [
+      "Pressão do óleo hidráulico dos freios.",
+      "Pressão estática da cabine.",
+      "Temperatura dos gases na seção da turbina (EGT, ITT ou TGT).",
+      "Tensão da bateria auxiliar."
+    ],
+    "correct": 2,
+    "explanation": "As palhetas da turbina estão sujeitas a altíssimas temperaturas e tensões centrífugas; o excesso de EGT/ITT durante a partida (Hot Start) pode fundir ou empenar rapidamente o conjunto quente.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 1",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-64",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Motores a Turbina — Tipos de Compressor",
+    "difficulty": "Banca ANAC",
+    "stem": "Em comparação com o compressor centrífugo, qual é uma característica típica do compressor de fluxo axial empregado nos grandes motores turbofan comerciais?",
+    "options": [
+      "Impossibilidade de sofrer estol de compressor.",
+      "Maior resistência a danos por ingestão de objetos estranhos (FOD) devido às pás robustas.",
+      "Menor custo de fabricação e manutenção por ter apenas um único rotor.",
+      "Menor área frontal para um mesmo fluxo de massa de ar e capacidade de atingir elevadas razões de compressão com múltiplos estágios."
+    ],
+    "correct": 3,
+    "explanation": "Compressores axiais comprimem o ar paralelamente ao eixo por sucessivos estágios de rotores e estatores, oferecendo menor arrasto frontal e altíssimas taxas de compressão, embora sejam mais sensíveis a FOD.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 1",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-65",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema Pneumático — Bleed Air",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves equipadas com motores a turbina, de onde é extraído o ar de sangria (Bleed Air) de alta pressão e temperatura utilizado para pressurização, ar-condicionado e antigelo das asas?",
+    "options": [
+      "De estágios intermediários ou finais do compressor do motor (e/ou da APU).",
+      "Do bocal de escapamento após a turbina de baixa pressão.",
+      "Diretamente do tubo de Pitot aquecido.",
+      "Do reservatório do sistema hidráulico."
+    ],
+    "correct": 0,
+    "explanation": "O Bleed Air é sangrado do compressor antes da câmara de combustão, garantindo ar limpo (isento de gases queimados), pressurizado e aquecido para os sistemas pneumáticos da aeronave.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 / FAA-H-8083-31B Ch. 16",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-66",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema Hidráulico — Acumulador",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a função do acumulador hidráulico (esfera ou cilindro dividido por diafragma/pistão com nitrogênio comprimido de um lado e fluido do outro) no sistema hidráulico de uma aeronave?",
+    "options": [
+      "Filtrar partículas metálicas do fluido hidráulico.",
+      "Amortecer picos de pressão da bomba e armazenar fluido sob pressão para uso suplementar ou de emergência.",
+      "Resfriar o fluido hidráulico utilizando combustível dos tanques.",
+      "Substituir as válvulas seletoras de trem de pouso."
+    ],
+    "correct": 1,
+    "explanation": "O acumulador atua como um amortecedor de pulsações da bomba hidráulica e mantém uma reserva de energia pressurizada (via gás nitrogênio pré-carregado) para picos de demanda ou falha de bomba.",
+    "referencia_normativa": "FAA-H-8083-31B (AMT Airframe Handbook) Ch. 12",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-67",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema de Oxigênio Aeronáutico",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves equipadas com sistema de oxigênio de demanda por diluição (Diluter-Demand) para a tripulação técnica, como o sistema fornece oxigênio em altitudes de cabine baixas versus muito elevadas?",
+    "options": [
+      "Fornece fluxo contínuo de 100% de oxigênio independentemente da inspiração do piloto.",
+      "Mistura oxigênio líquido diretamente com o combustível do motor.",
+      "Fornece oxigênio apenas durante a inspiração, misturando-o com ar da cabine em proporção crescente até atingir 100% de oxigênio puro em grandes altitudes.",
+      "Funciona somente quando a cabine está totalmente pressurizada ao nível do mar."
+    ],
+    "correct": 2,
+    "explanation": "O regulador Diluter-Demand libera gás apenas quando o piloto inala (economizando oxigênio) e reduz progressivamente a diluição com ar ambiente conforme a altitude aumenta, entregando 100% O2 acima de ~34.000 pés.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 / RBAC 91 / RBAC 121",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-68",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Proteção contra Gelo — Aquecimento de Pitot",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que os manuais de operação (POH/AFM) recomendam evitar o acionamento prolongado do aquecimento elétrico do tubo de Pitot (Pitot Heat) enquanto a aeronave está parada no solo?",
+    "options": [
+      "Porque pode congelar o orifício de dreno do Pitot.",
+      "Porque interfere diretamente no funcionamento dos magnetos.",
+      "Porque o Pitot Heat consome toda a pressão hidráulica dos freios.",
+      "Porque, sem o fluxo de ar relativo para dissipar o calor, o elemento resistivo pode superaquecer e queimar."
+    ],
+    "correct": 3,
+    "explanation": "Os aquecedores de Pitot são projetados para operar com resfriamento convectivo do vento relativo em voo; no solo, devem ser testados apenas brevemente para evitar superaquecimento e danos à resistência.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 / POH Padrão",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-69",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Motores a Pistão — Bloqueio Hidráulico",
+    "difficulty": "Avançado",
+    "stem": "Em motores aeronáuticos radiais ou de cilindros invertidos, o que causa o fenômeno do bloqueio hidráulico (Hydraulic Lock) e qual é o risco de acionar o motor de partida nessa condição?",
+    "options": [
+      "Acúmulo de óleo lubrificante ou combustível líquido na câmara de combustão dos cilindros inferiores; como líquidos são incompressíveis, tentar dar partida pode empenar ou quebrar bielas e danificar pistões.",
+      "Acúmulo de água no tanque principal; causa apagamento em cruzeiro.",
+      "Entupimento do filtro de ar por gelo; causa apenas queda leve de RPM.",
+      "Congelamento do fluido de freio nas linhas do trem principal."
+    ],
+    "correct": 0,
+    "explanation": "Quando parado, óleo pode escorrer pelos anéis para os cilindros inferiores. Na partida, o pistão tenta comprimir um líquido incompressível, gerando forças destrutivas nas bielas. Por isso gira-se a hélice manualmente antes da partida em radiais.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 1",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-70",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Gelo no Carburador — Passo Fixo vs. Variável",
+    "difficulty": "Avançado",
+    "stem": "Em condições de alta umidade relativa e temperatura ambiente de +18 °C, ocorre formação de gelo no carburador em voo de cruzeiro. Como se manifesta o primeiro sintoma de perda de potência em uma aeronave com hélice de velocidade constante em comparação com uma de passo fixo?",
+    "options": [
+      "Em ambas cai apenas a temperatura do óleo sem alteração de RPM ou pressão de admissão.",
+      "Na hélice de velocidade constante cai a pressão de admissão (Manifold Pressure), enquanto a RPM permanece inicialmente constante; na de passo fixo cai diretamente a RPM.",
+      "Na hélice de velocidade constante a RPM sobe subitamente antes de o motor parar.",
+      "Não é possível formar gelo no carburador com temperatura ambiente positiva (+18 °C)."
+    ],
+    "correct": 1,
+    "explanation": "A queda de pressão no Venturi e a vaporização da AVGAS reduzem a temperatura em até ~20–25 °C, formando gelo mesmo em dias amenos. Com governador de hélice, este reduz o passo para manter a RPM, mas a obstrução faz cair a Manifold Pressure.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Carburetor Icing",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-71",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema de Combustível — Vapor Lock",
+    "difficulty": "Avançado",
+    "stem": "O fenômeno conhecido como tampão de vapor (Vapor Lock) nas linhas de combustível de motores a pistão ocorre tipicamente sob qual combinação de fatores e qual é seu efeito?",
+    "options": [
+      "Temperaturas muito baixas e alta pressão atmosférica, solidificando a AVGAS nos tanques.",
+      "Excesso de mistura rica durante o táxi em pista molhada.",
+      "Altas temperaturas do compartimento do motor combinadas com baixa pressão atmosférica (grande altitude), fazendo o combustível vaporizar antes da dosagem e interrompendo o fluxo para o motor.",
+      "Falha simultânea de ambos os magnetos em descida rápida."
+    ],
+    "correct": 2,
+    "explanation": "Quando o combustível ferve nas tubulações por calor excessivo ou baixa pressão em altitude, bolsas de vapor bloqueiam o bombeamento de combustível líquido, causando falhas ou apagamento; bombas elétricas auxiliares ajudam a pressurizar a linha e suprimir o vapor.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Fuel System Problems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-72",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Superalimentação — Válvula Wastegate",
+    "difficulty": "Avançado",
+    "stem": "Em um motor a pistão turboalimentado (turbocharged), qual é a função específica da válvula Wastegate durante a subida da aeronave até a altitude crítica?",
+    "options": [
+      "Drenar o excesso de óleo do turbocompressor diretamente para o solo.",
+      "Fechar a tomada de ar de impacto em voo de cruzeiro.",
+      "Injetar água e metanol na câmara de combustão.",
+      "Controlar a quantidade de gases de escapamento que passam pela turbina (ou são desviados dela), mantendo a pressão de admissão (Manifold Pressure) constante e evitando superpressurização."
+    ],
+    "correct": 3,
+    "explanation": "Em baixas altitudes, a wastegate permanece parcialmente aberta para desviar parte dos gases de escapamento e evitar sobrepressão no motor. Conforme sobe, ela fecha progressivamente até a altitude crítica (onde fecha 100%).",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 7 — Turbocharging",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-73",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Partida de Turbinas — Hot Start vs. Hung Start",
+    "difficulty": "Avançado",
+    "stem": "Na operação de motores a reação, qual é a diferença técnica entre uma partida quente (Hot Start) e uma partida pendurada/abortada (Hung Start)?",
+    "options": [
+      "Na Hot Start a EGT/ITT excede rapidamente o limite máximo por excesso de combustível ou fluxo de ar insuficiente; na Hung Start há ignição, mas o motor não acelera até a rotação autossustentável de marcha lenta (idle).",
+      "Na Hot Start o motor não acende; na Hung Start ocorre incêndio no trem de pouso.",
+      "Ambas significam que o motor atingiu N1 máximo acima de 100% antes da decolagem.",
+      "Na Hung Start a EGT ultrapassa 1.200 °C e na Hot Start o motor gira ao contrário."
+    ],
+    "correct": 0,
+    "explanation": "A Hot Start caracteriza-se por disparo térmico além do limite de EGT/ITT. Já na Hung Start (ou False Start), a combustão inicia, mas por baixa eficiência do compressor/starter ou pressão pneumática insuficiente, a RPM estagna abaixo do idle enquanto a EGT tende a subir lentamente.",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 1 / Ch. 8",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-74",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Parâmetros de Turbina — EPR vs. N1",
+    "difficulty": "Avançado",
+    "stem": "Em motores turbofan que utilizam a Razão de Pressão do Motor (EPR — Engine Pressure Ratio) como parâmetro primário de ajuste de empuxo, como esse valor é calculado e qual é um risco clássico de falha na sonda de entrada?",
+    "options": [
+      "É a razão entre a rotação N2 e N1; a falha congela o manche.",
+      "É a razão entre a pressão total na saída da turbina (Pt7) e a pressão total na entrada do compressor (Pt2); o bloqueio da sonda Pt2 por gelo pode gerar indicação falsamente alta de EPR.",
+      "É a razão entre o fluxo de combustível e a altitude cabine.",
+      "É a diferença entre a EGT e a temperatura externa (OAT)."
+    ],
+    "correct": 1,
+    "explanation": "EPR = Pt7 / Pt2. Se a sonda Pt2 congelar com uma pressão baixa presa em seu interior durante a decolagem ou subida, o denominador fica artificialmente baixo, causando uma leitura de EPR falsamente elevada e levando o piloto ou autothrottle a reduzir potência perigosamente.",
+    "referencia_normativa": "FAA-H-8083-32B Ch. 5 / NTSB AAR (Air Florida 90) / Doc ICAO",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-75",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Controle Digital de Motor — FADEC",
+    "difficulty": "Avançado",
+    "stem": "Nos motores turbofan modernos equipados com sistema FADEC (Full Authority Digital Engine Control) de duplo canal, qual é uma característica operacional fundamental desse sistema?",
+    "options": [
+      "Depende exclusivamente de cabos mecânicos ligando os manetes de potência às válvulas hidromecânicas do motor.",
+      "Permite ao piloto ultrapassar manualmente qualquer limite estrutural de temperatura em caso de emergência.",
+      "Gerencia eletronicamente o fluxo de combustível, geometria variável e proteções contra excesso de N1/N2/EGT, possuindo gerador próprio dedicado alimentado pelo motor após a partida.",
+      "Desativa-se automaticamente acima do nível de voo FL250."
+    ],
+    "correct": 2,
+    "explanation": "O FADEC recebe comandos elétricos das manetes (thrust levers) e calcula automaticamente a dosagem ideal de combustível, protegendo o motor contra estol, overspeed e overtemp, com alimentação elétrica independente por alternador dedicado (PMA).",
+    "referencia_normativa": "FAA-H-8083-32B (AMT Powerplant Handbook) Ch. 2",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-76",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Fonte Estática Alternada em Cabine Não Pressurizada",
+    "difficulty": "Avançado",
+    "stem": "Em voo nivelado numa aeronave de cabine não pressurizada, as tomadas estáticas externas ficam bloqueadas por gelo e o piloto abre a fonte estática alternada (Alternate Static Source) localizada dentro da cabine. Como reagirão tipicamente o altímetro, o velocímetro e o VSI?",
+    "options": [
+      "Altímetro e velocímetro indicarão valores menores que o real, e o VSI indicará descida momentânea.",
+      "Todos os três instrumentos congelarão permanentemente.",
+      "Apenas o velocímetro cairá a zero; altímetro e VSI não sofrem alteração.",
+      "Altímetro e velocímetro indicarão valores maiores que o real, e o VSI dará uma indicação momentânea de subida antes de retornar a zero."
+    ],
+    "correct": 3,
+    "explanation": "Devido ao efeito Venturi do fluxo de ar ao redor da fuselagem, a pressão dentro da cabine não pressurizada costuma ser ligeiramente menor que a pressão estática externa real. Essa pressão menor faz o altímetro e o velocímetro lerem a maior, e o VSI acusar subida momentânea.",
+    "referencia_normativa": "FAA PHAK (FAA-H-8083-25C) Ch. 8 — Instrument Blockages",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-77",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Machmeter e Velocidade Crítica (MMO)",
+    "difficulty": "Avançado",
+    "stem": "Em aeronaves a jato de alta velocidade que operam em grandes altitudes, o Machmeter é essencial para respeitar o limite MMO (Maximum Operating Mach). De quais pressões o Machmeter depende para calcular o número de Mach?",
+    "options": [
+      "Da razão entre a pressão de impacto (Pitot menos estática) e a pressão estática ambiente, sendo independente da temperatura para sua medição mecânica/aerodinâmica.",
+      "Apenas da pressão dinâmica e da temperatura do óleo do motor.",
+      "Exclusivamente da pressão estática de cabine.",
+      "Da pressão diferencial dos pneus do trem principal."
+    ],
+    "correct": 0,
+    "explanation": "Embora a velocidade do som varie com a temperatura, o número de Mach em escoamento compressível pode ser determinado diretamente pela razão qc / ps (pressão de impacto sobre pressão estática), permitindo ao Machmeter proteger contra ondas de choque transônicas.",
+    "referencia_normativa": "FAA-H-8083-31B Ch. 10 / FAA-H-8083-15B (Instrument Flying Handbook)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-78",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Giroscópios — Precessão Aparente",
+    "difficulty": "Avançado",
+    "stem": "Um giroscópio direcional livre (sem correção de fluxo magnético/flux valve) tende a apresentar uma deriva conhecida como precessão aparente devido à rotação da Terra (15°/hora). Em qual região geográfica essa deriva horizontal aparente é máxima?",
+    "options": [
+      "Sobre a linha do Equador (latitude 0°), onde atinge 15°/hora.",
+      "Nos polos geográficos (latitude 90°), onde atinge 15°/hora.",
+      "Apenas no meridiano de Greenwich, independentemente da latitude.",
+      "A precessão aparente é sempre zero em qualquer latitude."
+    ],
+    "correct": 1,
+    "explanation": "A taxa de precessão aparente horizontal causada pela rotação da Terra é dada por 15°/h × sen(latitude). No Equador (sen 0° = 0) é nula; nos polos (sen 90° = 1) atinge o valor máximo de 15° por hora.",
+    "referencia_normativa": "Doc ICAO / Oxford ATPL Instrumentation — Gyroscopes",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-79",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Pressurização — Pressão Diferencial Máxima",
+    "difficulty": "Avançado",
+    "stem": "O que determina o limite de Pressão Diferencial Máxima (Max ΔP) de uma aeronave pressurizada e qual dispositivo atua automaticamente se esse limite estrutural for atingido por falha da válvula de fluxo (Outflow Valve)?",
+    "options": [
+      "É determinado pela pressão dos freios; se excedido, abre o trem de pouso.",
+      "É determinado pela potência da APU; se excedido, desliga os motores principais.",
+      "É determinado pela resistência estrutural da fuselagem; se excedido, atua a válvula de alívio de pressão positiva (Positive Pressure Relief Valve).",
+      "É determinado apenas pelo conforto dos passageiros; se excedido, atua a válvula de pressão negativa."
+    ],
+    "correct": 2,
+    "explanation": "A fuselagem suporta até um ΔP estrutural máximo (ex.: 8,0 a 9,0 psi em jatos comerciais). Caso a Outflow Valve falhe fechada, a válvula de alívio de pressão positiva abre mecanicamente para impedir ruptura estrutural.",
+    "referencia_normativa": "FAA PHAK Ch. 7 / FAA-H-8083-31B Ch. 16 — Cabin Pressurization",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-80",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Sistema Elétrico AC — CSD e IDG",
+    "difficulty": "Avançado",
+    "stem": "Nos sistemas elétricos de corrente alternada (AC) de aeronaves comerciais (115/200 V a 400 Hz), qual é a função do conjunto CSD (Constant Speed Drive) ou IDG (Integrated Drive Generator)?",
+    "options": [
+      "Converter corrente contínua da bateria em 400 Hz para dar partida nos motores.",
+      "Desconectar automaticamente os barramentos essenciais durante o pouso.",
+      "Armazenar energia elétrica para o sistema de ignição contínua.",
+      "Manter a rotação de acionamento do alternador constante para garantir frequência fixa de 400 Hz, mesmo com a variação da rotação N2 do motor."
+    ],
+    "correct": 3,
+    "explanation": "Como a frequência de um gerador AC depende diretamente de sua RPM, o CSD (transmissão hidromecânica, integrada ao gerador no IDG) compensa as variações de N2 do motor para manter 400 Hz constantes no barramento.",
+    "referencia_normativa": "FAA-H-8083-31B (AMT Airframe Handbook) Ch. 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-81",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Controles de Voo Fly-by-Wire (FBW)",
+    "difficulty": "Avançado",
+    "stem": "Em aeronaves comerciais com sistema de controle de voo Fly-by-Wire operando em Lei Normal (Normal Law), como os computadores de voo atuam quando o piloto comanda uma manobra brusca próxima aos limites do envelope?",
+    "options": [
+      "Limitam automaticamente o ângulo de ataque, o fator de carga (G) e os ângulos máximos de arfagem e inclinação lateral, impedindo estol e sobrecarga estrutural.",
+      "Desligam imediatamente o piloto automático e entregam controle mecânico direto sem limitações.",
+      "Invertem o comando dos ailerons para reduzir a velocidade.",
+      "Acionam os reversores de empuxo em voo."
+    ],
+    "correct": 0,
+    "explanation": "Na Normal Law, o sistema interpreta os comandos do sidestick/manche como demanda de trajetória/fator de carga e aplica proteções de envelope (Alpha Prot, Load Factor, Pitch/Bank limits) para segurança estrutural e aerodinâmica.",
+    "referencia_normativa": "Airbus FCOM / Boeing FCOM / Doc ICAO — Fly-by-Wire",
+    "origem": "autoral"
+  },
+  {
+    "id": "CT-82",
+    "subject": "CT",
+    "carreiras": [
+      "PP",
+      "PC",
+      "PLA"
+    ],
+    "topic": "Rodas e Freios — Plugues Fusíveis (Fuse Plugs)",
+    "difficulty": "Avançado",
+    "stem": "Após uma decolagem abortada de alta energia (RTO) ou pouso com frenagem máxima, os conjuntos de freios atingem temperaturas extremas. Qual é a função dos plugues fusíveis (Thermal Fuse Plugs) instalados nos aros das rodas?",
+    "options": [
+      "Injetar nitrogênio extra no pneu para aumentar a pressão durante o táxi.",
+      "Derreter a uma temperatura crítica pré-determinada para esvaziar o pneu de forma controlada, evitando uma explosão violenta da roda por superpressão térmica.",
+      "Acionar automaticamente o sistema Antiskid após a parada total.",
+      "Travar o eixo da roda para impedir o rolamento."
+    ],
+    "correct": 1,
+    "explanation": "O calor dos freios transfere-se para o aro e para o gás interno do pneu, elevando perigosamente a pressão. Os plugues fusíveis contêm liga de baixo ponto de fusão que derrete antes da ruptura estrutural da roda, desinflando o pneu com segurança.",
+    "referencia_normativa": "FAA-H-8083-31B (AMT Airframe Handbook) Ch. 13 — Wheels and Brakes",
     "origem": "autoral"
   }
 ]

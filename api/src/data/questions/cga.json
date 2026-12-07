@@ -2,7 +2,9 @@
   {
     "id": "CGA-01",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Eixos da Aeronave e Movimentos",
     "difficulty": "Essencial",
     "stem": "Os três eixos imaginários de rotação de um avião — que se cruzam no Centro de Gravidade (CG) — e seus respectivos movimentos são:",
@@ -20,7 +22,9 @@
   {
     "id": "CGA-02",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Componentes Principais da Aeronave",
     "difficulty": "Essencial",
     "stem": "Como se denomina o conjunto traseiro da aeronave formado pelos estabilizadores horizontal (com profundor) e vertical (com leme de direção)?",
@@ -38,7 +42,9 @@
   {
     "id": "CGA-03",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Classificação de Portas de Emergência",
     "difficulty": "Banca ANAC",
     "stem": "Em aeronaves comerciais pressurizadas, as portas de entrada de passageiros do tipo \"plug\" (plug-type door) oferecem maior segurança em voo porque:",
@@ -56,7 +62,9 @@
   {
     "id": "CGA-04",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sistema de Oxigênio dos Passageiros (PSU)",
     "difficulty": "Banca ANAC",
     "stem": "Nos compartimentos acima das poltronas (PSU — Passenger Service Unit) da maioria dos jatos comerciais de corredor único, como é gerado o oxigênio que flui quando o passageiro puxa a máscara?",
@@ -74,7 +82,9 @@
   {
     "id": "CGA-05",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Queda Automática das Máscaras de Oxigênio",
     "difficulty": "Banca ANAC",
     "stem": "Em uma aeronave comercial pressurizada, caso ocorra falha de pressurização e a altitude interna da cabine ultrapasse aproximadamente qual valor, as máscaras de oxigênio dos passageiros caem automaticamente?",
@@ -92,7 +102,9 @@
   {
     "id": "CGA-06",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Oxigênio dos Pilotos vs. Oxigênio dos Passageiros",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a diferença fundamental entre o sistema de oxigênio fixo da cabine de comando (pilotos) e o sistema das máscaras de queda automática dos passageiros?",
@@ -110,7 +122,9 @@
   {
     "id": "CGA-07",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Pressurização — Altitude Máxima Normal de Cabine",
     "difficulty": "Banca ANAC",
     "stem": "Mesmo quando um jato comercial voa em cruzeiro no FL370 ou FL410, o sistema de pressurização mantém o interior da cabine fisiologicamente confortável em uma \"altitude de cabine\" equivalente normalmente até no máximo:",
@@ -128,7 +142,9 @@
   {
     "id": "CGA-08",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Ar Condicionado e Filtros HEPA a Bordo",
     "difficulty": "Banca ANAC",
     "stem": "Nos sistemas modernos de controle ambiental (ECS) de aeronaves comerciais, como o ar dentro da cabine é renovado e tratado?",
@@ -146,7 +162,9 @@
   {
     "id": "CGA-09",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Motor Turbofan — Partes e Funcionamento Básico",
     "difficulty": "Essencial",
     "stem": "Nos motores a reação do tipo turbofan que equipam a maioria dos jatos comerciais modernos, qual componente grande e visível na entrada frontal do motor produz a maior parcela da força de tração?",
@@ -164,7 +182,9 @@
   {
     "id": "CGA-10",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Zonas de Perigo ao Redor de Motores em Solo",
     "difficulty": "Banca ANAC",
     "stem": "Em solo, com motores a jato em funcionamento ou partida, quais duas áreas perigosas exigem distância rigorosa da equipe de pátio e passageiros durante embarque/desembarque remoto?",
@@ -182,7 +202,9 @@
   {
     "id": "CGA-11",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sistema Elétrico — Energia de Emergência (RAT / Bateria)",
     "difficulty": "Banca ANAC",
     "stem": "Caso ocorra perda total dos geradores principais dos motores em voo, de que forma as aeronaves comerciais garantem energia elétrica básica e iluminação de emergência na cabine?",
@@ -200,7 +222,9 @@
   {
     "id": "CGA-12",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Iluminação de Emergência da Cabine",
     "difficulty": "Banca ANAC",
     "stem": "Se a energia elétrica principal da aeronave for perdida em solo após um pouso de emergência, as luzes de emergência do teto, indicadores de saída e faixas de piso:",
@@ -218,7 +242,9 @@
   {
     "id": "CGA-13",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sistema de Água Potável e Drenagem de Toaletes",
     "difficulty": "Banca ANAC",
     "stem": "Por que existe uma válvula de corte (shut-off valve) abaixo das pias e nos painéis dos lavatórios conhecida pelos comissários?",
@@ -236,7 +262,9 @@
   {
     "id": "CGA-14",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Detector de Fumaça e Extintor Automático de Lixeira",
     "difficulty": "Banca ANAC",
     "stem": "Nos lavatórios das aeronaves comerciais, qual sistema passivo de proteção contra incêndio existe instalado automaticamente dentro do compartimento da lixeira (waste bin)?",
@@ -254,7 +282,9 @@
   {
     "id": "CGA-15",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Tipos de Asas Quanto à Posição na Fuselagem",
     "difficulty": "Essencial",
     "stem": "Quanto à posição de fixação na fuselagem, aeronaves comerciais como o Boeing 737, Airbus A320 e Embraer E195 são classificadas como aeronaves de:",
@@ -272,7 +302,9 @@
   {
     "id": "CGA-16",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Trem de Pouso Triciclo vs. Convencional",
     "difficulty": "Essencial",
     "stem": "As aeronaves comerciais atuais equipadas com dois conjuntos de trem principal sob as asas/fuselagem e uma perna de trem dianteira sob o nariz possuem trem de pouso do tipo:",
@@ -290,7 +322,9 @@
   {
     "id": "CGA-17",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Superfícies de Comando — Flapes e Spoilers na Asa",
     "difficulty": "Banca ANAC",
     "stem": "Observando a asa pela janela da cabine durante o pouso, o comissário nota grandes painéis no topo da asa levantando-se verticalmente logo após o toque das rodas. Esses dispositivos são os:",
@@ -308,7 +342,9 @@
   {
     "id": "CGA-18",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Caixa-Preta — FDR e CVR",
     "difficulty": "Banca ANAC",
     "stem": "Quais são os dois gravadores protegidos contra impacto e fogo instalados geralmente na seção traseira da aeronave (e pintados de laranja brilhante para facilitar localização)?",
@@ -326,7 +362,9 @@
   {
     "id": "CGA-19",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Tanques de Combustível Estruturais nas Asas",
     "difficulty": "Essencial",
     "stem": "Nos aviões comerciais modernos, onde fica armazenada a maior parte do combustível (Jet A-1)?",
@@ -344,7 +382,9 @@
   {
     "id": "CGA-20",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Escorregadeira-Bote (Slide-Raft)",
     "difficulty": "Banca ANAC",
     "stem": "Em aeronaves certificadas para rotas prolongadas sobre a água (extended overwater), muitas portas principais são equipadas com \"Slide-Rafts\", que permitem:",
@@ -362,7 +402,9 @@
   {
     "id": "CGA-21",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Localização do Centro de Gravidade (CG) e Embarque",
     "difficulty": "Banca ANAC",
     "stem": "Por que o comissário de voo jamais deve realocar vários passageiros em massa da seção traseira para a dianteira (ou vice-versa) durante a decolagem ou sem autorização do comandante em aviões pequenos/médios?",
@@ -380,7 +422,9 @@
   {
     "id": "CGA-22",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sistema de Interfone e PA (Public Address)",
     "difficulty": "Essencial",
     "stem": "Qual sistema permite ao comissário realizar comunicados audíveis a todos os passageiros simultaneamente (inclusive em emergência), e qual sistema permite comunicação privada entre estações de comissários e cockpit?",
@@ -398,7 +442,9 @@
   {
     "id": "CGA-23",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Luzes Externas — Anticolisão (Beacon / Strobe)",
     "difficulty": "Banca ANAC",
     "stem": "Quando a luz vermelha rotativa/piscante de anticolisão (Beacon) localizada no dorso e barriga da aeronave está ligada em solo, ela alerta à equipe externa e aos comissários que:",
@@ -416,7 +462,9 @@
   {
     "id": "CGA-24",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Indicador Visual de Pressão Residual da Cabine",
     "difficulty": "Banca ANAC",
     "stem": "Muitas portas de aeronaves comerciais possuem uma luz vermelha piscante próxima ao visor da porta (Cabin Pressure Warning Light). Se essa luz estiver piscando ao tentar abrir a porta após o pouso, ela indica que:",
@@ -434,7 +482,9 @@
   {
     "id": "CGA-25",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Diferença entre Motor Convencional, Turboélice e Turbofan",
     "difficulty": "Essencial",
     "stem": "Em qual tipo de motor aeronáutico uma turbina a gás aciona uma hélice externa através de uma caixa de redução, sendo muito comum em voos regionais de média/curta distância (como o ATR 72)?",
@@ -452,7 +502,9 @@
   {
     "id": "CGA-26",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sustentação e Estol (Noções Básicas para CMS)",
     "difficulty": "Essencial",
     "stem": "O que permite a uma aeronave mais pesada que o ar manter-se voando quando desloca-se através do ar em velocidade adequada?",
@@ -470,7 +522,9 @@
   {
     "id": "CGA-27",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Gelo nas Asas — Reporte pelos Comissários (Clean Wing)",
     "difficulty": "Banca ANAC",
     "stem": "Em dias muito frios antes da decolagem, se um comissário notar acúmulo de gelo, neve ou geada sobre a superfície das asas ao olhar pelas janelas da cabine, qual deve ser sua conduta imediata?",
@@ -488,7 +542,9 @@
   {
     "id": "CGA-28",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Bomba de Assistência de Porta e Cilindro de Emergência",
     "difficulty": "Banca ANAC",
     "stem": "Por que as portas principais das aeronaves comerciais abrem rapidamente e sem grande esforço físico quando destravadas no modo de emergência (armadas)?",
@@ -506,7 +562,9 @@
   {
     "id": "CGA-29",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Megafone Portátil (Bullhorn)",
     "difficulty": "Essencial",
     "stem": "Qual a finalidade do megafone portátil armazenado nos compartimentos da cabine em aeronaves de transporte de passageiros?",
@@ -524,7 +582,9 @@
   {
     "id": "CGA-30",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Travamento e Inspeção dos Trolleys (Carrinhos) na Galley",
     "difficulty": "Banca ANAC",
     "stem": "Antes do táxi, decolagem e pouso, qual verificação é obrigatória na galley (cozinha de bordo) em relação aos carrinhos (trolleys) e compartimentos?",
@@ -542,7 +602,9 @@
   {
     "id": "CGA-31",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Despressurização Lenta vs. Explosiva",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a principal diferença na manifestação perceptível entre uma despressurização LENTA (gradual) e uma despressurização RÁPIDA/EXPLOSIVA a bordo?",
@@ -560,7 +622,9 @@
   {
     "id": "CGA-32",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Dispositivos Eletrônicos Portáteis (PEDs) — Modo Avião",
     "difficulty": "Essencial",
     "stem": "Por que os regulamentos de cabine exigem que celulares de passageiros permaneçam em \"Modo Avião\" (transceptores celulares desligados) e que dispositivos maiores (laptops) fiquem guardados durante pouso e decolagem?",
@@ -578,7 +642,9 @@
   {
     "id": "CGA-33",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Desconexão de Escorregadeira em Pouso na Água",
     "difficulty": "Banca ANAC",
     "stem": "Se uma aeronave equiparada com Slide-Raft realizar pouso na água e começar a afundar após todos os passageiros terem embarcado no bote, como os tripulantes separam o bote da aeronave?",
@@ -596,7 +662,9 @@
   {
     "id": "CGA-34",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Partes de Uma Asa — Bordo de Ataque e Bordo de Fuga",
     "difficulty": "Essencial",
     "stem": "Na anatomia básica de uma asa de avião, a borda dianteira que corta o ar primeiro e a borda traseira onde se localizam flapes e ailerons são chamadas respectivamente de:",
@@ -614,7 +682,9 @@
   {
     "id": "CGA-35",
     "subject": "CGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Fuselagem — Janelas da Cabine de Comando e Saídas",
     "difficulty": "Banca ANAC",
     "stem": "Em diversas aeronaves comerciais (como Boeing 737 e Airbus A320), qual meio alternativo de evacuação existe especificamente dentro da cabine de comando caso a porta blindada ou saída dianteira esteja bloqueada?",
@@ -627,6 +697,846 @@
     "correct": 1,
     "explanation": "As janelas laterais deslizantes do cockpit permitem aos pilotos sair externamente deslizando pelas cordas de escape (escape ropes) em emergência.",
     "referencia_normativa": "RBAC 25.807 / Manual Técnico de Cabine",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-36",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sinalização Visual de Cabine — Avisos Luminosos (Fasten Seat Belt / Lavatory)",
+    "difficulty": "Essencial",
+    "stem": "Na cabine de passageiros de uma aeronave comercial, quando a luz âmbar ou vermelha localizada na parede divisória (bulkhead) próxima aos toaletes acende continuamente com o pictograma de boneco ou inscrição 'LAVATORY OCCUPIED', o que ela informa aos comissários e passageiros?",
+    "options": [
+      "Que o sistema de oxigênio fixo da cabine foi acionado manualmente do cockpit.",
+      "Que o detector de fumaça do toalete disparou um alarme de incêndio ativo.",
+      "Que o reservatório de água potável da aeronave esgotou-se completamente.",
+      "Que a porta daquele toalete foi travada internamente pelo trinco, indicando ocupação do compartimento."
+    ],
+    "correct": 3,
+    "explanation": "Ao deslizar o trinco interno da porta do lavatório para 'LOCKED', um microinterruptor acende a luz interna plena do toalete e ilumina o indicador externo de 'Ocupado' na cabine.",
+    "referencia_normativa": "Manual CMS ANAC — Conhecimentos Gerais de Aeronaves (Sistemas de Cabine)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-37",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Superfícies Primárias de Comando",
+    "difficulty": "Essencial",
+    "stem": "Quais são as três superfícies primárias de comando de voo responsáveis, respectivamente, pelos movimentos de rolamento, arfagem e guinada?",
+    "options": [
+      "Flapes, spoilers e slats.",
+      "Ailerons, profundor e leme de direção.",
+      "Compensadores, leme de direção e flapes.",
+      "Spoilers, ailerons e estabilizador vertical."
+    ],
+    "correct": 1,
+    "explanation": "Os ailerons (nas extremidades das asas) comandam o rolamento; o profundor (no estabilizador horizontal) comanda a arfagem; e o leme de direção (no estabilizador vertical) comanda a guinada.",
+    "referencia_normativa": "MCA 58-3 / Aero Saber ANAC — Teoria de Voo para Comissários",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-38",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Estrutura da Fuselagem Semimonocoque",
+    "difficulty": "Essencial",
+    "stem": "Na construção aeronáutica moderna, a fuselagem dos aviões comerciais é do tipo semimonocoque. Quais elementos internos dão forma e rigidez estrutural sob o revestimento?",
+    "options": [
+      "Apenas tubos de aço soldados sem revestimento metálico.",
+      "Somente nervuras de madeira e tela tensionada.",
+      "Cavernas (anéis transversais) e longarinas (reforços longitudinais).",
+      "Blocos maciços de titânio sem espaços internos."
+    ],
+    "correct": 2,
+    "explanation": "A estrutura semimonocoque combina revestimento resistente com cavernas transversais (que mantêm o formato da seção) e longarinas longitudinais (que absorvem esforços de flexão e torção).",
+    "referencia_normativa": "FAA-H-8083-31A — Aircraft Structures",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-39",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Winglets na Ponta das Asas",
+    "difficulty": "Essencial",
+    "stem": "Qual é a principal finalidade aerodinâmica das aletas verticais instaladas nas pontas das asas de diversos jatos comerciais, conhecidas como winglets?",
+    "options": [
+      "Aumentar o peso estrutural da asa para evitar turbulência.",
+      "Servir exclusivamente como suporte para luzes de pouso.",
+      "Substituir os ailerons em voos de alta altitude.",
+      "Reduzir os vórtices de ponta de asa e diminuir o arrasto induzido, economizando combustível."
+    ],
+    "correct": 3,
+    "explanation": "Os winglets suavizam o escoamento na ponta da asa, reduzindo a intensidade dos vórtices gerados pela diferença de pressão entre intradorso e extradorso, o que diminui o arrasto induzido e melhora o consumo.",
+    "referencia_normativa": "FAA-H-8083-25B — Aerodynamics of Flight",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-40",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "APU (Auxiliary Power Unit)",
+    "difficulty": "Essencial",
+    "stem": "Onde geralmente fica instalada a APU (Unidade Auxiliar de Energia) nos jatos comerciais e qual sua função principal em solo?",
+    "options": [
+      "No cone de cauda da fuselagem, fornecendo energia elétrica e ar sangrado (pneumático) com os motores principais desligados.",
+      "No compartimento do trem de pouso dianteiro, para frear a aeronave.",
+      "Dentro da galley dianteira, para aquecer alimentos e água potável.",
+      "Na ponta da asa direita, para gerar empuxo adicional na decolagem."
+    ],
+    "correct": 0,
+    "explanation": "A APU é uma pequena turbina a gás alojada normalmente no cone de cauda. Em solo, fornece energia elétrica e ar comprimido (para ar-condicionado e partida dos motores principais).",
+    "referencia_normativa": "Aero Saber ANAC — Sistemas de Aeronaves para Comissários",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-41",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Dispositivos Hipersustentadores (Slats e Flapes)",
+    "difficulty": "Essencial",
+    "stem": "Para permitir que aeronaves comerciais decolem e pousem em velocidades mais baixas e pistas menores, utilizam-se dispositivos hipersustentadores. Onde ficam localizados os slats e os flapes?",
+    "options": [
+      "Slats no bordo de fuga e flapes na empenagem vertical.",
+      "Slats no bordo de ataque e flapes no bordo de fuga das asas.",
+      "Ambos ficam instalados na parte inferior da fuselagem.",
+      "Slats na ponta da asa e flapes no nariz da aeronave."
+    ],
+    "correct": 1,
+    "explanation": "Os slats estendem-se no bordo de ataque da asa, enquanto os flapes estendem-se no bordo de fuga, aumentando a curvatura e/ou a área da asa para gerar maior sustentação em baixas velocidades.",
+    "referencia_normativa": "FAA-H-8083-25B — Flight Controls",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-42",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Ciclo de Funcionamento do Motor a Reação",
+    "difficulty": "Essencial",
+    "stem": "Qual é a sequência correta das quatro fases contínuas que ocorrem no núcleo de um motor a turbina a gás (ciclo Brayton)?",
+    "options": [
+      "Combustão, exaustão, admissão e compressão.",
+      "Exaustão, admissão, combustão e compressão.",
+      "Admissão, compressão, combustão e exaustão.",
+      "Compressão, admissão, exaustão e combustão."
+    ],
+    "correct": 2,
+    "explanation": "No motor a reação, o ar entra pela admissão, tem sua pressão elevada no compressor, mistura-se ao combustível e queima na câmara de combustão, expandindo-se pela turbina e bocal de exaustão.",
+    "referencia_normativa": "FAA-H-8083-32B — Aviation Maintenance Technician Handbook: Powerplant",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-43",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Reversores de Empuxo (Thrust Reversers)",
+    "difficulty": "Essencial",
+    "stem": "Qual é a função dos reversores de empuxo acionados nos motores logo após o toque das rodas na pista durante o pouso?",
+    "options": [
+      "Aumentar a sustentação das asas para manter o avião nivelado.",
+      "Recolher o trem de pouso principal mais rapidamente.",
+      "Desligar automaticamente o sistema elétrico das galleys.",
+      "Direcionar o fluxo de ar/gases para frente, auxiliando na desaceleração da aeronave em solo."
+    ],
+    "correct": 3,
+    "explanation": "Os reversores redirecionam o fluxo do fan (ou dos gases de escape) para frente e para os lados, criando uma força oposta ao deslocamento que auxilia os freios e spoilers na parada da aeronave.",
+    "referencia_normativa": "Aero Saber ANAC — Motores e Desempenho",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-44",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Unidade de Força Terrestre — GPU (Ground Power Unit)",
+    "difficulty": "Essencial",
+    "stem": "Durante a preparação da aeronave estacionada no pátio antes da partida dos motores e com a APU desligada, qual equipamento externo conectado à fuselagem fornece energia elétrica para iluminação de cabine, galleys e aviônicos?",
+    "options": [
+      "A GPU (Ground Power Unit — Unidade de Força Terrestre).",
+      "A RAT (Ram Air Turbine — Turbina de Ar de Impacto).",
+      "O tubo de Pitot aquecido no nariz da fuselagem.",
+      "O compensador de leme (rudder trim)."
+    ],
+    "correct": 0,
+    "explanation": "A GPU é a fonte elétrica externa conectada ao receptáculo de solo da aeronave para suprir os barramentos elétricos enquanto os motores e a APU estão desligados.",
+    "referencia_normativa": "Manual CMS ANAC — Conhecimentos Gerais de Aeronaves",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-45",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Painel de Controle dos Comissários (FAP)",
+    "difficulty": "Essencial",
+    "stem": "Nas aeronaves comerciais modernas, o painel eletrônico localizado geralmente na estação dianteira dos comissários (FAP — Flight Attendant Panel) permite controlar principalmente:",
+    "options": [
+      "Os comandos de voo primários e a potência dos motores.",
+      "A iluminação da cabine, temperatura por zonas, avisos de áudio, níveis de água/dejetos e status de portas.",
+      "O acionamento dos reversores de empuxo e do trem de pouso.",
+      "A frequência de comunicação por rádio com a torre de controle."
+    ],
+    "correct": 1,
+    "explanation": "O FAP centraliza o gerenciamento dos sistemas de cabine: iluminação, climatização dentro de limites autorizados, sistema de água/resíduos, avisos pré-gravados e monitoramento de portas.",
+    "referencia_normativa": "DOC ICAO 10002 — Cabin Crew Safety Training Manual",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-46",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "FOD (Foreign Object Damage)",
+    "difficulty": "Essencial",
+    "stem": "No ambiente aeroportuário, a sigla FOD refere-se a danos causados por objetos estranhos. Por que pedaços de plástico, parafusos ou pedras no pátio representam risco grave aos motores a jato?",
+    "options": [
+      "Porque impedem o funcionamento das máscaras de oxigênio da cabine.",
+      "Porque interferem diretamente nos sinais de satélite do GPS.",
+      "Porque podem ser sugados pela entrada de ar (ingestão), danificando severamente as pás do fan e do compressor.",
+      "Porque aumentam a pressão interna dos tanques de água potável."
+    ],
+    "correct": 2,
+    "explanation": "Motores a reação possuem altíssima força de sucção na admissão; qualquer objeto solto no pátio pode ser ingerido, causando danos catastróficos às palhetas rotativas e risco de falha de motor.",
+    "referencia_normativa": "DOC ICAO 9137 — Airport Services Manual",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-47",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Superfícies de Comando — Rolo (Roll), Arfagem (Pitch) e Guinada (Yaw)",
+    "difficulty": "Essencial",
+    "stem": "Quando o piloto aplica pedal à direita na cabine de comando, qual superfície primária na empenagem vertical se deflete e qual movimento em torno do eixo vertical a aeronave realiza?",
+    "options": [
+      "Os ailerons defletem-se simetricamente para baixo, produzindo cabrada (pitch up).",
+      "O leme de direção (rudder) deflete-se para a direita, produzindo movimento de guinada (yaw) do nariz para a direita.",
+      "O profundor move-se para a esquerda, produzindo rolamento (roll) das asas.",
+      "Os slats recolhem-se apenas na asa esquerda, freando a aeronave em cruzeiro."
+    ],
+    "correct": 1,
+    "explanation": "Os pedais comandam o leme de direção na deriva vertical; pisar no pedal direito desvia o leme para a direita, gerando força aerodinâmica lateral na cauda que gira o nariz para a direita (guinada/yaw).",
+    "referencia_normativa": "Manual CMS ANAC — Aerodinâmica e Comandos de Voo",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-48",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Ângulo de Ataque e Estol",
+    "difficulty": "Essencial",
+    "stem": "Na aerodinâmica básica, o ângulo formado entre a corda da asa e a direção do vento relativo é chamado de:",
+    "options": [
+      "Ângulo de ataque.",
+      "Ângulo de rolamento.",
+      "Ângulo de guinada.",
+      "Ângulo de diedro."
+    ],
+    "correct": 0,
+    "explanation": "O ângulo de ataque é o ângulo entre a linha de corda do aerofólio e o vento relativo. Quando ultrapassa o ângulo crítico, o fluxo de ar descola do extradorso e ocorre o estol (perda de sustentação).",
+    "referencia_normativa": "FAA-H-8083-25B — Aerodynamics of Flight",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-49",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Extintores Portáteis de Cabine",
+    "difficulty": "Essencial",
+    "stem": "Qual é o agente extintor portátil amplamente utilizado na cabine de aeronaves comerciais por ser eficaz em incêndios de classe B (líquidos inflamáveis) e classe C (equipamentos elétricos energizados) sem deixar resíduos condutores?",
+    "options": [
+      "Água pressurizada pura.",
+      "Halon 1211 (BCF).",
+      "Espuma mecânica pesada.",
+      "Areia seca."
+    ],
+    "correct": 1,
+    "explanation": "O extintor de Halon 1211 atua interrompendo a reação química em cadeia do fogo, não conduz eletricidade e não deixa resíduos corrosivos, sendo ideal para equipamentos eletrônicos e fogo em geral a bordo.",
+    "referencia_normativa": "RBAC 121.309 / DOC ICAO 9481",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-50",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Armamento de Escorregadeiras e Cross-Check",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a finalidade do procedimento obrigatório de \"armar as escorregadeiras e cross-check\" realizado pelos comissários antes do pushback ou táxi?",
+    "options": [
+      "Travar as portas para que não possam ser abertas nem mesmo em caso de emergência.",
+      "Desconectar os cilindros de oxigênio das portas para economizar bateria.",
+      "Conectar mecanicamente a barra da escorregadeira (girt bar) ao piso da aeronave para inflação automática na abertura em emergência, com verificação cruzada pelo colega oposto.",
+      "Acionar o sistema de luzes externas de pouso antes da saída do portão."
+    ],
+    "correct": 2,
+    "explanation": "Ao armar a porta, o girt bar é engatado nos suportes do piso; se a porta for aberta nesse modo, a escorregadeira cai e infla automaticamente. O cross-check garante dupla conferência visual entre os comissários de cada par de portas.",
+    "referencia_normativa": "DOC ICAO 10002 — Cabin Crew Safety Training Manual",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-51",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Válvula de Fluxo (Outflow Valve) na Pressurização",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um sistema típico de pressurização de cabine, o ar condicionado entra continuamente na fuselagem. Qual componente regula efetivamente a altitude de cabine controlando a saída desse ar para a atmosfera?",
+    "options": [
+      "A bomba de combustível central.",
+      "O trocador de calor das asas.",
+      "O sensor de fumaça dos lavatórios.",
+      "A válvula de fluxo de saída (outflow valve)."
+    ],
+    "correct": 3,
+    "explanation": "A pressurização funciona mantendo entrada constante de ar (bleed air condicionado) e modulando a abertura da outflow valve: quanto mais fechada a válvula, maior a pressão interna (menor altitude de cabine).",
+    "referencia_normativa": "FAA-H-8083-31A — Cabin Atmosphere Control Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-52",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Abertura Externa do Toalete em Emergência pelos Comissários",
+    "difficulty": "Banca ANAC",
+    "stem": "Caso um passageiro passe mal e fique inconsciente dentro de um toalete trancado por dentro durante o voo, como o comissário de voo consegue destravar a porta pelo lado externo?",
+    "options": [
+      "Quebrando obrigatoriamente a porta com o extintor de Halon, pois não há destravamento externo.",
+      "Despressurizando manualmente a cabine para que o vácuo abra o trinco.",
+      "Levantando a plaqueta metálica de identificação ('LAVATORY') na face externa da porta e deslizando o pino oculto do mecanismo de destravamento de emergência.",
+      "Desligando os dois geradores elétricos dos motores pelo painel FAP."
+    ],
+    "correct": 2,
+    "explanation": "Todas as portas de toaletes de aeronaves comerciais possuem dispositivo mecânico externo de destravamento de emergência sob a plaqueta 'LAVATORY' (ou com ferramenta simples/unha), permitindo acesso imediato da tripulação.",
+    "referencia_normativa": "RBAC 25 / Manual CMS ANAC — Sistemas de Cabine",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-53",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Janelas da Cabine de Passageiros — Orifício de Respiro",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao observar a janela de passageiros de uma aeronave pressurizada, nota-se um pequeno orifício próximo à base da placa acrílica. Qual é a função desse orifício (bleed hole)?",
+    "options": [
+      "Servir como saída de emergência alternativa para fumaça.",
+      "Permitir a passagem de ar para equalizar a pressão entre a cabine e o painel externo estrutural, além de evitar embaçamento.",
+      "Permitir que o comissário limpe a parte externa da janela em voo.",
+      "Despressurizar a cabine rapidamente em caso de pouso na água."
+    ],
+    "correct": 1,
+    "explanation": "As janelas possuem três painéis (externo, intermediário e interno protetor). O bleed hole no painel intermediário equaliza a pressão da cabine sobre o painel externo estrutural e ajuda a evitar condensação/gelo entre as camadas.",
+    "referencia_normativa": "FAA-H-8083-31A — Aircraft Windows",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-54",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Iluminação de Emergência no Piso (Floor Proximity)",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que os regulamentos exigem faixas luminosas ou fotoluminescentes próximas ao piso (Floor Proximity Escape Path Marking) ao longo do corredor da cabine?",
+    "options": [
+      "Para ajudar os passageiros a encontrar objetos caídos durante o serviço de bordo.",
+      "Para iluminar os compartimentos superiores de bagagem (bins) durante a noite.",
+      "Porque, em caso de incêndio a bordo, a fumaça e os gases tóxicos tendem a se acumular na parte superior da cabine, mantendo a visibilidade melhor próxima ao piso.",
+      "Para substituir totalmente as luzes de teto durante o embarque."
+    ],
+    "correct": 2,
+    "explanation": "Como a fumaça quente sobe e obscurece o teto e os letreiros superiores, as luzes de proximidade do piso guiam os ocupantes até as saídas de emergência mesmo quando eles precisam se abaixar para evacuar.",
+    "referencia_normativa": "RBAC 25.812(e) — Emergency Lighting",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-55",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Cilindro Portátil de Oxigênio — Precauções",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao utilizar o cilindro portátil de oxigênio de primeiros socorros a bordo, qual precaução de segurança é fundamental para evitar risco de explosão ou combustão espontânea?",
+    "options": [
+      "Manter o cilindro sempre deitado sobre a galley quente.",
+      "Utilizar exclusivamente água pressurizada para lubrificar o manômetro.",
+      "Abrir a válvula apenas quando o avião estiver abaixo de 1.000 pés.",
+      "Evitar estritamente o contato da válvula, conexões ou máscara com óleos, graxas, batom oleoso ou fontes de calor/chama."
+    ],
+    "correct": 3,
+    "explanation": "Oxigênio sob alta pressão em contato com hidrocarbonetos (óleos, graxas, cosméticos oleosos) pode provocar ignição espontânea e violenta. Além disso, não se deve aproximar o cilindro de chamas ou fumo.",
+    "referencia_normativa": "DOC ICAO 10002 / RBAC 121.333",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-56",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Aquecedores de Dreno (Drain Masts) na Fuselagem",
+    "difficulty": "Banca ANAC",
+    "stem": "As águas servidas provenientes das pias das galleys e lavatórios (grey water) costumam ser expelidas em voo para fora da fuselagem através de mastros de drenagem (drain masts). Por que esses mastros possuem aquecimento elétrico contínuo?",
+    "options": [
+      "Para derreter a neve acumulada sobre os pneus principais durante o voo de cruzeiro.",
+      "Para ferver e destilar a água cinza retornando-a diretamente aos bebedouros da cabine.",
+      "Para aquecer o ar de pressurização da cabine de passageiros em substituição às packs.",
+      "Para impedir o congelamento da água na saída em grandes altitudes, evitando obstrução da linha ou desprendimento de blocos de gelo ('blue ice' / gelo externo) que possam atingir motores ou estabilizadores."
+    ],
+    "correct": 3,
+    "explanation": "Em cruzeiro a temperatura externa atinge -50 °C; os drain masts são aquecidos eletricamente para evitar bloqueio por gelo ou formação de blocos de gelo aderidos à fuselagem que poderiam causar danos estruturais/ingestão nos motores.",
+    "referencia_normativa": "Manual CMS ANAC — Sistema de Água e Dejetos (ATA 38)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-57",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sistema Pneumático (Bleed Air)",
+    "difficulty": "Banca ANAC",
+    "stem": "Nos jatos comerciais convencionais, de onde é normalmente extraído o ar comprimido (bleed air) que alimenta o sistema de ar-condicionado, pressurização e antigelo das asas?",
+    "options": [
+      "Das válvulas de drenagem dos toaletes.",
+      "Dos estágios do compressor dos motores principais (ou da APU, em solo).",
+      "Dos tanques de combustível estruturais nas asas.",
+      "Das baterias principais do compartimento eletrônico."
+    ],
+    "correct": 1,
+    "explanation": "O bleed air é sangrado dos estágios do compressor dos motores a reação (ou da APU) e enviado ao sistema pneumático para climatização/pressurização (via packs), antigelo térmico e partida de motores.",
+    "referencia_normativa": "FAA-H-8083-31A — Pneumatic and Air Conditioning Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-58",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sistema de Chamadas (Master Call Panel)",
+    "difficulty": "Banca ANAC",
+    "stem": "No teto do corredor de muitas aeronaves comerciais existe o Master Call Panel (painel indicador de chamadas). O que normalmente indicam as luzes azul, âmbar e rosa/vermelha nesse painel?",
+    "options": [
+      "Azul = falha de motor; âmbar = falta de combustível; rosa = turbulência severa.",
+      "Azul = porta desarmada; âmbar = trem de pouso baixado; rosa = luz de pouso acesa.",
+      "Azul = chamada de passageiro no assento; âmbar = chamada ou alerta no lavatório; rosa/vermelha = chamada de interfone entre tripulantes.",
+      "Todas as cores indicam apenas a temperatura da galley."
+    ],
+    "correct": 2,
+    "explanation": "O código de cores padrão na cabine ajuda os comissários a identificar rapidamente a origem da solicitação: azul (passageiro), âmbar (lavatório — incluindo chamada de assistência ou alarme de fumaça, conforme modelo) e rosa/vermelha (interfone/tripulação).",
+    "referencia_normativa": "Aero Saber ANAC — Sistemas de Cabine",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-59",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Saco Reservatório das Máscaras de Oxigênio",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o briefing de segurança, os comissários informam que, mesmo que o saco plástico reservatório da máscara de oxigênio não infle completamente, o oxigênio continua fluindo. Por que isso ocorre?",
+    "options": [
+      "Porque o oxigênio só entra na máscara quando o saco murcha totalmente.",
+      "Porque o saco é apenas decorativo e não armazena oxigênio.",
+      "Porque o passageiro deve soprar dentro do saco antes de respirar.",
+      "Porque o saco serve apenas para armazenar o excesso de fluxo contínuo entre as inspirações, e a válvula de entrada funciona independentemente de ele parecer cheio."
+    ],
+    "correct": 3,
+    "explanation": "As máscaras de passageiros recebem fluxo contínuo; o saco reservatório acumula o oxigênio entre as respirações para aumentar o volume disponível na inspiração, mas pode não inflar totalmente dependendo da frequência respiratória e da altitude da cabine.",
+    "referencia_normativa": "DOC ICAO 10002 / ANAC — Instruções de Segurança a Passageiros",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-60",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Pinos de Segurança do Trem de Pouso (Gear Pins)",
+    "difficulty": "Banca ANAC",
+    "stem": "Para que servem os pinos metálicos com fitas vermelhas (\"Remove Before Flight\") instalados no trem de pouso enquanto a aeronave está estacionada no solo?",
+    "options": [
+      "Para travar mecanicamente o trem de pouso na posição baixada, impedindo recolhimento acidental em solo.",
+      "Para aumentar a pressão hidráulica dos freios durante o voo.",
+      "Para conectar o sistema de água potável ao caminhão de abastecimento.",
+      "Para medir o desgaste dos pneus antes da decolagem."
+    ],
+    "correct": 0,
+    "explanation": "Os pinos de segurança (downlock pins) bloqueiam mecanicamente as travas do trem de pouso em solo, evitando que um acionamento acidental da alavanca no cockpit recolha o trem com o avião estacionado.",
+    "referencia_normativa": "FAA-H-8083-31A — Aircraft Landing Gear Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-61",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Disjuntores (Circuit Breakers) na Cabine e nas Galleys",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o serviço de bordo, caso um circuito elétrico de cafeteira ou forno da galley desarme abrindo (saltando) seu respectivo disjuntor térmico ('circuit breaker' — CB), qual é a diretriz padrão de segurança operacional para a tripulação de cabine?",
+    "options": [
+      "Inspecionar quanto a odor de queimado, fumaça ou superaquecimento, desligar o equipamento e comunicar imediatamente a cabine de comando antes de qualquer tentativa de rearmar o CB (nunca rearmar um CB de equipamento com suspeita de curto/fumaça).",
+      "Pressionar e segurar o botão do disjuntor travado com fita adesiva para impedir que volte a saltar.",
+      "Jogar água potável dentro do painel elétrico da galley para resfriar os contatos.",
+      "Rearmar repetidamente o disjuntor até cinco vezes consecutivas sem avisar os pilotos."
+    ],
+    "correct": 0,
+    "explanation": "Um CB aberto indica sobrecarga ou curto-circuito; rearmá-lo indiscriminadamente (especialmente em fornos/galleys) pode reenergizar uma falha elétrica e iniciar fogo oculto. A coordenação com o cockpit é obrigatória.",
+    "referencia_normativa": "IS / Procedimentos Operacionais Padrão RBAC 121 — Prevenção de Fogo Elétrico em Cabine",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-62",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Compartimentos de Carga Classe C",
+    "difficulty": "Banca ANAC",
+    "stem": "Os porões de bagagem inferiores dos aviões comerciais de grande porte são geralmente certificados como Classe C. Quais características de proteção contra incêndio esses compartimentos possuem?",
+    "options": [
+      "Permitem acesso direto dos comissários em voo para combate manual com extintor de água.",
+      "Não possuem detectores de fumaça, pois são totalmente abertos para o exterior.",
+      "São inacessíveis em voo, mas possuem sistema automático de detecção de fumaça e sistema fixo de extinção (Halon) comandado pelo cockpit.",
+      "São preenchidos com água em caso de superaquecimento."
+    ],
+    "correct": 2,
+    "explanation": "Compartimentos Classe C são isolados e inacessíveis em voo; contam com detectores de fumaça/fogo, sistema fixo de supressão (Halon) acionado pelos pilotos e controle de ventilação para conter o incêndio.",
+    "referencia_normativa": "RBAC 25.857(c) — Cargo Compartment Classification",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-63",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sistema Hidráulico e Fluido Skydrol",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves comerciais, os sistemas hidráulicos de alta pressão acionam freios, trem de pouso, reversores e superfícies de comando. Qual característica do fluido hidráulico sintético (como o Skydrol) exige cuidado especial em caso de vazamento?",
+    "options": [
+      "É altamente inflamável em temperatura ambiente e evapora instantaneamente.",
+      "Congela a 10 °C positivos, bloqueando as linhas hidráulicas.",
+      "É composto por água destilada e sabão neutro.",
+      "É resistente ao fogo, porém é tóxico e fortemente irritante para pele, olhos e mucosas, exigindo EPIs e limpeza imediata."
+    ],
+    "correct": 3,
+    "explanation": "Fluidos hidráulicos à base de éster de fosfato (como Skydrol) têm alto ponto de fulgor (resistentes ao fogo), mas são corrosivos para certos plásticos/tintas e causam forte irritação química na pele e nos olhos.",
+    "referencia_normativa": "FAA-H-8083-31A — Hydraulic Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-64",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": " Compartimentos de Carga — Diferença entre Classe C e Classe E",
+    "difficulty": "Avançado",
+    "stem": "Segundo a classificação de compartimentos de carga do RBAC 25.857, o que distingue fundamentalmente um porão de carga Classe E (encontrado em aeronaves exclusivamente cargueiras) de um porão Classe C (típico do porão inferior de aeronaves de passageiros)?",
+    "options": [
+      "No Classe E é obrigatório que um tripulante permaneça sentado dentro do porão com extintor portátil durante todo o voo.",
+      "No Classe E há sistema aprovado de detecção de fumaça/fogo, porém em vez de extinção química dedicada exige-se meios para cortar o fluxo de ar ventilado e isolar gases/fumaça da cabine da tripulação.",
+      "No Classe E não existe qualquer detector de fumaça nem controle de ventilação.",
+      "O Classe E só permite o transporte de malas de mão até 10 kg em aeronaves monomotoras."
+    ],
+    "correct": 1,
+    "explanation": "Nos aviões cargueiros puros (Classe E), controla-se o incêndio detectando-o pela cabine de comando, cortando o suprimento de ventilação/oxigênio (ou despressurizando/elevando altitude conforme QRH) e protegendo o cockpit contra fumaça.",
+    "referencia_normativa": "RBAC 25.857(e) — Classificação de Compartimentos de Carga",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-65",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Portas de Cabine — Dispositivo Gust Lock (Trava Contra Rajadas de Vento)",
+    "difficulty": "Avançado",
+    "stem": "Quando uma porta principal de passageiros é aberta normalmente no solo para embarque ou serviço, qual é a função específica da trava mecânica de parada ('gust lock') localizada na dobradiça/braço articulado da porta?",
+    "options": [
+      "Trancar a porta da cabine de comando contra invasão em voo de cruzeiro.",
+      "Inflar automaticamente a escorregadeira de evacuação sempre que chover no pátio.",
+      "Travar a porta na posição totalmente aberta, impedindo que rajadas de vento no pátio a fechem bruscamente sobre passageiros, tripulantes ou equipamentos de solo.",
+      "Bloquear o movimento do leme de direção durante o voo em turbulência."
+    ],
+    "correct": 2,
+    "explanation": "O gust lock prende mecanicamente a porta aberta contra a lateral externa da fuselagem; para fechar a porta, o comissário precisa primeiro pressionar a alavanca/botão de liberação do gust lock.",
+    "referencia_normativa": "Manual CMS ANAC — Estrutura, Portas e Saídas",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-66",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Painéis de Descompressão Rápida no Piso (Blow-out Panels)",
+    "difficulty": "Avançado",
+    "stem": "Por que existem painéis ou grades de alívio de pressão (blow-out panels / decompression vents) instalados entre a cabine de passageiros e os compartimentos de carga inferiores?",
+    "options": [
+      "Para permitir a passagem de ar condicionado frio dos porões para aquecer os pés dos passageiros.",
+      "Para facilitar o resgate de bagagens pelo corredor durante o voo.",
+      "Para equalizar rapidamente a pressão entre a cabine e o porão caso ocorra uma descompressão explosiva em um deles, evitando o colapso do piso da cabine.",
+      "Para reduzir o ruído dos motores dentro dos toaletes."
+    ],
+    "correct": 2,
+    "explanation": "Se houver ruptura súbita em um porão (ou na cabine), uma enorme diferença de pressão se formaria sobre o piso. Os painéis de descompressão se abrem instantaneamente para equalizar as pressões e preservar a integridade estrutural do piso e dos cabos de comando que passam sob ele.",
+    "referencia_normativa": "RBAC 25.365(e) — Pressurized Compartment Loads",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-67",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Classificação de Saídas de Emergência (RBAC 25)",
+    "difficulty": "Avançado",
+    "stem": "Segundo a classificação normativa das saídas de emergência (RBAC 25.807), qual tipo corresponde às saídas pequenas localizadas sobre as asas (overwing window exits), com dimensões mínimas típicas de 20 x 36 polegadas?",
+    "options": [
+      "Saída Tipo A.",
+      "Saída Tipo I.",
+      "Saída Tipo B.",
+      "Saída Tipo III."
+    ],
+    "correct": 3,
+    "explanation": "No RBAC 25.807, as saídas Tipo III são aberturas retangulares menores (mínimo 20\" x 36\") geralmente localizadas sobre as asas, sem escorregadeira ou com acesso direto à superfície da asa. Tipos A, B, C e I são portas de piso maiores.",
+    "referencia_normativa": "RBAC 25.807 — Emergency Exits",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-68",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Estabilizador Horizontal Ajustável (THS — Trimmable Horizontal Stabilizer)",
+    "difficulty": "Avançado",
+    "stem": "Nos jatos comerciais de transporte, em vez de usar apenas pequenos compensadores no bordo de fuga para grandes variações de velocidade e Centro de Gravidade (CG), qual solução aerodinâmica é empregada na empenagem horizontal?",
+    "options": [
+      "O uso exclusivo dos freios das rodas principais para controlar o nariz em voo.",
+      "A ejeção de combustível pelos estabilizadores verticais antes de cada pouso.",
+      "O travamento fixo do profundor durante todo o voo de cruzeiro.",
+      "Um Estabilizador Horizontal Ajustável (THS), cujo ângulo de incidência inteiro varia por atuador eletromecânico/hidráulico (jackscrew) para compensar o avião com mínimo arrasto de trimagem."
+    ],
+    "correct": 3,
+    "explanation": "O THS altera o ângulo de incidência de todo o plano horizontal, provendo grande autoridade de compensação longitudinal (inclusive para o ajuste de takeoff trim conforme %CMA) com muito menos arrasto que defletir o profundor.",
+    "referencia_normativa": "RBAC 25 / Manual de Conhecimentos Gerais de Aeronaves",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-69",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Turbulência de Esteira (Wake Turbulence)",
+    "difficulty": "Avançado",
+    "stem": "Em que condição de voo uma aeronave gera os vórtices de ponta de asa mais intensos, criando maior risco de turbulência de esteira para outra aeronave que a siga?",
+    "options": [
+      "Quando está leve, com flapes totalmente baixados e em alta velocidade.",
+      "Quando está pesada, em configuração limpa (flapes recolhidos) e voando em baixa velocidade.",
+      "Apenas quando está parada no pátio com a APU ligada.",
+      "Somente durante o acionamento dos reversores de empuxo após o pouso."
+    ],
+    "correct": 1,
+    "explanation": "A intensidade dos vórtices de ponta de asa é diretamente proporcional ao peso e inversamente proporcional à velocidade e envergadura; uma aeronave pesada, limpa e lenta precisa de alto ângulo de ataque, gerando vórtices muito fortes.",
+    "referencia_normativa": "FAA-H-8083-25B / ICA 100-37 — Wake Turbulence",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-70",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Cisalhamento de Vento (Wind Shear)",
+    "difficulty": "Avançado",
+    "stem": "O fenômeno meteorológico-aerodinâmico conhecido como Wind Shear (tesoura de vento) é particularmente crítico durante decolagens e aproximações para pouso porque consiste em:",
+    "options": [
+      "Uma camada fina de gelo transparente formada apenas acima do FL350.",
+      "Um aumento gradual e previsível da pressão atmosférica em rota de cruzeiro.",
+      "Uma variação brusca na direção e/ou velocidade do vento em curta distância horizontal ou vertical, podendo causar perda súbita de sustentação e razão de subida/descida.",
+      "Uma falha elétrica nos compensadores do estabilizador horizontal."
+    ],
+    "correct": 2,
+    "explanation": "O Wind Shear (especialmente associado a microbursts em tempestades) altera bruscamente o vento relativo sobre as asas, podendo transformar um vento de proa em vento de cauda com forte corrente descendente, degradando drasticamente a performance próxima ao solo.",
+    "referencia_normativa": "DOC ICAO 9817 — Manual on Low-Level Wind Shear",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-71",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Autonomia da Iluminação de Emergência",
+    "difficulty": "Avançado",
+    "stem": "De acordo com os requisitos de aeronavegabilidade (RBAC 25.812), após a perda total das fontes normais de energia elétrica da aeronave, as baterias dedicadas da iluminação de emergência devem manter o sistema funcionando por, no mínimo:",
+    "options": [
+      "2 minutos.",
+      "60 minutos.",
+      "30 minutos.",
+      "10 minutos."
+    ],
+    "correct": 3,
+    "explanation": "O RBAC 25.812 estabelece que o suprimento independente de energia para a iluminação de emergência (interna, piso e externa de escorregadeiras) deve garantir operação por pelo menos 10 minutos na temperatura ambiente crítica.",
+    "referencia_normativa": "RBAC 25.812(i) — Emergency Lighting Power Supply",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-72",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sistemas de Água Potável e Drenagem em Frio Intenso",
+    "difficulty": "Avançado",
+    "stem": "Em operações com pernoite sob temperaturas abaixo de zero, por que a manutenção ou tripulação realiza a drenagem completa do sistema de água potável quando a aeronave não permanecerá aquecida?",
+    "options": [
+      "Para evitar que a água congele, expanda-se dentro das tubulações, válvulas e tanques, causando rupturas e vazamentos na cabine.",
+      "Para reduzir o peso da aeronave em 50% durante o táxi.",
+      "Porque a água fria contamina o fluido hidráulico do trem de pouso.",
+      "Para impedir que a APU seja acionada pela manhã."
+    ],
+    "correct": 0,
+    "explanation": "A água aumenta de volume ao congelar; se permanecer nas tubulações, aquecedores de galley ou válvulas em solo sem aquecimento interno, pode romper conexões e danificar componentes do sistema de água.",
+    "referencia_normativa": "Aero Saber ANAC — Sistemas de Cabine e Manutenção Preventiva",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-73",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Porta Blindada da Cabine de Comando (Flight Deck Door)",
+    "difficulty": "Avançado",
+    "stem": "Nas aeronaves comerciais de passageiros que operam sob o RBAC 121, além de resistência balística e contra arrombamento, qual característica estrutural obrigatória a porta da cabine de comando deve possuir em relação a uma descompressão rápida?",
+    "options": [
+      "Painéis de alívio de pressão (decompression panels / sensores de destravamento por diferencial) que se abrem para equalizar rapidamente o ar entre cockpit e cabine caso ocorra despressurização súbita em um dos lados.",
+      "Vedação hermética absoluta que impeça qualquer passagem de ar mesmo se a fuselagem partir ao meio.",
+      "Abertura automática para o corredor sempre que o trem de pouso for recolhido.",
+      "Janelas panorâmicas de vidro comum transparente para os passageiros verem os instrumentos."
+    ],
+    "correct": 0,
+    "explanation": "Pelo RBAC 25.795 / 121.313, a porta reforçada do cockpit possui painéis de descompressão calibrados para aliviar sobrepressão diferencial extrema entre cockpit e cabine sem colapsar a divisória ou travar os comandos.",
+    "referencia_normativa": "RBAC 121.313 / RBAC 25.795 (Flight Deck Security Door)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-74",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Pressão Diferencial e Limite Estrutural",
+    "difficulty": "Avançado",
+    "stem": "O que representa a \"pressão diferencial máxima\" (maximum differential pressure) no sistema de pressurização de uma aeronave comercial?",
+    "options": [
+      "A diferença entre a pressão dos pneus dianteiros e traseiros.",
+      "A diferença de temperatura entre a galley dianteira e a galley traseira.",
+      "A diferença máxima permitida entre a pressão do ar dentro da cabine e a pressão atmosférica externa, limitada pela resistência estrutural da fuselagem.",
+      "A diferença de empuxo entre o motor esquerdo e o motor direito."
+    ],
+    "correct": 2,
+    "explanation": "A pressão diferencial (em psi) é a diferença entre a pressão interna da cabine e a pressão atmosférica externa. Respeitar o limite estrutural (ex.: ~8 a 9 psi em jatos típicos) determina a altitude de cabine resultante em um dado nível de voo.",
+    "referencia_normativa": "FAA-H-8083-31A — Cabin Pressurization",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-75",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Inversores de Corrente e Barramentos de Emergência",
+    "difficulty": "Avançado",
+    "stem": "Em aeronaves comerciais, as baterias fornecem corrente contínua (DC), enquanto diversos equipamentos exigem corrente alternada (AC). Qual equipamento converte energia DC em AC para alimentar instrumentos essenciais em emergência?",
+    "options": [
+      "Transformador-retificador (TRU).",
+      "Válvula reguladora de fluxo.",
+      "Gerador de oxigênio químico.",
+      "Inversor estático (Static Inverter)."
+    ],
+    "correct": 3,
+    "explanation": "O Transformador-Retificador (TRU) converte AC em DC, enquanto o Inversor Estático (Static Inverter) converte corrente contínua (DC) das baterias em corrente alternada (AC) para barramentos essenciais em caso de perda dos geradores.",
+    "referencia_normativa": "FAA-H-8083-31A — Aircraft Electrical Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-76",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Proteção Térmica em Rodas do Trem de Pouso — Tempo de Resfriamento (Brake Cooling)",
+    "difficulty": "Avançado",
+    "stem": "Após uma rejeição de decolagem em alta velocidade (RTO) ou pouso pesado com frenagem máxima, por que a aproximação lateral às rodas do trem de pouso principal representa grave risco nos minutos seguintes à parada da aeronave?",
+    "options": [
+      "Porque o nitrogênio dos pneus congela instantaneamente ao parar e estilhaça a borracha pelo frio.",
+      "Devido à transferência gradual de calor dos discos de freio para o aro após a parada, a temperatura interna atinge o pico minutos depois, podendo fundir os plugues fusíveis térmicos ou causar explosão lateral se o pneu falhar antes do alívio.",
+      "Porque os amortecedores óleo-pneumáticos ejetam automaticamente as rodas após 5 minutos.",
+      "Porque o radar meteorológico continua aquecendo as rodas principais pela parte traseira."
+    ],
+    "correct": 1,
+    "explanation": "Sem o fluxo de ar do movimento (heat soak), o calor acumulado nos conjuntos de freio migra para a roda vários minutos após a parada; qualquer aproximação deve ser feita apenas pela frente ou por trás do conjunto de rodas, nunca pelas laterais.",
+    "referencia_normativa": "RBAC 25.735 / Procedimentos de Segurança Operacional em Solo",
+    "origem": "autoral"
+  },
+  {
+    "id": "CGA-77",
+    "subject": "CGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Fluxo de Ar na Cabine — Distribuição e Exaustão",
+    "difficulty": "Avançado",
+    "stem": "Como ocorre o padrão de circulação e renovação do ar condicionado dentro da cabine de passageiros dos aviões comerciais modernos para minimizar a propagação longitudinal de odores e aerossóis?",
+    "options": [
+      "O ar entra apenas na cabine de comando e sai exclusivamente pela porta traseira.",
+      "O ar é insuflado pelo teto/laterais superiores em fluxo laminar descendente por fileiras e exaurido por grelhas próximas ao piso, com renovação completa a cada 2 a 3 minutos.",
+      "O mesmo ar permanece preso na cabine durante todo o voo sem qualquer troca com o exterior.",
+      "O ar entra pelo piso dos lavatórios e sai pelas máscaras de oxigênio."
+    ],
+    "correct": 1,
+    "explanation": "Nos sistemas modernos de controle ambiental (ECS), o ar condicionado é distribuído de cima para baixo (transversalmente por seção) e sugado por retornos próximos ao piso, passando por filtros HEPA e misturando-se com ar fresco externo sangrado, renovando o volume da cabine a cada poucos minutos.",
+    "referencia_normativa": "DOC ICAO 10144 / IATA — Cabin Air Quality and ECS",
     "origem": "autoral"
   }
 ]

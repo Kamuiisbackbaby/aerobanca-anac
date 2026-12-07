@@ -2,7 +2,9 @@
   {
     "id": "CEL-01",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Estruturas Monocoque vs Semimonocoque",
     "difficulty": "Essencial",
     "stem": "Qual é a diferença estrutural fundamental entre uma fuselagem do tipo monocoque pura e uma estrutura semimonocoque utilizada na grande maioria das aeronaves metálicas?",
@@ -20,7 +22,9 @@
   {
     "id": "CEL-02",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Identificação e Localização — Estações (STA), WL e BL",
     "difficulty": "Banca ANAC",
     "stem": "No sistema padrão de coordenadas estruturais para localizar danos ou equipamentos em uma aeronave, o que representam as siglas Fuselage Station (STA/FS), Buttock Line (BL) e Waterline (WL)?",
@@ -38,7 +42,9 @@
   {
     "id": "CEL-03",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Rebitagem — Liga 2117-T4 (AD) e Marcação de Cabeça",
     "difficulty": "Essencial",
     "stem": "Qual rebite sólido de liga de alumínio é o mais utilizado em reparos estruturais comuns sem necessidade de tratamento térmico antes da cravação, e qual marcação aparece em sua cabeça?",
@@ -56,7 +62,9 @@
   {
     "id": "CEL-04",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Rebites \"Icebox\" (2024-T4 / DD)",
     "difficulty": "Banca ANAC",
     "stem": "Por que os rebites sólidos de liga 2024-T4 (código DD, identificados por dois traços em relevo) devem ser armazenados em freezer após o tratamento térmico de solubilização e têmpera até minutos antes de serem cravados?",
@@ -74,7 +82,9 @@
   {
     "id": "CEL-05",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Dimensionamento de Rebites — Diâmetro da Cabeça Cravada",
     "difficulty": "Banca ANAC",
     "stem": "Na inspeção de um rebite sólido padrão devidamente conformado (shop head / cabeça de oficina), quais são as proporções mínimas recomendadas em relação ao diâmetro original da haste (D)?",
@@ -92,7 +102,9 @@
   {
     "id": "CEL-06",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Distância à Borda (Edge Distance) e Passo (Pitch)",
     "difficulty": "Banca ANAC",
     "stem": "Em um reparo estrutural com chapas metálicas e rebites sólidos, qual é a regra prática mínima usual para a distância do centro do furo à borda da chapa (edge distance) e o passo mínimo entre rebites na mesma fileira?",
@@ -110,7 +122,9 @@
   {
     "id": "CEL-07",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Controle de Trinca — Furo de Alívio (Stop-Drill)",
     "difficulty": "Essencial",
     "stem": "Quando o manual estrutural (SRM) ou a AC 43.13-1B autoriza a execução de um furo de alívio (stop-drill) em uma pequena trinca de revestimento não crítico, onde exatamente a broca deve ser posicionada?",
@@ -128,7 +142,9 @@
   {
     "id": "CEL-08",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Materiais Compósitos — Estruturas em Sanduíche (Honeycomb)",
     "difficulty": "Banca ANAC",
     "stem": "Em painéis estruturais em sanduíche (compósito fibra de carbono/vidro com núcleo colmeia/honeycomb), qual ensaio rápido inicial em pista detecta áreas de delaminação ou descolamento entre a pele e o núcleo pelo som característico?",
@@ -146,7 +162,9 @@
   {
     "id": "CEL-09",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Incompatibilidade Galvânica em Fibra de Carbono",
     "difficulty": "Avançado",
     "stem": "Ao utilizar fixadores ou reforços metálicos em contato direto com estruturas compósitas de fibra de carbono (grafite), por que não se deve instalar rebites ou chapas de alumínio diretamente sem isolamento?",
@@ -164,7 +182,9 @@
   {
     "id": "CEL-10",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ensaio Não Destrutivo — Líquido Penetrante",
     "difficulty": "Essencial",
     "stem": "Sobre a aplicação do Ensaio Não Destrutivo (END) por Líquido Penetrante em componentes aeronáuticos, assinale a afirmação correta:",
@@ -182,7 +202,9 @@
   {
     "id": "CEL-11",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ensaio Não Destrutivo — Partículas Magnéticas (Magnaflux)",
     "difficulty": "Banca ANAC",
     "stem": "Em quais materiais o método de inspeção por partículas magnéticas pode ser utilizado e qual cuidado é indispensável após a conclusão do ensaio?",
@@ -200,7 +222,9 @@
   {
     "id": "CEL-12",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ensaio por Correntes Parasitas (Eddy Current) e Ultrassom",
     "difficulty": "Banca ANAC",
     "stem": "Qual técnica de END é amplamente utilizada para inspecionar trincas subsuperficiais ao redor de furos de rebites e rodas de liga leve por meio de indução eletromagnética sem contato químico?",
@@ -218,7 +242,9 @@
   {
     "id": "CEL-13",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Soldagem Aeronáutica — Proteção da Câmara de Solda",
     "difficulty": "Banca ANAC",
     "stem": "Ao realizar reparo por soldagem em uma estrutura tubular de aço cromo-molibdênio (SAE 4130) onde os tubos ficam hermeticamente fechados após o reparo, por que o manual prevê tratamento interno com óleo de linhaça ou composto anticorrosivo e selagem das extremidades?",
@@ -236,7 +262,9 @@
   {
     "id": "CEL-14",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Sistemas Hidráulicos — Fluidos Base Mineral vs Éster de Fosfato",
     "difficulty": "Essencial",
     "stem": "Em relação aos fluidos hidráulicos aeronáuticos de base mineral (MIL-PRF-5606, cor vermelha) e de base éster de fosfato (Skydrol, geralmente roxo/âmbar), qual consequência ocorre caso sejam misturados ou aplicados em sistemas com vedações incompatíveis?",
@@ -254,7 +282,9 @@
   {
     "id": "CEL-15",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Componentes Hidráulicos — Acumulador",
     "difficulty": "Essencial",
     "stem": "Quais são as principais funções de um acumulador hidráulico (tipo diafragma, bexiga ou pistão pré-carregado com nitrogênio) em um sistema hidráulico aeronáutico?",
@@ -272,7 +302,9 @@
   {
     "id": "CEL-16",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Manutenção Segura em Acumulador Hidráulico",
     "difficulty": "Banca ANAC",
     "stem": "Antes de remover ou desmontar um acumulador hidráulico de uma aeronave para manutenção, qual procedimento obrigatório de segurança o mecânico deve executar primeiro?",
@@ -290,7 +322,9 @@
   {
     "id": "CEL-17",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Válvulas Hidráulicas — Alívio, Unidirecional e Seletora",
     "difficulty": "Banca ANAC",
     "stem": "Qual componente de um sistema hidráulico de centro aberto/fechado tem a função específica de limitar a pressão máxima do sistema atuando como segurança contra falhas da bomba ou do regulador de pressão (unloading valve)?",
@@ -308,7 +342,9 @@
   {
     "id": "CEL-18",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Sistemas Hidráulicos — Linha de Retorno vs Pressão e Reservatórios Pressurizados",
     "difficulty": "Banca ANAC",
     "stem": "Por que os reservatórios hidráulicos das aeronaves de grande porte que voam em elevadas altitudes são pressurizados (geralmente com ar sangrado ou aspiração controlada)?",
@@ -326,7 +362,9 @@
   {
     "id": "CEL-19",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Cabos de Comando e Tensiômetro",
     "difficulty": "Banca ANAC",
     "stem": "Ao regular a tensão de um cabo de comando metálico flexível (7×19) com o uso de tensiômetro calibrado, qual fator ambiental o mecânico precisa consultar obrigatoriamente na tabela do manual de manutenção?",
@@ -344,7 +382,9 @@
   {
     "id": "CEL-20",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Inspeção e Frenagem de Esticadores (Turnbuckles)",
     "difficulty": "Banca ANAC",
     "stem": "Na inspeção de um esticador (turnbuckle) após a regulagem de tensão de um cabo de comando, qual verificação garante que há engajamento seguro das roscas antes da instalação do clipe ou arame de frenagem?",
@@ -362,7 +402,9 @@
   {
     "id": "CEL-21",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Inspeção de Cabos de Comando — Fios Partidos",
     "difficulty": "Essencial",
     "stem": "Um dos procedimentos clássicos em hangar para detectar fios individuais rompidos em cabos de comando de aço flexível (como ao passar por roldanas e guias) consiste em:",
@@ -380,7 +422,9 @@
   {
     "id": "CEL-22",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Balanceamento de Superfícies de Comando",
     "difficulty": "Banca ANAC",
     "stem": "Após repintar ou realizar um reparo estrutural em um aileron ou profundor, por que o balanceamento estático (static balance) da superfície de comando é obrigatório conforme os manuais?",
@@ -398,7 +442,9 @@
   {
     "id": "CEL-23",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Verificação de Simetria e Reglagem (Rigging) da Aeronave",
     "difficulty": "Banca ANAC",
     "stem": "Durante uma inspeção de verificação de alinhamento e reglagem (rigging) após pouso duro, o mecânico mede ângulo de incidência da asa, diedro e simetria estrutural. Quais ferramentas são empregadas para checar diedro e incidência?",
@@ -416,7 +462,9 @@
   {
     "id": "CEL-24",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Trem de Pouso — Amortecedor Óleo-Pneumático (Oleo Strut)",
     "difficulty": "Essencial",
     "stem": "Em um amortecedor óleo-pneumático de trem de pouso (oleo strut), qual é o papel do fluido hidráulico durante o impacto do pouso e o do nitrogênio durante o rolamento?",
@@ -434,7 +482,9 @@
   {
     "id": "CEL-25",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Calibragem de Amortecedor — Uso Proibido de Oxigênio",
     "difficulty": "Essencial",
     "stem": "Ao calibrar a pressão de gás de um amortecedor óleo-pneumático ou pneu aeronáutico, qual gás deve ser usado e por que o uso de oxigênio é estritamente proibido?",
@@ -452,7 +502,9 @@
   {
     "id": "CEL-26",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Shimmy no Trem de Nariz e Tesoura de Torção (Torque Links)",
     "difficulty": "Banca ANAC",
     "stem": "Quando uma aeronave apresenta vibração rápida e oscilatória na roda do trem de nariz durante o táxi ou corrida de pouso/decolagem (shimmy), quais são os principais pontos de inspeção imediata?",
@@ -470,7 +522,9 @@
   {
     "id": "CEL-27",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Segurança na Desmontagem de Rodas Bi-Partidas (Split Rim)",
     "difficulty": "Essencial",
     "stem": "Qual precaução de segurança é obrigatória antes de soltar os parafusos que unem as duas metades de uma roda aeronáutica bipartida (split wheel assembly)?",
@@ -488,7 +542,9 @@
   {
     "id": "CEL-28",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Plugues Fusíveis em Rodas e Sistema Antiskid",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a finalidade dos plugues térmicos (thermal fuse plugs) instalados nos cubos das rodas de grandes aeronaves de transporte?",
@@ -506,7 +562,9 @@
   {
     "id": "CEL-29",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Sistema de Freios — Sangria (Bleeding) e Fluido Incorreto",
     "difficulty": "Banca ANAC",
     "stem": "Um piloto relata que os pedais de freio de uma aeronave leve estão \"esponjosos\" (afundando excessivamente e sem resposta firme). Qual é a causa provável e a ação corretiva básica?",
@@ -524,7 +582,9 @@
   {
     "id": "CEL-30",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Pressurização da Cabine — Válvula Outflow e Válvula de Segurança",
     "difficulty": "Banca ANAC",
     "stem": "Em um sistema de pressurização de cabine suprido por ar sangrado dos motores, como se controla efetivamente o valor da pressão (altitude de cabine) durante o voo?",
@@ -542,7 +602,9 @@
   {
     "id": "CEL-31",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ar-Condicionado — Máquina de Ciclo de Ar (ACM)",
     "difficulty": "Banca ANAC",
     "stem": "Em aeronaves pressurizadas equipadas com sistema de ar-condicionado por Ciclo de Ar (Air Cycle Machine — ACM / pack), como ocorre o resfriamento do ar quente sangrado do compressor dos motores?",
@@ -560,7 +622,9 @@
   {
     "id": "CEL-32",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Proteção contra Gelo — Botas Pneumáticas e Manutenção",
     "difficulty": "Banca ANAC",
     "stem": "Quais cuidados principais devem ser tomados na manutenção das botas pneumáticas de degelo (de-icer boots) instaladas nos bordos de ataque de asas e empenagem?",
@@ -578,7 +642,9 @@
   {
     "id": "CEL-33",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Antigelo Térmico e Aquecimento de Para-brisas",
     "difficulty": "Banca ANAC",
     "stem": "Qual cuidado deve ser observado durante a inspeção e testes no solo de um sistema de aquecimento elétrico de tubo Pitot ou de para-brisas laminados aquecidos eletricamente?",
@@ -596,7 +662,9 @@
   {
     "id": "CEL-34",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Limpeza e Polimento de Janelas Acrílicas",
     "difficulty": "Essencial",
     "stem": "Durante a limpeza de para-brisas e janelas de acrílico transparente em aeronaves leves, por que se deve evitar movimentos circulares secos com pano áspero ou uso de álcool/acetona/limpa-vidros com amônia?",
@@ -614,7 +682,9 @@
   {
     "id": "CEL-35",
     "subject": "CEL",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Acabamento e Pintura Aeronáutica — Primer e Efeitos",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a função principal do primer cromado/epóxi (ou tratamento de conversão química Alodine) aplicado antes da tinta de acabamento em chapas de liga de alumínio?",
@@ -627,6 +697,846 @@
     "correct": 1,
     "explanation": "O tratamento de conversão (Alodine) seguido de primer específico garante ancoragem mecânica/química da tinta ao alumínio e proteção inibidora contra corrosão.",
     "referencia_normativa": "AC 43.13-1B Cap. 6 / FAA-H-8083-31B Cap. 8",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-36",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Janelas Estruturais Laminadas de Cabine de Comando",
+    "difficulty": "Essencial",
+    "stem": "Nos para-brisas laminados de aeronaves pressurizadas, qual é a função estrutural da camada intermediária flexível de polivinil butiral (PVB / vinil) posicionada entre os painéis de vidro temperado?",
+    "options": [
+      "Substituir os limpadores de para-brisa absorvendo água da chuva por capilaridade.",
+      "Gerar corrente elétrica fotovoltaica para alimentar o rádio VHF de emergência.",
+      "Atuar como elemento 'fail-safe' de retenção contra estilhaçamento e impacto de aves (bird strike), mantendo a vedação de pressão caso uma lâmina de vidro trinque.",
+      "Bloquear completamente a passagem de luz visível para evitar ofuscamento noturno."
+    ],
+    "correct": 2,
+    "explanation": "A intercamada de vinil (PVB), cuja resiliência é mantida na faixa ótima pelo aquecimento do para-brisa, absorve energia de impacto (bird strike) e retém os fragmentos e a pressão diferencial caso o painel vítreo rache.",
+    "referencia_normativa": "FAA-H-8083-31 (Airframe) / RBAC 25.775",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-37",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Corrosão Intergranular e Esfoliação em Ligas de Alumínio",
+    "difficulty": "Essencial",
+    "stem": "Qual tipo de corrosão se propaga ao longo dos contornos de grão do metal, frequentemente sem sinais visíveis na superfície até atingir estágio avançado, sendo comum em ligas de alumínio tratadas termicamente de forma inadequada?",
+    "options": [
+      "Corrosão uniforme por névoa salina.",
+      "Corrosão por atrito (fretting) exclusivamente em rolamentos.",
+      "Corrosão intergranular, que pode evoluir para corrosão esfoliante com levantamento das camadas do metal em forma de folhas.",
+      "Oxidação galvânica superficial reversível apenas com solvente."
+    ],
+    "correct": 2,
+    "explanation": "A corrosão intergranular ataca os contornos dos grãos internos da liga (especialmente 2024 e 7075 mal temperadas), comprometendo severamente a resistência mecânica; quando ocorre ao longo de grãos alongados por laminação, manifesta-se como esfoliação.",
+    "referencia_normativa": "AC 43.13-1B Cap. 6 — Corrosion Control / FAA-H-8083-30B",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-38",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Fixadores Cegos (CherryMAX / Blind Rivets)",
+    "difficulty": "Essencial",
+    "stem": "Em quais situações estruturais os rebites cegos (como CherryMAX ou Huck) são empregados na manutenção de células aeronáuticas?",
+    "options": [
+      "Somente em peças de madeira e tela para fixação de carenagens.",
+      "Exclusivamente quando não há rebites sólidos disponíveis no estoque, substituindo qualquer rebite sem aprovação.",
+      "Apenas em tubulações hidráulicas de alta pressão para vedação de conexões.",
+      "Quando há acesso apenas por um dos lados da estrutura (lado da cabeça), impossibilitando o uso de barra encontradora (bucking bar) para cravar um rebite sólido."
+    ],
+    "correct": 3,
+    "explanation": "Rebites cegos (pull-type/mechanical lock) são projetados para locais onde o lado interno é inacessível (caixões fechados, bordos de ataque, cavernas fechadas), utilizando uma ferramenta tracionadora para conformar a cabeça cega e travar a haste.",
+    "referencia_normativa": "AC 43.13-1B Cap. 4 / FAA-H-8083-31B Cap. 4",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-39",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Escareamento (Countersinking) vs Repuxamento (Dimpling)",
+    "difficulty": "Essencial",
+    "stem": "Ao instalar rebites de cabeça escareada (100°) em chapas metálicas finas cuja espessura é menor que a altura da cabeça do rebite, qual técnica deve ser utilizada para evitar o alargamento do furo e a perda de resistência?",
+    "options": [
+      "Escareamento mecânico (machine countersinking) profundo até atingir a chapa subjacente.",
+      "Repuxamento (dimpling), que deforma plasticamente a chapa ao redor do furo formando um cone para alojar a cabeça do rebite sem remover material.",
+      "Apenas utilizar rebites de cabeça universal sem consultar o SRM.",
+      "Soldar o rebite diretamente na chapa fina."
+    ],
+    "correct": 1,
+    "explanation": "Quando a espessura da chapa externa é insuficiente para o escareamento mecânico (usualmente inferior à profundidade da cabeça do rebite, deixando 'borda de faca'), utiliza-se o dimpling (a frio ou a quente conforme a liga) para manter a integridade estrutural.",
+    "referencia_normativa": "AC 43.13-1B Cap. 4 / FAA-H-8083-31B — Sheet Metal Structures",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-40",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": " Portas Plug-Type (Tipo Tampão) em Fuselagens Pressurizadas",
+    "difficulty": "Essencial",
+    "stem": "Por que a maioria das portas de cabine de aeronaves comerciais pressurizadas utiliza o projeto geométrico do tipo tampão ('plug-type door'), em que a dimensão efetiva da porta é ligeiramente maior que o recorte da moldura?",
+    "options": [
+      "Para reduzir o peso do trem de pouso principal durante o táxi.",
+      "Para permitir que a porta seja ejetada pirotecnicamente para fora com a cabine totalmente pressurizada.",
+      "Para eliminar a necessidade de borrachas de vedação (seals) ao redor do batente.",
+      "Para que a própria pressão diferencial interna comprima a porta contra os batentes estruturais da fuselagem, impedindo sua abertura acidental em voo."
+    ],
+    "correct": 3,
+    "explanation": "Nas portas tipo plug, a força resultante da pressão interna atua assentando a estrutura da porta contra a moldura da fuselagem, tornando impossível abri-la enquanto houver pressão diferencial significativa.",
+    "referencia_normativa": "FAA-H-8083-31 / RBAC 25.783",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-41",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Abocardamento (Flaring) de Tubulações Metálicas",
+    "difficulty": "Essencial",
+    "stem": "Qual é o ângulo padrão de abocardamento (flare) utilizado nas conexões aeronáuticas modernas padrão AN/MS (JIC) para tubulações rígidas hidráulicas e de combustível?",
+    "options": [
+      "45° em relação ao eixo central.",
+      "60° em relação ao eixo central.",
+      "37° em relação ao eixo central (74° de ângulo incluído).",
+      "15° em relação ao eixo central."
+    ],
+    "correct": 2,
+    "explanation": "As conexões aeronáuticas padrão AN (Army-Navy) e MS utilizam abocardamento simples ou duplo a 37° (ângulo total do cone de 74°), diferente do padrão automotivo/industrial SAE de 45°, não sendo intercambiáveis.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 9 / AC 43.13-1B Cap. 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-42",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Filtros Hidráulicos e Indicador de Obstrução (Bypass)",
+    "difficulty": "Essencial",
+    "stem": "Em um sistema hidráulico aeronáutico, o que ocorre quando o elemento filtrante fica excessivamente obstruído por contaminantes e a pressão diferencial atinge o limite de projeto?",
+    "options": [
+      "A bomba hidráulica desliga automaticamente para sempre e o trem de pouso cai.",
+      "O fluido retorna diretamente ao reservatório sem alimentar nenhum atuador.",
+      "A válvula de alívio principal rompe o reservatório hidráulico.",
+      "Uma válvula de desvio (bypass) abre para manter o fluxo ao sistema (evitando pane total por falta de fluido), e um pino indicador vermelho (pop-out indicator) salta para alertar a manutenção."
+    ],
+    "correct": 3,
+    "explanation": "Os filtros micron aeronáuticos possuem válvula de bypass para garantir continuidade de fluxo em caso de colmatagem e um indicador visual (differential pressure indicator) que requer inspeção e substituição do elemento após acionado.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 — Aircraft Hydraulic and Pneumatic Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-43",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Trem de Pouso — Indicações de Posição e Travamento",
+    "difficulty": "Essencial",
+    "stem": "No painel de instrumentos de uma aeronave com trem de pouso retrátil, o que significa o acendimento das três luzes verdes (sistema padrão) após o comando de descida?",
+    "options": [
+      "Que os freios de estacionamento estão aplicados.",
+      "Que os três trens de pouso (nariz/cauda, esquerdo e direito) estão totalmente baixados e mecanicamente travados na posição em baixo (down and locked).",
+      "Que há baixa pressão hidráulica nas pernas do trem.",
+      "Que as portas do trem de pouso permaneceram abertas em trânsito."
+    ],
+    "correct": 1,
+    "explanation": "Por convenção aeronáutica, três luzes verdes indicam que cada conjunto do trem de pouso atingiu os microinterruptores (microswitches) de baixado e travado; luzes vermelhas ou âmbar indicam em trânsito ou condição insegura.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 13 — Aircraft Landing Gear Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-44",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Inspeção de Pneus Aeronáuticos — Limites de Desgaste",
+    "difficulty": "Essencial",
+    "stem": "Durante a inspeção de pré-voo ou manutenção de rotina, qual condição de desgaste na banda de rodagem de um pneu aeronáutico exige sua substituição imediata conforme os critérios padrão dos fabricantes?",
+    "options": [
+      "Quando o desgaste atinge o fundo dos sulcos principais em qualquer ponto da circunferência ou expõe as lonas/cordas de reforço (fabric/ply).",
+      "Apenas quando o pneu apresenta furo passante com vazamento audível.",
+      "Somente após completar exatamente 500 pousos, independentemente da profundidade dos sulcos.",
+      "Quando há pequena marca superficial de borracha queimada sem atingir os sulcos."
+    ],
+    "correct": 0,
+    "explanation": "Os pneus aeronáuticos devem ser removidos quando o desgaste chega à base do sulco (ou à camada indicadora de desgaste/lona visível), prevenindo estouros, perda de aderência e hidroplanagem.",
+    "referencia_normativa": "AC 43.13-1B Cap. 9 / FAA-H-8083-31B Cap. 13",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-45",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": " Proteção Contra Descargas Atmosféricas — Descarregadores Estáticos (Static Wicks)",
+    "difficulty": "Essencial",
+    "stem": "Qual é a finalidade dos descarregadores de eletricidade estática ('static dischargers' ou 'static wicks') instalados nos bordos de fuga de ailerons, profundores e leme?",
+    "options": [
+      "Dissipar continuamente para a atmosfera, de forma controlada e com baixa interferência de rádio, a carga eletrostática acumulada por atrito da aeronave com o ar, nuvens ou precipitação.",
+      "Atrair raios para os tanques de combustível das asas durante tempestades.",
+      "Aumentar a sustentação aerodinâmica em baixas velocidades substituindo geradores de vórtice.",
+      "Drenar água condensada no interior das longarinas metálicas após o pouso."
+    ],
+    "correct": 0,
+    "explanation": "O atrito com partículas atmosféricas (P-static) carrega eletricamente a célula; os static wicks escoam essa carga por pontas de alta resistência sem gerar ruído eletromagnético nos receptores VHF/HF/ADF.",
+    "referencia_normativa": "FAA-H-8083-31 / AC 43.13-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-46",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Estruturas de Madeira e Tela — Drenagem e Inspeção",
+    "difficulty": "Essencial",
+    "stem": "Em aeronaves clássicas ou acrobáticas com asas enteladas (revestidas de tela) e estrutura de madeira, qual é a função dos pequenos furos reforçados com ilhós (drain grommets) localizados na parte inferior do bordo de fuga?",
+    "options": [
+      "Permitir a passagem de cabos elétricos para iluminação de solo.",
+      "Reduzir o arrasto induzido na ponta da asa.",
+      "Facilitar a injeção de espuma expansiva dentro da asa.",
+      "Permitir a drenagem de água/condensação acumulada e a ventilação interna, prevenindo apodrecimento da madeira e corrosão das ferragens."
+    ],
+    "correct": 3,
+    "explanation": "Os furos de drenagem (drain holes) equipados com ilhós no intradorso permitem que a umidade condensada ou infiltrada escoe, evitando deterioração fúngica da madeira e corrosão oculta.",
+    "referencia_normativa": "AC 43.13-1B Cap. 1 e Cap. 3 / FAA-H-8083-31B Cap. 2 e Cap. 3",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-47",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Limpadores e Repelentes de Chuva em Para-brisas",
+    "difficulty": "Essencial",
+    "stem": "Qual precaução operacional e de manutenção deve ser observada ao testar os limpadores de para-brisa (windshield wipers) de uma aeronave em solo?",
+    "options": [
+      "Acionar na velocidade máxima por 10 minutos para assentar as palhetas.",
+      "Nunca operar os limpadores sobre o para-brisa seco, devendo-se molhar continuamente o vidro para evitar riscos permanentes na superfície ou danos ao revestimento antiestático/antigelo.",
+      "Aplicar graxa de silicone sobre o vidro antes do acionamento.",
+      "Desconectar o sistema elétrico do avião e girar os braços manualmente com alicate."
+    ],
+    "correct": 1,
+    "explanation": "Operar limpadores em para-brisa seco arrasta poeira abrasiva, riscando o vidro/acrílico e danificando as palhetas e camadas condutoras externas; em testes no solo, é obrigatório manter o para-brisa molhado ou afastar as palhetas.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 15 — Ice and Rain Protection",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-48",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Roldanas (Pulleys) de Cabos de Comando",
+    "difficulty": "Essencial",
+    "stem": "Durante a inspeção de roldanas (polias) em um sistema de comandos de voo por cabos, o que indica um desgaste assimétrico acentuado em apenas uma das abas laterais (flanges) do canal da roldana?",
+    "options": [
+      "Desalinhamento entre a roldana e a trajetória do cabo de comando, exigindo correção do alinhamento do suporte e verificação do estado do cabo.",
+      "Lubrificação excessiva do rolamento da roldana.",
+      "Tensão perfeitamente ajustada conforme o manual.",
+      "Uso correto de cabo de aço inoxidável 7x19."
+    ],
+    "correct": 0,
+    "explanation": "Quando a roldana não está alinhada com o plano de passagem do cabo, o cabo atrita constantemente contra uma das abas, desgastando a flange e podendo causar ruptura prematura dos fios do cabo ou saída do canal.",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 / FAA-H-8083-31B Cap. 5",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-49",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Proteção contra Fogo em Porões de Carga",
+    "difficulty": "Essencial",
+    "stem": "Como funciona, em linhas gerais, o sistema de proteção contra incêndio em porões de carga Classe C de aeronaves de transporte?",
+    "options": [
+      "Não possui detectores, dependendo apenas do cheiro sentido na cabine de passageiros.",
+      "Utiliza apenas extintores portáteis de água operados manualmente pelo copiloto.",
+      "Possui sistema de detecção de fumaça/fogo, sistema fixo de extinção comandado da cabine de comando (ex.: Halon 1301) e controle de ventilação/vedação para conter o fogo.",
+      "Inunda o porão automaticamente com fluido hidráulico mineral."
+    ],
+    "correct": 2,
+    "explanation": "Nos compartimentos Classe C (inacessíveis em voo), a regulamentação exige detecção de fumaça ou fogo, sistema extintor fixo acionável pelos pilotos e meios para impedir a entrada de ar/fumaça na cabine.",
+    "referencia_normativa": "RBAC 25.857 / FAA-H-8083-31B Cap. 17 — Fire Protection Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-50",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Dobramento de Chapas — Bend Allowance e Raio Mínimo",
+    "difficulty": "Banca ANAC",
+    "stem": "Na fabricação de um perfil dobrado em chapa de liga de alumínio para reparo estrutural, o que acontece se o mecânico utilizar um raio de curvatura (bend radius) menor do que o mínimo especificado para aquela liga e têmpera?",
+    "options": [
+      "A chapa ganha maior resistência à fadiga na linha neutra.",
+      "A face externa da dobra sofre alongamento excessivo, podendo trincar ou romper ao longo da linha de dobra, comprometendo a peça.",
+      "O comprimento desenvolvido (bend allowance) torna-se zero automaticamente.",
+      "A liga muda instantaneamente de 2024-T3 para 2024-O sem aquecimento."
+    ],
+    "correct": 1,
+    "explanation": "Cada liga, têmpera e espessura possui um raio mínimo de dobramento; dobrar abaixo desse limite gera tensões de tração excessivas na face externa, causando microtrincas ou fratura.",
+    "referencia_normativa": "AC 43.13-1B Cap. 4 / FAA-H-8083-31B Cap. 4 — Sheet Metal Layout",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-51",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Tratamento Térmico de Ligas de Alumínio (T3, T4, T6)",
+    "difficulty": "Banca ANAC",
+    "stem": "Na designação das ligas de alumínio aeronáuticas (como 2024-T3 ou 7075-T6), o que indicam respectivamente os sufixos '-O' e '-T6'?",
+    "options": [
+      "'-O' indica liga oxidada para pintura e '-T6' indica liga soldada a arco.",
+      "'-O' indica material reciclado e '-T6' indica liga de magnésio.",
+      "'-O' indica chapa revestida de aço e '-T6' indica chapa sem revestimento.",
+      "'-O' indica condição recozida (annealed, mais macia e maleável) e '-T6' indica material tratado termicamente por solubilização e envelhecido artificialmente em forno."
+    ],
+    "correct": 3,
+    "explanation": "A designação '-O' refere-se ao estado recozido (mínima dureza, máxima conformabilidade), enquanto '-T6' significa solubilização seguida de têmpera e envelhecimento artificial para máxima resistência.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 5 / AC 43.13-1B Cap. 4",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-52",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Inspeção em Compósitos — Tap Test (Batida de Moeda)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao realizar uma inspeção acústica preliminar conhecida como 'Tap Test' (com moeda ou martelo calibrado) em um painel de material compósito, como o mecânico identifica uma área de delaminação ou descolamento?",
+    "options": [
+      "A região defeituosa emite um som abafado, oco ou 'morto' (dull/dead sound) em comparação ao som nítido e agudo da estrutura íntegra.",
+      "A região defeituosa emite um som metálico agudo de alta frequência.",
+      "A moeda fica magneticamente presa à fibra de carbono defeituosa.",
+      "A resina muda de cor imediatamente sob o impacto da moeda."
+    ],
+    "correct": 0,
+    "explanation": "No Tap Test, áreas bem aderidas transmitem a vibração produzindo som claro e ressonante; vazios internos (delaminação ou descolamento da pele ao honeycomb) amortecem a vibração, gerando som surdo/abafado.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 7 — Advanced Composite Materials",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-53",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Fixadores Hi-Lok e Controle de Torque pelo Colar",
+    "difficulty": "Banca ANAC",
+    "stem": "Nos fixadores estruturais do tipo Hi-Lok instalados em junções de alta carga na célula, como é garantido o torque exato de aperto sem necessidade de torquímetro calibrado na maioria das instalações?",
+    "options": [
+      "O pino do Hi-Lok quebra na metade da rosca quando atinge o torque.",
+      "O mecânico aperta até que a cabeça do pino afunde na chapa.",
+      "O colar (collar) possui um sextavado de cisalhamento (shear-off hex) projetado para se romper exatamente quando o torque especificado é atingido.",
+      "Aplica-se cola epóxi na rosca e gira-se manualmente."
+    ],
+    "correct": 2,
+    "explanation": "O colar do Hi-Lok tem uma parte sextavada externa ligada por um pescoço calibrado; ao atingir o torque de projeto, o sextavado cisalha e se destaca, deixando o colar devidamente pré-tensionado e travado.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 4 / AC 43.13-1B Cap. 7",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-54",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Anéis de Vedação (O-Rings) e Anéis de Apoio (Back-up Rings)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em sistemas hidráulicos de alta pressão (como 3.000 psi), por que se instala um anel de apoio (back-up ring de PTFE/Teflon) junto ao O-ring em atuadores e válvulas?",
+    "options": [
+      "Para aumentar o atrito do pistão e evitar movimentos rápidos.",
+      "Para evitar que o O-ring elastomérico seja extrudado (esmagado) para dentro da folga entre o pistão e o cilindro sob alta pressão.",
+      "Para substituir o fluido hidráulico na lubrificação do eixo.",
+      "Para permitir o uso de O-rings vencidos (fora da validade de cura)."
+    ],
+    "correct": 1,
+    "explanation": "Sob pressões elevadas (geralmente acima de 1.500 psi), o O-ring tende a deformar e penetrar na folga radial do alojamento (extrusão); o back-up ring rígido/semirrígido bloqueia essa folga no lado de baixa pressão.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 / AC 43.13-1B Cap. 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-55",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Bombas Hidráulicas — Deslocamento Constante vs Variável",
+    "difficulty": "Banca ANAC",
+    "stem": "Como uma bomba hidráulica de pistões axiais com deslocamento variável (pressure-compensated) mantém a pressão do sistema constante quando não há demanda dos atuadores?",
+    "options": [
+      "Desliga o motor da aeronave automaticamente.",
+      "Descarrega todo o volume bombeado continuamente pela válvula de alívio principal, aquecendo o fluido.",
+      "Inverte o sentido de rotação do eixo de acionamento.",
+      "Reduz o ângulo do prato oscilante (swashplate/yoke) para próximo de zero, diminuindo o curso dos pistões e mantendo apenas o fluxo mínimo de compensação de vazamentos internos."
+    ],
+    "correct": 3,
+    "explanation": "A bomba de deslocamento variável varia o ângulo da placa inclinada (yoke/swashplate) conforme a pressão do sistema: ao atingir a pressão nominal, o ângulo se aproxima da posição neutra, reduzindo vazão e consumo de potência.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 — Hydraulic Pumps",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-56",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Válvulas Hidráulicas — Prioridade, Sequência e Fusível Hidráulico",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a função de um fusível hidráulico (hydraulic fuse) instalado na linha de pressão que alimenta um subsistema específico, como os freios ou atuadores de trem de pouso?",
+    "options": [
+      "Bloquear automaticamente a passagem de fluido caso ocorra vazamento severo ou ruptura a jusante, evitando a perda total do fluido do reservatório.",
+      "Aumentar a pressão hidráulica acima do limite da bomba principal.",
+      "Permitir que ar entre na linha durante a sangria dos freios.",
+      "Garantir que as portas do trem fechem antes do recolhimento das rodas."
+    ],
+    "correct": 0,
+    "explanation": "O fusível hidráulico fecha a linha quando detecta fluxo excessivo (tipo quantidade/volume ou velocidade de fluxo anormal), isolando o trecho rompido e preservando fluido para os demais sistemas.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 — Hydraulic System Components",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-57",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Sistema Pneumático de Alta Pressão — Separador de Umidade",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves equipadas com sistema pneumático de alta pressão (ex.: 3.000 psi por compressor), qual é a importância crítica do separador de umidade (moisture separator) e do dessecador químico?",
+    "options": [
+      "Adicionar vapor d'água para lubrificar as válvulas seletoras.",
+      "Resfriar o fluido hidráulico do sistema de freios.",
+      "Remover água condensada do ar comprimido para evitar congelamento em altitude, corrosão interna e bloqueio das válvulas.",
+      "Converter oxigênio líquido em nitrogênio gasoso."
+    ],
+    "correct": 2,
+    "explanation": "A compressão do ar concentra umidade; se não for removida pelo separador de umidade e cartucho dessecador, a água congela nas linhas em voo de cruzeiro e provoca corrosão severa nos cilindros e válvulas.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 — Pneumatic Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-58",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Freios a Disco Múltiplo — Ajustador Automático de Folga",
+    "difficulty": "Banca ANAC",
+    "stem": "Nos conjuntos de freio aeronáuticos a disco múltiplo (multi-disc brakes), qual é a função dos ajustadores automáticos de folga (automatic adjusters / self-adjusters) acoplados às molas de retorno?",
+    "options": [
+      "Aumentar progressivamente a pressão hidráulica a cada pouso.",
+      "Manter constante a folga de recuo (running clearance) entre os discos rotativos e estacionários à medida que as pastilhas sofrem desgaste, evitando curso excessivo dos pedais.",
+      "Travar as rodas automaticamente após o pouso sem ação do piloto.",
+      "Substituir o sistema antiskid em pistas molhadas."
+    ],
+    "correct": 1,
+    "explanation": "À medida que as pastilhas desgastam, os pistões avançam mais; o pino/mola do ajustador desliza por uma bucha de fricção e limita o retorno do pistão a uma folga fixa, mantendo os discos livres quando soltos e o curso de acionamento constante.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 13 — Aircraft Brake Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-59",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Compensadores (Trim Tabs) vs Servo-compensadores (Servo Tabs)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao comandar 'nariz para cima' (pitch up) no compensador de profundidade de uma aeronave equipada com trim tab convencional, para qual lado o compensador (tab) se move em relação ao profundor?",
+    "options": [
+      "Para cima, no mesmo sentido do movimento do profundor.",
+      "Permanece neutro, pois apenas o estabilizador horizontal se move.",
+      "Move-se lateralmente em conjunto com o leme de direção.",
+      "Para baixo (sentido oposto ao movimento desejado do profundor), gerando força aerodinâmica que empurra o bordo de fuga do profundor para cima."
+    ],
+    "correct": 3,
+    "explanation": "Um compensador convencional (trim tab) deflete no sentido oposto ao da superfície principal: ao baixar o tab do profundor, o fluxo de ar empurra a cauda do profundor para cima, mantendo o nariz da aeronave elevado sem esforço contínuo no manche.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 5 — Flight Controls",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-60",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Batentes Primários e Secundários de Superfícies de Comando",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante a reglagem (rigging) dos comandos de voo de uma aeronave, qual é a relação correta entre os batentes primários (na superfície de comando) e os batentes secundários (na cabine/manche)?",
+    "options": [
+      "A superfície de comando deve encostar primeiro nos batentes primários (próximos à própria superfície), deixando uma pequena folga (cushion) antes que o manche atinja os batentes secundários.",
+      "O manche na cabine deve sempre travar antes que a superfície atinja seu curso máximo.",
+      "Os batentes secundários devem ser removidos após o voo de experiência.",
+      "Ambos os batentes devem ser soldados para evitar vibrações."
+    ],
+    "correct": 0,
+    "explanation": "Os batentes primários (primary stops) limitam o curso aerodinâmico diretamente na superfície de comando, protegendo cabos, hastes e quadrantes de sobrecarga quando o piloto aplica força máxima no manche.",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 / FAA-H-8083-31B Cap. 5",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-61",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Sistemas Sanitários a Vácuo (Vacuum Waste System)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves comerciais equipadas com toaletes a vácuo, quando o avião encontra-se no solo ou em baixa altitude (sem diferencial de pressão suficiente na cabine), quem gera o diferencial de pressão necessário para transportar os dejetos até o tanque coletor?",
+    "options": [
+      "A bomba hidráulica principal acionada pelo motor esquerdo (EDP).",
+      "Um soprador elétrico de vácuo (vacuum blower / vacuum generator), que é automaticamente desligado em altitude de cruzeiro quando o próprio diferencial da cabine assume a sucção.",
+      "O ar quente de sangria do 9º estágio do compressor injetado diretamente no vaso sanitário.",
+      "A gravidade pura, sendo impossível acionar a descarga abaixo de 16.000 pés."
+    ],
+    "correct": 1,
+    "explanation": "Abaixo de ~16.000 ft (ou no solo), um gerador elétrico de vácuo cria a sucção na linha; acima dessa altitude, um barostato desliga o soprador porque a diferença entre a pressão da cabine e a pressão externa já provê o vácuo necessário.",
+    "referencia_normativa": "FAA-H-8083-31 Cap. 16 / ATA 38 (Water/Waste)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-62",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Teste Hidrostático de Cilindros de Oxigênio (3AA vs 3HT)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a diferença regulamentar típica quanto ao intervalo de teste hidrostático e à vida útil entre cilindros de oxigênio aeronáuticos especificação DOT 3AA (aço padrão) e DOT 3HT (aço leve de alta resistência)?",
+    "options": [
+      "Cilindros 3AA nunca precisam de teste hidrostático; cilindros 3HT são testados anualmente.",
+      "Cilindros 3AA têm intervalo de teste de 5 anos sem limite fixo de vida útil (desde que aprovados); cilindros 3HT são testados a cada 3 anos e têm vida útil máxima limitada (24 anos ou 4.380 ciclos de recarga).",
+      "Ambos os cilindros devem ser descartados após 5 anos da data de fabricação.",
+      "Cilindros 3HT são feitos de alumínio plástico e testados a cada 10 anos."
+    ],
+    "correct": 1,
+    "explanation": "Conforme normas DOT/FAA/RBAC aplicáveis a vasos de pressão aeronáuticos, cilindros 3AA (mais pesados) são retestados a cada 5 anos indefinidamente se aprovados, enquanto os 3HT (paredes finas) exigem teste a cada 3 anos e aposentadoria obrigatória ao atingir 24 anos ou 4.380 ciclos.",
+    "referencia_normativa": "AC 43.13-1B Cap. 9 / 49 CFR 180.209 / FAA-H-8083-31B Cap. 16",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-63",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ensaio Radiográfico (Raio-X) na Manutenção Estrutural",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a principal vantagem e a principal exigência de segurança do Ensaio Não Destrutivo por Radiografia (Raio-X) na inspeção estrutural de células aeronáuticas?",
+    "options": [
+      "Detecta apenas trincas na superfície externa da tinta, sem necessidade de isolamento de área.",
+      "Substitui a inspeção visual diária e pode ser feito com passageiros a bordo.",
+      "Utiliza apenas campos magnéticos, sendo inofensivo para operadores.",
+      "Permite inspecionar estruturas internas ocultas (longarinas, cavernas, água em honeycomb) sem desmontagem, exigindo isolamento rigoroso da área contra radiação ionizante e pessoal certificado."
+    ],
+    "correct": 3,
+    "explanation": "A radiografia revela descontinuidades internas, corrosão oculta e acúmulo de água em colmeias sem desmontar o conjunto, mas requer área evacuada, sinalização, dosimetria e operadores qualificados devido ao risco de radiação ionizante.",
+    "referencia_normativa": "FAA-H-8083-30B Cap. 10 (Nondestructive Inspection) / RBAC 145",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-64",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Corrosão Filiforme e Corrosão sob Tensão (Stress Corrosion)",
+    "difficulty": "Avançado",
+    "stem": "Como se caracteriza a corrosão filiforme em revestimentos aeronáuticos e por que a corrosão sob tensão (Stress Corrosion Cracking — SCC) representa um risco crítico em peças forjadas de alta resistência?",
+    "options": [
+      "A filiforme forma filamentos semelhantes a vermes sob a película de pintura (geralmente por umidade residual antes da pintura); a SCC combina tensão de tração sustentada e meio corrosivo, gerando trincas rápidas e catastróficas sem perda visível de massa.",
+      "A filiforme ocorre exclusivamente em fibra de carbono; a SCC afeta apenas borrachas de pneus.",
+      "Ambas são apenas manchas estéticas superficiais removíveis com álcool isopropílico.",
+      "A SCC só acontece quando a aeronave está em voo supersônico acima de 50.000 pés."
+    ],
+    "correct": 0,
+    "explanation": "A corrosão filiforme aparece como trilhas finas sob a tinta (muitas vezes em torno de fixadores ou áreas mal secas após decapagem), enquanto a SCC é uma falha frágil silenciosa em componentes sob tração contínua (como trens de pouso e ferragens 7075-T6).",
+    "referencia_normativa": "AC 43.13-1B Cap. 6 / FAA-H-8083-30B Cap. 6 (Cleaning and Corrosion Control)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-65",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Reparos em Estruturas Pressurizadas — Flush Patch e Doublers",
+    "difficulty": "Avançado",
+    "stem": "Ao executar um reparo estrutural nivelado (flush patch) com placa de reforço interna (doubler) no revestimento de uma fuselagem pressurizada, qual critério geométrico e de distribuição de rebites é fundamental para evitar concentração de tensões por fadiga?",
+    "options": [
+      "Cortar a abertura em formato quadrado com cantos vivos de 90° para facilitar o encaixe.",
+      "Instalar apenas uma fileira simples de rebites na borda do corte.",
+      "Arredondar todos os cantos do recorte e da chapa de reforço (raios generosos), dimensionar o doubler com espessura igual ou superior ao revestimento original e manter passo e distância de borda uniformes.",
+      "Utilizar exclusivamente parafusos de latão sem selante aerodinâmico."
+    ],
+    "correct": 2,
+    "explanation": "Em fuselagens pressurizadas submetidas a ciclos de pressurização (fadiga), cantos vivos concentram tensões e iniciam trincas; recortes ovais/circulares ou retangulares com cantos amplamente arredondados, somados a doublers adequados e selagem de pressão, são essenciais.",
+    "referencia_normativa": "AC 43.13-1B Cap. 4 / FAA-H-8083-31B Cap. 4",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-66",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Reparos em Compósitos — Remoção de Umidade e Vacuum Bagging",
+    "difficulty": "Avançado",
+    "stem": "Antes de realizar a cura térmica de um reparo úmido ou pré-impregnado (prepreg) em uma estrutura sanduíche de material compósito, por que é necessário secar o componente (drying/baking) e utilizar bolsa de vácuo (vacuum bagging)?",
+    "options": [
+      "Para derreter o núcleo de Nomex e fundi-lo à fibra de carbono.",
+      "Para eliminar umidade aprisionada (que vaporizaria na cura formando bolhas/delaminação) e aplicar pressão uniforme sobre o reparo enquanto extrai ar e excesso de resina durante a cura.",
+      "Para aumentar a espessura da camada de resina em 300%.",
+      "Para magnetizar as fibras de vidro antes da aplicação do primer."
+    ],
+    "correct": 1,
+    "explanation": "A umidade residual no núcleo honeycomb ferve durante o aquecimento de cura, separando as camadas; o vacuum bagging garante compactação uniforme (tipicamente ~25 inHg), remoção de voláteis/ar e relação fibra-resina adequada.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 7 / AC 43.13-1B Cap. 3",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-67",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Compatibilidade de Elastômeros com Fluidos Hidráulicos",
+    "difficulty": "Avançado",
+    "stem": "Em uma oficina de componentes hidráulicos, qual é a consequência de instalar um O-ring de borracha nitrílica (Buna-N, padrão para fluido mineral MIL-PRF-5606) em um sistema que opera com fluido éster de fosfato (Skydrol)?",
+    "options": [
+      "O O-ring endurece e se torna metálico, melhorando a vedação.",
+      "Ocorre aumento da pressão do acumulador sem danos à vedação.",
+      "Não há qualquer incompatibilidade, pois todos os elastômeros são universais.",
+      "O elastômero nitrílico sofre inchamento severo, amolecimento e degradação química rápida, causando vazamento catastrófico; sistemas éster de fosfato exigem vedações de EPR/EPDM ou PTFE."
+    ],
+    "correct": 3,
+    "explanation": "A compatibilidade química entre fluido e elastômero é crítica: Buna-N (Nitrílica) e Neoprene são compatíveis com fluidos de base mineral/petróleo, enquanto ésteres de fosfato (Skydrol) requerem EPR (Etileno-Propileno) ou PTFE, e fluidos sintéticos específicos podem usar Viton.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 / AC 43.13-1B Cap. 9",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-68",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Falhas em Bombas Hidráulicas — Cavitação e Aeração",
+    "difficulty": "Avançado",
+    "stem": "Qual é a diferença física entre cavitação e aeração em uma bomba hidráulica aeronáutica, e quais efeitos ambas produzem no sistema?",
+    "options": [
+      "Cavitação é a formação e colapso violento de bolhas de vapor do próprio fluido por baixa pressão na sucção; aeração é a entrada de ar atmosférico no circuito de sucção. Ambas causam ruído característico, superaquecimento, flutuação de pressão e erosão interna da bomba.",
+      "Cavitação ocorre apenas na linha de retorno e aeração apenas no acumulador de nitrogênio.",
+      "Ambas aumentam a eficiência volumétrica da bomba e reduzem a temperatura do fluido.",
+      "Aeração significa excesso de pressão de pré-carga no amortecedor do trem de pouso."
+    ],
+    "correct": 0,
+    "explanation": "Restrições na linha de sucção ou baixa pressurização do reservatório em altitude causam cavitação (vaporização); conexões frouxas na sucção ou nível baixo causam aeração (entrada de ar). O colapso das bolhas na zona de alta pressão destrói superfícies metálicas (pitting) e gera comandos erráticos.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 — Hydraulic System Troubleshooting",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-69",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Extensão de Emergência do Trem de Pouso e Segurança no Macaco",
+    "difficulty": "Avançado",
+    "stem": "Ao realizar o teste de retração e extensão de emergência (free fall / blowdown) do trem de pouso com a aeronave apoiada sobre macacos hidráulicos (jacks), qual sequência de precauções de segurança é mandatória?",
+    "options": [
+      "Remover os pinos de trava em solo (downlocks) antes de erguer a aeronave nos macacos.",
+      "Realizar o teste com vento forte lateral e motores ligados sem calços.",
+      "Nivelar a aeronave, instalar as porcas de segurança (lock collars) nos macacos, confirmar área livre sob as portas/pernas do trem, verificar a folga das mangueiras/fiação e seguir rigorosamente a lista de verificação do manual antes de remover os pinos de trava.",
+      "Descarregar o nitrogênio de todos os amortecedores antes de retrair o trem."
+    ],
+    "correct": 2,
+    "explanation": "A operação de retração em solo envolve risco elevado de queda da aeronave ou aprisionamento de pessoal: é obrigatório o uso de lock collars nos macacos, proteção contra vento, desobstrução da área de varredura das portas e confirmação de energia/pressão hidráulica controlada.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 13 / FAA-H-8083-30B Cap. 11 (Jacking)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-70",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Hidroplanagem (Dinâmica, Reversa de Borracha e Viscosa)",
+    "difficulty": "Avançado",
+    "stem": "Em termos de manutenção e características de pneus e pista, o que diferencia a hidroplanagem dinâmica da hidroplanagem reversa de borracha (reverted rubber hydroplaning)?",
+    "options": [
+      "A dinâmica ocorre apenas em aeronaves a hélice e a reversa apenas em helicópteros.",
+      "A hidroplanagem dinâmica ocorre quando uma cunha de água empoçada suspende o pneu acima da pista em alta velocidade (Vp ≈ 9 × √pressão em psi); a reversa de borracha ocorre quando um pneu travado desliza gerando vapor superaquecido que derrete/reverte a borracha, selando a área de contato sobre água.",
+      "Ambas são evitadas aumentando a pressão do freio de estacionamento durante o pouso.",
+      "A hidroplanagem reversa ocorre exclusivamente em pistas secas de concreto sem ranhuras."
+    ],
+    "correct": 1,
+    "explanation": "Na hidroplanagem dinâmica, a pressão hidrodinâmica da água supera a pressão de inflação do pneu; na reversa de borracha (ligada a falha de antiskid/roda travada), o atrito vaporiza a água formando um colchão de vapor que impede a dissipação térmica e deixa marcas características de borracha vulcanizada/revertida no pneu.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 13 / AC 91-79A",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-71",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Válvula de Controle de Freio e Válvula Shuttle (Alternadora)",
+    "difficulty": "Avançado",
+    "stem": "Em um sistema de freios hidráulicos com suprimento normal e linha de freio de emergência (pneumática ou hidráulica auxiliar), qual componente impede que a pressão de emergência vaze para a linha normal danificada (e vice-versa)?",
+    "options": [
+      "A válvula reguladora de temperatura do óleo.",
+      "O acumulador de retorno da asa esquerda.",
+      "A válvula de sequência das portas do trem de nariz.",
+      "A válvula alternadora (shuttle valve), cujo êmbolo interno bloqueia automaticamente a porta de entrada inativa enquanto direciona a fonte pressurizada ativa para os cilindros de freio."
+    ],
+    "correct": 3,
+    "explanation": "A shuttle valve possui duas entradas (normal e emergência) e uma saída comum para o conjunto de freio; a pressão que chega pela linha ativa desloca a esfera/carretel vedando a entrada oposta.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 12 e Cap. 13",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-72",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Reglagem (Rigging) — Ajuste de Incidência e Diedro",
+    "difficulty": "Avançado",
+    "stem": "Durante um voo de verificação após troca de asa ou pouso severo, o piloto reporta tendência persistente da aeronave rolar para a esquerda ('asa pesada à esquerda'). Caso os ailerons e compensadores estejam corretamente reglados no neutro, qual verificação estrutural/geométrica na asa pode corrigir essa tendência em aeronaves com montantes ajustáveis?",
+    "options": [
+      "Verificar e ajustar o ângulo de incidência (wash-in / wash-out) da asa conforme o manual de manutenção, reduzindo ligeiramente o ângulo de incidência da asa que sobe ou aumentando o da asa pesada dentro dos limites do fabricante.",
+      "Esvaziar o pneu esquerdo para compensar o peso.",
+      "Aumentar a tensão apenas do cabo do leme de direção em 50%.",
+      "Lixar a pintura do bordo de ataque da asa direita até o metal."
+    ],
+    "correct": 0,
+    "explanation": "Em aeronaves com asas estaiadas (montantes ajustáveis), uma asa pesada pode ser corrigida ajustando a incidência (geralmente na ferragem traseira do montante) para equalizar a sustentação entre as asas direita e esquerda.",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 / FAA-H-8083-31B Cap. 5 — Aircraft Rigging",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-73",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Reparo Estrutural Metálico — Regra de Resistência e Espessura de Chapa",
+    "difficulty": "Avançado",
+    "stem": "De acordo com as práticas padrão da AC 43.13-1B para um reparo rebitado em revestimento de liga de alumínio submetido a esforços estruturais, caso não se disponha da mesma espessura com liga mais resistente, como deve ser dimensionada a chapa de remendo (patch) da mesma liga (ex.: 2024-T3)?",
+    "options": [
+      "Substitui-se obrigatoriamente por chapa de chumbo laminado para absorver vibrações.",
+      "Utiliza-se chapa com metade da espessura original para evitar concentração de tensões nos rebites periféricos.",
+      "Utiliza-se chapa da mesma liga com a espessura imediatamente superior comercialmente disponível, mantendo resistência ao cisalhamento e esmagamento equivalente ou ligeiramente superior à original.",
+      "Aplica-se apenas resina epóxi sem fixadores mecânicos em qualquer longarina primária."
+    ],
+    "correct": 2,
+    "explanation": "Nos reparos metálicos padrão (AC 43.13-1B Cap. 4), usa-se o mesmo material e têmpera com espessura igual ou imediatamente superior (um calibre acima) para restaurar a resistência original sem criar rigidez excessiva.",
+    "referencia_normativa": "AC 43.13-1B Cap. 4 (Metal Structure Repair)",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-74",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Controle de Pressurização — Modos Isobárico e Diferencial Máximo",
+    "difficulty": "Avançado",
+    "stem": "Em um sistema automático de controle de pressurização, o que ocorre quando a aeronave continua subindo após atingir o limite de pressão diferencial máxima (maximum differential pressure) da fuselagem?",
+    "options": [
+      "A válvula outflow fecha completamente e a pressão da cabine cai para zero instantaneamente.",
+      "O controlador passa do modo isobárico para o modo de pressão diferencial constante, fazendo com que a altitude da cabine passe a subir acompanhando a subida da aeronave para não exceder o limite estrutural.",
+      "As portas de passageiros destravam automaticamente para aliviar a pressão.",
+      "O ar-condicionado é desligado e o oxigênio químico cai automaticamente."
+    ],
+    "correct": 1,
+    "explanation": "No modo isobárico, a altitude da cabine é mantida constante; ao atingir o ΔP máximo estrutural, o controlador limita a diferença de pressão permitindo que a altitude de cabine suba proporcionalmente à altitude de voo.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 16 — Pressurization Control Systems",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-75",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Geradores Químicos de Oxigênio (Clorato de Sódio)",
+    "difficulty": "Avançado",
+    "stem": "Sobre os geradores químicos de oxigênio (chemical oxygen generators) utilizados em máscaras de passageiros de aeronaves comerciais, qual característica técnica e de segurança o mecânico deve conhecer?",
+    "options": [
+      "Podem ser desligados a qualquer momento fechando o registro manual da máscara.",
+      "Armazenam oxigênio líquido a -183 °C dentro do PSU (Passenger Service Unit).",
+      "São recarregáveis na oficina com nitrogênio seco após cada acionamento.",
+      "Produzem oxigênio por reação química exotérmica irreversível (atingindo temperaturas superiores a 200 °C na carcaça) uma vez ativados pelo pino de percussão, não podendo ser interrompidos até o esgotamento."
+    ],
+    "correct": 3,
+    "explanation": "Os geradores de clorato de sódio liberam oxigênio por decomposição térmica exotérmica contínua (~12 a 22 minutos); a reação é irreversível e gera calor intenso, exigindo manuseio cuidadoso e descarte/desativação conforme normas de artigos perigosos.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 16 / RBAC 25.1443 / RBAC 175",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-76",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Aquecedores de Combustão (Janitrol) e Risco de CO",
+    "difficulty": "Avançado",
+    "stem": "Em aeronaves bimotoras a pistão equipadas com aquecedor de cabine a combustão (combustion heater), por que os testes periódicos de pressão/estanqueidade da câmara de combustão são críticos para a segurança de voo?",
+    "options": [
+      "Porque trincas na câmara permitem a passagem de gases de escapamento ricos em monóxido de carbono (CO) diretamente para o fluxo de ar de aquecimento da cabine.",
+      "Porque o aquecedor fornece pressão hidráulica para o trem de pouso.",
+      "Porque o vazamento de ar quente congela o estabilizador vertical.",
+      "Porque a câmara de combustão pressuriza os tanques de combustível das asas."
+    ],
+    "correct": 0,
+    "explanation": "No aquecedor a combustão, o ar de ventilação da cabine envolve a câmara onde o combustível é queimado; qualquer trinca por fadiga térmica ou corrosão contamina a cabine com monóxido de carbono, gás incolor e letal.",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 16 / ADs aplicáveis a aquecedores de combustão",
+    "origem": "autoral"
+  },
+  {
+    "id": "CEL-77",
+    "subject": "CEL",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Detecção de Fogo por Alça Contínua (Fenwal / Kidde)",
+    "difficulty": "Avançado",
+    "stem": "Nos sistemas de detecção de fogo/superaquecimento por elemento contínuo (continuous loop) baseados em termistor (como Fenwal e Kidde), o que pode gerar um alarme falso de fogo mesmo sem elevação real de temperatura?",
+    "options": [
+      "Pintura externa da nacela do motor com primer epóxi.",
+      "Excesso de fluxo de combustível na linha de retorno.",
+      "Umidade infiltrada em conectores danificados ou esmagamento do tubo sensor externo contra o condutor central, causando queda de resistência elétrica interpretada como superaquecimento pela unidade de controle.",
+      "Baixa pressão de nitrogênio no amortecedor principal."
+    ],
+    "correct": 2,
+    "explanation": "Nos loops termistores (NTC), o aumento de temperatura reduz a resistência elétrica do material semicondutor/sal entre o núcleo e a capa; um curto-circuito por esmagamento ou infiltração de umidade/água também derruba a resistência, disparando alarme falso (exceto em sistemas com lógica discriminadora avançada).",
+    "referencia_normativa": "FAA-H-8083-31B Cap. 17 — Fire Detection Systems",
     "origem": "autoral"
   }
 ]

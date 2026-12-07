@@ -2,7 +2,11 @@
   {
     "id": "PPB-01",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Peso e Balanceamento — Momento e Braço",
     "difficulty": "Essencial",
     "stem": "No cálculo de Peso e Balanceamento de uma aeronave, como se define o \"Momento\" produzido por um item carregado a bordo?",
@@ -20,25 +24,33 @@
   {
     "id": "PPB-02",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
-    "topic": "Cálculo de Posição do CG",
-    "difficulty": "Banca ANAC",
-    "stem": "Uma aeronave apresenta Peso Total de decolagem igual a 2.000 kg e Momento Total igual a 5.000 kg·m em relação ao Datum. Qual é a distância do Centro de Gravidade (CG) em relação ao Datum?",
-    "options": [
-      "1,50 m",
-      "2,50 m",
-      "3,00 m",
-      "0,40 m"
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
     ],
-    "correct": 1,
-    "explanation": "CG = Momento Total / Peso Total = 5.000 / 2.000 = 2,50 metros a partir do Datum.",
-    "referencia_normativa": "FAA Weight & Balance Handbook Ch. 3",
+    "topic": "Cálculo do Centro de Gravidade (CG) e Verificação de Limite de Envelope",
+    "difficulty": "Banca ANAC",
+    "stem": "Concluído o carregamento, uma aeronave bimotora apresenta Peso Total de Decolagem de 2.400 kg e Momento Total de 6.360 kg·m atrás do Datum. Sabendo que o Manual de Voo aprova para esse peso um envelope de CG entre 2,25 m e 2,60 m atrás do Datum, qual é a posição do CG e a decisão operacional?",
+    "options": [
+      "2,65 m atrás do Datum; a aeronave excede em 5 cm o limite traseiro aprovado, impedindo a decolagem até que carga seja remanejada para frente.",
+      "2,55 m atrás do Datum; a aeronave encontra-se dentro do envelope e liberada para decolar.",
+      "2,22 m atrás do Datum; o CG ultrapassou o limite dianteiro, exigindo lastro na cauda.",
+      "2,65 m atrás do Datum; desvios de até 10 cm atrás do limite traseiro são tolerados usando compensador."
+    ],
+    "correct": 0,
+    "explanation": "CG = Momento Total / Peso Total = 6.360 / 2.400 = 2,65 m. Como o limite máximo traseiro é 2,60 m, o avião está fora do envelope (tail-heavy), vedada a decolagem.",
+    "referencia_normativa": "RBAC 91.103 / FAA-H-8083-1B (Aircraft Weight and Balance Handbook)",
     "origem": "autoral"
   },
   {
     "id": "PPB-03",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Cálculo de %CMA (MAC)",
     "difficulty": "Avançado",
     "stem": "Em um jato comercial, o bordo de ataque da Corda Média Aerodinâmica (LEMAC) está a 400 polegadas do Datum, o comprimento da CMA (MAC) é 100 polegadas e o CG calculado encontra-se na estação 425 polegadas. Qual é a posição do CG em %CMA?",
@@ -56,7 +68,11 @@
   {
     "id": "PPB-04",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Definições de Pesos Estruturais (MZFW)",
     "difficulty": "Banca ANAC",
     "stem": "Na operação de aeronaves de transporte aéreo (RBAC 121/135), o Peso Máximo Zero Combustível (MZFW — Maximum Zero Fuel Weight) é limitado estruturalmente com o objetivo de evitar:",
@@ -74,7 +90,11 @@
   {
     "id": "PPB-05",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Pesos Operacionais (PBO / BOW)",
     "difficulty": "Banca ANAC",
     "stem": "O Peso Básico Operacional (PBO / DOW ou BOW) de uma aeronave comercial é composto pelo Peso Básico Vazio (PBV) somado a:",
@@ -92,7 +112,11 @@
   {
     "id": "PPB-06",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Cálculo de Carga Paga Máxima (Payload)",
     "difficulty": "Banca ANAC",
     "stem": "Considere uma aeronave com: PBO = 40.000 kg, MZFW = 58.000 kg, MTOW = 72.000 kg, MLW = 63.000 kg, Combustível de decolagem = 12.000 kg e Combustível de etapa (trip fuel) = 8.000 kg. Qual é o peso máximo de decolagem permitido (limitação mais restritiva) e a carga paga máxima?",
@@ -110,7 +134,11 @@
   {
     "id": "PPB-07",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Distâncias Declaradas de Pista (TORA / TODA / ASDA / LDA)",
     "difficulty": "Banca ANAC",
     "stem": "No planejamento de decolagem de aeronaves categoria transporte, a distância declarada \"ASDA\" (Accelerate-Stop Distance Available) corresponde à:",
@@ -128,7 +156,11 @@
   {
     "id": "PPB-08",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Velocidades V1, VR e V2",
     "difficulty": "Essencial",
     "stem": "Na decolagem de aviões multimotores categoria transporte, a velocidade V1 (Velocidade de Decisão) representa a velocidade máxima na qual o piloto deve iniciar a primeira ação para rejeitar a decolagem e parar dentro da ASDA, bem como a velocidade mínima na qual:",
@@ -146,7 +178,11 @@
   {
     "id": "PPB-09",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Velocidade V2 (Segurança de Decolagem)",
     "difficulty": "Banca ANAC",
     "stem": "A velocidade V2 (Takeoff Safety Speed) atingida a 35 pés de altura sobre a pista com o motor crítico inoperante deve respeitar quais limites mínimos de segurança?",
@@ -164,7 +200,11 @@
   {
     "id": "PPB-10",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Comprimento de Pista Balanceado",
     "difficulty": "Avançado",
     "stem": "O conceito de \"Comprimento de Pista Balanceado\" (Balanced Field Length) na decolagem ocorre quando a velocidade V1 é escolhida de tal modo que:",
@@ -182,7 +222,11 @@
   {
     "id": "PPB-11",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Segmentos de Subida Monomotor (RBAC 25)",
     "difficulty": "Avançado",
     "stem": "Qual segmento da trajetória de decolagem com motor crítico inoperante (categoria transporte) vai do recolhimento completo do trem de pouso até a altitude mínima de aceleração (mínimo 400 ft AGL) e exige o maior gradiente mínimo bruto de subida (2,4% para bimotores)?",
@@ -200,7 +244,11 @@
   {
     "id": "PPB-12",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Efeito da Temperatura e Altitude na Decolagem",
     "difficulty": "Banca ANAC",
     "stem": "Ao comparar uma decolagem ao nível do mar em dia frio com uma decolagem em aeródromo elevado em dia quente (alta altitude densidade), o piloto observará no segundo cenário:",
@@ -218,7 +266,11 @@
   {
     "id": "PPB-13",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Efeito da Inclinação da Pista (Slope)",
     "difficulty": "Banca ANAC",
     "stem": "Uma pista com aclive (uphill slope — subindo no sentido da decolagem) produz qual efeito sobre a corrida de decolagem e sobre a corrida de pouso?",
@@ -236,7 +288,11 @@
   {
     "id": "PPB-14",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Pista Molhada e Aquaplanagem Dinâmica",
     "difficulty": "Avançado",
     "stem": "A velocidade mínima aproximada (em nós) na qual pode iniciar-se a aquaplanagem dinâmica (hydroplaning) de um pneu sobre pista com lâmina d'água é estimada em função da pressão do pneu (P em PSI) pela fórmula:",
@@ -254,7 +310,11 @@
   {
     "id": "PPB-15",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Decolagem com Empuxo Reduzido (Flex / Assumed Temp)",
     "difficulty": "Avançado",
     "stem": "A técnica de decolagem com empuxo reduzido pelo método da Temperatura Assumida (Flex Temp) utilizada em jatos comerciais tem como principal finalidade:",
@@ -272,7 +332,11 @@
   {
     "id": "PPB-16",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Planejamento de Pouso (Regra dos 60% — RBAC 121)",
     "difficulty": "Banca ANAC",
     "stem": "No despacho operacional de aviões a reação segundo o RBAC 121.195 para pista seca no destino, a distância real demonstrada de pouso (a partir de 50 ft sobre a cabeceira) não deve exceder qual percentual da Distância Disponível de Pouso (LDA)?",
@@ -290,7 +354,11 @@
   {
     "id": "PPB-17",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Combustível em Transporte Aéreo (RBAC 121)",
     "difficulty": "Banca ANAC",
     "stem": "No planejamento de combustível para voo doméstico sob RBAC 121 (121.639), além do combustível de táxi, etapa até o destino e deslocamento até a alternativa mais distante especificada, qual é a reserva final mínima exigida em consumo normal de cruzeiro?",
@@ -308,7 +376,11 @@
   {
     "id": "PPB-18",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "MEL (Minimum Equipment List)",
     "difficulty": "Banca ANAC",
     "stem": "No despacho de uma aeronave comercial com um componente ou instrumento inoperante, qual documento aprovado pela ANAC para aquele operador estabelece se o voo pode ser despachado, sob quais condições operacionais e por qual prazo máximo de reparo?",
@@ -326,7 +398,11 @@
   {
     "id": "PPB-19",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Categorias de Prazo de Reparo da MEL",
     "difficulty": "Banca ANAC",
     "stem": "Nos prazos padrão de diferimento de manutenção de uma MEL (excluindo o dia da descoberta), as categorias B, C e D correspondem respectivamente a:",
@@ -344,7 +420,11 @@
   {
     "id": "PPB-20",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "CDL (Configuration Deviation List)",
     "difficulty": "Banca ANAC",
     "stem": "Diferentemente da MEL (sistemas e equipamentos), a CDL (Configuration Deviation List), anexa ao Manual de Voo (AFM), trata do despacho da aeronave quando há ausência ou dano permitido em:",
@@ -362,7 +442,11 @@
   {
     "id": "PPB-21",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Operações ETOPS / EDTO",
     "difficulty": "Avançado",
     "stem": "O regime operacional ETOPS / EDTO (Extended Diversion Time Operations) aplica-se a voos de aeronaves multimotoras (especialmente bimotores) quando a rota planejada afasta-se de um aeródromo adequado em rota por tempo superior ao limite padrão (ex.: 60 minutos em velocidade de cruzeiro monomotor em ar calmo), exigindo:",
@@ -380,7 +464,11 @@
   {
     "id": "PPB-22",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Corresponsabilidade no Despacho (RBAC 121)",
     "difficulty": "Banca ANAC",
     "stem": "Nas operações domésticas e internacionais de empresas aéreas regidas pelo RBAC 121, quem compartilha formalmente com o Piloto em Comando (PIC) a responsabilidade pelo planejamento, liberação e acompanhamento do voo (controle operacional)?",
@@ -398,7 +486,11 @@
   {
     "id": "PPB-23",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Deslocamento de Carga e Recálculo do CG",
     "difficulty": "Banca ANAC",
     "stem": "Em uma aeronave com peso total de 10.000 kg, uma carga de 500 kg é deslocada 4 metros para trás (da estação 10 m para a estação 14 m). Quanto o Centro de Gravidade (CG) da aeronave se deslocará?",
@@ -416,7 +508,11 @@
   {
     "id": "PPB-24",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "CG Dianteiro vs. CG Traseiro no Desempenho",
     "difficulty": "Banca ANAC",
     "stem": "Dentro do envelope aprovado pelo fabricante, comparar uma aeronave carregada próxima ao limite DIANTEIRO do CG em relação ao limite TRASEIRO resulta em:",
@@ -434,7 +530,11 @@
   {
     "id": "PPB-25",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Velocidades de Alcance — MRC vs. LRC",
     "difficulty": "Avançado",
     "stem": "Na operação de jatos comerciais em cruzeiro, a velocidade LRC (Long Range Cruise) comparada à velocidade MRC (Maximum Range Cruise) caracteriza-se por ser:",
@@ -452,7 +552,11 @@
   {
     "id": "PPB-26",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Cost Index (CI) no FMS",
     "difficulty": "Banca ANAC",
     "stem": "No computador de gerenciamento de voo (FMS) de aviões comerciais, o parâmetro \"Cost Index\" (CI) representa a relação entre o custo horário de operação dependente do tempo e o custo do combustível. Selecionar CI = 0 instrui o FMS a voar na velocidade de:",
@@ -470,7 +574,11 @@
   {
     "id": "PPB-27",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Altitude Ótima de Cruzeiro e Step Climb",
     "difficulty": "Banca ANAC",
     "stem": "Durante um voo comercial de longa duração, à medida que a aeronave consome combustível e fica mais leve, por que o planejamento prevê subidas escalonadas (Step Climbs)?",
@@ -488,7 +596,11 @@
   {
     "id": "PPB-28",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Driftdown (Descida Monomotor em Rota)",
     "difficulty": "Avançado",
     "stem": "Em caso de falha de um motor em altitude elevada de cruzeiro acima do teto monomotor da aeronave, o procedimento planejado de descida controlada até o novo nível de equilíbrio garantindo franqueamento de montanhas/obstáculos na rota denomina-se:",
@@ -506,7 +618,11 @@
   {
     "id": "PPB-29",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Efeito do Vento no Alcance Específico",
     "difficulty": "Banca ANAC",
     "stem": "Em um voo de cruzeiro contra um forte vento de proa, para otimizar o alcance sobre o solo (milhas náuticas por kg de combustível), o piloto deve:",
@@ -524,7 +640,11 @@
   {
     "id": "PPB-30",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Aeródromo de Alternativa de Decolagem (RBAC 121)",
     "difficulty": "Banca ANAC",
     "stem": "Segundo o RBAC 121.617, quando as condições meteorológicas no aeródromo de partida estão abaixo dos mínimos de pouso (impedindo retorno imediato em caso de emergência após decolar), o despacho exige especificar um Aeródromo de Alternativa de Decolagem situado, para aviões bimotores, a no máximo:",
@@ -542,25 +662,33 @@
   {
     "id": "PPB-31",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
-    "topic": "Cálculo de Densidade do Combustível (Jet A-1)",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Massa vs Volume de Combustível e Efeito da Densidade Térmica",
     "difficulty": "Banca ANAC",
-    "stem": "Considerando uma densidade típica de 0,80 kg/litro para o querosene de aviação Jet A-1, um abastecimento de 10.000 litros adiciona aproximadamente qual massa aos tanques da aeronave?",
+    "stem": "Os tanques de um jato regional têm capacidade volumétrica total de 11.500 litros. Em uma escala sob forte calor, a densidade medida do Jet A-1 caiu de 0,81 kg/L para 0,77 kg/L. Ao abastecer os tanques até sua capacidade máxima de 11.500 litros, qual será a massa total de combustível a bordo e o impacto operacional frente ao dia padrão?",
     "options": [
-      "7.200 kg",
-      "8.000 kg",
-      "10.000 kg",
-      "12.500 kg"
+      "9.315 kg; o calor expande o querosene aumentando a energia total armazenada nos tanques.",
+      "8.855 kg; devido à menor densidade térmica, cabem 460 kg a menos de combustível no limite volumétrico dos tanques, reduzindo a autonomia máxima volumétrica.",
+      "8.855 kg; como o volume é idêntico (11.500 L), o alcance em milhas náuticas não sofre nenhuma redução.",
+      "14.935 kg; divide-se o volume em litros pela densidade específica para obter a massa."
     ],
     "correct": 1,
-    "explanation": "Massa = Volume × Densidade = 10.000 L × 0,80 kg/L = 8.000 kg. (Para AVGAS a densidade típica é ~0,72 kg/L).",
-    "referencia_normativa": "Aero Saber ANAC — Abastecimento e Peso de Combustível",
+    "explanation": "A 0,77 kg/L: 11.500 × 0,77 = 8.855 kg (contra 11.500 × 0,81 = 9.315 kg, ou seja, 460 kg a menos de massa energética para queima nos motores, já que o consumo específico das turbinas é em massa/hora).",
+    "referencia_normativa": "Manual de Despacho Operacional de Voo (DOV) / PPB ANAC",
     "origem": "autoral"
   },
   {
     "id": "PPB-32",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Peso Máximo de Táxi (MTW / MRW)",
     "difficulty": "Essencial",
     "stem": "O Peso Máximo de Rampa ou Táxi (MTW / MRW — Maximum Ramp Weight) é tipicamente ligeiramente superior ao Peso Máximo de Decolagem (MTOW) porque:",
@@ -578,7 +706,11 @@
   {
     "id": "PPB-33",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Velocidade de Referência de Pouso (VREF)",
     "difficulty": "Banca ANAC",
     "stem": "Na aproximação final de aeronaves categoria transporte, a velocidade de referência sobre a cabeceira a 50 pés (VREF) corresponde a pelo menos:",
@@ -596,7 +728,11 @@
   {
     "id": "PPB-34",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Limitadores de Peso de Decolagem",
     "difficulty": "Banca ANAC",
     "stem": "Entre os fatores que podem limitar o Peso Máximo Permitido de Decolagem (PMD operacional) em um dado aeroporto, aquele imposto pela temperatura elevada dos freios/pneus em caso de rejeição de decolagem ou velocidade máxima dos pneus denomina-se:",
@@ -614,7 +750,11 @@
   {
     "id": "PPB-35",
     "subject": "PPB",
-    "carreiras": ["PC", "PLA", "DOV"],
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
     "topic": "Cálculo de Componente de Vento de Través",
     "difficulty": "Banca ANAC",
     "stem": "Uma aeronave prepara-se para decolar da pista 09 (rumo 090°) enquanto a Torre informa vento magnético 120° com 20 kt (ângulo de 30° em relação ao eixo da pista). Quais são aproximadamente as componentes de vento de proa e de través?",
@@ -627,6 +767,930 @@
     "correct": 1,
     "explanation": "Para ângulo de 30°: Vento de través = 20 × sen(30°) = 20 × 0,5 = 10 kt; Vento de proa = 20 × cos(30°) ≈ 20 × 0,866 ≈ 17,3 kt.",
     "referencia_normativa": "FAA PHAK Ch. 11 — Wind Components",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-36",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Datum (Plano de Referência) e Braço",
+    "difficulty": "Essencial",
+    "stem": "No cálculo de Peso e Balanceamento, o que representa o \"Datum\" (Plano de Referência)?",
+    "options": [
+      "Um plano vertical imaginário perpendicular ao eixo longitudinal da aeronave, a partir do qual todas as distâncias horizontais (braços) são medidas.",
+      "O ponto exato onde se localiza o trem de pouso principal durante o táxi.",
+      "A linha média da envergadura das asas utilizada para calcular a carga alar.",
+      "O limite máximo traseiro permitido para o Centro de Gravidade em cruzeiro."
+    ],
+    "correct": 0,
+    "explanation": "O Datum é um plano vertical de referência definido pelo fabricante (geralmente no nariz ou à frente dele). Braços à frente do Datum são negativos e braços atrás são positivos.",
+    "referencia_normativa": "FAA Weight & Balance Handbook (FAA-H-8083-1B) Ch. 2",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-37",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Pesos Padronizados vs Pesos Reais e Manifesto de Carga (Loadsheet)",
+    "difficulty": "Essencial",
+    "stem": "No despacho operacional de transporte aéreo comercial (RBAC 121), qual é a finalidade principal da emissão e assinatura do Manifesto de Peso e Balanceamento ('Loadsheet') antes de cada decolagem?",
+    "options": [
+      "Comprovar documentalmente que a distribuição real ou aprovada de passageiros, bagagens, carga e combustível mantém os pesos (ZFW, TOW, LW) e o Centro de Gravidade dentro do envelope certificado para todo o voo.",
+      "Substituir o plano de voo ATS junto à Torre de Controle para autorizar subida ao FL410.",
+      "Registrar apenas a quantidade de refeições quentes embarcadas para fins alfandegários.",
+      "Dispensar o cálculo das velocidades V1, VR e V2 em pistas secas."
+    ],
+    "correct": 0,
+    "explanation": "Pelo RBAC 121.693, o manifesto de carga (loadsheet) documenta os pesos operacionais, a distribuição de carga e a posição do CG dentro dos limites aprovados antes da partida.",
+    "referencia_normativa": "RBAC 121.693 — Manifesto de Carga",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-38",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Corda Média Aerodinâmica (CMA / MAC)",
+    "difficulty": "Essencial",
+    "stem": "Por que, em aeronaves de grande porte com asas enflechadas, a posição do Centro de Gravidade (CG) é usualmente expressa em percentual da Corda Média Aerodinâmica (%CMA)?",
+    "options": [
+      "Porque o Datum não existe em aeronaves a reação.",
+      "Porque relaciona diretamente a posição do CG ao centro de pressão aerodinâmico da asa, facilitando a verificação da estabilidade longitudinal.",
+      "Porque elimina a necessidade de calcular o momento individual de cada porão de carga.",
+      "Porque converte automaticamente quilogramas em libras no computador de voo."
+    ],
+    "correct": 1,
+    "explanation": "Expressar o CG em %CMA (MAC) situa o centro de massa diretamente sobre a corda aerodinâmica equivalente da asa, permitindo avaliar imediatamente a margem estática e o comportamento de estabilidade.",
+    "referencia_normativa": "FAA-H-8083-1B Ch. 3 / Manual de Peso e Balanceamento",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-39",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Peso Máximo de Decolagem (MTOW)",
+    "difficulty": "Essencial",
+    "stem": "O que define o Peso Máximo Estrutural de Decolagem (MTOW / PMD) certificado pelo fabricante?",
+    "options": [
+      "O peso máximo com o qual a aeronave pode estacionar no pátio após o corte dos motores.",
+      "O peso máximo considerando apenas a soma de passageiros e combustível sem a estrutura da aeronave.",
+      "O peso mínimo exigido para que a aeronave atinja a velocidade de rotação antes do fim da pista.",
+      "O maior peso total permitido no início da corrida de decolagem, limitado pela resistência estrutural e pelos requisitos de certificação."
+    ],
+    "correct": 3,
+    "explanation": "O MTOW estrutural é o limite máximo de peso aprovado para o início da corrida de decolagem, estabelecido nos ensaios de certificação para garantir integridade estrutural e desempenho mínimo.",
+    "referencia_normativa": "RBAC 25.25 / FAA-H-8083-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-40",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Peso Máximo de Pouso (MLW)",
+    "difficulty": "Essencial",
+    "stem": "Por que o Peso Máximo Estrutural de Pouso (MLW) de uma aeronave comercial é normalmente inferior ao seu Peso Máximo de Decolagem (MTOW)?",
+    "options": [
+      "Porque durante o pouso a estrutura e o trem de pouso precisam absorver a energia cinética do impacto vertical com segurança.",
+      "Porque os tanques de combustível devem estar completamente vazios antes do toque na pista.",
+      "Porque a velocidade de aproximação é sempre superior à velocidade de cruzeiro.",
+      "Porque a sustentação das asas diminui em altitudes menores."
+    ],
+    "correct": 0,
+    "explanation": "No toque na pista, o trem de pouso e a fuselagem sofrem cargas de impacto vertical (razão de descida certificada de até 10 ft/s no limite). Assim, o MLW estrutural é menor que o MTOW (que pressupõe queima de combustível em rota).",
+    "referencia_normativa": "RBAC 25.473 / FAA-H-8083-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-41",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Distâncias Declaradas — TORA e LDA",
+    "difficulty": "Essencial",
+    "stem": "Qual é a diferença fundamental entre as distâncias declaradas TORA e LDA em uma pista de pouso e decolagem que possui cabeceira deslocada (displaced threshold)?",
+    "options": [
+      "A LDA inclui a Clearway e o Stopway, enquanto a TORA considera apenas a faixa de grama.",
+      "A TORA é sempre menor que a LDA em qualquer pista com cabeceira deslocada.",
+      "A cabeceira deslocada pode ser utilizada para a corrida de decolagem (contando na TORA), mas não para o toque no pouso (reduzindo a LDA).",
+      "Ambas têm exatamente o mesmo comprimento, pois a cabeceira deslocada proíbe qualquer rolagem sobre ela."
+    ],
+    "correct": 2,
+    "explanation": "Quando há cabeceira deslocada (por exemplo, por obstáculos na aproximação), a área anterior à cabeceira pode ser usada para o início da corrida de decolagem (TORA), mas não para o pouso (LDA reduzida).",
+    "referencia_normativa": "RBAC 154 / ICA 100-12 / Doc 8168 ICAO",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-42",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Stopway vs. Clearway",
+    "difficulty": "Essencial",
+    "stem": "Qual característica diferencia uma Zona de Parada (Stopway) de uma Zona Livre de Obstáculos (Clearway) após o final da pista?",
+    "options": [
+      "A Clearway deve suportar o peso total da aeronave em frenagem máxima, enquanto o Stopway é apenas espaço aéreo.",
+      "O Stopway deve ser capaz de suportar a aeronave durante uma decolagem abortada sem causar danos estruturais, enquanto a Clearway é uma área livre de obstáculos para a subida inicial.",
+      "O Stopway é utilizado apenas para pousos curtos, e a Clearway é destinada exclusivamente ao táxi de aeronaves.",
+      "Ambos devem ser pavimentados em concreto armado com largura mínima de 60 metros."
+    ],
+    "correct": 1,
+    "explanation": "O Stopway (SWY) compõe a ASDA e precisa suportar o peso da aeronave em RTO. A Clearway (CWY) compõe a TODA, podendo ser sobre terreno não pavimentado ou água, desde que livre de obstáculos para o segmento inicial de subida.",
+    "referencia_normativa": "RBAC 154 / RBAC 1.1 / Anexo 14 ICAO",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-43",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Velocidade de Rotação (VR)",
+    "difficulty": "Essencial",
+    "stem": "Na sequência de velocidades de decolagem de aeronaves multimotoras categoria transporte, o que define a velocidade VR?",
+    "options": [
+      "A velocidade máxima em que os pneus suportam rotação contínua no solo.",
+      "A velocidade atingida exatamente a 1.500 pés acima da elevação do aeródromo.",
+      "A velocidade mínima em que o trem de pouso pode ser recolhido após o toque.",
+      "A velocidade na qual o piloto inicia o comando de cabrar (rotação) para que a aeronave decole e atinja a V2 a 35 pés de altura."
+    ],
+    "correct": 3,
+    "explanation": "VR (Rotation Speed) é a velocidade em que se inicia a rotação da aeronave. Por certificação (RBAC 25.107), VR não pode ser menor que V1 nem menor que 1,05 VMCA.",
+    "referencia_normativa": "RBAC 25.107(e)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-44",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Velocidade Mínima de Controle no Solo (VMCG)",
+    "difficulty": "Essencial",
+    "stem": "O que representa a velocidade VMCG (Minimum Control Speed on the Ground) durante a corrida de decolagem?",
+    "options": [
+      "A velocidade mínima no solo na qual é possível manter o controle direcional da aeronave após falha súbita do motor crítico usando apenas os comandos aerodinâmicos primários.",
+      "A velocidade máxima de táxi permitida em curvas de 90 graus no pátio de estacionamento.",
+      "A velocidade mínima para acionamento dos reversores de empuxo após o toque no pouso.",
+      "A velocidade de segurança para cruzamento da cabeceira oposta com todos os motores operando."
+    ],
+    "correct": 0,
+    "explanation": "A VMCG garante que, se o motor crítico falhar a partir dessa velocidade e o piloto optar por continuar a decolagem, o leme de direção (sem uso do steering do nariz) manterá a aeronave dentro do desvio lateral certificado (30 ft). Por isso, V1 ≥ VMCG.",
+    "referencia_normativa": "RBAC 25.149(e)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-45",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Altitude Densidade e Subida",
+    "difficulty": "Essencial",
+    "stem": "Ao operar em um aeródromo situado a 5.000 pés de altitude sob temperatura ambiente de +35 °C (elevada altitude densidade), qual efeito ocorre no desempenho da aeronave?",
+    "options": [
+      "Aumento expressivo do empuxo dos motores e redução da corrida de decolagem.",
+      "Redução da velocidade verdadeira (TAS) para uma mesma velocidade indicada (IAS).",
+      "Diminuição da densidade do ar, reduzindo o empuxo gerado e exigindo maior distância de pista e menor razão de subida.",
+      "Aumento da sustentação aerodinâmica em baixas velocidades, dispensando o uso de flaps."
+    ],
+    "correct": 2,
+    "explanation": "Alta altitude combinada com alta temperatura reduz a densidade do ar. Isso diminui a massa de ar admitida nos motores (menor empuxo/potência) e exige maior TAS para gerar a mesma sustentação, alongando a corrida de decolagem e reduzindo o gradiente de subida.",
+    "referencia_normativa": "FAA-H-8083-25B (PHAK) Ch. 11",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-46",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Efeito do Vento de Cauda na Decolagem",
+    "difficulty": "Essencial",
+    "stem": "Qual é o impacto operacional de decolar com componente de vento de cauda em relação a uma condição de vento calmo?",
+    "options": [
+      "Diminui a corrida de decolagem e aumenta o ângulo de subida sobre obstáculos.",
+      "Aumenta a velocidade no solo (GS) necessária para atingir a velocidade indicada de decolagem, alongando a corrida na pista e reduzindo o ângulo de subida.",
+      "Melhora a eficiência de frenagem caso seja necessária uma decolagem abortada.",
+      "Reduz o consumo de combustível na subida inicial sem alterar a distância de pista."
+    ],
+    "correct": 1,
+    "explanation": "Com vento de cauda, a aeronave precisa acelerar até uma Groundspeed maior (IAS + componente de cauda) para obter a mesma sustentação, o que aumenta a corrida no solo, exige mais energia dos freios em RTO e achata o ângulo de subida em relação ao solo.",
+    "referencia_normativa": "FAA-H-8083-25B Ch. 11 / RBAC 25",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-47",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Combustível Utilizável vs. Não Utilizável",
+    "difficulty": "Essencial",
+    "stem": "Como é classificado o \"Combustível Não Utilizável\" (Unusable Fuel) no planejamento de Peso e Balanceamento de uma aeronave?",
+    "options": [
+      "Deve ser somado ao Payload para verificar se excede o MZFW.",
+      "É contabilizado exclusivamente como reserva final de 30 minutos no plano de voo.",
+      "Pode ser utilizado normalmente em cruzeiro caso os tanques principais atinjam o nível zero.",
+      "Faz parte integrante do Peso Básico Vazio (PBV / BEW) da aeronave, pois não pode ser consumido com segurança em voo."
+    ],
+    "correct": 3,
+    "explanation": "O combustível não utilizável (que permanece nas linhas, bombas e fundo dos tanques sem alimentação confiável em atitudes normais) já está incluído no Peso Básico Vazio (BEW) certificado.",
+    "referencia_normativa": "RBAC 25.959 / FAA-H-8083-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-48",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Relação entre ZFW e TOW",
+    "difficulty": "Essencial",
+    "stem": "Em um despacho operacional, sabendo-se o Peso Atual Zero Combustível (ZFW) e a quantidade de combustível embarcado para a decolagem (Takeoff Fuel), como se obtém o Peso de Decolagem (TOW)?",
+    "options": [
+      "Somando o ZFW ao Takeoff Fuel.",
+      "Subtraindo o Takeoff Fuel do MTOW estrutural.",
+      "Multiplicando o ZFW pela densidade do combustível Jet A-1.",
+      "Dividindo o PBO pelo ZFW e somando o combustível de táxi."
+    ],
+    "correct": 0,
+    "explanation": "Por definição, ZFW = PBO + Payload (carga paga). Ao somar o combustível efetivamente presente nos tanques no início da corrida de decolagem (Takeoff Fuel), obtém-se o TOW (Takeoff Weight).",
+    "referencia_normativa": "FAA-H-8083-1B / Manual de Despacho Operacional",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-49",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Limitação Estrutural — Peso Máximo nas Asas e Alívio de Flexão (Wing Bending Relief)",
+    "difficulty": "Essencial",
+    "stem": "Por que os manuais de operação da maioria dos jatos comerciais determinam que, durante o abastecimento, os tanques principais das asas sejam preenchidos antes do tanque central da fuselagem, e que em voo o tanque central seja consumido primeiro?",
+    "options": [
+      "Porque o querosene armazenado nas asas tem maior poder calorífico que o do tanque central.",
+      "Porque o peso do combustível alojado nas asas atua para baixo contrabalançando a força aerodinâmica de sustentação para cima, reduzindo o momento fletor na raiz das asas ('wing bending relief').",
+      "Para manter a aeronave pesada de cauda e aumentar o arrasto induzido no cruzeiro.",
+      "Porque as bombas de combustível das asas só funcionam abaixo de 5.000 pés de altitude."
+    ],
+    "correct": 1,
+    "explanation": "Manter combustível nas asas enquanto o tanque central é esvaziado primeiro alivia o esforço estrutural de flexão para cima produzido pela sustentação na junção asa-fuselagem (wing root bending moment).",
+    "referencia_normativa": "RBAC 25 / Manual de Peso, Balanceamento e Performance ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-50",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Adição de Carga, Novo CG e Margem em Relação ao Envelope",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave com peso atual de 4.200 kg e CG a 2,10 m atrás do Datum recebe 600 kg de carga em um compartimento localizado na estação 3,70 m atrás do Datum. Se o envelope aprovado para 4.800 kg vai de 2,05 m a 2,38 m, qual passa a ser o CG e a situação do voo?",
+    "options": [
+      "2,30 m atrás do Datum; o CG recuou 0,20 m, mas permanece regular com 8 cm de margem até o limite traseiro.",
+      "2,42 m atrás do Datum; a adição violou o limite traseiro em 4 cm, exigindo corte da carga.",
+      "2,23 m atrás do Datum; o momento adicional divide-se apenas pelo peso vazio básico.",
+      "2,90 m atrás do Datum; calcula-se a média aritmética simples entre 2,10 m e 3,70 m."
+    ],
+    "correct": 0,
+    "explanation": "Momento inicial = 4.200 × 2,10 = 8.820 kg·m; Momento adicionado = 600 × 3,70 = 2.220 kg·m. Novo peso = 4.800 kg e Momento total = 11.040 kg·m => Novo CG = 11.040 / 4.800 = 2,30 m (dentro do intervalo 2,05–2,38 m).",
+    "referencia_normativa": "FAA-H-8083-1B / Peso e Balanceamento PC/PLA/DOV ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-51",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Remoção de Carga para Correção de CG Traseiro",
+    "difficulty": "Banca ANAC",
+    "stem": "Antes do fechamento de portas, uma aeronave com 5.200 kg apresenta CG em 2,95 m atrás do Datum, excedendo o limite traseiro máximo de 2,85 m. O despachante determina desembarcar 400 kg do porão traseiro (estação 4,45 m). Qual será o novo CG e o efeito sobre a liberação do voo?",
+    "options": [
+      "2,88 m; ainda permanece 3 cm fora do envelope, exigindo remover mais carga.",
+      "2,825 m; a retirada de massa na cauda avançou o CG para dentro do limite máximo de 2,85 m, viabilizando o despacho.",
+      "3,07 m; remover peso traseiro desloca o CG ainda mais para trás.",
+      "2,73 m; o CG recua linearmente 22 cm a cada 400 kg desembarcados."
+    ],
+    "correct": 1,
+    "explanation": "Momento inicial = 5.200 × 2,95 = 15.340 kg·m. Momento removido = 400 × 4,45 = 1.780 kg·m. Novo peso = 4.800 kg e novo momento = 13.560 kg·m => CG = 13.560 / 4.800 = 2,825 m (<= 2,85 m, dentro do envelope).",
+    "referencia_normativa": "FAA-H-8083-1B / PPB ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-52",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Conversão de %CMA para Estação e Impacto na Trimagem",
+    "difficulty": "Banca ANAC",
+    "stem": "Em determinado jato comercial, o bordo de ataque da Corda Média Aerodinâmica (LEMAC) fica na estação 512 polegadas e a CMA (MAC) mede 125 polegadas. Se o loadsheet aponta CG de decolagem em 28% CMA (envelope aprovado de 14% a 32% CMA), qual é o braço do CG em relação ao Datum e sua característica operacional?",
+    "options": [
+      "540 polegadas; posição no limite dianteiro, exigindo máximo nariz para cima no estabilizador.",
+      "556 polegadas; posição fora do limite traseiro de 32% CMA.",
+      "547 polegadas; posição válida na metade centro-traseira do envelope, gerando menor arrasto de compensação (trim drag) em cruzeiro do que um CG próximo a 14% CMA.",
+      "477 polegadas; subtrai-se o percentual da CMA da estação do LEMAC."
+    ],
+    "correct": 2,
+    "explanation": "Estação CG = LEMAC + (%CMA / 100) × MAC = 512 + (0,28 × 125) = 512 + 35 = 547 pol. Em 28% CMA (dentro de 14%–32%), um CG mais recuado reduz a força descendente necessária na cauda e diminui o arrasto de trimagem.",
+    "referencia_normativa": "FAA-H-8083-1B / Manual de Performance e Balanceamento ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-53",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Determinação do Peso Máximo de Decolagem Limitado Estruturalmente",
+    "difficulty": "Banca ANAC",
+    "stem": "Uma aeronave comercial possui limites estruturais MZFW = 60.500 kg, MTOW = 75.500 kg e MLW = 64.200 kg. Para uma etapa específica, o combustível de decolagem (Takeoff Fuel) será de 12.800 kg e o combustível consumido até o pouso (Trip Fuel) será de 8.600 kg. Qual é o Peso Máximo de Decolagem permitido neste despacho e qual limite é o fator restritivo?",
+    "options": [
+      "75.500 kg, limitado exclusivamente pelo MTOW certificado.",
+      "73.300 kg, limitado pela soma do MZFW com o combustível de decolagem.",
+      "72.800 kg, restringido pelo Peso Máximo Estrutural de Pouso (MLW + Trip Fuel), que neste voo é menor que o MTOW (75.500 kg) e que o teto por MZFW (73.300 kg).",
+      "69.100 kg, obtido somando o MZFW apenas ao Trip Fuel."
+    ],
+    "correct": 2,
+    "explanation": "Comparam-se os três tetos para o TOW: (1) MTOW = 75.500 kg; (2) MZFW + TOF = 60.500 + 12.800 = 73.300 kg; (3) MLW + Trip = 64.200 + 8.600 = 72.800 kg. Prevalece o menor (72.800 kg, landing-limited).",
+    "referencia_normativa": "RBAC 121 / Planejamento de Despacho Operacional ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-54",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Planejamento de Pouso em Pista Molhada (RBAC 121.195)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo o RBAC 121.195(d), quando as previsões meteorológicas indicam que a pista de destino poderá estar molhada ou escorregadia na hora estimada de chegada, qual deve ser o comprimento efetivo mínimo da pista disponível (LDA) para aviões a reação?",
+    "options": [
+      "Exatamente igual ao comprimento exigido para pista seca (regra dos 60%).",
+      "Pelo menos 115% (acréscimo de 15%) do comprimento de pista exigido para o pouso em pista seca.",
+      "Pelo menos 150% do comprimento de pista exigido para o pouso em pista seca.",
+      "Apenas 85% do comprimento exigido para pista seca, devido ao uso obrigatório de reversores."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 121.195(d) exige que, em pista molhada ou escorregadia, a pista efetiva disponível seja de pelo menos 115% da distância requerida para pista seca (isto é, 1,15 × Distância_Real / 0,60).",
+    "referencia_normativa": "RBAC 121.195(d)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-55",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Combustível Internacional — Aviões a Reação (RBAC 121.645)",
+    "difficulty": "Banca ANAC",
+    "stem": "No planejamento de combustível para voo internacional com avião a reação sob o RBAC 121.645, além do combustível para voar até o destino, voar do destino à alternativa mais distante e manter 30 minutos de espera a 1.500 pés sobre a alternativa, deve-se incluir uma reserva de contingência equivalente a:",
+    "options": [
+      "45 minutos de voo em regime de cruzeiro econômico.",
+      "5% do peso básico operacional convertido em querosene.",
+      "15 minutos de espera sobre o aeródromo de partida.",
+      "10% do tempo total de voo previsto entre o aeródromo de partida e o aeródromo de destino."
+    ],
+    "correct": 3,
+    "explanation": "Na regra padrão do RBAC 121.645 (operações internacionais / de bandeira para aviões a reação), o combustível mínimo inclui: Trip Fuel + 10% do tempo de voo enroute + combustível até a alternativa + 30 min a 1.500 ft sobre a alternativa (além de eventual adicional para desvios previstos).",
+    "referencia_normativa": "RBAC 121.645(b)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-56",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Efeito da Pista Molhada na Velocidade V1",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao calcular o desempenho de decolagem em uma pista molhada ou contaminada em comparação com a mesma pista seca, qual ajuste típico ocorre na velocidade de decisão V1 (mantido o mesmo peso, quando possível)?",
+    "options": [
+      "A V1 é reduzida para compensar a menor eficiência de frenagem caso a decolagem seja abortada.",
+      "A V1 é aumentada para que a aeronave decole antes de entrar em aquaplanagem.",
+      "A V1 permanece rigorosamente idêntica, pois o atrito dos pneus não interfere na ASDA.",
+      "A V1 passa a ser maior que VR para garantir controle direcional."
+    ],
+    "correct": 0,
+    "explanation": "Em pista molhada ou contaminada, o coeficiente de atrito é menor e a distância de parada aumenta. Reduzir a V1 antecipa o ponto de decisão de aborto, preservando a capacidade de parar dentro da ASDA.",
+    "referencia_normativa": "RBAC 25.107 / Airbus Getting to Grips with Aircraft Performance",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-57",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Gradiente Mínimo no 2º Segmento (RBAC 25)",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é o gradiente bruto mínimo de subida exigido pelo RBAC 25.121(b) no 2º segmento de decolagem (trem recolhido, flap de decolagem, motor crítico inoperante) para aviões bimotores, trimotores e quadrimotores categoria transporte, respectivamente?",
+    "options": [
+      "1,2% / 1,5% / 1,7%",
+      "2,0% / 2,5% / 3,0%",
+      "2,4% / 2,7% / 3,0%",
+      "3,0% / 3,3% / 3,6%"
+    ],
+    "correct": 2,
+    "explanation": "O RBAC 25.121(b) estabelece gradientes brutos mínimos no 2º segmento de 2,4% para bimotores, 2,7% para trimotores e 3,0% para quadrimotores.",
+    "referencia_normativa": "RBAC 25.121(b)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-58",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Seleção de Flap na Decolagem",
+    "difficulty": "Banca ANAC",
+    "stem": "Em relação ao desempenho de decolagem, qual é a troca operacional (trade-off) ao selecionar uma configuração de flap maior (ex: Flap 15/20 em vez de Flap 5) em um jato comercial?",
+    "options": [
+      "Aumenta a distância de pista necessária e aumenta o gradiente de subida no 2º segmento.",
+      "Reduz a distância de corrida de decolagem necessária (menor VR/V2), porém reduz o gradiente de subida monomotor no 2º segmento devido ao maior arrasto.",
+      "Reduz o consumo de combustível em cruzeiro e eleva a VMO.",
+      "Elimina a necessidade de considerar obstáculos no segmento final de subida."
+    ],
+    "correct": 1,
+    "explanation": "Flap maior gera mais sustentação em baixa velocidade, encurtando a pista necessária (útil em pistas curtas), mas produz mais arrasto, diminuindo o gradiente de subida (piorando o limite de peso por climb/obstáculos).",
+    "referencia_normativa": "Boeing/Airbus Flight Crew Training Manual — Takeoff Performance",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-59",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Operações em Pista Contaminada — Conceito de Pista Contaminada vs Molhada",
+    "difficulty": "Banca ANAC",
+    "stem": "Na análise de desempenho operacional (TALPA / RBAC 121), uma pista de pouso deixa de ser classificada apenas como 'molhada' (wet) e passa a ser considerada operacionalmente 'contaminada' quando:",
+    "options": [
+      "A umidade relativa do ar no METAR ultrapassa 85% durante a madrugada.",
+      "Cai qualquer garoa fina que apenas escureça o asfalto sem formar película mensurável.",
+      "Mais de 25% da área da superfície requerida (dentro do comprimento e largura utilizados) está coberta por água parada com profundidade superior a 3 mm, ou por lama/neve compactada, neve derretida (slush) ou gelo.",
+      "Apenas as faixas pintadas da cabeceira apresentam umidade de orvalho matinal."
+    ],
+    "correct": 2,
+    "explanation": "Pelas definições OACI / ANAC (RBAC 121 / IS 91/121 TALPA-GRF), pista contaminada ocorre quando >25% da área utilizada tem água parada >3 mm (1/8 pol) ou equivalente em slush, neve ou gelo.",
+    "referencia_normativa": "Doc 10064 OACI (Aeroplane Performance Manual) / RBAC 121",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-60",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Interação entre MRW, MTOW, Taxi Fuel e Corte de Carga Paga",
+    "difficulty": "Banca ANAC",
+    "stem": "Um avião tem Peso Máximo de Rampa (MRW) = 71.400 kg, MTOW = 71.000 kg, está carregado com ZFW atual = 57.100 kg e consumirá 300 kg de Taxi Fuel até a cabeceira. Caso a meteorologia exija embarcar 14.500 kg de combustível na rampa, qual seria o combustível máximo sem alterar a carga e quanto de carga paga (payload) precisa ser reduzido para viabilizar os 14.500 kg?",
+    "options": [
+      "Cabem até 14.500 kg sem corte, pois 57.100 + 14.500 respeita o MRW após o táxi.",
+      "Máximo de 14.300 kg sem corte; basta reduzir 200 kg de payload para respeitar o MRW.",
+      "Máximo de 13.900 kg sem corte; é obrigatório reduzir 600 kg de payload.",
+      "Máximo de 14.200 kg na rampa sem corte (limitado pelo MTOW na decolagem); para abastecer 14.500 kg sem exceder o MTOW na cabeceira, deve-se reduzir pelo menos 300 kg de payload."
+    ],
+    "correct": 3,
+    "explanation": "Teto de peso na rampa = min(MRW, MTOW + Taxi) = min(71.400, 71.000 + 300) = 71.300 kg. Com ZFW = 57.100 kg, cabem 71.300 - 57.100 = 14.200 kg de combustível. Para levar 14.500 kg, é preciso reduzir ZFW/payload em 300 kg (56.800 + 14.500 = 71.300 rampa => 71.000 decolagem).",
+    "referencia_normativa": "Manual de Despacho Operacional de Voo (DOV) ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-61",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Velocidade Mínima de Controle no Ar (VMCA)",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com os critérios de certificação do RBAC 25.149, a velocidade VMCA (Minimum Control Speed in the Air) é determinada mantendo-se o motor crítico inoperante, empuxo máximo de decolagem nos motores operantes, trem recolhido e um ângulo máximo de inclinação lateral (bank) para o lado do motor bom de até:",
+    "options": [
+      "15 graus.",
+      "10 graus.",
+      "5 graus.",
+      "20 graus."
+    ],
+    "correct": 2,
+    "explanation": "Pelo RBAC 25.149, a VMCA é certificada admitindo inclinação lateral (bank) de no máximo 5° para o lado do motor operante, mantendo controle direcional em voo reto.",
+    "referencia_normativa": "RBAC 25.149(b)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-62",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Efeito da Temperatura na Densidade do Combustível",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um dia de calor intenso na rampa, a densidade do querosene Jet A-1 cai de 0,81 kg/L para 0,77 kg/L. Caso o despacho solicite o abastecimento de uma massa fixa em quilogramas, qual será o impacto operacional nos tanques?",
+    "options": [
+      "Será necessário um volume menor em litros, sobrando espaço nos tanques.",
+      "Será necessário um volume maior em litros para atingir a mesma massa em kg, podendo atingir a capacidade volumétrica máxima dos tanques antes da massa planejada.",
+      "A massa específica não altera o volume abastecido, pois os caminhões-tanque medem apenas em libras.",
+      "O poder calorífico por quilograma diminui pela metade em dias quentes."
+    ],
+    "correct": 1,
+    "explanation": "Como Massa = Volume × Densidade, uma densidade menor exige maior volume (litros) para alcançar a mesma massa (kg). Em voos longos, isso pode limitar o abastecimento pelo volume máximo geométrico dos tanques.",
+    "referencia_normativa": "Manual de Despacho Operacional / IATA Fuel Quality",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-63",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Despacho com Sistema Anti-Skid Inoperante",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao despachar uma aeronave categoria transporte sob a MEL com o sistema Anti-Skid inoperante, qual penalidade de desempenho normalmente se aplica na análise de pista?",
+    "options": [
+      "Redução obrigatória da velocidade V2 em 15 nós e ganho na distância de pouso.",
+      "Dispensa de cálculo de V1, podendo o piloto abortar em qualquer velocidade até a rotação.",
+      "Aumento da capacidade de carga paga (Payload) por redução do peso elétrico.",
+      "Aumento significativo das distâncias requeridas de pouso e de aceleração-parada (ASDA), além de possível proibição de operar em pistas molhadas ou contaminadas."
+    ],
+    "correct": 3,
+    "explanation": "Sem o Anti-Skid, a eficiência da frenagem cai drasticamente para evitar o travamento das rodas (derrapagem e estouro de pneus), exigindo grandes penalidades nas distâncias de pouso e RTO (ASD) e restrições em pistas molhadas.",
+    "referencia_normativa": "MMEL / MEL — Seção 32 (Landing Gear) / Performance Dispatch",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-64",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Terceiro Segmento de Subida Monomotor (RBAC 25)",
+    "difficulty": "Avançado",
+    "stem": "Na trajetória de decolagem com falha do motor crítico (RBAC 25), o que caracteriza operacionalmente o 3º segmento de subida?",
+    "options": [
+      "A aceleração em voo nivelado (ou de mínimo gradiente) a partir de pelo menos 400 pés AGL para recolher os flaps e acelerar de V2 até a velocidade final de subida monomotor (VFTO).",
+      "A corrida inicial no solo entre o início da aplicação de empuxo e a velocidade de rotação VR.",
+      "A subida contínua com trem baixado e flaps em posição de pouso até a altitude de cruzeiro.",
+      "A descida imediata para retorno visual à cabeceira oposta."
+    ],
+    "correct": 0,
+    "explanation": "Após o 2º segmento (subida em V2 com flap de decolagem até ≥ 400 ft AGL), inicia-se o 3º segmento: aceleração para recolhimento dos flaps e alcance da VFTO (Final Takeoff Speed), iniciando então o 4º segmento em configuração limpa.",
+    "referencia_normativa": "RBAC 25.111 / Airbus Getting to Grips with Aircraft Performance",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-65",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Trajetória Bruta (Gross) vs. Trajetória Líquida (Net)",
+    "difficulty": "Avançado",
+    "stem": "Para a verificação de livramento de obstáculos na decolagem (RBAC 25.115), o gradiente da trajetória líquida (Net Takeoff Flight Path) é obtido subtraindo-se do gradiente bruto (Gross) qual margem de segurança para aviões bimotores, trimotores e quadrimotores, respectivamente?",
+    "options": [
+      "0,5% / 0,6% / 0,7%",
+      "1,5% / 2,0% / 2,5%",
+      "0,8% / 0,9% / 1,0%",
+      "2,4% / 2,7% / 3,0%"
+    ],
+    "correct": 2,
+    "explanation": "Pelo RBAC 25.115(b), a trajetória líquida reduz o gradiente bruto em 0,8% para bimotores, 0,9% para trimotores e 1,0% para quadrimotores, garantindo margem conservadora sobre os obstáculos (35 ft mínimo líquido).",
+    "referencia_normativa": "RBAC 25.115(b)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-66",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Velocidade de Energia Máxima de Freios (VMBE)",
+    "difficulty": "Avançado",
+    "stem": "Em uma decolagem de pista longa com alta temperatura, elevada altitude e declive acentuado (downhill), qual relação deve ser respeitada entre a velocidade V1 e a VMBE (Maximum Brake Energy Speed)?",
+    "options": [
+      "A V1 deve ser sempre maior que a VMBE para garantir que os freios atinjam a temperatura ideal.",
+      "A V1 nunca pode exceder a VMBE; caso a energia cinética exceda a capacidade térmica dos freios, o peso de decolagem deve ser reduzido.",
+      "A VMBE aplica-se apenas ao pouso com reversores inoperantes, não interferindo na V1.",
+      "A VMBE é sempre inferior à VMCG em aeronaves a reação."
+    ],
+    "correct": 1,
+    "explanation": "A VMBE é a maior velocidade em solo da qual a aeronave pode abortar e parar sem exceder a energia máxima de absorção térmica certificada dos freios (risco de incêndio ou fusão dos plugues térmicos). Portanto, V1 ≤ VMBE.",
+    "referencia_normativa": "RBAC 25.109 / Boeing Performance Reference",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-67",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Limite de Velocidade dos Pneus (Tire Speed Limit)",
+    "difficulty": "Avançado",
+    "stem": "Por que aeródromos de grande elevação (como Bogotá ou Quito) em dias quentes podem limitar o Peso Máximo de Decolagem pela \"Velocidade Limite dos Pneus\" (Tire Speed Limit)?",
+    "options": [
+      "Porque a baixa pressão atmosférica externa faz os pneus murcharem durante o táxi.",
+      "Porque a velocidade indicada (IAS) de decolagem dobra em altitudes elevadas.",
+      "Porque a pista de concreto em grandes altitudes possui maior coeficiente de atrito.",
+      "Porque, para a mesma IAS de decolagem, a velocidade aerodinâmica verdadeira (TAS) e a Groundspeed no momento da saída do solo (VLOF) aumentam expressivamente com a altitude densidade, podendo superar o limite de velocidade no solo certificado para os pneus."
+    ],
+    "correct": 3,
+    "explanation": "Os pneus são certificados até uma Groundspeed máxima (geralmente 195 a 225 kt). Em alta altitude densidade, a TAS na decolagem cresce muito; se houver ainda vento de cauda, a GS pode atingir o limite dos pneus, exigindo redução de peso (menor VLOF).",
+    "referencia_normativa": "RBAC 25 / FAA Airplane Flying Handbook / Performance Charts",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-68",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "ETOPS / EDTO — Cenário de Combustível Crítico (Critical Fuel)",
+    "difficulty": "Avançado",
+    "stem": "No planejamento de combustível crítico para operações ETOPS / EDTO (Critical Fuel Scenario), o despacho deve calcular e embarcar o maior combustível necessário entre os cenários de emergência a partir do Ponto Crítico (ETP), considerando:",
+    "options": [
+      "Despressurização rápida + falha de motor com descida para 10.000 pés, e despressurização com todos os motores operando ou falha isolada de motor em cruzeiro monomotor (incluindo fatores de vento, formação de gelo e 15 minutos de espera/aproximação na alternativa ETOPS).",
+      "Apenas o consumo normal em nível ótimo com todos os motores operando até o destino final.",
+      "Falha total de instrumentos de navegação sem qualquer alteração de altitude ou velocidade.",
+      "Consumo dobrado apenas durante a corrida de decolagem no aeródromo de origem."
+    ],
+    "correct": 0,
+    "explanation": "O Critical Fuel ETOPS compara os cenários críticos no ETP (geralmente: 1) falha de motor + despressurização a 10.000 ft; 2) despressurização a 10.000 ft com todos os motores; 3) falha de motor em cruzeiro driftdown), somando desvios de vento, gelo, APU e 15 min na alternativa.",
+    "referencia_normativa": "RBAC 121 Apêndice P / ICAO Doc 10085 (EDTO)",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-69",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "ETOPS / EDTO — Posicionamento do Ponto de Tempo Igual (ETP)",
+    "difficulty": "Avançado",
+    "stem": "Em uma rota oceânica ETOPS entre duas alternativas em rota (Alternativa A atrás e Alternativa B à frente), por que o Ponto de Tempo Igual (ETP / Equal Time Point) não coincide com o ponto médio geográfico em condição de vento em rota?",
+    "options": [
+      "Porque a curvatura da Terra impede o cálculo de distância entre dois aeródromos.",
+      "Porque o ETP é fixado obrigatoriamente sobre a linha do Equador.",
+      "Porque o vento altera as velocidades no solo (GS) para retorno e prosseguimento, deslocando o ETP na direção de onde o vento sopra (contra o vento) para igualar o tempo de voo até ambas as alternativas.",
+      "Porque a velocidade verdadeira (TAS) em cruzeiro varia conforme a latitude magnética."
+    ],
+    "correct": 2,
+    "explanation": "Se há vento de proa no prosseguimento (e portanto vento de cauda no retorno), o tempo de retorno é mais rápido; logo, o ponto em que Tempo(A) = Tempo(B) desloca-se para mais perto de B (na direção \"into the wind\" em relação ao ponto médio, ou seja, mais distante de A).",
+    "referencia_normativa": "ICAO Doc 10085 (EDTO Manual) / RBAC 121 Apêndice P",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-70",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "ETOPS / EDTO — Mínimos Meteorológicos de Despacho para Alternativa",
+    "difficulty": "Avançado",
+    "stem": "No planejamento (despacho) de um voo ETOPS, como são tratados os mínimos meteorológicos exigidos para designar um aeródromo como Alternativa ETOPS em Rota?",
+    "options": [
+      "São idênticos aos mínimos normais de operação VFR especial.",
+      "São aplicados acréscimos padronizados (mais restritivos) sobre os mínimos normais de teto e visibilidade das cartas de aproximação por instrumentos, conforme o número de aproximações disponíveis.",
+      "Exige-se apenas que a pista tenha comprimento superior a 1.200 metros, sem critério meteorológico.",
+      "São dispensados caso a aeronave possua radar meteorológico operante."
+    ],
+    "correct": 1,
+    "explanation": "Para despacho ETOPS (RBAC 121 Apêndice P), as alternativas ETOPS exigem mínimos meteorológicos de planejamento acrescidos (ex: +400 ft / +1.600 m para aproximação única não-precisão, ou +200 ft / +800 m para ILS Cat I, variando conforme a tabela normativa).",
+    "referencia_normativa": "RBAC 121 Apêndice P / ICAO Doc 10085",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-71",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Cálculo de Remanejamento de Carga para Correção de %CMA",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave com peso total de 24.000 kg e Corda Média Aerodinâmica (MAC) de 160 polegadas encontra-se com o CG em 33,0% CMA, violando o limite máximo traseiro de 30,5% CMA. Sabendo que o porão dianteiro fica na estação 280 pol e o traseiro na estação 680 pol, qual massa mínima deve ser remanejada e em qual sentido?",
+    "options": [
+      "240 kg transferidos do porão traseiro para o porão dianteiro, avançando o CG em 4 polegadas até atingir 30,5% CMA.",
+      "150 kg transferidos do porão traseiro para o dianteiro, avançando o CG em 2,5 polegadas.",
+      "240 kg transferidos do porão dianteiro para o traseiro, recuando o CG em 4 polegadas.",
+      "384 kg removidos definitivamente da aeronave, pois transferência interna não altera %CMA."
+    ],
+    "correct": 0,
+    "explanation": "Avanço requerido = 33,0% - 30,5% = 2,5% de 160 pol = 4 polegadas para frente. Pela fórmula ΔCG = (w × Δd) / Peso_Total => 4 = (w × 400) / 24.000 => w = 96.000 / 400 = 240 kg movidos de trás (680\") para frente (280\").",
+    "referencia_normativa": "FAA-H-8083-1B Cap. 9 (Weight Shift Formula) / PPB ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-72",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Last Minute Change (LMC) no Loadsheet",
+    "difficulty": "Avançado",
+    "stem": "No despacho de aeronaves comerciais, qual é a finalidade e a condição de validade do procedimento de Last Minute Change (LMC) no Manifesto de Peso e Balanceamento (Loadsheet)?",
+    "options": [
+      "Permitir o registro manual de pequenas variações de última hora (passageiros/bagagens) dentro de limites pré-aprovados pelo operador, sem necessidade de reemitir todo o Loadsheet, desde que os pesos máximos e o envelope do CG sejam respeitados.",
+      "Autorizar a decolagem acima do MTOW estrutural em até 5% quando houver atraso no embarque.",
+      "Substituir a assinatura do comandante no despacho operacional em voos internacionais.",
+      "Dispensar o cálculo de combustível de reserva em voos domésticos curtos."
+    ],
+    "correct": 0,
+    "explanation": "O LMC (Last Minute Change) agiliza o fechamento do voo permitindo ajustes tardios dentro de tolerâncias definidas no Manual Geral de Operações (MGO) da empresa, mantendo a aeronave rigorosamente dentro dos limites de peso e CG.",
+    "referencia_normativa": "RBAC 121.665 / Manual Geral de Operações (MGO) / IATA AHM 560",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-73",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Derated Takeoff vs. Assumed Temperature (Flex)",
+    "difficulty": "Avançado",
+    "stem": "Qual diferença técnica e certificada distingue uma decolagem com empuxo reduzido por \"Derated Takeoff\" (Derate fixo) daquela por \"Assumed Temperature\" (Flex Temp)?",
+    "options": [
+      "O Assumed Temperature pode ser usado livremente em pistas cobertas por gelo ou neve compactada, ao contrário do Derate.",
+      "No Assumed Temperature as velocidades VMCG e VMCA são reduzidas, enquanto no Derate elas permanecem no valor de empuxo máximo.",
+      "No Derated Takeoff, as velocidades mínimas de controle (VMCG/VMCA) são recalculadas para o empuxo reduzido certificado (podendo beneficiar pistas curtas ou contaminadas), enquanto no Assumed Temperature a VMCG permanece baseada no empuxo máximo e seu uso é vedado em pistas contaminadas.",
+      "Não existe diferença técnica; ambos são apenas nomes comerciais distintos para o mesmo modo de operação no FMS."
+    ],
+    "correct": 2,
+    "explanation": "O Derated Takeoff é uma redução certificada do empuxo máximo no AFM, reduzindo VMCG/VMCA e permitindo operação mesmo em pista contaminada (se aprovado). Já o Flex/Assumed Temp é apenas uma redução operacional que mantém VMCG baseada no empuxo total e é proibido em pistas contaminadas.",
+    "referencia_normativa": "FAA AC 25-13 / Airbus Getting to Grips with Aircraft Performance",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-74",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Gradiente de Subida SID versus Razão de Subida Disponível",
+    "difficulty": "Avançado",
+    "stem": "Uma carta de saída por instrumentos (SID) exige gradiente mínimo de subida de 4,2% até 5.000 pés. Considerando que a aeronave manterá Velocidade no Solo (GS) de 160 nós na subida inicial e que, devido à elevada altitude densidade do dia, sua razão máxima sustentável na configuração é de 560 pés/min, qual é a razão requerida e a conduta operacional correta?",
+    "options": [
+      "Requer cerca de 530 pés/min; a aeronave cumpre a restrição com folga de 30 pés/min.",
+      "Requer cerca de 680 pés/min; como o desempenho disponível (560 pés/min) é insuficiente, a tripulação não pode aceitar/executar essa SID sem reduzir peso ou coordenar saída alternativa com o ATC.",
+      "Requer cerca de 840 pés/min; deve-se puxar o manche acima do ângulo de melhor ângulo VX ignorando o stick shaker.",
+      "Requer cerca de 420 pés/min; o gradiente em percentual independe da velocidade no solo."
+    ],
+    "correct": 1,
+    "explanation": "Pela conversão prática ROC (ft/min) ≈ Gradiente(%) × GS(kt) × 1,013 ≈ 4,2 × 160 × 1,013 ≈ 681 ft/min (~680 ft/min). Sendo superior aos 560 ft/min disponíveis, a aeronave não garante livramento de obstáculos da SID.",
+    "referencia_normativa": "Doc 8168 OACI (PANS-OPS) / ICA 100-37 DECEA",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-75",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Redespacho Planejado (Planned Redispatch — RBAC 121.631)",
+    "difficulty": "Avançado",
+    "stem": "Em voos internacionais de longo alcance, qual é o objetivo operacional da técnica de Redespacho Planejado (Planned Redispatch / Reclearance) prevista no RBAC 121.631?",
+    "options": [
+      "Eliminar a necessidade de piloto automático e de sistemas de navegação inercial.",
+      "Permitir que a aeronave decole sem combustível para o aeródromo de alternativa.",
+      "Autorizar o pouso com peso superior ao MLW estrutural sem inspeção de manutenção.",
+      "Otimizar a carga paga (Payload) na decolagem, planejando inicialmente até um ponto/destino intermediário (reduzindo a reserva de contingência embarcada na origem) e redespachando em voo para o destino final caso o combustível remanescente atenda aos requisitos."
+    ],
+    "correct": 3,
+    "explanation": "No Planned Redispatch, o voo é despachado com reserva de 10% calculada apenas até um aeródromo intermediário (ou ponto de redespacho). Ao cruzar o ponto com combustível suficiente para cumprir a segunda perna + reserva até o destino final, o voo prossegue sem escalas, economizando peso de combustível na partida.",
+    "referencia_normativa": "RBAC 121.631 / RBAC 121.645",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-76",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Efeito do CG na Velocidade de Estol (VS)",
+    "difficulty": "Avançado",
+    "stem": "Mantendo-se o mesmo peso total e a mesma configuração, por que uma aeronave com o Centro de Gravidade (CG) próximo ao limite dianteiro apresenta uma velocidade de estol (VS) ligeiramente maior do que com o CG próximo ao limite traseiro?",
+    "options": [
+      "Porque o estabilizador horizontal precisa gerar maior força aerodinâmica para baixo (sustentação negativa) para equilibrar o momento picador, exigindo maior sustentação total da asa e antecipando o ângulo de ataque crítico.",
+      "Porque o CG dianteiro aumenta a área alar efetiva e reduz o arrasto induzido.",
+      "Porque o CG dianteiro desloca o centro de pressão para trás do bordo de fuga.",
+      "Porque o motor perde empuxo estático quando o nariz está mais pesado."
+    ],
+    "correct": 0,
+    "explanation": "Com CG dianteiro, o braço do peso em relação ao centro de sustentação cria maior momento picador. O profundor/estabilizador precisa gerar mais força para baixo, aumentando a carga efetiva que a asa deve sustentar (L = W + L_tail) e elevando a VS.",
+    "referencia_normativa": "FAA-H-8083-1B / PHAK Ch. 10 — Aerodynamics of Flight",
+    "origem": "autoral"
+  },
+  {
+    "id": "PPB-77",
+    "subject": "PPB",
+    "carreiras": [
+      "PC",
+      "PLA",
+      "DOV"
+    ],
+    "topic": "Área de Levantamento de Obstáculos na Decolagem (RBAC 25)",
+    "difficulty": "Avançado",
+    "stem": "Na análise de obstáculos para a trajetória líquida de decolagem (sem mudança de rumo prevista após a pista), como se define a largura da área de consideração de obstáculos a partir do fim da distância de decolagem?",
+    "options": [
+      "Largura constante de 30 metros ao longo de todo o trajeto até o nível de cruzeiro.",
+      "Largura fixa de 5 milhas náuticas desde a cabeceira oposta até o primeiro fixo em rota.",
+      "Inicia com meia-largura de 90 metros (300 pés) de cada lado do eixo e diverge lateralmente a uma razão de 12,5% (1:8) até atingir a meia-largura máxima de 600 metros (2.000 pés) de cada lado.",
+      "Considera apenas obstáculos situados diretamente sobre o prolongamento exato da linha central da pista, com largura zero."
+    ],
+    "correct": 2,
+    "explanation": "Conforme os critérios de análise de obstáculos (RBAC 121.189 / ICAO Anexo 6), em trajetórias retas a área de proteção inicia com 90 m de meia-largura e abre a 12,5% (0,125 × D) até o limite de 600 m de meia-largura (ou 900 m quando há curva > 15°).",
+    "referencia_normativa": "RBAC 121.189 / ICAO Anexo 6 Parte I / FAA AC 120-91A",
     "origem": "autoral"
   }
 ]

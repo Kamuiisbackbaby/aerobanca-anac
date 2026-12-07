@@ -2,7 +2,9 @@
   {
     "id": "ESS-01",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Evacuação de Emergência — Regra dos 90 Segundos",
     "difficulty": "Essencial",
     "stem": "Nos requisitos de certificação aeronáutica e treinamento de comissários (RBAC 25 / RBAC 121), em uma evacuação de emergência utilizando apenas metade das saídas disponíveis, todos os passageiros e tripulantes devem ser evacuados em no máximo:",
@@ -20,7 +22,9 @@
   {
     "id": "ESS-02",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Classes de Fogo e Agentes Extintores",
     "difficulty": "Essencial",
     "stem": "Na classificação padrão de incêndios utilizada a bordo, um incêndio em equipamentos elétricos energizados (como forno da galley, fiação ou bateria de lítio em curto) pertence a qual classe e qual extintor de cabine é adequado para combatê-lo com segurança?",
@@ -38,7 +42,9 @@
   {
     "id": "ESS-03",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Combate a Fogo em Sólidos (Classe A)",
     "difficulty": "Essencial",
     "stem": "Para combater eficazmente um foco de incêndio Classe A (papel, tecido, estofamento ou plástico na lixeira do toalete ou poltrona) e evitar sua reignição por brasas profundas, qual agente extintor é especialmente indicado após o ataque inicial?",
@@ -56,7 +62,9 @@
   {
     "id": "ESS-04",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Baterias de Lítio / PEDs em Combustão",
     "difficulty": "Banca ANAC",
     "stem": "Caso um celular, notebook ou powerbank com bateria de íon-lítio comece a superaquecer, soltar fumaça ou pegar fogo a bordo (Thermal Runaway), qual é a sequência recomendada pelos manuais de cabine (ICAO/ANAC)?",
@@ -74,7 +82,9 @@
   {
     "id": "ESS-05",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Equipamento PBE (Protective Breathing Equipment)",
     "difficulty": "Banca ANAC",
     "stem": "Qual é a finalidade do capuz PBE (Protective Breathing Equipment) disponível nas estações de comissários?",
@@ -92,7 +102,9 @@
   {
     "id": "ESS-06",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Despressurização Rápida — Ação Imediata",
     "difficulty": "Essencial",
     "stem": "Ao ocorrer uma despressurização rápida ou explosiva em voo de cruzeiro com queda automática das máscaras de oxigênio na cabine, qual é a primeira ação imediata que todo comissário deve executar?",
@@ -110,7 +122,9 @@
   {
     "id": "ESS-07",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Tempo de Consciência Útil (TUC)",
     "difficulty": "Banca ANAC",
     "stem": "O que significa o \"Tempo de Consciência Útil\" (TUC — Time of Useful Consciousness) em caso de descompressão em altitude?",
@@ -128,7 +142,9 @@
   {
     "id": "ESS-08",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Posição de Impacto (Brace Position)",
     "difficulty": "Banca ANAC",
     "stem": "Em uma emergência preparada com risco de pouso forçado, a instrução da posição de impacto (Brace Position) aos passageiros tem como objetivo principal:",
@@ -146,7 +162,9 @@
   {
     "id": "ESS-09",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Posição do Comissário no Pouso de Emergência",
     "difficulty": "Banca ANAC",
     "stem": "Para comissários sentados em assentos retráteis (jumpseats) voltados para trás (AFT-facing) ou voltados para frente (FWD-facing), a posição de impacto protege o pescoço e coluna mantendo:",
@@ -164,7 +182,9 @@
   {
     "id": "ESS-10",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Avaliação Externa Antes de Abrir Saída",
     "difficulty": "Essencial",
     "stem": "Ao iniciar uma evacuação de emergência, antes de acionar a alavanca de abertura de qualquer porta ou janela de emergência, o comissário deve obrigatoriamente:",
@@ -182,7 +202,9 @@
   {
     "id": "ESS-11",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Armamento e Desarmamento de Escorregadeiras (Slides)",
     "difficulty": "Banca ANAC",
     "stem": "Qual procedimento operacional de cabine garante que a escorregadeira inflável (escape slide) não dispare acidentalmente durante o atendimento normal em solo (catering/desembarque)?",
@@ -200,7 +222,9 @@
   {
     "id": "ESS-12",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Pouso na Água (Ditching) — Coletes Salva-Vidas",
     "difficulty": "Essencial",
     "stem": "Durante as instruções aos passageiros em preparação para um pouso forçado na água (ditching), quando o colete salva-vidas deve ser inflado?",
@@ -218,7 +242,9 @@
   {
     "id": "ESS-13",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Rádio Transmissor Localizador de Emergência (ELT)",
     "difficulty": "Banca ANAC",
     "stem": "Em operações pós-acidente ou sobrevivência, qual é a função do ELT (Emergency Locator Transmitter) e em quais frequências o ELT moderno (COSPAS-SARSAT) transmite sinal de socorro?",
@@ -236,7 +262,9 @@
   {
     "id": "ESS-14",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobrevivência na Selva — Regras Fundamentais",
     "difficulty": "Banca ANAC",
     "stem": "Em uma situação de pouso forçado na selva com aeronave relativamente íntegra e ELT acionado, qual é a conduta recomendada aos sobreviventes nas primeiras horas?",
@@ -254,7 +282,9 @@
   {
     "id": "ESS-15",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobrevivência — Sinalização Terra-Ar",
     "difficulty": "Banca ANAC",
     "stem": "Nos sinais visuais padronizados terra-ar (Código Internacional de Busca e Salvamento), os símbolos \"V\" e \"X\" formados no solo ou clareira significam respectivamente:",
@@ -272,7 +302,9 @@
   {
     "id": "ESS-16",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobrevivência no Mar — Consumo de Água do Mar",
     "difficulty": "Essencial",
     "stem": "Em sobrevivência no mar dentro de um bote salva-vidas com estoque limitado de água doce, por que os sobreviventes JAMAIS devem beber água do mar?",
@@ -290,7 +322,9 @@
   {
     "id": "ESS-17",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobrevivência no Mar — Hipotermia e Posição HELP",
     "difficulty": "Banca ANAC",
     "stem": "Caso sobreviventes estejam na água fria usando coletes salva-vidas aguardando resgate ou embarque em bote, a posição \"HELP\" (Heat Escape Lessening Posture) ou \"Huddle\" (abraço em grupo) serve para:",
@@ -308,7 +342,9 @@
   {
     "id": "ESS-18",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Equipamentos de Emergência — Machadinha de Bordo",
     "difficulty": "Banca ANAC",
     "stem": "Para que serve a machadinha de emergência (crash axe) localizada normalmente na cabine de comando de aeronaves de transporte?",
@@ -326,7 +362,9 @@
   {
     "id": "ESS-19",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Incapacitação de Piloto em Voo",
     "difficulty": "Banca ANAC",
     "stem": "Diante da suspeita ou confirmação de incapacitação súbita de um dos pilotos na cabine de comando, qual é o papel prioritário da equipe de comissários acionada pelo piloto remanescente?",
@@ -344,7 +382,9 @@
   {
     "id": "ESS-20",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Inspeção Pré-Voo de Equipamentos pelo Comissário",
     "difficulty": "Essencial",
     "stem": "Durante a inspeção pré-voo de cabine realizada antes do embarque dos passageiros, o que o comissário deve verificar nos extintores portáteis e cilindros de oxigênio de sua área?",
@@ -362,7 +402,9 @@
   {
     "id": "ESS-21",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Evacuação — Remoção de Bagagem de Mão",
     "difficulty": "Essencial",
     "stem": "Durante uma evacuação de emergência real em solo ou na água, os comissários devem gritar comandos imperativos proibindo os passageiros de levar bagagens de mão porque:",
@@ -380,7 +422,9 @@
   {
     "id": "ESS-22",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Assentos em Saídas de Emergência (Exit Row)",
     "difficulty": "Banca ANAC",
     "stem": "Para ocupar um assento junto a uma saída de emergência sobre as asas (janela de emergência), o passageiro selecionado deve:",
@@ -398,7 +442,9 @@
   {
     "id": "ESS-23",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Reabastecimento com Passageiros a Bordo",
     "difficulty": "Banca ANAC",
     "stem": "Quando o reabastecimento de combustível ocorre com passageiros a bordo ou embarcando/desembarcando, quais precauções de segurança são obrigatórias na cabine?",
@@ -416,7 +462,9 @@
   {
     "id": "ESS-24",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Triângulo do Fogo e Tetraedro do Fogo",
     "difficulty": "Essencial",
     "stem": "Quais são os quatro elementos que compõem o Tetraedro do Fogo e cuja eliminação de qualquer um interrompe a combustão?",
@@ -434,7 +482,9 @@
   {
     "id": "ESS-25",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Fogo em Toalete (Lavatory Fire)",
     "difficulty": "Banca ANAC",
     "stem": "Ao disparar o alarme de fumaça de um toalete (lavatory), qual procedimento seguro o comissário deve adotar antes de abrir totalmente a porta do toalete?",
@@ -452,7 +502,9 @@
   {
     "id": "ESS-26",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sinalizadores Pirotécnicos (Flares) no Mar",
     "difficulty": "Banca ANAC",
     "stem": "No kit de sobrevivência de botes salva-vidas, os sinalizadores pirotécnicos diurno/noturno (fumaça laranja e luz vermelha) devem ser acionados:",
@@ -470,7 +522,9 @@
   {
     "id": "ESS-27",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Comunicação de Emergência em Cabine — TEST / NITS",
     "difficulty": "Banca ANAC",
     "stem": "Na preparação de cabine para uma emergência prevista (pouso forçado), o briefing do Comandante ao Chefe de Cabine costuma seguir o acrônimo \"NITS\" (ou TEST), que informa ordenadamente:",
@@ -488,7 +542,9 @@
   {
     "id": "ESS-28",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Uso da Regra de Cabine Estéril (Sterile Cockpit)",
     "difficulty": "Essencial",
     "stem": "Durante as fases críticas do voo (táxi, decolagem, subida inicial e aproximação final abaixo de 10.000 pés — Regra da Cabine Estéril / RBAC 121.542), quando um comissário deve contatar a cabine de comando?",
@@ -506,7 +562,9 @@
   {
     "id": "ESS-29",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sinalização Fotoluminescente de Piso (Floor Proximity Escape Path)",
     "difficulty": "Banca ANAC",
     "stem": "Por que as aeronaves comerciais possuem faixas luminosas de emergência instaladas junto ao piso do corredor (Floor Proximity Escape Path Marking) abaixo da linha dos assentos?",
@@ -524,7 +582,9 @@
   {
     "id": "ESS-30",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Iniciação de Evacuação por Iniciativa da Cabine",
     "difficulty": "Banca ANAC",
     "stem": "Embora a ordem de evacuação caiba normalmente ao Comandante, em qual situação um comissário tem autoridade e dever de iniciar uma evacuação imediata por iniciativa própria após a parada completa da aeronave?",
@@ -542,7 +602,9 @@
   {
     "id": "ESS-31",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobrevivência — Obtenção de Água na Selva",
     "difficulty": "Banca ANAC",
     "stem": "Na sobrevivência na selva brasileira, qual método seguro permite obter água potável ou purificá-la quando encontrada em cursos d'água duvidosos?",
@@ -560,7 +622,9 @@
   {
     "id": "ESS-32",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Turbulência Severa — Proteção de Passageiros e Tripulantes",
     "difficulty": "Banca ANAC",
     "stem": "Diante de um aviso de turbulência severa iminente emitido pelo comandante, a conduta correta da tripulação de cabine é:",
@@ -578,7 +642,9 @@
   {
     "id": "ESS-33",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Saída Inoperante e Redirecionamento de Fluxo",
     "difficulty": "Banca ANAC",
     "stem": "Durante uma evacuação, caso o comissário identifique fogo intenso do lado de fora de sua porta de responsabilidade, bloqueando aquela saída, ele deve:",
@@ -596,7 +662,9 @@
   {
     "id": "ESS-34",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobrevivência — Proteção Contra Queimaduras e Animais na Selva",
     "difficulty": "Essencial",
     "stem": "No acampamento de sobrevivência na selva, por que não se deve dormir diretamente sobre o solo úmido nem caminhar descalço ou mexer em tocas/troncos ocos sem inspeção?",
@@ -614,7 +682,9 @@
   {
     "id": "ESS-35",
     "subject": "ESS",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Fogo Oculto (Concealed Fire) — Detecção e Ação",
     "difficulty": "Avançado",
     "stem": "Ao perceber cheiro acre de fiação queimada ou painel aquecido na cabine sem chamas visíveis (fogo oculto atrás de painéis), qual cuidado é essencial ao combater a origem?",
@@ -627,6 +697,846 @@
     "correct": 1,
     "explanation": "Fogo oculto envolve fiação/estruturas atrás do acabamento: coordenação imediata com a cabine de comando permite isolar disjuntores (circuit breakers), enquanto o PBE protege o comissário durante a intervenção.",
     "referencia_normativa": "ICAO Doc 10002 — Hidden / Electrical Cabin Fires",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-36",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Evacuação de Emergência — Auxílio de ABP (Able-Bodied Person)",
+    "difficulty": "Essencial",
+    "stem": "Em uma emergência preparada, o comissário seleciona passageiros fisicamente aptos e colaborativos (ABP — Able-Bodied Person) para auxiliar na evacuação. Qual é uma função típica atribuída ao ABP posicionado ao pé da escorregadeira?",
+    "options": [
+      "Permanecer na base da escorregadeira para afastar rapidamente os passageiros que descem e liberar a área de impacto.",
+      "Abrir a porta de emergência antes da parada completa da aeronave.",
+      "Coordenar a fonia com o Controle de Tráfego Aéreo durante o pouso forçado.",
+      "Retirar as bagagens de mão dos compartimentos superiores para evitar bloqueio do corredor."
+    ],
+    "correct": 0,
+    "explanation": "Os ABPs instruídos para atuar na base da escorregadeira ajudam os passageiros a se levantarem e se afastarem da aeronave rapidamente, evitando acúmulo e lesões na saída do slide.",
+    "referencia_normativa": "RBAC 121 / ICAO Doc 10002 — Cabin Crew Safety Training Manual",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-37",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Extintor de Halon 1211 (BCF) — Ação e Cuidados",
+    "difficulty": "Essencial",
+    "stem": "O extintor de Halon 1211 (BCF), amplamente utilizado nas cabines de aeronaves comerciais, extingue o fogo principalmente por qual mecanismo?",
+    "options": [
+      "Resfriamento intenso do material combustível por jato de água atomizada.",
+      "Interrupção química da reação em cadeia da combustão e abafamento parcial.",
+      "Formação de espuma mecânica selante sobre líquidos inflamáveis.",
+      "Remoção física do combustível sólido pela pressão do gás."
+    ],
+    "correct": 1,
+    "explanation": "O Halon 1211 atua interrompendo quimicamente a reação em cadeia do tetraedro do fogo (além de deslocar parte do oxigênio), sem deixar resíduos condutivos ou corrosivos.",
+    "referencia_normativa": "FAA AC 20-42D / ICAO Doc 9481 — Combate a Incêndio a Bordo",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-38",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Classes de Fogo — Incêndio Classe B",
+    "difficulty": "Essencial",
+    "stem": "Um derramamento inflamado de óleo de cozinha na galley, álcool ou combustível de aviação configura um incêndio de qual classe?",
+    "options": [
+      "Classe A.",
+      "Classe C.",
+      "Classe B.",
+      "Classe D."
+    ],
+    "correct": 2,
+    "explanation": "Incêndios envolvendo líquidos inflamáveis, graxas e gases combustíveis pertencem à Classe B, devendo ser combatidos por abafamento ou interrupção da reação em cadeia (como Halon ou CO2), jamais com jato pleno de água.",
+    "referencia_normativa": "NFPA 10 / Manuais de Segurança de Cabine ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-39",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Hipóxia — Conceito Fundamental",
+    "difficulty": "Essencial",
+    "stem": "Na fisiologia de voo, a hipóxia hipóxica ocorrida após uma despressurização em grande altitude é causada diretamente pela:",
+    "options": [
+      "Elevação súbita da pressão parcial de nitrogênio no sangue arterial.",
+      "Expansão gasosa nos seios da face durante a subida rápida.",
+      "Inalação excessiva de gás carbônico proveniente dos sistemas hidráulicos.",
+      "Redução da pressão parcial de oxigênio no ar inspirado, diminuindo a oxigenação dos tecidos."
+    ],
+    "correct": 3,
+    "explanation": "Embora a porcentagem de oxigênio na atmosfera permaneça em torno de 21%, a queda da pressão atmosférica com a altitude reduz a pressão parcial de O2, comprometendo a difusão pulmonar e causando hipóxia.",
+    "referencia_normativa": "ICAO Doc 8984 — Manual of Civil Aviation Medicine",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-40",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Equipamento de Emergência — Cordas de Escape da Cabine de Comando (Escape Ropes)",
+    "difficulty": "Essencial",
+    "stem": "Em diversas aeronaves comerciais de transporte, qual é a finalidade das cordas resistentes com nós ('escape ropes' ou fitas de descida inercial) instaladas no teto acima das janelas deslizantes da cabine de comando?",
+    "options": [
+      "Amarrar passageiros indisciplinados ao trem de pouso após o pouso.",
+      "Permitir a evacuação segura dos tripulantes pela janela lateral do cockpit até o solo caso a porta da cabine de comando fique emperrada ou o corredor de passageiros esteja tomado por fogo/fumaça.",
+      "Rebocar os botes salva-vidas presos às pontas das asas durante o voo.",
+      "Substituir os cabos de aço do profundor em caso de falha hidráulica."
+    ],
+    "correct": 1,
+    "explanation": "As cordas de escape (escape ropes / inertial reels) permitem aos pilotos — e eventualmente comissários presentes no cockpit — descer com segurança pela janela deslizante lateral quando a saída pela cabine principal está bloqueada.",
+    "referencia_normativa": "RBAC 25.809 / Manual ESS Comissário ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-41",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Despressurização — Prioridade na Colocação da Máscara",
+    "difficulty": "Essencial",
+    "stem": "Durante a demonstração de segurança antes da decolagem, os passageiros que viajam com crianças ou dependentes são orientados a colocar a máscara de oxigênio:",
+    "options": [
+      "Primeiro na criança, pois ela possui menor capacidade pulmonar.",
+      "Primeiro em si mesmos e, somente depois, auxiliar a criança ou dependente.",
+      "Simultaneamente nos dois, mantendo ambos de pé no corredor.",
+      "Apenas após o comissário confirmar que a aeronave estabilizou abaixo de 10.000 pés."
+    ],
+    "correct": 1,
+    "explanation": "Devido ao curto Tempo de Consciência Útil em altitude, o adulto pode perder a consciência tentando ajudar outra pessoa antes de se proteger; por isso, deve colocar sua própria máscara primeiro.",
+    "referencia_normativa": "RBAC 121.571 — Instruções aos Passageiros",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-42",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Equipamentos Médicos de Bordo — FAK, EMK e DAE",
+    "difficulty": "Essencial",
+    "stem": "A bordo de aeronaves comerciais brasileiras em operações de transporte aéreo regular, qual equipamento médico é destinado especificamente à análise do ritmo cardíaco e aplicação de choque elétrico em casos de parada cardiorrespiratória?",
+    "options": [
+      "Conjunto de Primeiros Socorros (FAK — First Aid Kit).",
+      "Cilindro portátil de oxigênio de fluxo contínuo.",
+      "Desfibrilador Externo Automático (DAE / AED).",
+      "Conjunto de Precaução Universal (UPK — Universal Precaution Kit)."
+    ],
+    "correct": 2,
+    "explanation": "O DAE (Desfibrilador Externo Automático) analisa automaticamente o ritmo cardíaco do paciente e orienta ou aplica o choque desfibrilatório quando indicado, sendo complementar à RCP.",
+    "referencia_normativa": "RBAC 121.803 / Apêndice A do RBAC 121",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-43",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sinalização de Sobrevivência — Corante Marcador de Água (Sea Dye Marker)",
+    "difficulty": "Essencial",
+    "stem": "Após um pouso forçado no mar (ditching), quando e como os sobreviventes no bote salva-vidas devem utilizar o pacote de corante marcador fluorescente ('sea dye marker') presente no kit de sobrevivência?",
+    "options": [
+      "Misturando o pó dentro dos reservatórios de água potável para purificar a água da chuva.",
+      "Apenas à meia-noite sem lua, pois o corante emite chamas pirotécnicas vermelhas.",
+      "Durante o período diurno, preferencialmente ao avistar ou ouvir aeronaves de busca, pois produz uma mancha verde-amarelada brilhante visível à distância por poucas horas (dispersando-se mais rápido em mar agitado).",
+      "Espalhando o produto sobre o rosto dos náufragos como protetor solar químico."
+    ],
+    "correct": 2,
+    "explanation": "O corante marcador (fluoresceína) é um sinalizador visual estritamente diurno de alta visibilidade aérea; como a mancha se dissolve/dispersa com ondas em 1 a 3 horas, deve ser acionado quando houver expectativa real de avistamento por SAR.",
+    "referencia_normativa": "MCA 64-3 (Busca e Salvamento) / Manual Sobrevivência no Mar ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-44",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lanternas de Emergência (Flashlights)",
+    "difficulty": "Essencial",
+    "stem": "Durante a inspeção pré-voo das lanternas portáteis de emergência fixadas nas estações de comissários, o tripulante deve verificar se:",
+    "options": [
+      "Está corretamente alojada no suporte, com lacre íntegro (quando aplicável) e LED indicador piscando dentro do padrão.",
+      "A lanterna está fora do suporte para facilitar o uso na recepção dos passageiros.",
+      "As pilhas foram removidas para evitar descarga durante o voo.",
+      "O facho de luz foi testado por pelo menos 5 minutos contínuos antes do embarque."
+    ],
+    "correct": 0,
+    "explanation": "As lanternas de emergência devem permanecer nos suportes (pois são acesas automaticamente ou liberadas apenas em emergência) e com o LED indicador de carga piscando no intervalo especificado pelo fabricante.",
+    "referencia_normativa": "RBAC 121.549 / Manual de Comissários (MCmsV)",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-45",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência no Deserto / Clima Árido — Deslocamento e Abrigo",
+    "difficulty": "Essencial",
+    "stem": "Em uma situação de sobrevivência após pouso forçado em região desértica de calor extremo durante o dia, qual é a conduta prioritária para conservar a água corporal dos sobreviventes?",
+    "options": [
+      "Ingerir urina ou água salobra de poças alcalinas para repor eletrólitos.",
+      "Tirar todas as roupas sob o sol do meio-dia e caminhar imediatamente em marcha acelerada sem rumo.",
+      "Racionar água deixando de beber nas primeiras 48 horas mesmo tendo cantis cheios disponíveis.",
+      "Permanecer abrigado à sombra (próximo à aeronave, se segura), manter roupas leves cobrindo a pele para reduzir a evaporação do suor, respirar pelo nariz e restringir esforços físicos aos períodos noturnos ou crepusculares."
+    ],
+    "correct": 3,
+    "explanation": "No deserto, manter a pele coberta por roupas folgadas reduz a perda hídrica por transpiração acelerada e queimaduras; deve-se permanecer na sombra de dia e beber água conforme a sede ('ration your sweat, not your water').",
+    "referencia_normativa": "Manual de Sobrevivência Aérea / ESS ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-46",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Kit de Sobrevivência no Mar — Dessalinizador e Destilador Solar",
+    "difficulty": "Essencial",
+    "stem": "Nos conjuntos de sobrevivência oceânica de botes aeronáuticos, qual é o princípio de funcionamento do destilador solar inflável ('solar still') utilizado para produzir água potável a partir da água do mar?",
+    "options": [
+      "A radiação solar aquece uma superfície escura umedecida com água salgada dentro de uma esfera plástica transparente; o vapor de água pura condensa-se nas paredes mais frias e pinga em um coletor separado do sal.",
+      "Ferve a água do mar utilizando cartuchos explosivos de magnésio dentro do bote.",
+      "Filtra o cloreto de sódio passando a água do mar através de um pano de algodão comum.",
+      "Transforma nitrogênio do ar em água líquida apenas agitando o recipiente à noite."
+    ],
+    "correct": 0,
+    "explanation": "O destilador solar evapora a água marinha pelo efeito estufa solar sobre um tecido absorvente preto e condensa o vapor destilado (isento de sais) nas paredes resfriadas pelo próprio oceano.",
+    "referencia_normativa": "Manual ESS — Sobrevivência no Mar ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-47",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência — Sinalização com Espelho (Heliógrafo)",
+    "difficulty": "Essencial",
+    "stem": "Qual é a principal finalidade do espelho de sinalização (heliógrafo) contido nos conjuntos de sobrevivência?",
+    "options": [
+      "Substituir a bússola magnética na navegação noturna.",
+      "Cortar galhos finos para construção de abrigo na mata.",
+      "Purificar água salobra por meio de reflexão térmica.",
+      "Refletir a luz solar em direção a aeronaves ou embarcações de busca, sendo visível a dezenas de quilômetros."
+    ],
+    "correct": 3,
+    "explanation": "O espelho de sinalização é um dos meios diurnos mais eficientes de alerta visual, podendo ser visto a grandes distâncias por aeronaves de busca quando alinhado corretamente com o sol e o alvo.",
+    "referencia_normativa": "MCA 64-3 / Manual de Sobrevivência na Selva e no Mar",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-48",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência — Prioridades Básicas (Regra dos 3)",
+    "difficulty": "Essencial",
+    "stem": "Em treinamentos de sobrevivência, a chamada 'Regra dos 3' ajuda a definir as prioridades imediatas dos sobreviventes, indicando limites médios de resistência humana. Assinale a ordem correta de prioridade fisiológica:",
+    "options": [
+      "Ar/primeiros socorros, proteção/abrigo contra clima extremo, água e, por último, alimento.",
+      "Alimento antes de água; abrigo antes de oxigênio.",
+      "Água antes de hemorragias graves; alimento antes de abrigo.",
+      "Sinalização noturna antes de estancar sangramentos."
+    ],
+    "correct": 0,
+    "explanation": "Na sobrevivência, o ser humano resiste aproximadamente 3 minutos sem ar, 3 horas sem abrigo em ambiente extremo, 3 dias sem água e 3 semanas sem alimento — o que orienta a sequência de ações.",
+    "referencia_normativa": "MCA 64-3 / Doutrina SERE de Sobrevivência",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-49",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência no Mar — Luz Localizadora do Colete",
+    "difficulty": "Essencial",
+    "stem": "Os coletes salva-vidas aeronáuticos possuem uma pequena luz localizadora na parte superior do ombro. Como essa luz normalmente é ativada?",
+    "options": [
+      "Pelo acionamento do ELT na cabine de comando.",
+      "Automaticamente ao contato da bateria com a água (após remoção de eventual lacre/aba).",
+      "Exclusivamente por energia solar acumulada durante o voo.",
+      "Apenas quando o sobrevivente assopra o tubo de inflagem oral."
+    ],
+    "correct": 1,
+    "explanation": "A luz localizadora do colete utiliza uma célula ativada por água (water-activated battery), acendendo automaticamente ao entrar em contato com a água para facilitar a localização noturna.",
+    "referencia_normativa": "TSO-C13f / RBAC 121.339 — Equipamentos para Operação sobre Água",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-50",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Comunicação em Evacuação — Uso do Megafone",
+    "difficulty": "Banca ANAC",
+    "stem": "Caso o sistema de alto-falantes da aeronave (PA) falhe durante uma evacuação de emergência no solo, qual equipamento portátil o comissário deve utilizar para transmitir comandos audíveis a longa distância?",
+    "options": [
+      "O interfone de serviço localizado na galley traseira.",
+      "O rádio VHF portátil sintonizado em 121,5 MHz.",
+      "O megafone portátil alimentado por pilhas/baterias.",
+      "O apito preso ao colete salva-vidas."
+    ],
+    "correct": 2,
+    "explanation": "O megafone portátil é exigido pelo RBAC 121.309 para permitir que a tripulação dê comandos audíveis aos passageiros dentro e fora da aeronave em caso de falha do PA.",
+    "referencia_normativa": "RBAC 121.309(f) — Megafones",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-51",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Evacuação — Passageiros com Necessidade de Assistência Especial (PNAE)",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante uma evacuação de emergência em solo, qual é o procedimento recomendado em relação aos passageiros que necessitam de assistência especial para locomoção (como cadeirantes ou idosos acamados)?",
+    "options": [
+      "Evacuá-los primeiro, bloqueando o corredor enquanto a cadeira de bordo é montada.",
+      "Deixá-los a bordo aguardando exclusivamente a chegada do corpo de bombeiros.",
+      "Descer apenas a bagagem médica e retornar depois que a aeronave estiver vazia.",
+      "Evacuá-los preferencialmente após o fluxo inicial dos passageiros capazes de se locomover sozinhos, utilizando ABPs designados ou apoio da tripulação para não obstruir a saída."
+    ],
+    "correct": 3,
+    "explanation": "Para maximizar o número total de vidas salvas dentro da janela crítica de evacuação, PNAEs são normalmente assistidos após a saída do fluxo principal, com auxílio de ABPs e tripulantes designados no briefing prévio.",
+    "referencia_normativa": "ICAO Doc 10002 / RBAC 121 — Procedimentos de Evacuação",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-52",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Combate a Fogo — Incêndio em Forno de Galley",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao identificar fumaça densa e chamas saindo de um forno elétrico fechado na galley, qual sequência de ações garante maior segurança ao comissário?",
+    "options": [
+      "Desligar o forno e o respectivo disjuntor (circuit breaker), manter a porta fechada inicialmente, vestir PBE se necessário e descarregar Halon por uma fresta controlada.",
+      "Abrir totalmente a porta do forno e jogar água fria imediatamente.",
+      "Aguardar o término do ciclo de aquecimento antes de intervir.",
+      "Retirar as bandejas com as mãos protegidas por guardanapos umedecidos."
+    ],
+    "correct": 0,
+    "explanation": "Desligar a energia elimina a fonte elétrica/térmica; manter a porta fechada evita entrada brusca de oxigênio (flare-up), permitindo aplicar Halon por uma pequena abertura antes de inspecionar o interior.",
+    "referencia_normativa": "ICAO Doc 9481 / Manual de Combate a Fogo em Cabine",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-53",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Dinâmica do Incêndio — Flashover e Backdraft",
+    "difficulty": "Banca ANAC",
+    "stem": "Na teoria de combate a incêndios em compartimentos fechados da aeronave, o fenômeno caracterizado pela ignição súbita e explosiva dos gases superaquecidos quando há entrada repentina de oxigênio ao abrir uma porta ou compartimento é denominado:",
+    "options": [
+      "Convecção térmica laminar.",
+      "Backdraft (explosão ambiental por entrada de oxigênio).",
+      "Sublimação endotérmica.",
+      "Pirólise reversa."
+    ],
+    "correct": 1,
+    "explanation": "O backdraft ocorre quando um incêndio em espaço confinado consome o oxigênio, mas mantém gases combustíveis superaquecidos; a abertura abrupta reintroduz O2, gerando combustão violenta.",
+    "referencia_normativa": "NFPA 921 / Manuais de Combate a Incêndio Aeronáutico",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-54",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Oxigênio Portátil — Fluxo Contínuo Terapêutico",
+    "difficulty": "Banca ANAC",
+    "stem": "Os cilindros portáteis de oxigênio instalados na cabine de passageiros geralmente oferecem duas saídas de fluxo (HI e LO). Quais são os valores padronizados na maioria das aeronaves de transporte?",
+    "options": [
+      "1 litro/minuto (LO) e 10 litros/minuto (HI).",
+      "5 litros/minuto (LO) e 15 litros/minuto (HI).",
+      "2 litros/minuto (LO) e 4 litros/minuto (HI).",
+      "0,5 litro/minuto (LO) e 1 litro/minuto (HI)."
+    ],
+    "correct": 2,
+    "explanation": "Os cilindros portáteis de oxigênio de cabine possuem tipicamente saída LO de 2 L/min (uso terapêutico prolongado) e saída HI de 4 L/min (emergências respiratórias ou pós-despressurização).",
+    "referencia_normativa": "RBAC 121.333 / Manuais de Equipamentos de Emergência",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-55",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Despressurização Lenta (Insidiosa) vs Rápida",
+    "difficulty": "Banca ANAC",
+    "stem": "Diferentemente da despressurização explosiva (que gera estrondo e neblina imediata), a despressurização lenta ou insidiosa representa grande perigo para a tripulação porque:",
+    "options": [
+      "Impede fisicamente a abertura das portas da aeronave após o pouso.",
+      "Desativa automaticamente as máscaras de oxigênio dos passageiros.",
+      "Causa congelamento instantâneo do combustível nos tanques das asas.",
+      "Seus sintomas iniciais de hipóxia (como euforia, lentidão de raciocínio e perda de julgamento) podem passar despercebidos antes do alarme de altitude de cabine."
+    ],
+    "correct": 3,
+    "explanation": "Na despressurização lenta, não há ruído ou neblina súbita; a hipóxia se instala gradualmente, podendo comprometer a capacidade de decisão antes mesmo de a tripulação perceber a falha de pressurização.",
+    "referencia_normativa": "ICAO Doc 8984 / FAA PHAK — Fisiologia de Voo",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-56",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Despressurização — Acionamento Automático das Máscaras",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves comerciais pressurizadas, em qual faixa aproximada de altitude de cabine ocorre a queda automática das máscaras de oxigênio dos passageiros?",
+    "options": [
+      "Por volta de 14.000 pés (entre 13.500 e 14.500 pés, conforme o projeto).",
+      "Entre 5.000 e 6.000 pés.",
+      "Somente acima de 35.000 pés.",
+      "Exatamente ao nível do mar após falha de motor."
+    ],
+    "correct": 0,
+    "explanation": "Quando a altitude de cabine atinge cerca de 14.000 pés (tipicamente 13.800 a 14.500 ft conforme o fabricante), sensores barométricos liberam automaticamente as tampas dos compartimentos das máscaras.",
+    "referencia_normativa": "RBAC 25.1447 / RBAC 121.329",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-57",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Segurança no Uso de Oxigênio Medicinal",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao administrar oxigênio portátil a um passageiro em voo, por que o comissário deve manter o equipamento rigorosamente afastado de óleos, graxas, batom oleoso ou fontes de calor/faísca?",
+    "options": [
+      "Porque o oxigênio dissolve plásticos e borrachas em temperatura ambiente.",
+      "Porque o oxigênio é um comburente poderoso que acelera violentamente a combustão e pode causar ignição espontânea ao contato com óleos sob pressão.",
+      "Porque óleos reduzem a pressão do cilindro para zero em poucos segundos.",
+      "Porque o contato com cosméticos transforma o oxigênio em monóxido de carbono."
+    ],
+    "correct": 1,
+    "explanation": "Embora não seja inflamável por si só, o oxigênio puro ou enriquecido alimenta violentamente a combustão; em contato com hidrocarbonetos (óleos/graxas) sob alta pressão na válvula, pode provocar explosão.",
+    "referencia_normativa": "ICAO Doc 9284 / Manual de Primeiros Socorros a Bordo",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-58",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Comunicação de Cabine — PA, Interfone e Chamada de Emergência",
+    "difficulty": "Banca ANAC",
+    "stem": "Em aeronaves de transporte comercial, quando ocorre uma emergência na cabine de passageiros que exige alerta imediato ao Comandante pelo interfone, o comissário utiliza:",
+    "options": [
+      "O sistema de entretenimento individual (IFE) da poltrona.",
+      "Apenas o botão de chamada de comissário (Attendant Call) no painel do passageiro.",
+      "O código de chamada de emergência (EMER / Pilot Alert), que gera sinal sonoro e luminoso distinto no cockpit.",
+      "O desligamento do disjuntor do PA para chamar atenção."
+    ],
+    "correct": 2,
+    "explanation": "A chamada de emergência no interfone (ex.: botão EMER ou código específico) aciona um aviso acústico e visual prioritário na cabine de comando, diferenciando-se de chamadas rotineiras.",
+    "referencia_normativa": "Manuais Operacionais de Aeronaves (FCOM / MCmsV)",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-59",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "ELT Portátil de Sobrevivência (Água / Manual)",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao operar um ELT portátil de sobrevivência (tipo S ou acionado por água) após um pouso forçado na água, qual cuidado é essencial para garantir a máxima eficiência de transmissão do sinal de socorro?",
+    "options": [
+      "Manter a antena submersa dentro da água salgada durante toda a transmissão.",
+      "Envolver o transmissor em papel alumínio para proteger contra maresia.",
+      "Ligar e desligar o equipamento a cada 10 segundos para economizar a antena.",
+      "Fixar o equipamento ao bote por meio do cordão (lanyard), posicionar a antena na vertical acima da linha d'água e evitar dobrar ou tocar a antena durante a transmissão."
+    ],
+    "correct": 3,
+    "explanation": "A água atenua severamente as ondas de rádio em VHF/UHF (121,5 / 406 MHz); portanto, o ELT portátil deve permanecer amarrado ao bote, com a antena ereta e desobstruída acima da água.",
+    "referencia_normativa": "ICAO Anexo 10 / COSPAS-SARSAT — Operação de ELT",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-60",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência no Mar — Âncora Flutuante (Sea Anchor)",
+    "difficulty": "Banca ANAC",
+    "stem": "Nos botes salva-vidas aeronáuticos, qual é a função da âncora flutuante (sea anchor ou drogue) lançada na água após o embarque dos sobreviventes?",
+    "options": [
+      "Reduzir a velocidade de deriva pelo vento, mantendo o bote próximo ao último ponto conhecido do acidente e estabilizando-o frente às ondas.",
+      "Afundar parcialmente o bote para evitar que seja visto por predadores.",
+      "Filtrar água do mar para torná-la própria para consumo humano.",
+      "Gerar energia elétrica para o rádio VHF portátil."
+    ],
+    "correct": 0,
+    "explanation": "A âncora flutuante cria arrasto hidrodinâmico, diminuindo a deriva (facilitando o trabalho das equipes SAR) e evitando que o bote gire de lado e emborque em mar agitado.",
+    "referencia_normativa": "MCA 64-3 / Manual de Sobrevivência no Mar",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-61",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência no Mar — Racionamento de Água e Proteção Solar",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um bote salva-vidas com suprimento limitado de água potável, a doutrina clássica de sobrevivência no mar recomenda em relação às primeiras 24 horas após o acidente:",
+    "options": [
+      "Consumir toda a água disponível nas primeiras 6 horas para evitar deterioração.",
+      "Não distribuir água nas primeiras 24 horas (exceto para feridos/queimados ou crianças), pois o organismo ainda dispõe de reservas hídricas.",
+      "Misturar 50% de água do mar com 50% de água doce para dobrar o volume.",
+      "Consumir apenas alimentos ricos em proteínas e sal para estimular a sede."
+    ],
+    "correct": 1,
+    "explanation": "O corpo humano mantém reservas suficientes nas primeiras 24 horas; iniciar o racionamento após esse período (em pequenas doses umedecendo a boca) prolonga a sobrevivência, evitando desperdício urinário inicial.",
+    "referencia_normativa": "MCA 64-3 — Sobrevivência no Mar",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-62",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência na Selva — Escolha do Local de Abrigo",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao construir um abrigo (tapiri) na selva amazônica próximo a um rio ou igarapé para facilitar a obtenção de água, qual precaução topográfica é fundamental?",
+    "options": [
+      "Montar o abrigo exatamente na margem baixa e arenosa do leito seco.",
+      "Construir o abrigo sob árvores carregadas de frutos pesados para facilitar a coleta.",
+      "Instalar o abrigo em terreno elevado e drenado, acima da marca máxima de cheias, evitando enxurradas súbitas (cabeças d'água) e árvores com galhos secos.",
+      "Escavar o piso do abrigo abaixo do nível do lençol freático."
+    ],
+    "correct": 2,
+    "explanation": "Margens baixas estão sujeitas a inundações rápidas por chuvas a montante (cabeças d'água), e galhos podres ('fazedores de viúvas') representam risco grave de queda durante ventos noturnos.",
+    "referencia_normativa": "MCA 64-3 / Manual de Sobrevivência na Selva",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-63",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência na Selva — Seleção de Alimentos Vegetais",
+    "difficulty": "Banca ANAC",
+    "stem": "Em situação de sobrevivência na selva, ao avaliar frutos ou plantas desconhecidas para alimentação, quais características indicam que o vegetal deve ser evitado por alto risco de toxicidade?",
+    "options": [
+      "Frutos consumidos por pássaros, sem cheiro forte e de casca lisa.",
+      "Castanhas com casca lenhosa íntegra encontradas fechadas.",
+      "Broto de palmeira (palmito) de coloração branca e sabor suave.",
+      "Plantas com seiva leitosa (látex), sabor amargo/ardido, odor desagradável ou pelos urticantes."
+    ],
+    "correct": 3,
+    "explanation": "A regra prática na selva é rejeitar vegetais de seiva leitosa, gosto amargo/picante, cheiro nauseante ou pelos irritantes, realizando o teste de comestibilidade apenas quando estritamente necessário.",
+    "referencia_normativa": "MCA 64-3 — Obtenção de Alimentos na Selva",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-64",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Ditching — Uso da Escorregadeira-Bote (Slide/Raft)",
+    "difficulty": "Avançado",
+    "stem": "Após um pouso forçado na água (ditching) e o embarque de todos os ocupantes em uma escorregadeira-bote (slide/raft) inflável, qual procedimento é indispensável caso a aeronave comece a afundar rapidamente?",
+    "options": [
+      "Acionar o mecanismo de desconexão rápida (ou cortar o cabo de amarração — mooring line/lanyard — com a faca de segurança) para liberar o bote da aeronave.",
+      "Desinflar parcialmente a câmara superior do slide/raft para reduzir o arrasto.",
+      "Manter o bote preso à fuselagem para utilizar o peso da aeronave como âncora.",
+      "Reabrir as portas sobre as asas para equilibrar a flutuação."
+    ],
+    "correct": 0,
+    "explanation": "O slide/raft permanece ligado à aeronave por um cabo de amarração (lanyard); quando todos estiverem embarcados e afastados, deve-se soltar a trava de desconexão ou cortar a linha para evitar que o bote seja puxado para o fundo.",
+    "referencia_normativa": "RBAC 25.1415 / Manuais de Operação de Slide/Raft",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-65",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Classificação de Saídas de Emergência (Tipo I a Tipo IV)",
+    "difficulty": "Avançado",
+    "stem": "Nos critérios de certificação do RBAC 25.807, as saídas de emergência sobre as asas que consistem em janelas removíveis ou articuladas (típicas de aviões de corredor único como Boeing 737 e Airbus A320) são classificadas geralmente como:",
+    "options": [
+      "Saídas Tipo I ao nível do piso.",
+      "Saídas Tipo III (abertura mínima de 20 x 36 polegadas).",
+      "Saídas Tipo A com escorregadeira dupla.",
+      "Saídas exclusivas de carga convertidas."
+    ],
+    "correct": 1,
+    "explanation": "As saídas Tipo III são janelas retangulares sobre as asas (dimensões mínimas de 20 x 36 polegadas, com degrau limitado), projetadas para passagem rápida em evacuação.",
+    "referencia_normativa": "RBAC 25.807 — Saídas de Emergência",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-66",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Evacuação Inadvertida vs Comandada — Gestão de Fluxo",
+    "difficulty": "Avançado",
+    "stem": "Se durante uma evacuação real um passageiro abrir uma saída sobre as asas em um pouso forçado na água (ditching) onde a aeronave está adernada e a água já invade pela janela, qual deve ser a ação imediata do comissário?",
+    "options": [
+      "Incentivar o fluxo por aquela janela para equilibrar o nível de água interna.",
+      "Fechar todas as demais saídas da aeronave para manter a pressão positiva.",
+      "Bloquear a saída inundada e redirecionar os passageiros para saídas utilizáveis acima da linha d'água.",
+      "Solicitar ao Comandante que dê potência reversa nos motores."
+    ],
+    "correct": 2,
+    "explanation": "Em ditching, saídas abaixo ou muito próximas da linha d'água permitem entrada rápida de água, acelerando o afundamento; o comissário deve bloquear a saída comprometida e redirecionar o fluxo.",
+    "referencia_normativa": "ICAO Doc 10002 / Procedimentos de Ditching",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-67",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sistema Automático de Extinção em Toalete (Lavatory)",
+    "difficulty": "Avançado",
+    "stem": "Além do detector de fumaça, a lixeira dos toaletes de aeronaves comerciais conta com um sistema automático de combate a incêndio que atua quando:",
+    "options": [
+      "O botão de descarga do vaso sanitário é pressionado três vezes.",
+      "A pressão da cabine cai abaixo de 8.000 pés.",
+      "O comissário aciona o disjuntor de iluminação do toalete.",
+      "A temperatura interna atinge um limite específico, derretendo a ponta fusível de um pequeno cilindro de Halon que descarrega diretamente na lixeira."
+    ],
+    "correct": 3,
+    "explanation": "As lixeiras dos toaletes possuem um extintor automático térmico (normalmente Halon 1301/1211) com bicos selados por liga fusível de baixo ponto de fusão, complementado por placas indicadoras de temperatura.",
+    "referencia_normativa": "RBAC 121.308 — Proteção Contra Fogo em Toaletes",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-68",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Barotrauma na Descida de Emergência",
+    "difficulty": "Avançado",
+    "stem": "Durante uma descida rápida de emergência após despressurização, o aumento veloz da pressão atmosférica pode causar dor intensa no ouvido médio (barotrauma otítico). Por que esse desconforto ocorre principalmente na descida e qual manobra ajuda a equalizar a pressão?",
+    "options": [
+      "A tuba auditiva atua como válvula unidirecional dificultando a entrada de ar para compensar a compressão externa; manobras como deglutição, bocejo ou Valsalva suave ajudam a abrir a tuba.",
+      "O ar expande dentro do ouvido médio na descida; deve-se expirar com força mantendo a boca aberta.",
+      "O tímpano congela acima de 10.000 pés; deve-se aplicar água fria no canal auditivo.",
+      "Ocorre apenas em passageiros que utilizam máscara de oxigênio com fluxo contínuo."
+    ],
+    "correct": 0,
+    "explanation": "Na subida o ar escapa passivamente pela tuba auditiva; na descida, a pressão externa comprime o tímpano para dentro e a tuba pode colabar, exigindo deglutição, bocejo ou manobra de Valsalva controlada (exceto em caso de congestão nasal severa).",
+    "referencia_normativa": "ICAO Doc 8984 / Medicina Aeroespacial",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-69",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Estágios da Hipóxia e Variação do TUC",
+    "difficulty": "Avançado",
+    "stem": "Considerando uma despressurização rápida ao nível de voo FL400 (40.000 pés) em comparação ao FL250 (25.000 pés), o Tempo de Consciência Útil (TUC) médio de um tripulante em atividade reduz-se drasticamente, situando-se no FL400 em torno de:",
+    "options": [
+      "10 a 15 minutos.",
+      "15 a 20 segundos (ou menos, em despressurização explosiva).",
+      "3 a 5 minutos.",
+      "1 a 2 horas."
+    ],
+    "correct": 1,
+    "explanation": "No FL250 o TUC gira em torno de 3 a 5 minutos; já no FL400 cai para cerca de 15 a 20 segundos (podendo ser reduzido pela metade em despressurização rápida/explosiva), exigindo colocação imediata da máscara.",
+    "referencia_normativa": "FAA AC 61-107B / ICAO Doc 8984",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-70",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Evacuação em Pouso com Trem de Pouso Recolhido ou Colapsado (Belly Landing)",
+    "difficulty": "Avançado",
+    "stem": "Após um pouso de emergência em pista com colapso de um dos trens de pouso principais, deixando a fuselagem acentuadamente inclinada lateralmente e uma das asas encostada no solo, qual risco específico afeta as escorregadeiras ('slides') do lado mais alto da aeronave?",
+    "options": [
+      "As escorregadeiras do lado mais alto inflam automaticamente com água potável para aumentar o peso.",
+      "A escorregadeira do lado elevado pode ficar curta demais (não tocar o solo) ou assumir ângulo excessivamente vertical/instável ao vento, exigindo avaliação rigorosa do comissário antes de liberar aquela saída.",
+      "Todas as saídas sobre as asas inflam botes salva-vidas mesmo em pista seca.",
+      "A inclinação lateral trava eletronicamente todos os cintos de segurança dos passageiros."
+    ],
+    "correct": 1,
+    "explanation": "Em atitudes anormais (gear collapse / tail tipping), portas elevadas acima da altura de certificação podem deixar o slide suspenso ou quase vertical, causando ferimentos graves; o comissário deve verificar se o slide toca o solo com segurança ou redirecionar o fluxo.",
+    "referencia_normativa": "RBAC 121 / Doc 10086 ICAO (Cabin Crew Safety Training Manual)",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-71",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Artigos Perigosos — Incidente com Gelo Seco (Dióxido de Carbono Sólido) em Cabine",
+    "difficulty": "Avançado",
+    "stem": "O gelo seco (CO₂ sólido, UN 1845) é frequentemente utilizado na refrigeração de catering nas galleys. Por que o transporte de grandes quantidades mal ventiladas em espaço fechado representa risco fisiológico e físico a bordo?",
+    "options": [
+      "Porque emite radiação ionizante gama capaz de atravessar as paredes da galley.",
+      "Porque é altamente inflamável e explode ao menor contato com faíscas elétricas dos fornos.",
+      "Porque sublima continuamente passando direto do estado sólido ao gasoso (CO₂), podendo deslocar o oxigênio respirável em ambientes confinados (asfixia/hipercapnia) ou romper recipientes lacrados hermeticamente.",
+      "Porque dissolve quimicamente o alumínio estrutural do piso em poucos segundos."
+    ],
+    "correct": 2,
+    "explanation": "O gelo seco sublima a -78,5 °C liberando grande volume de gás CO₂: nunca deve ser guardado em recipiente hermético (risco de explosão mecânica por pressão) e exige ventilação adequada para evitar hipercapnia/hipóxia e queimaduras criogênicas ao toque.",
+    "referencia_normativa": "RBAC 175 / IATA DGR (UN 1845 Carbon Dioxide, Solid)",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-72",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Artigos Perigosos — Contenção de Bateria de Lítio após Resfriamento",
+    "difficulty": "Avançado",
+    "stem": "Após controlar a combustão e resfriar um dispositivo com bateria de íon-lítio (PED) utilizando água ou líquido não inflamável, caso a aeronave disponha de bolsa térmica de contenção (Thermal Containment Bag), o comissário deve:",
+    "options": [
+      "Utilizar luvas resistentes ao calor (ou PBE/proteção), inserir o dispositivo na bolsa (com ou sem água conforme instrução do fabricante da bolsa), lacrá-la e monitorá-la continuamente.",
+      "Colocar o dispositivo seco dentro da bolsa sem proteção térmica nas mãos.",
+      "Descartar o aparelho imediatamente na lixeira do toalete dianteiro.",
+      "Guardar a bolsa dentro do forno da galley para isolamento."
+    ],
+    "correct": 0,
+    "explanation": "Baterias de lítio podem sofrer reignição tardia por fuga térmica residual; após resfriamento inicial, o dispositivo deve ser manipulado com proteção térmica e isolado em recipiente/bolsa resistente ao fogo sob monitoramento.",
+    "referencia_normativa": "ICAO Doc 9481 — Emergency Response Guidance for Aircraft Incidents Involving Dangerous Goods",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-73",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Evacuação com Vento Forte ou Atitude Anormal da Aeronave",
+    "difficulty": "Avançado",
+    "stem": "Após um pouso forçado fora de pista em que o trem de pouso dianteiro (nariz) colapsou, deixando a aeronave com a cauda elevada e o nariz baixo, qual cuidado crítico o comissário da parte traseira deve observar ao avaliar as saídas?",
+    "options": [
+      "As portas dianteiras ficam sempre inoperantes e não devem ser verificadas.",
+      "A escorregadeira traseira pode ficar excessivamente inclinada ou não tocar o solo adequadamente, exigindo avaliação da altura e eventual redirecionamento se insegura.",
+      "O ângulo de cauda alta impede o uso de qualquer extintor na cabine.",
+      "Os passageiros devem saltar sem escorregadeira para reduzir o tempo de saída."
+    ],
+    "correct": 1,
+    "explanation": "Em atitude de nariz baixo (tail high), a soleira das portas traseiras fica muito mais alta que o normal, podendo tornar o ângulo do slide perigoso ou insuficiente até o solo; a avaliação externa é determinante.",
+    "referencia_normativa": "ICAO Doc 10002 / Manuais de Evacuação de Aeronaves",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-74",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência no Mar — Conduta Diante de Tubarões",
+    "difficulty": "Avançado",
+    "stem": "Em sobrevivência no mar, caso tubarões se aproximem do bote salva-vidas ou de um grupo de náufragos na água, qual conduta reduz o risco de ataque?",
+    "options": [
+      "Bater fortemente com as mãos e pés na superfície da água para espantá-los.",
+      "Nadar individualmente em direções opostas caso estejam na água.",
+      "Manter braços, pernas e objetos dentro do bote, não descartar restos de comida, vômito ou sangue na água e evitar movimentos bruscos ou brilhantes na água.",
+      "Jogar o conteúdo do kit de primeiros socorros no mar para distraí-los."
+    ],
+    "correct": 2,
+    "explanation": "Movimentos desordenados, sangue e restos orgânicos atraem predadores; manter membros dentro do bote (ou permanecer agrupado e imóvel/calmo se na água) minimiza estímulos visuais e vibratórios.",
+    "referencia_normativa": "MCA 64-3 — Sobrevivência no Mar",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-75",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência na Selva — Fogueira de Sinalização",
+    "difficulty": "Avançado",
+    "stem": "Para sinalizar a posição de sobreviventes em uma clareira na selva durante o dia e durante a noite para aeronaves de busca, o contraste visual mais eficaz é obtido respectivamente com:",
+    "options": [
+      "Fumaça escura à noite e fogo sem fumaça durante o dia.",
+      "Fogueira acesa exclusivamente dentro da mata fechada sob a copa das árvores.",
+      "Apenas lanterna de bolso apontada para o solo durante o dia.",
+      "Fumaça densa e clara (com folhas verdes, borracha ou óleo conforme o fundo) durante o dia e chamas altas e brilhantes durante a noite."
+    ],
+    "correct": 3,
+    "explanation": "De dia, a fumaça densa (folhas verdes produzem fumaça branca que contrasta com a mata escura; óleo/borracha produzem fumaça escura para neve/areia clara) destaca a posição; à noite, o clarão das chamas é o melhor farol.",
+    "referencia_normativa": "MCA 64-3 / Manual de Busca e Salvamento",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-76",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência na Selva — Conduta em Acidente Ofídico",
+    "difficulty": "Avançado",
+    "stem": "Caso um sobrevivente seja picado por uma serpente peçonhenta na selva, qual conduta de primeiros socorros é correta até que haja resgate médico?",
+    "options": [
+      "Manter a vítima calma e em repouso, lavar o local com água limpa, imobilizar o membro afetado em posição confortável (sem torniquete ou cortes) e acionar resgate.",
+      "Aplicar torniquete apertado acima da picada, cortar o local com canivete e sugar o veneno.",
+      "Oferecer álcool destilado para acelerar a circulação e eliminar a toxina.",
+      "Fazer a vítima correr para que o suor expulse o veneno pelos poros."
+    ],
+    "correct": 0,
+    "explanation": "Torniquetes agravam a necrose local, e cortes/sucção aumentam o risco de infecção e hemorragia sem remover o veneno. Repouso, limpeza suave e imobilização reduzem a disseminação sistêmica.",
+    "referencia_normativa": "Ministério da Saúde — Manual de Acidentes por Animais Peçonhentos / MCA 64-3",
+    "origem": "autoral"
+  },
+  {
+    "id": "ESS-77",
+    "subject": "ESS",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Sobrevivência em Frio Extremo — Hipotermia vs Congelamento (Frostbite)",
+    "difficulty": "Avançado",
+    "stem": "Em um pouso forçado em região de frio intenso ou alta montanha, um sobrevivente apresenta dedos das mãos esbranquiçados, duros e insensíveis (congelamento localizado / frostbite). Qual procedimento deve ser EVITADO no atendimento inicial?",
+    "options": [
+      "Proteger a área contra novo congelamento e buscar abrigo.",
+      "Friccionar ou massagear vigorosamente a pele congelada com neve ou força manual.",
+      "Aquecer gradualmente a extremidade com calor corporal (ex.: axilas) caso não haja risco de recongelamento.",
+      "Remover anéis, relógios ou calçados apertados antes do inchaço."
+    ],
+    "correct": 1,
+    "explanation": "Friccionar tecidos congelados rompe cristais de gelo intracelulares e agrava gravemente a lesão tecidual; o reaquecimento deve ser suave e contínuo apenas quando não houver risco de novo congelamento.",
+    "referencia_normativa": "ICAO Doc 8984 / Doutrina SERE — Sobrevivência em Clima Frio",
     "origem": "autoral"
   }
 ]

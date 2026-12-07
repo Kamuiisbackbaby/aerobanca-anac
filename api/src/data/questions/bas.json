@@ -2,7 +2,9 @@
   {
     "id": "BAS-01",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Princípio de Pascal e Hidrostática",
     "difficulty": "Essencial",
     "stem": "Em uma prensa hidráulica utilizada na oficina de manutenção, um êmbolo menor de área 2 cm² recebe uma força de 40 N. Pelo Princípio de Pascal, qual força máxima pode ser obtida em um êmbolo maior de área 20 cm², desprezando perdas por atrito?",
@@ -20,25 +22,29 @@
   {
     "id": "BAS-02",
     "subject": "BAS",
-    "carreiras": ["MMA"],
-    "topic": "Torquímetro e Uso de Extensão",
-    "difficulty": "Banca ANAC",
-    "stem": "Um mecânico precisa aplicar um torque final de 120 lb·pol em uma porca de difícil acesso utilizando um torquímetro com comprimento útil de alavanca (L) igual a 12 pol e uma extensão em linha reta de comprimento (E) igual a 4 pol. Qual leitura aproximada o torquímetro deverá indicar para atingir o torque desejado na porca?",
-    "options": [
-      "120 lb·pol.",
-      "90 lb·pol.",
-      "160 lb·pol.",
-      "80 lb·pol."
+    "carreiras": [
+      "MMA"
     ],
-    "correct": 1,
-    "explanation": "Na fórmula Tw = Td × L / (L + E), temos Tw = 120 × 12 / (12 + 4) = 1.440 / 16 = 90 lb·pol no mostrador do torquímetro.",
-    "referencia_normativa": "FAA-H-8083-30B — Tools and Measuring Devices / AC 43.13-1B",
+    "topic": "Torquímetro com Extensão Alinhada e Risco de Sobretorque",
+    "difficulty": "Banca ANAC",
+    "stem": "O manual de manutenção exige torque efetivo de 180 lb·pol em um parafuso de difícil acesso. O mecânico utiliza um torquímetro com comprimento útil (L) de 12 pol acoplado a uma extensão reta alinhada para frente de comprimento (A) igual a 3 pol. Qual valor deve ser ajustado no torquímetro e o que ocorreria na junta caso ele ajustasse 180 lb·pol diretamente sem correção?",
+    "options": [
+      "Ajustar 144 lb·pol; caso regulasse 180 lb·pol sem correção, aplicaria 225 lb·pol reais (sobretorque de 25% na ferragem).",
+      "Ajustar 225 lb·pol; caso regulasse 180 lb·pol sem correção, deixaria o parafuso frouxo com apenas 144 lb·pol.",
+      "Ajustar 150 lb·pol; sem correção o torque real cairia pela metade devido à flexão da extensão.",
+      "Ajustar 180 lb·pol; extensões alinhadas só alteram a leitura quando ultrapassam 6 polegadas."
+    ],
+    "correct": 0,
+    "explanation": "Pela fórmula TW = TE × L / (L + A) = 180 × 12 / (12 + 3) = 144 lb·pol. Se regulasse 180 lb·pol no mostrador, o torque real seria TE = 180 × 15 / 12 = 225 lb·pol (excesso de 25%).",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 (Torque Wrench Adapter Formula)",
     "origem": "autoral"
   },
   {
     "id": "BAS-03",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Torquímetro com Extensão a 90°",
     "difficulty": "Banca ANAC",
     "stem": "Quando uma chave adaptadora é acoplada a um torquímetro formando um ângulo exato de 90° em relação ao eixo do cabo do torquímetro, qual correção deve ser feita na leitura do instrumento para obter o torque especificado?",
@@ -56,7 +62,9 @@
   {
     "id": "BAS-04",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Metrologia — Micrômetro Externo em Milímetros",
     "difficulty": "Banca ANAC",
     "stem": "Em um micrômetro externo métrico padrão (resolução 0,01 mm), o passo do fuso é de 0,50 mm por volta do tambor (50 divisões no tambor). Se a bainha mostra 7 mm inteiros mais uma marca visível de 0,50 mm, e o tambor alinha exatamente no traço 18, qual é a medida obtida?",
@@ -74,7 +82,9 @@
   {
     "id": "BAS-05",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Metrologia — Paquímetro com Nônio",
     "difficulty": "Essencial",
     "stem": "Um paquímetro universal com resolução de 0,05 mm apresenta o zero do nônio entre 24 mm e 25 mm da escala principal, e o 7º traço principal do nônio (equivalente a 0,35 mm) coincide perfeitamente com um traço da escala principal. Qual é a leitura correta?",
@@ -92,7 +102,9 @@
   {
     "id": "BAS-06",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Desenho Técnico — Linhas e Cortes",
     "difficulty": "Essencial",
     "stem": "Nos desenhos técnicos aeronáuticos utilizados em manuais estruturais, a linha grossa composta por traços longos alternados com dois traços curtos (linha fantasma ou de plano de corte) ou setas nas extremidades identifica respectivamente:",
@@ -110,7 +122,9 @@
   {
     "id": "BAS-07",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ligas de Alumínio e Classificação",
     "difficulty": "Banca ANAC",
     "stem": "Na designação numérica de ligas de alumínio conformado (série de 4 dígitos, como 2024-T3 e 7075-T6), qual é o principal elemento de liga das séries 2XXX e 7XXX, respectivamente?",
@@ -128,7 +142,9 @@
   {
     "id": "BAS-08",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Revestimento Alclad",
     "difficulty": "Essencial",
     "stem": "O que é o material aeronáutico conhecido como \"Alclad\" (por exemplo, Alclad 2024-T3) e qual cuidado especial o mecânico deve ter durante sua limpeza e lixamento?",
@@ -146,7 +162,9 @@
   {
     "id": "BAS-09",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Tratamento Térmico — Têmpera e Designação T",
     "difficulty": "Banca ANAC",
     "stem": "Na designação das têmperas das ligas de alumínio tratáveis termicamente, o sufixo \"-O\" e o sufixo \"-T6\" indicam, respectivamente:",
@@ -164,7 +182,9 @@
   {
     "id": "BAS-10",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Corrosão Galvânica (Metais Dissimilares)",
     "difficulty": "Essencial",
     "stem": "Ao instalar um componente de aço ou cobre diretamente em contato com uma estrutura de liga de magnésio ou alumínio na presença de umidade (eletrólito), ocorre preferencialmente a corrosão:",
@@ -182,7 +202,9 @@
   {
     "id": "BAS-11",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Corrosão Intergranular e Esfoliação",
     "difficulty": "Avançado",
     "stem": "Qual tipo de corrosão se propaga internamente ao longo dos contornos de grão do metal — frequentemente associada a tratamento térmico inadequado de ligas 2024 ou 7075 — podendo evoluir para a separação em camadas conhecida como corrosão por esfoliação?",
@@ -200,7 +222,9 @@
   {
     "id": "BAS-12",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Corrosão Filiforme",
     "difficulty": "Banca ANAC",
     "stem": "A corrosão que se manifesta sob revestimentos orgânicos (tinta poliuretano ou epóxi) com aparência característica de finos filamentos ramificados semelhantes a vermes é a:",
@@ -218,7 +242,9 @@
   {
     "id": "BAS-13",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Remoção de Corrosão em Alumínio — Ferramentas Proibidas",
     "difficulty": "Essencial",
     "stem": "Durante a remoção mecânica de corrosão em peças de liga de alumínio, por que é proibido utilizar escovas de aço carbono comum ou palha de aço?",
@@ -236,7 +262,9 @@
   {
     "id": "BAS-14",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Ferragens Aeronáuticas — Parafusos AN",
     "difficulty": "Banca ANAC",
     "stem": "Na nomenclatura de um parafuso padrão AN3-10A, o dígito \"3\", o número \"10\" e a letra \"A\" significam, respectivamente:",
@@ -254,7 +282,9 @@
   {
     "id": "BAS-15",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Marcação de Cabeça de Parafusos AN",
     "difficulty": "Banca ANAC",
     "stem": "Um parafuso hexagonal AN apresenta na cabeça um asterisco ou cruz em relevo (sem traço simples nem triângulo). De que material é fabricado esse parafuso?",
@@ -272,7 +302,9 @@
   {
     "id": "BAS-16",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Porcas Autofrenantes vs Porcas Castelo",
     "difficulty": "Essencial",
     "stem": "Por determinação dos manuais técnicos e da AC 43.13-1B, as porcas autofrenantes com inserto de fibra ou nylon NÃO devem ser utilizadas em juntas sujeitas à rotação em serviço ou expostas a:",
@@ -290,7 +322,9 @@
   {
     "id": "BAS-17",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Frenagem com Arame (Safety Wire)",
     "difficulty": "Banca ANAC",
     "stem": "Ao executar a frenagem com arame (safety wiring) pelo método de fio duplo torcido em dois ou três parafusos submetidos à tensão de rosca direita, como o arame deve ser posicionado em relação à direção de aperto?",
@@ -308,7 +342,9 @@
   {
     "id": "BAS-18",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Reutilização de Cupilhas (Contrapinos)",
     "difficulty": "Essencial",
     "stem": "Em uma inspeção de rotina em articulação de comando de voo onde foi necessário remover a cupilha (contrapino / cotter pin) para verificação da porca castelo, qual é o procedimento obrigatório na remontagem?",
@@ -326,7 +362,9 @@
   {
     "id": "BAS-19",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Tubulações Rígidas e Ângulos de Flange (Flare)",
     "difficulty": "Banca ANAC",
     "stem": "Nos sistemas de tubulação rígida aeronáutica com conexões padronizadas modernas (padrão AN / MS), qual é o ângulo de flangeamento (flare) empregado nos tubos metálicos?",
@@ -344,7 +382,9 @@
   {
     "id": "BAS-20",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Identificação de Conexões AN vs AC e Código de Cores",
     "difficulty": "Banca ANAC",
     "stem": "Como as conexões hidráulicas e de combustível padrão AN (alumínio) diferenciam-se visualmente pelo código de cores das antigas conexões AC e quais conexões AN são feitas de aço?",
@@ -362,7 +402,9 @@
   {
     "id": "BAS-21",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Peso e Balanceamento na Manutenção (Equipamento Vazio)",
     "difficulty": "Banca ANAC",
     "stem": "Após uma alteração que instalou um equipamento de 10 lb no braço +120 pol a ré do datum e removeu um componente antigo de 4 lb no braço +60 pol, qual foi a variação líquida no peso vazio e no momento total da aeronave?",
@@ -380,7 +422,9 @@
   {
     "id": "BAS-22",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Peso e Balanceamento — Lastro Fixo e Cálculo",
     "difficulty": "Avançado",
     "stem": "Uma aeronave está com peso total de 2.000 lb e momento total de 198.000 lb·pol (CG = 99,0 pol). Deseja-se saber qual será o novo CG se um instrumento de 20 lb for adicionado no compartimento de aviônicos localizado no braço +150 pol (despreze outros ajustes):",
@@ -398,7 +442,9 @@
   {
     "id": "BAS-23",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Gases Ideais — Efeito da Temperatura na Pressão de Pneus e Acumuladores",
     "difficulty": "Banca ANAC",
     "stem": "Um cilindro acumulador carregado com nitrogênio seco dentro de um hangar aquecido a 27 °C (300 K) teve sua pressão ajustada corretamente conforme o manual. Ao rebocar a aeronave para o pátio externo em um dia frio a 0 °C (273 K), mantendo-se o volume constante, a pressão manométrica medida no cilindro irá:",
@@ -416,7 +462,9 @@
   {
     "id": "BAS-24",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Reboque e Manuseio de Aeronaves no Solo",
     "difficulty": "Essencial",
     "stem": "Ao rebocar uma aeronave de grande porte usando barra de reboque (towbar) acoplada ao trem de pouso do nariz, qual regra crítica deve ser rigorosamente observada para evitar danos estruturais?",
@@ -434,7 +482,9 @@
   {
     "id": "BAS-25",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Abastecimento de Combustível e Aterramento Eletrostático",
     "difficulty": "Essencial",
     "stem": "Antes de iniciar o reabastecimento de combustível de uma aeronave em rampa, qual deve ser a sequência correta de conexão eletrostática (equipotencialização / aterramento)?",
@@ -452,7 +502,9 @@
   {
     "id": "BAS-26",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Classes de Incêndio e Agentes Extintores em Oficina",
     "difficulty": "Essencial",
     "stem": "Em incêndios envolvendo metais combustíveis leves na manutenção (como ligas de magnésio em rodas ou blocos usinados), qual classe de fogo se configura e qual agente é indicado?",
@@ -470,7 +522,9 @@
   {
     "id": "BAS-27",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Habilitações do Mecânico de Manutenção Aeronáutica (RBAC 65)",
     "difficulty": "Essencial",
     "stem": "Nos termos do RBAC 65, em quais habilitações técnicas específicas divide-se a licença de Mecânico de Manutenção Aeronáutica (MMA) no Brasil?",
@@ -488,7 +542,9 @@
   {
     "id": "BAS-28",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Aprovação para Retorno ao Serviço — RBAC 43 e RBAC 65",
     "difficulty": "Banca ANAC",
     "stem": "De acordo com os RBACs 43 e 65, um mecânico com habilitação apenas em Grupo Motopropulsor (GMP) pode aprovar para retorno ao serviço um reparo estrutural maior realizado em uma longarina de asa?",
@@ -506,7 +562,9 @@
   {
     "id": "BAS-29",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Diretrizes de Aeronavegabilidade (DA / AD) vs Boletins de Serviço (SB)",
     "difficulty": "Essencial",
     "stem": "Em termos legais na aviação civil brasileira (RBAC 39 / RBAC 43), qual é a diferença fundamental entre uma Diretriz de Aeronavegabilidade (DA/AD) e um Boletim de Serviço (SB) comum do fabricante?",
@@ -524,7 +582,9 @@
   {
     "id": "BAS-30",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Diferença entre Grande Reparo e Manutenção Preventiva (RBAC 43)",
     "difficulty": "Banca ANAC",
     "stem": "Conforme o Apêndice A do RBAC 43, a substituição de uma lona de revestimento estrutural primário de asa ou o reparo em uma longarina principal caracteriza:",
@@ -542,7 +602,9 @@
   {
     "id": "BAS-31",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Organizações de Manutenção — RBAC 145",
     "difficulty": "Banca ANAC",
     "stem": "Qual regulamento brasileiro estabelece os requisitos para certificação e funcionamento das Organizações de Manutenção de Produto Aeronáutico (Oficinas Homologadas)?",
@@ -560,7 +622,9 @@
   {
     "id": "BAS-32",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Fatores Humanos na Manutenção — \"Dirty Dozen\"",
     "difficulty": "Essencial",
     "stem": "Nos estudos de Fatores Humanos aplicados à manutenção aeronáutica, a expressão \"Dirty Dozen\" refere-se a:",
@@ -578,7 +642,9 @@
   {
     "id": "BAS-33",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Fatores Humanos — Passagem de Turno (Shift Handover)",
     "difficulty": "Banca ANAC",
     "stem": "Uma das causas clássicas de acidentes e incidentes em manutenção ocorre durante a troca de turno (shift handover) quando uma tarefa iniciada fica incompleta. Qual prática reduz drasticamente esse risco?",
@@ -596,7 +662,9 @@
   {
     "id": "BAS-34",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Prevenção contra Danos por Objetos Estranhos (FOD)",
     "difficulty": "Essencial",
     "stem": "Qual procedimento preventivo adotado no controle de ferramentas de oficina evita diretamente incidentes por FOD (Foreign Object Damage/Debris) dentro de asas, compartimentos de aviônicos ou dutos de admissão?",
@@ -614,7 +682,9 @@
   {
     "id": "BAS-35",
     "subject": "BAS",
-    "carreiras": ["MMA"],
+    "carreiras": [
+      "MMA"
+    ],
     "topic": "Limpeza com Solventes e Marcação em Peças",
     "difficulty": "Banca ANAC",
     "stem": "Para realizar marcações temporárias em chapas de alumínio nu que serão dobradas em uma peça estrutural, por que NÃO se deve usar riscador metálico de ponta dura diretamente na linha de dobra ou lápis de grafite em ligas sujeitas a altas temperaturas?",
@@ -627,6 +697,846 @@
     "correct": 1,
     "explanation": "Riscos profundos funcionam como iniciadores de trinca (stress risers) especialmente no raio de dobra; em chapas estruturais usam-se marcadores livres de halogênios/grafite aprovados pelo fabricante.",
     "referencia_normativa": "FAA-H-8083-31B / AC 43.13-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-36",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Conversão de Torque e Seleção de Faixa Operacional do Torquímetro",
+    "difficulty": "Essencial",
+    "stem": "Uma instrução de montagem determina aplicar torque seco de 18 lb·pé (lbf·ft) em uma conexão estrutural. Na ferramentaria há dois torquímetros calibrados em libras-polegada: Instrumento A (escala de 20 a 150 lb·pol) e Instrumento B (escala de 50 a 300 lb·pol). Qual é o torque convertido e qual instrumento deve ser selecionado?",
+    "options": [
+      "180 lb·pol, podendo utilizar o limite máximo do Instrumento A com adaptador.",
+      "216 lb·pol, selecionando o Instrumento B (50 a 300 lb·pol), pois o valor excede a capacidade do Instrumento A e cai na faixa central de maior precisão do Instrumento B.",
+      "144 lb·pol, selecionando o Instrumento A para trabalhar próximo ao fundo de escala.",
+      "224 lb·pol, exigindo descartar ambos os instrumentos por estarem fora da norma métrica."
+    ],
+    "correct": 1,
+    "explanation": "Como 1 pé = 12 polegadas, 18 lb·pé × 12 = 216 lb·pol. Esse valor ultrapassa os 150 lb·pol do Instrumento A e situa-se em ~72% da escala de 50–300 lb·pol do Instrumento B (faixa ideal de precisão).",
+    "referencia_normativa": "FAA-H-8083-30 Cap. 11 / AC 43.13-1B Cap. 7",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-37",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Alavancas, Vantagem Mecânica e Relação Força-Deslocamento",
+    "difficulty": "Essencial",
+    "stem": "Utilizando uma barra rígida como alavanca interfixa para erguer um conjunto de freio de 720 N apoiado a 0,30 m do fulcro, o mecânico aplica força vertical na extremidade oposta situada a 0,90 m do fulcro. Desprezando o peso da barra, qual força mínima é necessária e quanto sua mão deve descer aproximadamente para elevar a peça em 4 cm?",
+    "options": [
+      "360 N de força, descendo a extremidade da barra em 8 cm.",
+      "180 N de força, descendo a extremidade da barra em 16 cm.",
+      "240 N de força, descendo a extremidade da barra em cerca de 12 cm devido à vantagem mecânica de 3:1.",
+      "240 N de força, descendo a extremidade da barra em apenas 1,3 cm."
+    ],
+    "correct": 2,
+    "explanation": "Pelo equilíbrio de momentos: F × 0,90 = 720 × 0,30 => F = 240 N (vantagem mecânica = 0,90 / 0,30 = 3). Pela conservação do trabalho, para erguer a carga em 4 cm o braço três vezes maior desloca-se 3 × 4 = 12 cm.",
+    "referencia_normativa": "FAA-H-8083-30 Cap. 5 (Physics — Simple Machines)",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-38",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Princípio de Bernoulli e Tubo de Venturi",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao escoar através de um tubo de Venturi em regime subsônico e incompressível, o ar atravessa a garganta (seção de menor área). De acordo com a equação da continuidade e o Princípio de Bernoulli, o que ocorre na garganta em comparação com a seção de entrada?",
+    "options": [
+      "A velocidade diminui e a pressão estática aumenta.",
+      "Tanto a velocidade quanto a pressão estática aumentam.",
+      "A velocidade aumenta e a pressão estática diminui.",
+      "A velocidade permanece constante e a pressão total cai."
+    ],
+    "correct": 2,
+    "explanation": "Pela equação da continuidade, a redução da área aumenta a velocidade do escoamento; pelo Princípio de Bernoulli, o aumento da pressão dinâmica acarreta redução da pressão estática.",
+    "referencia_normativa": "FAA-H-8083-30B — Física Aplicada à Aviação",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-39",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Dilatação Térmica em Estruturas Metálicas",
+    "difficulty": "Banca ANAC",
+    "stem": "Por que cabos de comando de aço instalados em fuselagens de liga de alumínio exigem compensadores de tensão ou ajuste de tensão conforme a temperatura ambiente?",
+    "options": [
+      "Porque o aço possui coeficiente de dilatação térmica linear muito superior ao do alumínio.",
+      "Porque a lubrificação dos cabos congela em solo durante dias quentes.",
+      "Porque cabos de aço contraem-se quando aquecidos acima de 20 °C.",
+      "Porque o alumínio possui coeficiente de dilatação térmica linear maior que o do aço, alterando a tensão dos cabos com a variação de temperatura."
+    ],
+    "correct": 3,
+    "explanation": "O coeficiente de dilatação linear do alumínio (~23 × 10⁻⁶ /°C) é aproximadamente o dobro do aço (~11 × 10⁻⁶ /°C). Em baixas temperaturas em altitude, a fuselagem de alumínio contrai mais que o cabo de aço, reduzindo a tensão do cabo.",
+    "referencia_normativa": "FAA-H-8083-31B (Airframe) / AC 43.13-1B",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-40",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Trabalho, Potência Hidráulica, Rendimento e Demanda Elétrica",
+    "difficulty": "Avançado",
+    "stem": "Uma bomba eletro-hidráulica alimentada pelo barramento de 28 V DC aciona um atuador que move uma carga de 3.600 N por 0,60 m em 1,5 segundo. Sabendo que o rendimento global do conjunto eletro-hidráulico é de 80%, qual é a potência elétrica absorvida e a corrente aproximada exigida do barramento?",
+    "options": [
+      "1.440 W elétricos absorvidos, exigindo cerca de 51,4 A do barramento.",
+      "1.152 W elétricos absorvidos, exigindo cerca de 41,1 A do barramento.",
+      "2.160 W elétricos absorvidos, exigindo cerca de 77,1 A do barramento.",
+      "1.800 W elétricos absorvidos, exigindo cerca de 64,3 A do barramento de 28 V DC."
+    ],
+    "correct": 3,
+    "explanation": "Potência mecânica útil = (3.600 × 0,60) / 1,5 = 1.440 W. Com rendimento de 80%, a potência elétrica de entrada é 1.440 / 0,80 = 1.800 W, drenando I = 1.800 / 28 ≈ 64,3 A.",
+    "referencia_normativa": "FAA-H-8083-30 Cap. 5 e Cap. 12 / Manual MMA Básico ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-41",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Viscosidade e Escoamento de Fluidos",
+    "difficulty": "Avançado",
+    "stem": "Em sistemas hidráulicos e de lubrificação aeronáuticos, a elevação acentuada da temperatura do fluido provoca redução de sua viscosidade. Qual consequência operacional direta esse fenômeno pode gerar em uma bomba de engrenagens ou pistões?",
+    "options": [
+      "Aumento da resistência ao escoamento nos filtros e queda da pressão de retorno para zero.",
+      "Aumento dos vazamentos internos nas folgas da bomba, reduzindo sua eficiência volumétrica.",
+      "Solidificação prematura dos aditivos antiespumantes.",
+      "Eliminação total da cavitação na linha de sucção."
+    ],
+    "correct": 1,
+    "explanation": "Com a redução da viscosidade pela alta temperatura, o fluido escoa mais facilmente pelas folgas internas entre os componentes móveis da bomba, aumentando o vazamento interno e reduzindo a eficiência volumétrica.",
+    "referencia_normativa": "FAA-H-8083-30B / FAA-H-8083-32B — Sistemas Hidráulicos e Lubrificação",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-42",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Metrologia — Calibrador de Lâminas e Relógio Comparador",
+    "difficulty": "Essencial",
+    "stem": "Qual instrumento de medição é mais indicado para verificar a folga axial ou o empenamento (batimento radial) de um eixo rotativo montado em prismas em V sobre um desempeno?",
+    "options": [
+      "Trena metálica graduada.",
+      "Calibrador de rosca.",
+      "Relógio comparador com base magnética.",
+      "Esquadro de precisão."
+    ],
+    "correct": 2,
+    "explanation": "O relógio comparador mede variações lineares centesimais ou milesimais por contato, sendo o instrumento padrão para verificar excentricidade, batimento radial e folga axial de eixos.",
+    "referencia_normativa": "FAA-H-8083-30B — Ferramentas de Medição de Precisão",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-43",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Desenho Técnico — Projeção Ortográfica",
+    "difficulty": "Essencial",
+    "stem": "Nos desenhos técnicos aeronáuticos elaborados segundo a norma norte-americana (ANSI/ASME, adotada na maioria dos manuais Boeing, Cessna e Piper), qual diedro é utilizado como padrão para as projeções ortográficas?",
+    "options": [
+      "1º diedro, onde a vista lateral esquerda é desenhada à direita da vista frontal.",
+      "4º diedro, exclusivo para desenhos em perspectiva isométrica.",
+      "2º diedro, onde as vistas se sobrepõem no plano horizontal.",
+      "3º diedro, onde a vista superior fica acima da vista frontal e a vista lateral direita fica à direita da vista frontal."
+    ],
+    "correct": 3,
+    "explanation": "O padrão norte-americano utiliza o 3º diedro: a vista superior posiciona-se acima da frontal, e a vista lateral direita posiciona-se à direita da frontal (diferentemente do 1º diedro da norma europeia/ABNT).",
+    "referencia_normativa": "FAA-H-8083-30B — Desenho Técnico Aeronáutico / ASME Y14.3",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-44",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Metrologia — Micrômetro em Polegadas",
+    "difficulty": "Banca ANAC",
+    "stem": "Em um micrômetro externo padrão em polegadas (resolução de 0,001\"), a luva apresenta 4 divisões principais visíveis após o zero (cada divisão principal = 0,100\"), mais 2 subdivisões (cada subdivisão = 0,025\"), e o tambor está alinhado na marca 14. Qual é a leitura total?",
+    "options": [
+      "0,464\".",
+      "0,439\".",
+      "0,429\".",
+      "0,564\"."
+    ],
+    "correct": 0,
+    "explanation": "Soma-se: 4 × 0,100\" = 0,400\"; 2 × 0,025\" = 0,050\"; tambor = 0,014\". Total = 0,400 + 0,050 + 0,014 = 0,464\".",
+    "referencia_normativa": "FAA-H-8083-30B — Tools and Measuring Devices",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-45",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Desenho Técnico — Tolerâncias e Ajustes",
+    "difficulty": "Banca ANAC",
+    "stem": "Um desenho especifica o furo de uma bucha com diâmetro de 1,000\" +0,002\" / -0,000\" e o pino correspondente com diâmetro de 1,003\" +0,001\" / -0,000\". Esse conjunto caracteriza qual tipo de ajuste mecânico?",
+    "options": [
+      "Ajuste com folga garantida.",
+      "Ajuste com interferência (prensado).",
+      "Ajuste incerto.",
+      "Ajuste deslizante livre."
+    ],
+    "correct": 1,
+    "explanation": "O maior furo possível é 1,002\" e o menor pino possível é 1,003\". Como o pino é sempre maior que o furo, há interferência em todas as combinações dentro da tolerância.",
+    "referencia_normativa": "FAA-H-8083-30B — Aircraft Drawings / ABNT NBR 6158",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-46",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Metrologia — Verificação de Ovalização e Conicidade",
+    "difficulty": "Avançado",
+    "stem": "Ao inspecionar um cilindro de motor aeronáutico com um súbito (comparador de diâmetro interno), o mecânico realiza medições em duas direções perpendiculares (A e B) no mesmo plano transversal e repete o procedimento no topo, meio e base da camisa. A diferença entre A e B no mesmo plano e a diferença entre topo e base indicam, respectivamente:",
+    "options": [
+      "Conicidade e empenamento.",
+      "Rugosidade e folga radial.",
+      "Ovalização e conicidade.",
+      "Batimento axial e excentricidade."
+    ],
+    "correct": 2,
+    "explanation": "Medições a 90° no mesmo plano transversal revelam a ovalização (fora de circularidade); medições ao longo do eixo longitudinal (topo, meio, base) revelam a conicidade.",
+    "referencia_normativa": "FAA-H-8083-32B (Powerplant) / FAA-H-8083-30B",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-47",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Desenho Técnico — Simbologia de Soldagem",
+    "difficulty": "Avançado",
+    "stem": "Na simbologia padrão de soldagem (AWS) utilizada em desenhos de reparos estruturais aeronáuticos, um símbolo de solda desenhado abaixo da linha de referência da seta indica que a solda deve ser executada:",
+    "options": [
+      "Apenas no lado oposto ao apontado pela seta.",
+      "Somente em campo, fora da bancada de oficina.",
+      "Obrigatoriamente em todo o contorno da peça.",
+      "No mesmo lado apontado pela seta."
+    ],
+    "correct": 3,
+    "explanation": "Pela convenção AWS, símbolos posicionados abaixo da linha de referência aplicam-se ao lado da seta (arrow side); símbolos acima da linha aplicam-se ao lado oposto (other side).",
+    "referencia_normativa": "AWS A2.4 / FAA-H-8083-30B — Aircraft Drawings",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-48",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Aços SAE/AISI — Classificação Numérica",
+    "difficulty": "Essencial",
+    "stem": "Na classificação numérica SAE/AISI para o aço cromo-molibdênio 4130, amplamente empregado em treliças de fuselagem e suportes de motor, o que indicam os dois últimos dígitos (\"30\")?",
+    "options": [
+      "0,30% de teor médio de carbono.",
+      "30% de cromo na liga.",
+      "Resistência à tração de 30.000 psi.",
+      "3,0% de molibdênio."
+    ],
+    "correct": 0,
+    "explanation": "Na norma SAE/AISI, os dois primeiros dígitos identificam os elementos de liga principais (41 = cromo-molibdênio) e os dois últimos indicam o teor médio de carbono em centésimos de por cento (30 = 0,30% C).",
+    "referencia_normativa": "FAA-H-8083-30B — Aircraft Materials, Hardware, and Processes",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-49",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ensaios Mecânicos — Dureza Brinell e Rockwell",
+    "difficulty": "Essencial",
+    "stem": "Qual é a finalidade do ensaio mecânico de dureza Rockwell ou Brinell aplicado a peças metálicas aeronáuticas após um tratamento térmico ou suspeita de superaquecimento?",
+    "options": [
+      "Detectar trincas subsuperficiais internas sem tocar na superfície da peça.",
+      "Verificar indiretamente a resistência mecânica à tração e confirmar se a têmpera da liga atende à especificação.",
+      "Medir a condutividade elétrica superficial de chapas de fibra de carbono.",
+      "Determinar a espessura exata da camada de tinta poliuretânica aplicada."
+    ],
+    "correct": 1,
+    "explanation": "Nos metais aeronáuticos, a dureza (resistência à penetração) correlaciona-se diretamente com a resistência à tração e o estado de têmpera, permitindo validar tratamentos térmicos ou identificar perda de resistência por fogo/calor.",
+    "referencia_normativa": "FAA-H-8083-30 / AC 43.13-1B Cap. 5",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-50",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ferramentas de Corte — Brocas Helicoidais e Ângulo de Ponta",
+    "difficulty": "Banca ANAC",
+    "stem": "Para a furação de chapas de ligas de alumínio macias e médias na manutenção aeronáutica, qual ângulo incluso de afiação da ponta da broca helicoidal de aço rápido é considerado padrão de oficina para uso geral?",
+    "options": [
+      "60° de ângulo incluso, com folga negativa de corte.",
+      "170° de ângulo raso exclusivo para aço inoxidável austenítico.",
+      "118° de ângulo incluso (uso geral padrão).",
+      "45° de ponta cônica sem canais helicoidais."
+    ],
+    "correct": 2,
+    "explanation": "Brocas padrão para uso geral em ligas de alumínio e aço doce possuem ângulo de ponta incluso de 118° (enquanto aços de alta dureza usam pontas mais obtusas como 135°–140°).",
+    "referencia_normativa": "FAA-H-8083-30 Cap. 11 (Hand Tools) / Manual MMA ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-51",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ligas de Titânio e Magnésio na Aviação",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante o corte, esmerilhamento ou usinagem de ligas de magnésio na oficina de manutenção, qual precaução crítica de segurança deve ser observada devido às características desse metal?",
+    "options": [
+      "Manter um recipiente com água próximo para resfriar limalhas incandescentes.",
+      "Aplicar maçarico oxiacetilênico para aliviar tensões antes da usinagem.",
+      "Utilizar exclusivamente escovas de aço carbono para remover a oxidação superficial.",
+      "Evitar o acúmulo de cavacos e pós finos, mantendo ferramentas afiadas e extintor Classe D disponível, pois o magnésio fino é altamente inflamável e reage violentamente com água."
+    ],
+    "correct": 3,
+    "explanation": "Pós e cavacos de magnésio inflamam-se facilmente por centelha ou atrito e não podem ser apagados com água (que libera hidrogênio e intensifica o fogo), exigindo extintores Classe D.",
+    "referencia_normativa": "FAA-H-8083-30B — Safety and Fire Protection / Materiais Aeronáuticos",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-52",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Tratamento Térmico de Aços — Têmpera e Revenimento",
+    "difficulty": "Avançado",
+    "stem": "Após um aço-liga ser submetido à têmpera (aquecimento até austenitização seguido de resfriamento brusco), ele torna-se extremamente duro, porém frágil e com elevadas tensões internas. Qual tratamento térmico subsequente é realizado para reduzir a fragilidade e conferir tenacidade adequada à peça?",
+    "options": [
+      "Revenimento (tempering).",
+      "Cementação.",
+      "Nitretação.",
+      "Recozimento pleno."
+    ],
+    "correct": 0,
+    "explanation": "O revenimento consiste em reaquecer o aço temperado a uma temperatura abaixo da zona crítica e resfriá-lo controladamente, aliviando tensões e aumentando a tenacidade com pequena redução controlada da dureza.",
+    "referencia_normativa": "FAA-H-8083-30B — Heat Treatment of Metals",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-53",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ensaios Não Destrutivos — Correntes Parasitas e Ultrassom",
+    "difficulty": "Avançado",
+    "stem": "Na inspeção de furos de rebites e regiões de múltiplas camadas em revestimentos de alumínio sem desmontagem completa da estrutura, qual método de ensaio não destrutivo é amplamente utilizado por detectar trincas por variação de impedância elétrica na bobina da sonda?",
+    "options": [
+      "Líquido penetrante fluorescente.",
+      "Correntes parasitas (Eddy Current).",
+      "Partículas magnéticas por via úmida.",
+      "Ensaio hidrostático."
+    ],
+    "correct": 1,
+    "explanation": "O ensaio por correntes parasitas (Eddy Current) induz correntes elétricas em materiais condutores e detecta alterações na impedância da sonda causadas por trincas superficiais ou subsuperficiais, mesmo através de camadas finas de tinta.",
+    "referencia_normativa": "FAA-H-8083-30B — Non-Destructive Inspection (NDI)",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-54",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Corrosão Uniforme vs Pite (Pitting)",
+    "difficulty": "Essencial",
+    "stem": "Como se caracteriza visualmente a corrosão por pite (pitting) em uma chapa de liga de alumínio?",
+    "options": [
+      "Desgaste perfeitamente homogêneo em toda a extensão da chapa sem perda localizada.",
+      "Escurecimento uniforme causado exclusivamente por alta temperatura.",
+      "Depósitos pulverulentos brancos ou cinzentos sobre pequenas cavidades profundas e localizadas na superfície do metal.",
+      "Formação de bolhas de tinta sem qualquer perda de material metálico."
+    ],
+    "correct": 2,
+    "explanation": "A corrosão por pite é altamente localizada, formando pequenas cavidades profundas (pites) geralmente cobertas por produto de corrosão esbranquiçado ou acinzentado no alumínio.",
+    "referencia_normativa": "AC 43-4B (Corrosion Control for Aircraft) / FAA-H-8083-30B",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-55",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Proteção Superficial — Alodine e Anodização",
+    "difficulty": "Banca ANAC",
+    "stem": "Qual é a finalidade da aplicação de solução de conversão química à base de cromato (como o Alodine) em uma peça de liga de alumínio após a remoção de corrosão e antes da pintura?",
+    "options": [
+      "Aumentar a dureza estrutural da liga em 50%.",
+      "Remover rebites sólidos por dissolução química.",
+      "Substituir completamente a necessidade de primer e tinta de acabamento em áreas externas.",
+      "Formar uma película protetora passiva que inibe a corrosão e melhora a aderência do primer."
+    ],
+    "correct": 3,
+    "explanation": "O tratamento de conversão química (Alodine) cria uma fina camada passiva resistente à corrosão sobre o alumínio e promove excelente ancoragem para a aplicação do primer epóxi.",
+    "referencia_normativa": "AC 43-4B / AC 43.13-1B — Corrosion Prevention and Control",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-56",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Corrosão sob Tensão (Stress Corrosion Cracking)",
+    "difficulty": "Avançado",
+    "stem": "A corrosão sob tensão (SCC — Stress Corrosion Cracking) ocorre quando há combinação simultânea de três fatores essenciais. Quais são eles?",
+    "options": [
+      "Material suscetível, presença de ambiente corrosivo e tensão de tração contínua (residual ou aplicada).",
+      "Material plástico, alta umidade e tensão de compressão pura.",
+      "Aço inoxidável, lubrificante sintético e baixa temperatura.",
+      "Alumínio puro, ausência de oxigênio e vibração sônica."
+    ],
+    "correct": 0,
+    "explanation": "A corrosão sob tensão exige a tríade: liga suscetível, meio corrosivo e tensão de tração sustentada (como aperto excessivo de buchas interferentes ou tensões residuais de conformação).",
+    "referencia_normativa": "AC 43-4B / FAA-H-8083-30B — Tipos de Corrosão",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-57",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Identificação de Parafusos Estruturais Clevis (AN21 a AN36)",
+    "difficulty": "Essencial",
+    "stem": "Em quais tipos de junções mecânicas aeronáuticas é especificado o uso exclusivo de parafusos tipo Clevis (série AN21 a AN36), caracterizados pela cabeça ranhurada e haste com trecho sem rosca preciso?",
+    "options": [
+      "Em bornes elétricos de baterias de níquel-cádmio para dissipação térmica.",
+      "Em fixação de cilindros no cárter do motor sob elevada pré-carga de tração.",
+      "Como substitutos diretos de rebites escareados no revestimento externo pressurizado.",
+      "Apenas em articulações submetidas exclusivamente a esforços de cisalhamento (shear), como garfos de cabos de comando, nunca onde haja tração axial relevante."
+    ],
+    "correct": 3,
+    "explanation": "Parafusos Clevis possuem cabeça fina e baixa resistência à tração na cabeça, sendo projetados estritamente para cargas de cisalhamento em garfos/articulações móveis de comandos.",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 / Manual MMA Básico ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-58",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Mangueiras Flexíveis — Faixa de Referência (Lay Line)",
+    "difficulty": "Essencial",
+    "stem": "Qual é a finalidade da linha longitudinal contínua (faixa de referência ou \"lay line\") impressa ao longo de uma mangueira flexível aeronáutica?",
+    "options": [
+      "Indicar apenas o sentido obrigatório do fluxo de fluido.",
+      "Sinalizar que a mangueira é exclusiva para sistemas de oxigênio.",
+      "Permitir verificar visualmente se a mangueira sofreu torção durante a instalação.",
+      "Indicar o ponto onde a mangueira deve ser cortada para emenda."
+    ],
+    "correct": 2,
+    "explanation": "A \"lay line\" permite inspecionar se a mangueira foi torcida na montagem (se a linha estiver em espiral em vez de reta, há torção, o que reduz drasticamente sua vida útil sob pressão).",
+    "referencia_normativa": "AC 43.13-1B Cap. 9 / FAA-H-8083-30B — Fluid Lines and Fittings",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-59",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Roscas Aeronáuticas — UNC vs UNF e Classes de Ajuste",
+    "difficulty": "Banca ANAC",
+    "stem": "Em ferragens aeronáuticas padrão AN e MS, qual série de rosca é predominante nos parafusos estruturais de aço por oferecer maior área resistente à tração e melhor resistência ao afrouxamento por vibração?",
+    "options": [
+      "Rosca grossa (UNC — Unified National Coarse), classe 1A.",
+      "Rosca trapezoidal de transmissão (ACME).",
+      "Rosca cônica de tubulação (NPT).",
+      "Rosca fina (UNF / UNJF — Unified National Fine), classe 3A."
+    ],
+    "correct": 3,
+    "explanation": "Parafusos estruturais aeronáuticos utilizam predominantemente rosca fina (UNF/UNJF) com classe de ajuste 3A (ajuste preciso sem folga excessiva), garantindo maior resistência mecânica e à vibração.",
+    "referencia_normativa": "FAA-H-8083-30B — Aircraft Hardware / AC 43.13-1B Cap. 7",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-60",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Parafusos de Tolerância Fechada (NAS / Close Tolerance)",
+    "difficulty": "Banca ANAC",
+    "stem": "Em ligações críticas de asas e comandos de voo submetidas a elevados esforços cortantes alternados onde não se admite folga radial no furo, utiliza-se o parafuso de tolerância fechada (NAS). Como deve ser sua instalação no furo escariado?",
+    "options": [
+      "Deve entrar com ajuste justo ou leve interferência (tap fit), podendo ser assentado suavemente com martelo de plástico ou borracha sem danificar a rosca.",
+      "Deve entrar com folga livre suficiente para girar facilmente com os dedos.",
+      "Deve ser aquecido ao rubro antes da inserção.",
+      "Deve ter sua haste lixada com lixa de ferro para reduzir o diâmetro."
+    ],
+    "correct": 0,
+    "explanation": "Parafusos NAS de tolerância fechada possuem haste retificada com tolerância rigorosa e são instalados em furos escariados com leve ajuste justo (sem folga), sendo assentados levemente com macete não metálico.",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 / FAA-H-8083-30B",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-61",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Tubulações Rígidas — Raio de Curvatura e Achatamento",
+    "difficulty": "Avançado",
+    "stem": "De acordo com a AC 43.13-1B, ao fabricar uma curva em tubulação rígida metálica aeronáutica, qual é o limite máximo aceitável de achatamento (redução do diâmetro externo na curva) antes que o tubo seja rejeitado?",
+    "options": [
+      "5% do diâmetro externo nominal.",
+      "25% do diâmetro externo nominal.",
+      "50% do diâmetro externo nominal.",
+      "75% do diâmetro externo nominal."
+    ],
+    "correct": 1,
+    "explanation": "Segundo a AC 43.13-1B, um leve achatamento na curva é aceitável desde que o diâmetro menor não seja inferior a 75% do diâmetro externo original (ou seja, achatamento máximo de 25%).",
+    "referencia_normativa": "AC 43.13-1B Cap. 9 — Fluid Lines and Fittings",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-62",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Folga de Pegada (Grip Length) de Parafusos",
+    "difficulty": "Avançado",
+    "stem": "Na seleção de um parafuso estrutural submetido a esforço cortante, qual deve ser a relação correta entre o comprimento da parte lisa (grip length) e a espessura total das chapas unidas?",
+    "options": [
+      "A rosca do parafuso deve penetrar no mínimo 3 filetes dentro do furo das chapas para aumentar o atrito.",
+      "A parte lisa deve sobressair pelo menos 10 mm além da porca sem usar arruelas.",
+      "O comprimento da parte lisa (grip) deve ser igual ou ligeiramente menor que a espessura do material, usando-se arruelas sob a porca para que nenhum filete de rosca fique apoiado na área de cisalhamento.",
+      "Qualquer comprimento serve, desde que a porca alcance o final da rosca."
+    ],
+    "correct": 2,
+    "explanation": "Em uniões submetidas a cisalhamento, a rosca nunca deve ficar dentro do furo (pois reduz a área resistente e cria concentradores de tensão); ajusta-se com arruelas para que apenas a haste lisa suporte o cisalhamento.",
+    "referencia_normativa": "AC 43.13-1B Cap. 7 / FAA-H-8083-30B",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-63",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Ferramentas Manuais — Chaves de Boca, Estria e Soquete",
+    "difficulty": "Essencial",
+    "stem": "Durante a aplicação de torque final em porcas e cabeças sextavadas aeronáuticas em locais de acesso livre, por que se dá preferência às chaves de estria (box-end) de 12 pontas ou soquetes em vez de chaves fixas de boca aberta (open-end)?",
+    "options": [
+      "Porque envolvem integralmente o sextavado, reduzindo o risco de escapamento e arredondamento dos cantos da ferragem.",
+      "Porque multiplicam automaticamente por dois o torque aplicado pela mão do mecânico.",
+      "Porque são fabricadas em alumínio puro para não riscar parafusos de aço.",
+      "Porque dispensam o uso posterior de arame de freno ou contrapino em porcas castelo."
+    ],
+    "correct": 0,
+    "explanation": "Chaves de estria e soquetes abraçam toda a periferia da cabeça/porca, evitando deformar os vértices ou escapar sob esforço elevado.",
+    "referencia_normativa": "FAA-H-8083-30 Cap. 11 / Manual MMA Básico ANAC",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-64",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Pesagem de Aeronaves — Preparação e Condições",
+    "difficulty": "Banca ANAC",
+    "stem": "Antes de realizar a pesagem periódica de uma aeronave sobre balanças para determinação do Peso Básico Vazio (PBV), qual procedimento padrão deve ser adotado em relação ao combustível, óleo e nivelamento?",
+    "options": [
+      "Drenar o combustível até restar apenas o não drenável (unusable), completar o óleo do motor conforme especificado no manual, remover equipamentos não pertencentes ao peso vazio e nivelar a aeronave dentro de hangar fechado.",
+      "Abastecer todos os tanques até o máximo e inclinar a aeronave 5° para frente.",
+      "Pesar a aeronave ao ar livre com vento de proa de 15 kt para estabilizar as asas.",
+      "Esvaziar completamente o óleo do motor e os fluidos hidráulicos."
+    ],
+    "correct": 0,
+    "explanation": "A pesagem deve ocorrer em local fechado (sem vento), com a aeronave nivelada, tanques drenados (apenas combustível não drenável), óleo no nível de operação (conforme definição de peso vazio no TCDS/manual) e sem carga/bagagem.",
+    "referencia_normativa": "FAA-H-8083-1B Cap. 4 / IAC 3510 / RBAC 43",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-65",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Peso e Balanceamento — Alteração Múltipla de Equipamentos",
+    "difficulty": "Avançado",
+    "stem": "Uma aeronave tem peso vazio de 1.500 lb e momento total de 135.000 lb·pol (CG = 90,0 pol). Durante uma modernização, remove-se um rádio de 20 lb no braço +50 pol e instala-se um novo equipamento de 30 lb no braço +110 pol. Qual será o novo peso vazio e o novo CG?",
+    "options": [
+      "Peso = 1.510 lb; CG = 92,0 pol.",
+      "Peso = 1.510 lb; CG = 90,9 pol.",
+      "Peso = 1.550 lb; CG = 88,5 pol.",
+      "Peso = 1.490 lb; CG = 91,5 pol."
+    ],
+    "correct": 1,
+    "explanation": "Novo peso = 1.500 - 20 + 30 = 1.510 lb. Novo momento = 135.000 - (20 × 50) + (30 × 110) = 135.000 - 1.000 + 3.300 = 137.300 lb·pol. Novo CG = 137.300 / 1.510 ≈ 90,93 pol (90,9 pol).",
+    "referencia_normativa": "FAA-H-8083-1B — Weight and Balance Computations",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-66",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Transmissão Mecânica — Relação de Engrenagens e Torque",
+    "difficulty": "Avançado",
+    "stem": "Na caixa de acionamento de acessórios (AGB) de uma aeronave, uma engrenagem motora com 20 dentes gira a 4.500 RPM acionando diretamente uma engrenagem movida com 60 dentes. Desprezando perdas por atrito, quais serão a rotação e o comportamento do torque no eixo da engrenagem movida?",
+    "options": [
+      "Rotação de 13.500 RPM e torque reduzido a um terço.",
+      "Rotação de 1.500 RPM e torque multiplicado por 3.",
+      "Rotação de 2.250 RPM e torque multiplicado por 2.",
+      "Rotação de 4.500 RPM e mesmo torque da engrenagem motora."
+    ],
+    "correct": 1,
+    "explanation": "Com relação de dentes 60 / 20 = 3:1 (redução de velocidade), a rotação cai para 4.500 / 3 = 1.500 RPM e o torque transmitido é multiplicado na mesma proporção (3x).",
+    "referencia_normativa": "FAA-H-8083-30 Cap. 5 (Physics — Simple Machines & Gears)",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-67",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Segurança na Oficina e Pátio — EPIs",
+    "difficulty": "Essencial",
+    "stem": "Ao operar furadeiras pneumáticas, rebitadeiras ou acompanhar testes de motores em pátio de manutenção, quais Equipamentos de Proteção Individual (EPIs) são indispensáveis para prevenir lesões permanentes ao mecânico?",
+    "options": [
+      "Apenas avental de tecido e luvas de algodão.",
+      "Nenhum EPI é necessário se a operação durar menos de 5 minutos.",
+      "Somente máscara contra poeira e capacete de ciclista.",
+      "Óculos de segurança contra impactos/limalhas e proteção auditiva (protetor auricular/abafador)."
+    ],
+    "correct": 3,
+    "explanation": "A proteção ocular previne lesões por cavacos metálicos e fragmentos; a proteção auditiva (em dupla proteção em testes de motor a jato) previne perda auditiva induzida por ruído.",
+    "referencia_normativa": "NR-06 / FAA-H-8083-30B — Safety in the Maintenance Hangar",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-68",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Manuseio de Oxigênio Aeronáutico — Risco de Explosão",
+    "difficulty": "Banca ANAC",
+    "stem": "Durante a recarga ou manutenção de cilindros e válvulas de oxigênio aeronáutico de alta pressão, por que é estritamente proibido o contato de óleo, graxa ou mãos sujas de hidrocarbonetos com as conexões?",
+    "options": [
+      "Porque hidrocarbonetos em contato com oxigênio puro sob pressão podem sofrer ignição espontânea violenta (explosão).",
+      "Porque o óleo entope os orifícios dos manômetros por congelamento.",
+      "Porque a graxa dissolve o latão das válvulas em temperatura ambiente.",
+      "Porque o óleo altera a cor do oxigênio gasoso."
+    ],
+    "correct": 0,
+    "explanation": "Oxigênio puro sob pressão reage violentamente com óleos, graxas e derivados de petróleo, podendo gerar combustão espontânea e explosão sem necessidade de centelha externa.",
+    "referencia_normativa": "AC 43.13-1B / FAA-H-8083-31B — Oxygen Systems Safety",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-69",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Segurança com Solventes e Tintas na Oficina",
+    "difficulty": "Banca ANAC",
+    "stem": "Ao aplicar primers epóxi ou tintas poliuretano bi-componente (contendo isocianatos) em oficina de manutenção, qual medida de segurança respiratória é obrigatória?",
+    "options": [
+      "Trabalhar em ambiente totalmente fechado sem ventilação para evitar poeira na pintura.",
+      "Utilizar cabine ventilada e respirador adequado com filtro para vapores orgânicos (ou suprimento de ar, conforme FISPQ/SDS do fabricante).",
+      "Utilizar apenas máscara cirúrgica simples de papel.",
+      "Aquecer o solvente com soprador térmico antes da aplicação."
+    ],
+    "correct": 1,
+    "explanation": "Tintas poliuretano e epóxi liberam vapores orgânicos tóxicos e isocianatos altamente prejudiciais às vias respiratórias, exigindo ventilação exaustora e respiradores específicos (ou linha de ar mandado).",
+    "referencia_normativa": "NR-06 / NR-15 / FAA-H-8083-30B — Hazardous Materials Safety",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-70",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Registros de Manutenção — Conteúdo Obrigatório (RBAC 43.9)",
+    "difficulty": "Essencial",
+    "stem": "De acordo com o RBAC 43 (seção 43.9), ao concluir um serviço de manutenção em uma aeronave, quais informações básicas devem constar no registro primário (caderneta de célula/motor/hélice)?",
+    "options": [
+      "Apenas o nome do piloto que solicitou o serviço e o valor cobrado.",
+      "Somente a assinatura do proprietário da aeronave e a matrícula.",
+      "Descrição do trabalho realizado (ou referência a dados aprovados), data de conclusão, nome completo, assinatura, número da licença/certificado e tipo de habilitação de quem aprova o retorno ao serviço.",
+      "Apenas a listagem de peças compradas sem indicação de data."
+    ],
+    "correct": 2,
+    "explanation": "O RBAC 43.9 exige: descrição do trabalho realizado (com referência a dados técnicos aprovados), data de término, nome, assinatura, número e tipo de certificado/licença da pessoa que aprova o retorno ao serviço.",
+    "referencia_normativa": "RBAC 43, seção 43.9 — Conteúdo, forma e disposição de registros de manutenção",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-71",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Manutenção Preventiva Permitida ao Piloto (RBAC 43)",
+    "difficulty": "Essencial",
+    "stem": "Conforme o RBAC 43 (seção 43.3 e Apêndice A), um piloto privado devidamente habilitado, operando aeronave não utilizada em transporte aéreo público, pode executar e aprovar o retorno ao serviço de:",
+    "options": [
+      "Grandes reparos estruturais na longarina da asa.",
+      "Inspeção Anual de Manutenção (IAM) completa.",
+      "Revisão geral (overhaul) de magnetos e carburadores.",
+      "Manutenção preventiva simples listada no Apêndice A (como troca de pneus, reposição de óleo ou troca de lâmpadas de navegação, desde que não envolva desmontagem complexa)."
+    ],
+    "correct": 3,
+    "explanation": "O RBAC 43.3(g) permite ao titular de licença de piloto executar manutenção preventiva listada no Apêndice A (item c) em aeronave por ele operada (exceto RBAC 121/135), desde que não envolva operações complexas.",
+    "referencia_normativa": "RBAC 43, seção 43.3(g) e Apêndice A(c)",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-72",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Requisitos para Licença de MMA (RBAC 65)",
+    "difficulty": "Banca ANAC",
+    "stem": "Nos termos do RBAC 65 (Subparte D), além da idade mínima de 18 anos e escolaridade exigida, qual é um dos requisitos de experiência prática ou formação para obtenção da licença de Mecânico de Manutenção Aeronáutica (MMA)?",
+    "options": [
+      "Concluir curso homologado pela ANAC na habilitação pretendida ou comprovar experiência prática mínima de 30 meses (para uma habilitação) ou 60 meses (para duas ou mais habilitações simultâneas).",
+      "Apenas possuir carteira de habilitação de motorista categoria B.",
+      "Ter voado no mínimo 500 horas como copiloto.",
+      "Apresentar apenas recomendação verbal de um operador aéreo."
+    ],
+    "correct": 0,
+    "explanation": "O RBAC 65.77 estabelece como caminhos a conclusão de curso em centro de instrução certificado pela ANAC ou comprovação de experiência prática (30 meses para uma habilitação, 60 meses para duas ou mais) antes dos exames.",
+    "referencia_normativa": "RBAC 65, Subparte D (seções 65.71 a 65.77)",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-73",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Grandes Reparos e Grandes Alterações — Formulário SEGVOO 001",
+    "difficulty": "Banca ANAC",
+    "stem": "Quando uma aeronave sofre um grande reparo ou uma grande alteração (conforme critérios do Apêndice A do RBAC 43), além do registro na caderneta, qual procedimento documental específico é exigido pela ANAC?",
+    "options": [
+      "Apenas uma anotação a lápis no manual de voo do piloto.",
+      "Emissão do formulário específico de grande reparo/grande alteração (SEGVOO 001 / F-400-04 ou equivalente em sistema ANAC) com aprovação baseada em dados técnicos aprovados.",
+      "Comunicação informal por telefone à torre de controle local.",
+      "Substituição imediata de todas as cadernetas da aeronave."
+    ],
+    "correct": 1,
+    "explanation": "Grandes reparos e grandes alterações exigem execução conforme dados técnicos aprovados pela ANAC e o preenchimento do formulário apropriado (SEGVOO 001 / Apêndice B do RBAC 43).",
+    "referencia_normativa": "RBAC 43, Apêndice B e seção 43.5",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-74",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "IAM e Relatório de Condição de Aeronavegabilidade (RCA)",
+    "difficulty": "Avançado",
+    "stem": "No âmbito da aviação geral brasileira (RBAC 91 / RBAC 43), qual é a periodicidade padrão da Inspeção Anual de Manutenção (IAM) e a quem cabe emitir o respectivo Relatório de Condição de Aeronavegabilidade (RCA)?",
+    "options": [
+      "A cada 24 meses, emitido pelo piloto em comando.",
+      "A cada 5 anos, emitido exclusivamente pelo fabricante da aeronave.",
+      "A cada 12 meses civis, devendo ser executada e atestada por Organização de Manutenção certificada (RBAC 145) ou profissional devidamente qualificado conforme o enquadramento regulamentar da aeronave.",
+      "Somente quando a aeronave muda de proprietário."
+    ],
+    "correct": 2,
+    "explanation": "Conforme o RBAC 91.409 e regulamentos correlatos da ANAC, a IAM tem validade de 12 meses civis e sua aprovação exige inspeção completa e emissão do RCA junto à ANAC por oficina/responsável habilitado.",
+    "referencia_normativa": "RBAC 91, seção 91.409 / RBAC 43 / IS 91.409",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-75",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Aprovação para Retorno ao Serviço — MMA Autônomo vs RBAC 145",
+    "difficulty": "Avançado",
+    "stem": "De acordo com o RBAC 43 (seção 43.7) e RBAC 65, qual é uma limitação legal importante do Mecânico de Manutenção Aeronáutica (MMA) atuando de forma autônoma (fora de uma Organização de Manutenção RBAC 145)?",
+    "options": [
+      "O MMA autônomo pode aprovar o retorno ao serviço de grandes reparos e grandes alterações em aeronaves de transporte aéreo comercial (RBAC 121).",
+      "O MMA autônomo pode emitir Certificado de Aeronavegabilidade Padrão inicial.",
+      "O MMA autônomo não pode assinar nem mesmo manutenção preventiva em aeronaves leves privadas.",
+      "O MMA autônomo não pode aprovar o retorno ao serviço de grandes reparos ou grandes alterações, nem atuar em aeronaves operadas sob RBAC 121 ou em serviços exclusivos de organizações certificadas RBAC 145."
+    ],
+    "correct": 3,
+    "explanation": "Pelo RBAC 65.81 e RBAC 43.7, um mecânico autônomo não possui prerrogativa para aprovar o retorno ao serviço após grandes reparos ou grandes alterações, nem pode aprovar manutenção de aeronaves sob RBAC 121.",
+    "referencia_normativa": "RBAC 43, seção 43.7 / RBAC 65, seção 65.81",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-76",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Documentação Técnica — ATA Spec 100 / iSpec 2200",
+    "difficulty": "Essencial",
+    "stem": "Nos manuais de manutenção aeronáutica padronizados pela especificação ATA 100 (atual iSpec 2200), a divisão numérica em capítulos facilita a localização de sistemas. A que sistemas correspondem, respectivamente, os capítulos 24 e 32?",
+    "options": [
+      "Sistema Elétrico (Electrical Power) e Trem de Pouso (Landing Gear).",
+      "Sistema de Combustível e Sistema de Oxigênio.",
+      "Controles de Voo e Sistema Pneumático.",
+      "Estrutura da Fuselagem e Grupo Motopropulsor."
+    ],
+    "correct": 0,
+    "explanation": "Na padronização ATA 100 / iSpec 2200, o Capítulo 24 refere-se a Electrical Power (Energia Elétrica) e o Capítulo 32 refere-se a Landing Gear (Trem de Pouso).",
+    "referencia_normativa": "ATA iSpec 2200 / FAA-H-8083-30B — Maintenance Publications",
+    "origem": "autoral"
+  },
+  {
+    "id": "BAS-77",
+    "subject": "BAS",
+    "carreiras": [
+      "MMA"
+    ],
+    "topic": "Fatores Humanos — Modelo SHELL na Manutenção",
+    "difficulty": "Avançado",
+    "stem": "No modelo conceitual SHELL aplicado à segurança da manutenção aeronáutica, a letra \"L\" central representa o ser humano (Liveware). O que analisa a interface \"L-S\" (Liveware–Software) dentro desse modelo?",
+    "options": [
+      "A ergonomia física da bancada de ferramentas e a iluminação do hangar.",
+      "A interação do mecânico com procedimentos, manuais técnicos, cartões de tarefa (task cards), regulamentos e softwares de manutenção.",
+      "O trabalho em equipe entre mecânicos de turnos diferentes.",
+      "O impacto da temperatura e do ruído no desempenho do técnico."
+    ],
+    "correct": 1,
+    "explanation": "No modelo SHELL, \"Software\" engloba manuais, checklists, procedimentos, simbologia e programas computacionais; logo, a interface L-S avalia a clareza, usabilidade e adequação desses documentos ao mecânico.",
+    "referencia_normativa": "Doc 9824 ICAO (Human Factors Guidelines for Aircraft Maintenance Manual) / FAA-H-8083-30B",
     "origem": "autoral"
   }
 ]

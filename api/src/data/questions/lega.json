@@ -2,7 +2,9 @@
   {
     "id": "LEGA-01",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Lei do Aeronauta (Lei nº 13.475/2017) — Tripulação",
     "difficulty": "Essencial",
     "stem": "De acordo com a Lei nº 13.475/2017 (Lei do Aeronauta), como são classificados os tripulantes de cabine encarregados da segurança e atendimento aos passageiros a bordo de aeronaves?",
@@ -20,7 +22,9 @@
   {
     "id": "LEGA-02",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Tipos de Tripulação (Simples, Composta e de Revezamento)",
     "difficulty": "Banca ANAC",
     "stem": "Conforme a Lei nº 13.475/2017, quando uma tripulação simples é acrescida de mais um comandante (ou piloto qualificado), de um comissário a mais (em relação à mínima) ou do necessário para ampliar os limites de jornada e voo em voos de longo alcance, temos respectivamente:",
@@ -38,7 +42,9 @@
   {
     "id": "LEGA-03",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Início e Término da Jornada de Trabalho",
     "difficulty": "Banca ANAC",
     "stem": "Segundo a Lei nº 13.475/2017 e o RBAC 117, como regra geral, a jornada de trabalho do aeronauta conta-se a partir da:",
@@ -56,7 +62,9 @@
   {
     "id": "LEGA-04",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Limites de Jornada — Lei 13.475/2017",
     "difficulty": "Banca ANAC",
     "stem": "Nos parâmetros básicos previstos no Art. 36 da Lei nº 13.475/2017 (observadas também as disposições do RBAC 117 quando aplicável), qual é a duração máxima normal da jornada de trabalho para tripulação mínima ou simples?",
@@ -74,7 +82,9 @@
   {
     "id": "LEGA-05",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Sobreaviso e Reserva (Lei 13.475/2017)",
     "difficulty": "Banca ANAC",
     "stem": "Qual a diferença entre os regimes de \"Sobreaviso\" e \"Reserva\" previstos na Lei nº 13.475/2017 para os tripulantes?",
@@ -92,7 +102,9 @@
   {
     "id": "LEGA-06",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Repouso Mínimo Regulamentar",
     "difficulty": "Banca ANAC",
     "stem": "Na Lei do Aeronauta (Lei nº 13.475/2017, Art. 45), após uma jornada de trabalho de até 12 horas, qual é o período mínimo contínuo de repouso devido ao tripulante antes de nova jornada?",
@@ -110,7 +122,9 @@
   {
     "id": "LEGA-07",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Folga Periódica Mensal",
     "difficulty": "Banca ANAC",
     "stem": "Quantos períodos de folga mensal (mínimo regulamentar) o aeronauta que atua no transporte aéreo regular tem garantidos por mês pela Lei nº 13.475/2017?",
@@ -128,7 +142,9 @@
   {
     "id": "LEGA-08",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Código Brasileiro de Aeronáutica — Autoridade do Comandante",
     "difficulty": "Essencial",
     "stem": "Pelo Código Brasileiro de Aeronáutica (Lei nº 7.565/1986 — CBAer), durante a viagem, quem exerce autoridade sobre as pessoas e coisas embarcadas, podendo inclusive desembarcar passageiro indisciplinado na primeira escala?",
@@ -146,7 +162,9 @@
   {
     "id": "LEGA-09",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "CBAer — Marcas de Nacionalidade e Matrícula no Brasil",
     "difficulty": "Essencial",
     "stem": "Segundo o Código Brasileiro de Aeronáutica e o RBAC 45, as aeronaves civis brasileiras registradas no Registro Aeronáutico Brasileiro (RAB) utilizam quais marcas de nacionalidade seguidas de três letras de matrícula?",
@@ -164,7 +182,9 @@
   {
     "id": "LEGA-10",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Competência e Criação da ANAC",
     "difficulty": "Essencial",
     "stem": "Qual entidade autárquica especial, criada pela Lei nº 11.182/2005 e vinculada ao Ministério de Portos e Aeroportos, é responsável por regular e fiscalizar a aviação civil e emitir licenças/certificados de tripulantes no Brasil?",
@@ -182,7 +202,9 @@
   {
     "id": "LEGA-11",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "SIPAER / CENIPA — Finalidade da Investigação",
     "difficulty": "Banca ANAC",
     "stem": "De acordo com o CBAer e as normas do SIPAER (NSCA 3-13 / Anexo 13 ICAO), qual é o único objetivo da investigação de acidentes e incidentes aeronáuticos conduzida pelo CENIPA?",
@@ -200,7 +222,9 @@
   {
     "id": "LEGA-12",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Certificado Médico Aeronáutico (CMA — RBAC 67)",
     "difficulty": "Banca ANAC",
     "stem": "Para exercer suas funções a bordo de aeronaves em transporte aéreo comercial, o Comissário de Voo (CMS) deve manter válido, conforme o RBAC 67, o Certificado Médico Aeronáutico (CMA) de qual classe?",
@@ -218,7 +242,9 @@
   {
     "id": "LEGA-13",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "RBAC 63 — Requisitos e Atualizações para Comissários",
     "difficulty": "Banca ANAC",
     "stem": "Qual Regulamento Brasileiro da Aviação Civil (RBAC) estabelece as regras para concessão de licença e habilitações de Mecânicos de Voo e Comissários de Voo (CMS) no Brasil?",
@@ -236,7 +262,9 @@
   {
     "id": "LEGA-14",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Composição Mínima de Comissários (RBAC 121.391)",
     "difficulty": "Banca ANAC",
     "stem": "Conforme o RBAC 121.391, como é determinada a quantidade mínima obrigatória de comissários de voo em aeronaves de transporte de passageiros?",
@@ -254,7 +282,9 @@
   {
     "id": "LEGA-15",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "AVSEC — Segurança Contra Atos de Interferência Ilícita",
     "difficulty": "Banca ANAC",
     "stem": "No âmbito da AVSEC (RBAC 107 / RBAC 108 — Proteção da Aviação Civil contra Atos de Interferência Ilícita), como o comissário deve agir caso um passageiro apresente conduta indisciplinada ou tente violar a porta da cabine de comando?",
@@ -272,7 +302,9 @@
   {
     "id": "LEGA-16",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Artigos Perigosos (Dangerous Goods — RBAC 175)",
     "difficulty": "Banca ANAC",
     "stem": "Qual regulamento da ANAC disciplina o transporte seguro de Artigos Perigosos por via aérea (como baterias de lítio avulsas, gases comprimidos, inflamáveis e corrosivos) no Brasil?",
@@ -290,7 +322,9 @@
   {
     "id": "LEGA-17",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Baterias de Lítio Avulsas / Powerbanks em Bagagem",
     "difficulty": "Banca ANAC",
     "stem": "Segundo o RBAC 175 e as instruções técnicas da ICAO para passageiros, onde devem ser transportados powerbanks e baterias de lítio sobressalentes (não instaladas em equipamentos)?",
@@ -308,7 +342,9 @@
   {
     "id": "LEGA-18",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Passageiro Indisciplinado (Unruly Passenger)",
     "difficulty": "Banca ANAC",
     "stem": "Pelo RBAC 121.580 e pelo CBAer, interferir nas atribuições de um tripulante ou desobedecer às orientações de segurança a bordo configura conduta ilícita que autoriza o Comandante a:",
@@ -326,7 +362,9 @@
   {
     "id": "LEGA-19",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Proibição de Fumo e Cigarros Eletrônicos a Bordo",
     "difficulty": "Essencial",
     "stem": "Em voos comerciais brasileiros (RBAC 121 / legislação antifumo), em relação ao uso de cigarros convencionais, cigarros eletrônicos (vapes) e alteração de detectores de fumaça dos toaletes:",
@@ -344,7 +382,9 @@
   {
     "id": "LEGA-20",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Briefing Obrigatório aos Passageiros (RBAC 121.571)",
     "difficulty": "Banca ANAC",
     "stem": "Segundo o RBAC 121.571, quais informações obrigatórias devem ser transmitidas oralmente aos passageiros antes de cada decolagem?",
@@ -362,7 +402,9 @@
   {
     "id": "LEGA-21",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Transporte de Bebidas Alcoólicas Servidas a Bordo",
     "difficulty": "Banca ANAC",
     "stem": "Conforme o RBAC 121.575, em relação ao consumo de bebidas alcoólicas por passageiros durante o voo:",
@@ -380,7 +422,9 @@
   {
     "id": "LEGA-22",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Passageiro de Colo (Colo / Infant)",
     "difficulty": "Essencial",
     "stem": "Pelo RBAC 121.311, uma criança com menos de quantos anos de idade pode viajar no colo de um adulto (sem ocupar assento individual próprio) durante decolagens e pousos?",
@@ -398,7 +442,9 @@
   {
     "id": "LEGA-23",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Transporte de Passageiro com Necessidade de Assistência (PNAE)",
     "difficulty": "Banca ANAC",
     "stem": "De acordo com a Resolução nº 280/2013 da ANAC (acessibilidade no transporte aéreo — PNAE), como devem ser acomodados e atendidos os passageiros com deficiência ou mobilidade reduzida?",
@@ -416,7 +462,9 @@
   {
     "id": "LEGA-24",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Convenção de Chicago e OACI (ICAO)",
     "difficulty": "Banca ANAC",
     "stem": "Qual tratado internacional de 1944 instituiu a Organização da Aviação Civil Internacional (OACI / ICAO) e definiu os Anexos técnicos que padronizam segurança, licenças e navegação aérea no mundo?",
@@ -434,7 +482,9 @@
   {
     "id": "LEGA-25",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Convenção de Tóquio (1963) — Infrações a Bordo",
     "difficulty": "Banca ANAC",
     "stem": "No Direito Aeronáutico Internacional, qual convenção trata especificamente das infrações e atos praticados a bordo de aeronaves em voo internacional, conferindo poderes ao Comandante para conter infratores?",
@@ -452,7 +502,9 @@
   {
     "id": "LEGA-26",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Admissão no Cockpit (RBAC 121.547)",
     "difficulty": "Banca ANAC",
     "stem": "De acordo com o RBAC 121.547, quem tem permissão regulamentar para ingressar ou permanecer na cabine de comando durante o voo em operações de transporte aéreo?",
@@ -470,7 +522,9 @@
   {
     "id": "LEGA-27",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Responsabilidade do Transportador (CBAer / Montreal)",
     "difficulty": "Banca ANAC",
     "stem": "Quanto à responsabilidade civil pela bagagem despachada e integridade dos passageiros, a obrigação da empresa aérea inicia-se:",
@@ -488,7 +542,9 @@
   {
     "id": "LEGA-28",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Limites de Horas de Voo Mensal e Anual (Lei 13.475/2017)",
     "difficulty": "Banca ANAC",
     "stem": "Segundo a Lei nº 13.475/2017 (Art. 32), em operações com aviões a jato, quais são os limites máximos gerais de horas de voo mensal e anual do aeronauta previstos na lei (sujeitos também a eventuais parâmetros do RBAC 117)?",
@@ -506,7 +562,9 @@
   {
     "id": "LEGA-29",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Treinamento Periódico e Validade da Habilitação CMS",
     "difficulty": "Banca ANAC",
     "stem": "Para continuar atuando legalmente como comissário de voo em empresa aérea sob o RBAC 121, o tripulante deve cumprir periodicamente:",
@@ -524,7 +582,9 @@
   {
     "id": "LEGA-30",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Bagagem de Mão e Ocupação dos Corredores (RBAC 121.589)",
     "difficulty": "Essencial",
     "stem": "Segundo o RBAC 121.589, antes de fechar as portas para partida e antes de cada pouso, todos os volumes de bagagem de mão na cabine devem estar:",
@@ -542,7 +602,9 @@
   {
     "id": "LEGA-31",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Transferência de Aeronaves e Responsabilidade por Diário de Bordo",
     "difficulty": "Banca ANAC",
     "stem": "Na legislação aeronáutica brasileira, onde devem ser registradas as ocorrências relevantes de voo, panes de cabine observadas (como luz de emergência ou assento inoperante) e composição da tripulação?",
@@ -560,7 +622,9 @@
   {
     "id": "LEGA-32",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Direitos Trabalhistas — Adicional Noturno e Horário Noturno",
     "difficulty": "Banca ANAC",
     "stem": "Para efeito de contagem de trabalho noturno na Lei do Aeronauta (Lei nº 13.475/2017, Art. 38), considera-se horário noturno aquele executado entre:",
@@ -578,7 +642,9 @@
   {
     "id": "LEGA-33",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Limite de Voos em Madrugada Consecutiva (Lei 13.475/2017)",
     "difficulty": "Avançado",
     "stem": "Para prevenir a fadiga acumulada de tripulantes, a Lei nº 13.475/2017 (Art. 39) estabelece limitação ao trabalho consecutivo na madrugada (período entre 0h e 6h), determinando que o tripulante em jornada normal:",
@@ -596,7 +662,9 @@
   {
     "id": "LEGA-34",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Busca e Inspeção de Segurança da Aeronave (Aircraft Security Search)",
     "difficulty": "Banca ANAC",
     "stem": "No âmbito dos procedimentos AVSEC (RBAC 108), antes do embarque em voos que exijam inspeção de segurança da aeronave (varredura de cabine), os comissários verificam bolsos de poltronas, bins, galleys e lavatórios visando:",
@@ -614,7 +682,9 @@
   {
     "id": "LEGA-35",
     "subject": "LEGA",
-    "carreiras": ["CMS"],
+    "carreiras": [
+      "CMS"
+    ],
     "topic": "Gerenciamento de Fadiga e Direito de Recusa por Fadiga",
     "difficulty": "Banca ANAC",
     "stem": "Pelo Sistema de Gerenciamento de Risco da Fadiga Humana (RBAC 117) e normas de segurança operacional, caso um tripulante sinta-se severamente fatigado a ponto de comprometer sua capacidade segura de atuação antes ou durante uma escala, ele deve:",
@@ -627,6 +697,846 @@
     "correct": 1,
     "explanation": "O RBAC 117 institui a responsabilidade compartilhada entre operador e tripulante na gestão da fadiga, exigindo declaração responsável de inaptidão por fadiga quando presente.",
     "referencia_normativa": "RBAC 117 — Gerenciamento da Fadiga Humana",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-36",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta (Lei nº 13.475/2017) — Férias Anuais",
+    "difficulty": "Essencial",
+    "stem": "De acordo com a Lei nº 13.475/2017 (Lei do Aeronauta), qual é a duração das férias anuais do aeronauta e a regra quanto à sua conversão em abono pecuniário?",
+    "options": [
+      "30 dias corridos, sendo vedada a conversão de qualquer período em abono pecuniário.",
+      "20 dias úteis, podendo converter até metade em abono pecuniário.",
+      "30 dias úteis, com conversão obrigatória de 10 dias em dinheiro.",
+      "15 dias corridos por semestre, acumuláveis por até 3 anos."
+    ],
+    "correct": 0,
+    "explanation": "O Art. 63 da Lei nº 13.475/2017 estabelece que as férias anuais do aeronauta serão de 30 dias consecutivos, sendo proibido converter qualquer parte desse período em abono pecuniário (venda de férias), visando preservar o descanso e a segurança de voo.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 63",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-37",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Alimentação do Tripulante",
+    "difficulty": "Essencial",
+    "stem": "Segundo a Lei nº 13.475/2017, durante o período em que o tripulante estiver em serviço (em voo ou em solo entre etapas), como é garantida a sua alimentação?",
+    "options": [
+      "O tripulante deve arcar integralmente com suas refeições durante o voo.",
+      "O empregador deve assegurar alimentação ao aeronauta em terra ou em voo, sem ônus para o tripulante, respeitando os intervalos previstos em lei.",
+      "A alimentação só é fornecida em voos internacionais acima de 8 horas.",
+      "O fornecimento de alimentação ocorre apenas durante o período de sobreaviso em casa."
+    ],
+    "correct": 1,
+    "explanation": "A Lei nº 13.475/2017 (Art. 61 e 62) determina que é obrigação do empregador fornecer alimentação ao aeronauta em serviço, seja em terra ou a bordo, observando os horários e intervalos regulamentares.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 61 e 62",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-38",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "CBAer — Classificação das Aeronaves",
+    "difficulty": "Essencial",
+    "stem": "Conforme o Código Brasileiro de Aeronáutica (Lei nº 7.565/1986), como são classificadas as aeronaves quanto à sua natureza e destinação?",
+    "options": [
+      "Em aeronaves nacionais e internacionais, sem distinção entre civis e militares.",
+      "Apenas em aeronaves comerciais e esportivas.",
+      "Em aeronaves civis e militares, sendo as civis subdivididas em públicas e privadas.",
+      "Exclusivamente em aeronaves de carga e de passageiros."
+    ],
+    "correct": 2,
+    "explanation": "O Art. 107 do CBAer classifica as aeronaves em civis e militares. As aeronaves civis compreendem as aeronaves públicas (a serviço do Poder Público) e as aeronaves privadas (todas as demais).",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), Art. 107",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-39",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "CBAer — Soberania sobre o Espaço Aéreo",
+    "difficulty": "Essencial",
+    "stem": "De acordo com o Art. 11 do Código Brasileiro de Aeronáutica (CBAer), qual é o princípio que rege o espaço aéreo situado sobre o território e o mar territorial do Brasil?",
+    "options": [
+      "Apenas aeronaves militares brasileiras estão sujeitas à soberania nacional.",
+      "O espaço aéreo acima de 10.000 pés é considerado zona internacional livre.",
+      "A soberania é compartilhada com a OACI para voos comerciais regulares.",
+      "O Brasil exerce completa e exclusiva soberania sobre o espaço aéreo acima de seu território e mar territorial."
+    ],
+    "correct": 3,
+    "explanation": "Tanto o Art. 11 do CBAer quanto o Art. 1º da Convenção de Chicago consagram que cada Estado tem soberania completa e exclusiva sobre o espaço aéreo que cobre seu território e seu mar territorial.",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), Art. 11; Convenção de Chicago, Art. 1º",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-40",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "CBAer — Registro Aeronáutico Brasileiro (RAB)",
+    "difficulty": "Essencial",
+    "stem": "Qual órgão ou cadastro mantido pela ANAC é responsável pelo registro de propriedade, emissão do Certificado de Matrícula (CM) e do Certificado de Aeronavegabilidade (CA) das aeronaves civis brasileiras?",
+    "options": [
+      "Registro Aeronáutico Brasileiro (RAB).",
+      "Departamento de Controle do Espaço Aéreo (DECEA).",
+      "Centro de Investigação e Prevenção de Acidentes Aeronáuticos (CENIPA).",
+      "Infraero Aeroportos."
+    ],
+    "correct": 0,
+    "explanation": "O Registro Aeronáutico Brasileiro (RAB), administrado pela ANAC, centraliza o registro das aeronaves civis brasileiras, emitindo o Certificado de Matrícula (CM) e o Certificado de Aeronavegabilidade (CA).",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), Art. 72 a 75; RBAC 45/47",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-41",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 63 — Requisitos de Idade e Escolaridade para Comissário",
+    "difficulty": "Essencial",
+    "stem": "Segundo o RBAC 63, quais são os requisitos mínimos de idade e escolaridade exigidos para a concessão da licença de Comissário de Voo no Brasil?",
+    "options": [
+      "Ter completado 21 anos de idade e possuir ensino superior completo.",
+      "Ter completado 18 anos de idade e possuir ensino médio completo.",
+      "Ter completado 16 anos de idade e possuir ensino fundamental completo.",
+      "Ter completado 25 anos de idade e possuir curso técnico em mecânica."
+    ],
+    "correct": 1,
+    "explanation": "O RBAC 63 estabelece que o candidato à licença de comissário de voo deve ter idade mínima de 18 anos completos e escolaridade mínima correspondente ao ensino médio completo.",
+    "referencia_normativa": "RBAC 63, Subparte C (Requisitos para Comissários de Voo)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-42",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Código Brasileiro de Aeronáutica — Registro de Nascimento e Óbito a Bordo",
+    "difficulty": "Essencial",
+    "stem": "De acordo com o Art. 173 do Código Brasileiro de Aeronáutica (Lei nº 7.565/1986), ocorrendo nascimento ou óbito de pessoa a bordo de aeronave civil durante a viagem, qual providência documental compete ao Comandante?",
+    "options": [
+      "Emitir ele próprio a certidão definitiva de cartório civil com selo judicial a bordo.",
+      "Aguardar o encerramento do mês civil para enviar apenas um e-mail informal à empresa aérea.",
+      "Registrar o fato no Diário de Bordo e proceder à respectiva comunicação/providência perante a autoridade competente na primeira escala em que pousar (ou cônsul brasileiro, se no exterior).",
+      "Delegar o registro exclusivamente aos familiares presentes, sem anotar no Diário de Bordo."
+    ],
+    "correct": 2,
+    "explanation": "Pelo CBAer (arts. 172 e 173), o Comandante exerce funções de fé pública para assentar no Diário de Bordo nascimentos e óbitos ocorridos em voo, extraindo cópia autenticada para a autoridade local/consular na primeira escala.",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), arts. 172 e 173",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-43",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121 — Uso de Cinto e Arreio de Ombro pelos Comissários",
+    "difficulty": "Essencial",
+    "stem": "De acordo com o RBAC 121, durante as fases de táxi, decolagem e pouso, como os comissários de voo devem permanecer acomodados em suas estações (jumpseats)?",
+    "options": [
+      "Sentados em qualquer poltrona vaga da cabine de passageiros.",
+      "Em pé próximos às portas para facilitar a abertura imediata.",
+      "Apenas com o cinto subabdominal afivelado, sendo o arreio de ombro opcional.",
+      "Sentados em suas estações designadas, com o cinto de segurança e o arreio de ombro (shoulder harness) devidamente afivelados."
+    ],
+    "correct": 3,
+    "explanation": "O RBAC 121.311 e 121.391 determinam que, durante movimentação na superfície, decolagem e pouso, os comissários ocupem suas estações com o conjunto completo de cinto de segurança e suspensório/arreio de ombro afivelados.",
+    "referencia_normativa": "RBAC 121, Seção 121.311(g) e 121.391",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-44",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121.577 — Acondicionamento de Serviço de Bordo",
+    "difficulty": "Essencial",
+    "stem": "Segundo o RBAC 121.577, antes de qualquer decolagem ou pouso, o que deve ser feito com os carrinhos de serviço (trolleys), bandejas e mesas retráteis?",
+    "options": [
+      "Todos os carrinhos, bandejas e equipamentos de serviço devem estar devidamente recolhidos e travados em seus compartimentos, e as mesas dos assentos fechadas e travadas.",
+      "Os carrinhos podem permanecer no corredor desde que com o freio acionado.",
+      "Apenas as bebidas quentes precisam ser recolhidas; bandejas plásticas podem ficar no colo do passageiro.",
+      "As mesas retráteis podem permanecer abertas na classe executiva."
+    ],
+    "correct": 0,
+    "explanation": "O RBAC 121.577 proíbe a decolagem ou o pouso enquanto houver qualquer equipamento de serviço de bordo, bandeja ou mesa de assento fora de sua posição de armazenamento e travamento seguro.",
+    "referencia_normativa": "RBAC 121, Seção 121.577",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-45",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Resolução ANAC nº 400/2016 — Assistência Material ao Passageiro",
+    "difficulty": "Essencial",
+    "stem": "Pela Resolução ANAC nº 400/2016, quais são os marcos de tempo de atraso no aeroporto para o fornecimento escalonado de assistência material gratuita pelo transportador?",
+    "options": [
+      "A partir de 30 minutos: hospedagem; a partir de 6 horas: comunicação.",
+      "A partir de 1 hora: comunicação; a partir de 2 horas: alimentação; a partir de 4 horas: hospedagem (em caso de pernoite) e traslado.",
+      "A partir de 4 horas: apenas alimentação; hospedagem só após 12 horas.",
+      "Apenas reembolso da passagem, sem obrigação de alimentação ou comunicação."
+    ],
+    "correct": 1,
+    "explanation": "A Resolução ANAC nº 400/2016 (Art. 27) define a assistência material escalonada: facilidade de comunicação a partir de 1h, alimentação adequada a partir de 2h, e hospedagem + traslado (quando houver pernoite no aeroporto) a partir de 4h.",
+    "referencia_normativa": "Resolução ANAC nº 400/2016, Art. 26 e 27",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-46",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "AVSEC — Área Restrita de Segurança (ARS)",
+    "difficulty": "Essencial",
+    "stem": "No contexto da segurança da aviação civil contra atos de interferência ilícita (AVSEC), o que caracteriza uma Área Restrita de Segurança (ARS) em um aeródromo?",
+    "options": [
+      "Estacionamento externo de veículos particulares.",
+      "Qualquer saguão público de check-in e praça de alimentação do terminal.",
+      "Área do lado ar do aeroporto identificada como prioritária para segurança, onde o acesso é controlado mediante inspeção de segurança e uso de credencial válida.",
+      "Área exclusiva para despacho de cargas não inspecionadas."
+    ],
+    "correct": 2,
+    "explanation": "Conforme o RBAC 107 e o PNAVSEC, a ARS é a área do lado ar cujo acesso está sujeito a controle rigoroso (credenciamento visível e inspeção de segurança de pessoas e pertences) para proteger as aeronaves e passageiros.",
+    "referencia_normativa": "RBAC 107 / Decreto nº 7.168/2010 (PNAVSEC)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-47",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "SGSO — Os Quatro Pilares do Sistema de Gerenciamento",
+    "difficulty": "Essencial",
+    "stem": "De acordo com o Doc 9859 da OACI e os regulamentos da ANAC sobre SGSO (Sistema de Gerenciamento da Segurança Operacional), quais são os quatro componentes (pilares) fundamentais do SGSO?",
+    "options": [
+      "Sindicância Disciplinar; Auditoria Financeira; Treinamento de Vendas; e Pós-voo.",
+      "Fiscalização Punitiva; Redução de Custos; Marketing Aeronáutico; e Manutenção Corretiva.",
+      "Inspeção de Bagagem; Controle de Tráfego Aéreo; Meteorologia; e Despacho.",
+      "Política e Objetivos de Segurança Operacional; Gerenciamento de Riscos; Garantia da Segurança Operacional; e Promoção da Segurança Operacional."
+    ],
+    "correct": 3,
+    "explanation": "O SGSO estrutura-se em quatro pilares: (1) Política e Objetivos de Segurança, (2) Gerenciamento de Riscos à Segurança Operacional, (3) Garantia da Segurança Operacional e (4) Promoção da Segurança Operacional.",
+    "referencia_normativa": "Doc 9859 OACI (Manual de Gerenciamento da Segurança Operacional); RBAC 121",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-48",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 175 — Classificação dos Artigos Perigosos",
+    "difficulty": "Essencial",
+    "stem": "No transporte aéreo de artigos perigosos regulado pelo RBAC 175 e pelo Doc 9284 da OACI, em quantas classes de risco os artigos perigosos são divididos?",
+    "options": [
+      "Em 9 classes de risco (incluindo explosivos, gases, líquidos inflamáveis, sólidos inflamáveis, oxidantes, tóxicos, radioativos, corrosivos e miscelâneos).",
+      "Em apenas 3 classes: inflamáveis, explosivos e radioativos.",
+      "Em 5 classes numéricas exclusivas para bagagem de mão.",
+      "Em 12 classes definidas livremente por cada companhia aérea."
+    ],
+    "correct": 0,
+    "explanation": "A regulamentação internacional (Doc 9284 OACI) e o RBAC 175 dividem os artigos perigosos em 9 classes de risco, numeradas de 1 a 9 (algumas com divisões internas), sendo a Classe 9 a de substâncias e artigos perigosos diversos (como baterias de lítio).",
+    "referencia_normativa": "RBAC 175; Doc 9284 OACI (Instruções Técnicas)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-49",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "SIPAER — Diferença entre Acidente e Incidente Aeronáutico",
+    "difficulty": "Essencial",
+    "stem": "Segundo a NSCA 3-13 (SIPAER) e o Anexo 13 da OACI, o que diferencia um Acidente Aeronáutico de um Incidente Aeronáutico?",
+    "options": [
+      "O acidente ocorre apenas no solo e o incidente apenas em voo de cruzeiro.",
+      "No acidente aeronáutico ocorre lesão grave ou fatal a pessoa, dano estrutural substancial à aeronave ou seu desaparecimento/inacessibilidade, enquanto no incidente a segurança foi afetada sem atingir tais consequências.",
+      "O incidente sempre resulta em perda total da aeronave, ao contrário do acidente.",
+      "Não há diferença normativa; ambos os termos são sinônimos no SIPAER."
+    ],
+    "correct": 1,
+    "explanation": "Pela NSCA 3-13 e Anexo 13 da OACI, o acidente aeronáutico envolve morte/lesão grave, dano estrutural que afete a resistência/desempenho ou desaparecimento da aeronave. O incidente afeta ou pode afetar a segurança da operação sem configurar acidente.",
+    "referencia_normativa": "NSCA 3-13 (SIPAER); Anexo 13 da OACI",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-50",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Transferência Provisória e Permanente",
+    "difficulty": "Banca ANAC",
+    "stem": "Nos termos da Lei nº 13.475/2017 (Art. 28), como se distingue a transferência provisória da transferência permanente do aeronauta para base diversa da contratual?",
+    "options": [
+      "A transferência provisória pode durar até 1 ano sem mudança de domicílio.",
+      "A transferência provisória dura até 15 dias e a permanente não exige aviso prévio.",
+      "A transferência provisória tem duração mínima de 30 dias e máxima de 120 dias; a permanente é aquela superior a 120 dias e exige notificação prévia mínima de 60 dias.",
+      "Qualquer deslocamento acima de 7 dias já é considerado transferência permanente."
+    ],
+    "correct": 2,
+    "explanation": "O Art. 28 da Lei nº 13.475/2017 define que a transferência provisória ocorre por período mínimo de 30 e máximo de 120 dias (sem mudança de domicílio). Acima de 120 dias configura transferência permanente, exigindo aviso prévio mínimo de 60 dias.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 28",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-51",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Limite e Antecedência do Sobreaviso",
+    "difficulty": "Banca ANAC",
+    "stem": "Conforme o Art. 43 da Lei nº 13.475/2017, qual é a duração máxima de um período de sobreaviso e qual a antecedência mínima para que o tripulante se apresente após ser acionado?",
+    "options": [
+      "Duração ilimitada aos finais de semana, sem remuneração.",
+      "Duração máxima de 24 horas consecutivas, com apresentação imediata em 15 minutos.",
+      "Duração máxima de 6 horas, devendo permanecer no aeroporto de uniforme.",
+      "Duração máxima de 12 horas consecutivas, devendo o tripulante apresentar-se em até 90 minutos após o chamado (ou conforme regra mínima de 3 horas para início da jornada/acionamento)."
+    ],
+    "correct": 3,
+    "explanation": "Pelo Art. 43 da Lei nº 13.475/2017, o sobreaviso é o período não excedente a 12 horas em que o aeronauta permanece em local de sua escolha à disposição do empregador, devendo apresentar-se no aeroporto ou local determinado em até 90 minutos após receber a comunicação para o início de nova tarefa.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 43",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-52",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Duração Máxima da Reserva",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com o Art. 44 da Lei nº 13.475/2017, qual é o limite máximo de duração da reserva em que o tripulante permanece à disposição no aeroporto e o que é exigido caso ultrapasse 3 horas?",
+    "options": [
+      "Máximo de 6 horas; se superior a 3 horas, a empresa deve assegurar acomodação adequada para descanso.",
+      "Máximo de 12 horas; sem necessidade de acomodação.",
+      "Máximo de 4 horas; após 1 hora exige-se quarto de hotel individual.",
+      "Máximo de 8 horas; computando-se apenas 50% como jornada."
+    ],
+    "correct": 0,
+    "explanation": "O Art. 44 da Lei nº 13.475/2017 estabelece que a reserva terá duração máxima de 6 horas e, quando prevista em escala por prazo superior a 3 horas, o empregador deverá assegurar ao aeronauta acomodação adequada para o seu descanso.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 44",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-53",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Acréscimo de Repouso por Cruzamento de Fusos",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo a Lei nº 13.475/2017 (Art. 46), quando um tripulante cruza 3 ou mais fusos horários em um dos sentidos da viagem, qual é o acréscimo de repouso devido ao retornar à sua base domiciliar?",
+    "options": [
+      "Acréscimo fixo de 1 hora independente do número de fusos.",
+      "Acréscimo de 2 horas de repouso para cada fuso horário cruzado.",
+      "Redução de 2 horas no repouso mínimo regulamentar.",
+      "Acréscimo de 6 horas apenas se cruzar mais de 8 fusos."
+    ],
+    "correct": 1,
+    "explanation": "O Art. 46 da Lei nº 13.475/2017 determina que, ao cruzar 3 ou mais fusos horários em um dos sentidos da viagem, o aeronauta terá, na sua base domiciliar, o repouso acrescido de 2 horas por cada fuso horário cruzado.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 46",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-54",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 117 — Janela da Oportunidade Circadiana (WOCL)",
+    "difficulty": "Banca ANAC",
+    "stem": "No RBAC 117 (Gerenciamento de Risco da Fadiga Humana), qual intervalo horário corresponde à Janela da Oportunidade Circadiana (WOCL), período de maior propensão fisiológica ao sono e à fadiga?",
+    "options": [
+      "Das 13h00 às 15h00 no horário local de destino.",
+      "Das 22h00 às 00h00 no horário UTC.",
+      "Das 02h00 às 05h59 no fuso horário em que o tripulante está aclimatado.",
+      "Das 00h00 às 08h00 exclusivamente para voos domésticos."
+    ],
+    "correct": 2,
+    "explanation": "O RBAC 117 define a WOCL (Window of Circadian Low) como o período compreendido entre 02h00 e 05h59 no horário em que o tripulante se encontra aclimatado, impondo limites mais restritivos de jornada quando a operação abrange essa faixa.",
+    "referencia_normativa": "RBAC 117, Seção 117.3 (Definições)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-55",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121.391 — Incapacitação de Comissário em Escala Intermediária",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com o RBAC 121.391, caso um comissário da tripulação mínima obrigatória fique incapacitado por doença ou lesão durante uma escala intermediária onde não haja substituto disponível, a aeronave pode prosseguir?",
+    "options": [
+      "Sim, por até 30 dias consecutivos sem reposição do tripulante.",
+      "Não, o voo deve ser cancelado imediatamente em qualquer hipótese.",
+      "Sim, desde que um passageiro voluntário assuma a função na porta de emergência.",
+      "Sim, desde que o número remanescente de comissários atenda às condições previstas na seção para prosseguimento até o próximo local onde haja substituto disponível, mantendo os procedimentos de segurança."
+    ],
+    "correct": 3,
+    "explanation": "O RBAC 121.391 prevê regras específicas para continuidade operacional excepcional até a próxima base com substituto disponível (observando a proporção máxima de passageiros/assentos e redistribuição das estações de segurança).",
+    "referencia_normativa": "RBAC 121, Seção 121.391",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-56",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121.585 — Assentos em Saídas de Emergência (Exit Row)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo o RBAC 121.585, qual requisito etário e de aptidão impede um passageiro de ocupar um assento localizado junto a uma saída de emergência?",
+    "options": [
+      "Ter menos de 15 anos de idade, ou não possuir mobilidade, força, destreza, visão, audição ou compreensão linguística suficientes para auxiliar em uma evacuação.",
+      "Ter mais de 50 anos de idade ou viajar com bagagem de mão.",
+      "Não possuir passaporte válido, mesmo em voos domésticos.",
+      "Estar viajando na classe econômica sem cartão de fidelidade."
+    ],
+    "correct": 0,
+    "explanation": "O RBAC 121.585 veda a ocupação de assentos de saída de emergência por menores de 15 anos ou por pessoas que, por condição física, sensorial, cognitiva, linguística ou responsabilidade por terceiros (como criança de colo), não possam executar as ações de abertura e evacuação.",
+    "referencia_normativa": "RBAC 121, Seção 121.585",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-57",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "CBAer — Poder de Polícia e Desembarque pelo Comandante",
+    "difficulty": "Banca ANAC",
+    "stem": "Conforme o Art. 168 do Código Brasileiro de Aeronáutica (CBAer), o que pode fazer o Comandante diante de passageiro que cause perturbação grave ou coloque em risco a segurança do voo?",
+    "options": [
+      "Aplicar multa pecuniária imediata em dinheiro a bordo.",
+      "Determinar o desembarque do passageiro na primeira escala, além de tomar medidas de contenção necessárias durante o voo para preservar a segurança e a disciplina a bordo.",
+      "Abandonar a aeronave e entregar o comando ao chefe de cabine.",
+      "Apenas registrar reclamação após o término do contrato de trabalho."
+    ],
+    "correct": 1,
+    "explanation": "O Art. 168 do CBAer confere ao Comandante autoridade para adotar medidas necessárias à segurança e disciplina a bordo, inclusive determinando o desembarque compulsório do passageiro infrator na primeira escala possível e entregando-o à autoridade competente.",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), Art. 166 a 168",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-58",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Resolução ANAC nº 280/2013 — Embarque e Desembarque de PNAE",
+    "difficulty": "Banca ANAC",
+    "stem": "De acordo com a Resolução ANAC nº 280/2013 (acessibilidade para Passageiro com Necessidade de Assistência Especial — PNAE), como devem ocorrer o embarque e o desembarque do PNAE?",
+    "options": [
+      "O PNAE deve embarcar apenas após o fechamento das portas.",
+      "Tanto o embarque quanto o desembarque devem ocorrer por último.",
+      "O embarque deve ser prioritário (antes dos demais passageiros) e o desembarque deve ocorrer após os demais passageiros, salvo quando o tempo disponível para conexão ou outra razão justificada exigir o contrário.",
+      "Não há prioridade regulamentar para embarque de PNAE em voos domésticos."
+    ],
+    "correct": 2,
+    "explanation": "A Resolução ANAC nº 280/2013 (Art. 18 e 19) assegura o embarque prioritário do PNAE antes dos demais passageiros e estabelece que o desembarque ocorra logo após o desembarque dos demais, exceto quando o PNAE tiver conexão com tempo reduzido ou outra necessidade justificada.",
+    "referencia_normativa": "Resolução ANAC nº 280/2013, Art. 18 e 19",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-59",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 108 — Transporte de Passageiro Armado ou sob Custódia",
+    "difficulty": "Banca ANAC",
+    "stem": "No âmbito do RBAC 108 (AVSEC para operadores aéreos), qual procedimento é obrigatório em relação ao embarque de passageiro autorizado a portar arma de fogo a bordo (agente público em serviço) ou passageiro sob custódia?",
+    "options": [
+      "O agente armado pode consumir bebidas alcoólicas normalmente durante o voo.",
+      "A informação deve ser mantida em sigilo absoluto, inclusive para o Comandante.",
+      "O passageiro armado deve sentar-se obrigatoriamente na saída de emergência.",
+      "O Comandante da aeronave deve ser formalmente notificado antes do voo sobre a presença, a identificação e a localização do assento desse passageiro a bordo."
+    ],
+    "correct": 3,
+    "explanation": "O RBAC 108 exige que o operador aéreo notifique o Comandante por escrito (e coordene com a tripulação conforme procedimento AVSEC) sobre a presença, identidade e localização de passageiros armados autorizados ou passageiros sob custódia, sendo vedado o consumo de álcool por ambos.",
+    "referencia_normativa": "RBAC 108; Resolução ANAC nº 461/2018",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-60",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 175 — Transporte de Cigarros Eletrônicos (Vapes)",
+    "difficulty": "Banca ANAC",
+    "stem": "Segundo o RBAC 175 e as Instruções Técnicas da OACI, qual é a regra aplicável ao transporte de cigarros eletrônicos (e-cigarettes / vapes) por passageiros?",
+    "options": [
+      "É proibido o transporte na bagagem despachada; devem ser levados apenas na bagagem de mão (ou junto ao corpo), sendo proibido seu uso e o recarregamento de suas baterias a bordo.",
+      "Devem ser despachados obrigatoriamente no porão de carga.",
+      "Podem ser utilizados normalmente nos lavatórios da aeronave.",
+      "Podem ser recarregados nas tomadas dos assentos durante o cruzeiro."
+    ],
+    "correct": 0,
+    "explanation": "Por conterem baterias de lítio e elemento de aquecimento com risco de incêndio térmico, os cigarros eletrônicos são proibidos na bagagem despachada. Devem ir na cabine (bagagem de mão), sendo vedado fumar/vaporizar ou recarregar o dispositivo a bordo.",
+    "referencia_normativa": "RBAC 175; Doc 9284 OACI (Tabela 8-1)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-61",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "SGSO — Cultura Justa e Relato Voluntário",
+    "difficulty": "Banca ANAC",
+    "stem": "No Sistema de Gerenciamento da Segurança Operacional (SGSO), o conceito de \"Cultura Justa\" (Just Culture) estabelece que:",
+    "options": [
+      "Nenhum tripulante pode ser responsabilizado em hipótese alguma, mesmo em caso de sabotagem.",
+      "Erros humanos não intencionais são tratados como oportunidades de aprendizado e melhoria sistêmica, mas violações deliberadas, negligência grave ou atos dolosos não são tolerados.",
+      "Todo erro operacional gera demissão sumária por justa causa.",
+      "Os relatos voluntários são públicos e divulgados na imprensa."
+    ],
+    "correct": 1,
+    "explanation": "A Cultura Justa (Doc 9859 OACI) incentiva o relato voluntário de perigos ao não punir erros honestos compatíveis com a experiência/treinamento, mantendo, contudo, a responsabilização diante de violações intencionais ou imprudência grosseira.",
+    "referencia_normativa": "Doc 9859 OACI (Manual de SGSO)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-62",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Direito Aeronáutico — Convenção de Montreal (1999)",
+    "difficulty": "Banca ANAC",
+    "stem": "No transporte aéreo internacional, qual unidade monetária contábil criada pelo FMI é utilizada pela Convenção de Montreal (1999) para fixar os limites de responsabilidade civil do transportador por danos a passageiros e bagagens?",
+    "options": [
+      "Dólar norte-americano fixo sem atualização.",
+      "Franco-ouro Poincaré exclusivamente.",
+      "Direitos Especiais de Saque (DES / SDR).",
+      "Euro comercial europeu."
+    ],
+    "correct": 2,
+    "explanation": "A Convenção de Montreal de 1999 (promulgada no Brasil pelo Decreto nº 5.910/2006) substituiu o antigo Franco-ouro da Convenção de Varsóvia pelos Direitos Especiais de Saque (DES) do Fundo Monetário Internacional.",
+    "referencia_normativa": "Convenção de Montreal (1999) / Decreto nº 5.910/2006",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-63",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "CBAer / RBAC 121 — Documentos Obrigatórios a Bordo",
+    "difficulty": "Banca ANAC",
+    "stem": "Conforme o CBAer e o RBAC 121, qual conjunto de documentos deve obrigatoriamente estar a bordo da aeronave em um voo de transporte aéreo público regular?",
+    "options": [
+      "Apenas o plano de voo preenchido em papel carbono.",
+      "Apenas o contrato social da empresa aérea e a lista de bagagens.",
+      "Somente o Certificado de Matrícula e as identidades dos passageiros.",
+      "Certificado de Matrícula (CM), Certificado de Aeronavegabilidade (CA), Diário de Bordo, Manual de Voo/Operações, licença de estação de rádio e comprovante de seguro obrigatório (RETA)."
+    ],
+    "correct": 3,
+    "explanation": "O Art. 20 do CBAer e os regulamentos operacionais exigem a presença a bordo dos certificados da aeronave (CM e CA), Diário de Bordo, manuais aplicáveis, licença de estação de telecomunicações (ANATEL) e comprovação do seguro aeronáutico obrigatório (RETA).",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), Art. 20; RBAC 91/121",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-64",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Ampliação Excepcional da Jornada pelo Comandante",
+    "difficulty": "Avançado",
+    "stem": "Segundo o Art. 40 da Lei nº 13.475/2017, em quais condições e até qual limite o Comandante pode ampliar o limite de horas da jornada de trabalho da tripulação?",
+    "options": [
+      "Em até 60 minutos, exclusivamente para atender à realização ou conclusão de serviços inadiáveis e por imperiosa necessidade, devendo o Comandante comunicar o fato ao empregador.",
+      "Em até 3 horas, a critério comercial da companhia aérea para evitar atrasos de conexão.",
+      "Em até 120 minutos, sempre que houver vento de proa acima de 50 nós.",
+      "A legislação veda qualquer ampliação de jornada pelo Comandante em qualquer circunstância."
+    ],
+    "correct": 0,
+    "explanation": "O Art. 40 da Lei nº 13.475/2017 permite que os limites da jornada de trabalho sejam ampliados em até 60 minutos, a critério exclusivo do Comandante da aeronave, apenas nos casos de imperiosa necessidade, comunicando o empregador na primeira oportunidade.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 40",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-65",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Lei do Aeronauta — Duração da Folga Periódica e Fins de Semana",
+    "difficulty": "Avançado",
+    "stem": "De acordo com o Art. 50 da Lei nº 13.475/2017, como é composta a duração mínima de uma folga periódica isolada e qual a garantia quanto aos finais de semana para o aeronauta do transporte aéreo regular?",
+    "options": [
+      "A folga mínima é de 18 horas corridas, sem garantia de coincidência com sábado e domingo.",
+      "A folga não pode ser inferior a 24 horas somadas ao repouso regulamentar (totalizando no mínimo 36 horas), devendo pelo menos um período de folga mensal compreender um sábado e um domingo consecutivos.",
+      "A folga mínima é de 48 horas em qualquer dia útil, vedada aos domingos.",
+      "A folga pode ser fracionada em dois períodos de 12 horas na mesma semana."
+    ],
+    "correct": 1,
+    "explanation": "O Art. 50 da Lei nº 13.475/2017 dispõe que a folga periódica terá duração mínima de 24 horas após o repouso regulamentar (12h + 24h = 36h), e o número de folgas mensais deve incluir ao menos um período que compreenda um sábado e um domingo.",
+    "referencia_normativa": "Lei nº 13.475/2017 (Lei do Aeronauta), Art. 50",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-66",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 117 — Estado Aclimatado vs Estado Desaclimatado",
+    "difficulty": "Avançado",
+    "stem": "No contexto do RBAC 117 (Gerenciamento de Risco da Fadiga), quando um tripulante passa a ser considerado \"desaclimatado\" em relação ao fuso horário de referência?",
+    "options": [
+      "Apenas quando muda de hemisfério geográfico (Norte/Sul).",
+      "Sempre que voa acima do FL350 por mais de 2 horas.",
+      "Quando realiza deslocamento que o afasta além de 2 fusos horários (ou conforme a tabela de aclimatação do RBAC 117 após cruzar fusos horários sem permanência suficiente no novo fuso para adaptação circadiana).",
+      "Imediatamente após completar 100 horas de voo no mês."
+    ],
+    "correct": 2,
+    "explanation": "Pelo RBAC 117, a aclimatação depende da diferença de fuso horário em relação à hora de referência e do tempo de permanência no local. Deslocamentos superiores a 2 horas de fuso sem o tempo necessário de adaptação colocam o tripulante em estado desaclimatado (ou em transição), exigindo tabelas específicas.",
+    "referencia_normativa": "RBAC 117, Seção 117.3 e Apêndice A (Aclimatação)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-67",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 117 — Gerenciamento Prescritivo vs SGRF (FRMS)",
+    "difficulty": "Avançado",
+    "stem": "No RBAC 117, qual é a principal diferença entre o Gerenciamento Prescritivo da Fadiga e o Sistema de Gerenciamento de Risco da Fadiga (SGRF / FRMS)?",
+    "options": [
+      "Ambos permitem que o operador aéreo crie seus próprios limites sem aprovação da ANAC.",
+      "O SGRF dispensa qualquer controle de horas de voo ou repouso pela empresa.",
+      "O gerenciamento prescritivo aplica-se apenas a helicópteros e o SGRF apenas a planadores.",
+      "O gerenciamento prescritivo baseia-se em limites rígidos predefinidos em tabelas (jornada, tempo de voo e repouso), enquanto o SGRF utiliza abordagem baseada em desempenho e dados científicos, exigindo aprovação específica da ANAC para operar fora dos limites prescritivos."
+    ],
+    "correct": 3,
+    "explanation": "O RBAC 117 contempla três abordagens: básica, prescritiva (limites fixos em tabelas) e SGRF (baseado em ciência e monitoramento contínuo de risco de fadiga, que permite flexibilidade operacional somente mediante aprovação formal da ANAC).",
+    "referencia_normativa": "RBAC 117, Subpartes B, C e D",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-68",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121.391 — Distribuição na Cabine e Redução em Solo",
+    "difficulty": "Avançado",
+    "stem": "Conforme o RBAC 121.391, qual é a regra para a permanência de comissários a bordo durante escalas intermediárias com passageiros embarcados e motores desligados?",
+    "options": [
+      "O número de comissários pode ser reduzido à metade do mínimo exigido em voo (arredondado para baixo, nunca inferior a 1), desde que os demais permaneçam em áreas próximas para pronto atendimento em caso de evacuação.",
+      "Todos os comissários podem desembarcar deixando os passageiros sozinhos se o comandante estiver no cockpit.",
+      "Nenhum comissário pode sair da aeronave durante o abastecimento.",
+      "A tripulação de cabine deve ser dobrada durante o embarque em solo."
+    ],
+    "correct": 0,
+    "explanation": "O RBAC 121.391 permite que, em solo com passageiros a bordo e motores desligados, o número de comissários seja reduzido à metade do mínimo regulamentar (arredondado para baixo, com mínimo de 1), mantendo a prontidão para evacuação de emergência.",
+    "referencia_normativa": "RBAC 121, Seção 121.391 e 121.393",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-69",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121.311 — Dispositivo de Retenção Infantil (CRS)",
+    "difficulty": "Avançado",
+    "stem": "Segundo o RBAC 121.311, quais restrições de localização aplicam-se à instalação de um Dispositivo de Retenção Infantil (CRS — cadeirinha certificada) na cabine de passageiros?",
+    "options": [
+      "Pode ser instalado em qualquer assento de janela, inclusive na fileira de saída de emergência.",
+      "Não pode ser instalado em fileira de saída de emergência, nem nas fileiras imediatamente à frente ou imediatamente atrás de uma saída de emergência, e não pode obstruir a passagem para o corredor.",
+      "Deve ser instalado exclusivamente no assento do corredor da fileira central.",
+      "Só pode ser utilizado em aeronaves abaixo de 19 assentos."
+    ],
+    "correct": 1,
+    "explanation": "Para não prejudicar o acesso e o fluxo em uma evacuação de emergência, o RBAC 121.311 proíbe instalar o CRS em fileiras de saída de emergência e nas fileiras imediatamente anterior e posterior a elas, devendo ficar preferencialmente na janela.",
+    "referencia_normativa": "RBAC 121, Seção 121.311(b) e (c)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-70",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121.574 — Concentrador de Oxigênio Portátil (POC)",
+    "difficulty": "Avançado",
+    "stem": "No transporte aéreo comercial regido pelo RBAC 121, qual é a regra para o uso a bordo de Concentrador de Oxigênio Portátil (POC) pertencente ao passageiro?",
+    "options": [
+      "O passageiro pode utilizar cilindros de oxigênio gasoso pessoal sem restrição.",
+      "É terminantemente proibido qualquer equipamento médico eletrônico a bordo.",
+      "É permitido desde que o modelo seja aprovado pela ANAC/FAA para uso em aeronaves, possua baterias suficientes e o passageiro atenda aos requisitos médicos e de acomodação sem obstruir saídas.",
+      "O POC só pode ser transportado no compartimento de carga despachado."
+    ],
+    "correct": 2,
+    "explanation": "Enquanto cilindros pessoais de oxigênio gasoso/líquido de passageiros são proibidos (artigo perigoso), o RBAC 121.574 autoriza o uso de Concentradores de Oxigênio Portáteis (POC) certificados para aviação, com autonomia de bateria adequada e corretamente acomodados.",
+    "referencia_normativa": "RBAC 121, Seção 121.574; RBAC 175",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-71",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Convenção de Tóquio vs Haia — Definição de \"Aeronave em Voo\"",
+    "difficulty": "Avançado",
+    "stem": "No Direito Aeronáutico Internacional, como a Convenção de Haia (1970) e a Convenção de Montreal (1971) definem o período em que uma aeronave é considerada \"em voo\" para fins de aplicação penal?",
+    "options": [
+      "Desde a compra da passagem pelo infrator até a retirada da bagagem.",
+      "Apenas a partir do momento em que o trem de pouso principal deixa o solo na decolagem.",
+      "Somente enquanto a aeronave estiver acima de 10.000 pés de altitude.",
+      "Desde o momento em que todas as suas portas externas são fechadas após o embarque até o momento em que qualquer dessas portas é aberta para o desembarque."
+    ],
+    "correct": 3,
+    "explanation": "Para ampliar a proteção jurídica contra sequestro e sabotagem, as Convenções de Haia (1970) e Montreal (1971) consideram a aeronave \"em voo\" desde o fechamento de todas as portas externas após o embarque até a abertura de qualquer delas para desembarque.",
+    "referencia_normativa": "Convenção de Haia (1970), Art. 3º; Convenção de Montreal (1971), Art. 2º",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-72",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "SIPAER / Lei nº 12.970/2014 — Sigilo das Fontes e Relatório Final",
+    "difficulty": "Avançado",
+    "stem": "De acordo com o CBAer (alterado pela Lei nº 12.970/2014) e as normas do SIPAER, qual é a regra sobre o uso das gravações de voz da cabine (CVR) e das conclusões da investigação CENIPA em processos judiciais?",
+    "options": [
+      "As fontes SIPAER (como o CVR e relatos voluntários) gozam de sigilo para preservação da prevenção, e o Relatório Final não se destina a apurar culpa ou responsabilidade civil/criminal.",
+      "As gravações do CVR são liberadas imediatamente para a imprensa e para ações trabalhistas.",
+      "O Relatório Final do CENIPA funciona como sentença condenatória automática contra o comandante.",
+      "O CENIPA é subordinado ao Ministério Público para produzir provas criminais."
+    ],
+    "correct": 0,
+    "explanation": "A Lei nº 12.970/2014 reforçou a proteção às fontes de informação do SIPAER (CVR, FDR em certos aspectos e RCSV), garantindo que a investigação tenha finalidade exclusiva de prevenção e não sirva para atribuir culpa ou responsabilidade.",
+    "referencia_normativa": "Lei nº 7.565/1986 (CBAer), Art. 88-A a 88-Q (Lei nº 12.970/2014)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-73",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "Direito Internacional — Convenção de Haia (1970) vs Montreal (1971)",
+    "difficulty": "Avançado",
+    "stem": "Qual é a distinção fundamental entre o objeto da Convenção de Haia (1970) e o da Convenção de Montreal (1971) no combate a atos ilícitos contra a aviação civil?",
+    "options": [
+      "A Convenção de Haia trata de bagagens extraviadas e a de Montreal de tarifas aéreas.",
+      "A Convenção de Haia trata especificamente da repressão ao apoderamento ilícito de aeronaves (sequestro), enquanto a de Montreal abrange outros atos ilícitos contra a segurança da aviação civil, como sabotagem, destruição de aeronave ou instalações.",
+      "Ambas tratam exclusivamente de acidentes meteorológicos em alto-mar.",
+      "A Convenção de Haia aplica-se apenas a aeronaves militares e a de Montreal a drones."
+    ],
+    "correct": 1,
+    "explanation": "A Convenção de Haia (1970) tipificou e estabeleceu jurisdição universal para o apoderamento ilícito de aeronaves em voo (sequestro), enquanto a Convenção de Montreal (1971) criminalizou atos de violência a bordo, sabotagem, explosivos e danos a instalações de navegação aérea.",
+    "referencia_normativa": "Convenção de Haia (1970); Convenção de Montreal (1971)",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-74",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "AVSEC — Procedimento LRBL (Least Risk Bomb Location)",
+    "difficulty": "Avançado",
+    "stem": "Em um cenário de ameaça de bomba com descoberta de objeto suspeito a bordo durante o voo, o que significa o procedimento AVSEC denominado LRBL (Least Risk Bomb Location)?",
+    "options": [
+      "Colocar o artefato dentro do compartimento de baterias auxiliares no porão dianteiro.",
+      "Arremessar o objeto suspeito pela janela do cockpit durante o voo de cruzeiro.",
+      "Posicionamento do artefato suspeito no local de menor risco da aeronave (geralmente junto a uma porta externa traseira específica definida no manual do equipamento), utilizando materiais absorventes de choque/explosão, sem tentar desarmar ou abrir o objeto.",
+      "Abrir imediatamente a embalagem suspeita para verificar seu conteúdo."
+    ],
+    "correct": 2,
+    "explanation": "O LRBL é a localização designada pelo fabricante da aeronave onde uma eventual detonação causaria o menor dano estrutural crítico possível à aeronave. O objeto suspeito nunca deve ser aberto, devendo ser contido e amortecido conforme o checklist de segurança.",
+    "referencia_normativa": "Doc 8973 OACI (Manual de Segurança AVSEC); RBAC 108",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-75",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "SGSO — Matriz de Risco e Princípio ALARP",
+    "difficulty": "Avançado",
+    "stem": "No Gerenciamento de Riscos do SGSO, como é avaliado o risco de um perigo identificado e o que significa manter o risco na região \"ALARP\" (As Low As Reasonably Practicable)?",
+    "options": [
+      "Probabilidade e Severidade são ignoradas se a aeronave for nova.",
+      "O risco é avaliado apenas pelo custo financeiro do seguro, dispensando mitigação.",
+      "ALARP significa risco totalmente intolerável que obriga o fechamento definitivo da empresa.",
+      "O risco é avaliado combinando a Probabilidade de ocorrência com a Severidade das consequências; na região tolerável (ALARP), o risco deve ser reduzido com medidas mitigadoras ao nível mais baixo razoavelmente praticável."
+    ],
+    "correct": 3,
+    "explanation": "Na matriz de risco do SGSO (Doc 9859 OACI), cruza-se Probabilidade × Severidade. Riscos na faixa tolerável exigem ações mitigadoras até atingir o nível ALARP (tão baixo quanto razoavelmente praticável), equilibrando segurança e viabilidade operacional.",
+    "referencia_normativa": "Doc 9859 OACI (Manual de SGSO), Capítulo 2",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-76",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 175 — Notificação ao Comandante (NOTOC)",
+    "difficulty": "Avançado",
+    "stem": "Segundo o RBAC 175, qual é a finalidade do documento denominado NOTOC (Notification to Captain) no transporte aéreo de artigos perigosos?",
+    "options": [
+      "Informar por escrito ao Comandante, antes do voo, a relação exata dos artigos perigosos carregados nos porões (nome apropriado para embarque, classe de risco, quantidade, localização e código de resposta à emergência ERG).",
+      "Autorizar passageiros a levarem líquidos inflamáveis na bagagem de mão.",
+      "Substituir o Certificado de Aeronavegabilidade em voos cargueiros.",
+      "Comunicar à torre de controle o cardápio do serviço de bordo."
+    ],
+    "correct": 0,
+    "explanation": "O RBAC 175 exige que o operador aéreo forneça ao Comandante, por escrito e antes da partida, o NOTOC contendo todas as informações técnicas e a localização exata dos artigos perigosos embarcados, permitindo resposta adequada em caso de emergência.",
+    "referencia_normativa": "RBAC 175, Subparte C; Doc 9284 OACI",
+    "origem": "autoral"
+  },
+  {
+    "id": "LEGA-77",
+    "subject": "LEGA",
+    "carreiras": [
+      "CMS"
+    ],
+    "topic": "RBAC 121 (Subpartes N e O) — Modalidades de Treinamento de Comissários",
+    "difficulty": "Avançado",
+    "stem": "No âmbito do RBAC 121 (Programas de Treinamento), qual é a diferença entre o Treinamento de Transição e o Treinamento de Diferenças para um comissário de voo já qualificado na empresa?",
+    "options": [
+      "O Treinamento de Transição é feito apenas na admissão inicial e o de Diferenças substitui o CMA.",
+      "O Treinamento de Transição qualifica o comissário para operar um modelo de aeronave diferente do qual já está qualificado, enquanto o Treinamento de Diferenças cobre variações de equipamentos, configuração de portas ou sistemas dentro de um mesmo modelo básico.",
+      "O Treinamento de Diferenças é opcional e não precisa de aprovação da ANAC.",
+      "Ambos aplicam-se exclusivamente a mecânicos de manutenção em solo."
+    ],
+    "correct": 1,
+    "explanation": "Conforme o RBAC 121 (Subparte N), o treinamento de transição prepara o tripulante para um novo tipo/modelo de aeronave, enquanto o de diferenças aborda variações específicas (como configuração de cabine, saídas ou equipamentos de emergência) entre variantes de uma mesma aeronave.",
+    "referencia_normativa": "RBAC 121, Subparte N (Seção 121.400 e seguintes)",
     "origem": "autoral"
   }
 ]
