@@ -293,8 +293,6 @@ function buildDomHarness({ initialToken = '', innerWidth = 1280, fetchHandler } 
   reg('span', 'simSummaryDist');
   reg('strong', 'simSummaryPace');
   reg('strong', 'simSummaryTarget');
-  reg('p', 'simSummaryFocusText');
-  reg('button', 'simFocusWeakBtn', ['btn', 'btn-secondary', 'btn-sm']);
 
   const examActiveContainer = reg('section', 'examActiveContainer', ['exam-active-container', 'hidden']);
   const examLayout = createMockElement('div', '', ['exam-layout']);
@@ -2007,14 +2005,9 @@ test('runtime: simulado summary updates live and Focus Weak button selects only 
   });
 
   await env.boot();
+  assert.equal(env.byId.get('simSummarySubjects').textContent, '5 / 5');
   assert.equal(env.byId.get('simSummaryTarget').textContent, '14 de 20 acertos');
-  assert.match(env.byId.get('simSummaryFocusText').textContent, /MET/);
-
-  await env.byId.get('simFocusWeakBtn').click();
-  const checks = env.document.querySelectorAll('input[name="simSubject"]');
-  const checkedCodes = checks.filter((c) => c.checked).map((c) => c.value);
-  assert.deepEqual(checkedCodes, ['MET', 'CT', 'TSV']);
-  assert.equal(env.byId.get('simSummarySubjects').textContent, '3 / 5');
+  assert.match(env.byId.get('simSummaryPace').textContent, /\/ questão/);
 });
 
 

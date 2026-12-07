@@ -1406,21 +1406,20 @@ body.leveling-locked #mobileBottomNav {
   gap: 14px;
 }
 
-.sim-summary-title {
-  font-size: 1.08rem;
-  font-weight: 700;
-  color: var(--blue-950);
-  margin: 0;
-}
-
 .sim-summary-metrics {
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+.sim-summary-topic-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   padding: 12px 14px;
   border-radius: 10px;
-  background: var(--bg-body);
-  border: 1px solid var(--border-subtle);
+  background: rgba(14, 165, 233, 0.08);
+  border: 1px solid rgba(14, 165, 233, 0.25);
 }
 
 .sim-summary-row {
@@ -1432,7 +1431,8 @@ body.leveling-locked #mobileBottomNav {
 }
 
 .sim-summary-label {
-  color: var(--text-muted);
+  color: #0369a1;
+  font-weight: 600;
 }
 
 .sim-summary-value {
@@ -1443,32 +1443,6 @@ body.leveling-locked #mobileBottomNav {
 .sim-summary-sub {
   font-size: 0.78rem;
   color: var(--text-muted);
-  margin-top: -6px;
-}
-
-.sim-summary-focus-box {
-  padding: 12px 14px;
-  border-radius: 10px;
-  background: rgba(14, 165, 233, 0.08);
-  border: 1px solid rgba(14, 165, 233, 0.25);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.sim-summary-focus-label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #0284c7;
-}
-
-.sim-summary-focus-text {
-  font-size: 0.85rem;
-  color: var(--blue-950);
-  margin: 0;
-  line-height: 1.45;
 }
 
 @media (max-width: 1040px) {
