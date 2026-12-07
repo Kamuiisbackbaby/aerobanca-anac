@@ -4,10 +4,12 @@ const { loadQuestionBank, computeQuestionHash } = require("./data/questions");
 
 // O Railway injeta DATABASE_URL automaticamente quando você referencia o Postgres.
 // Dentro do Railway a conexão é interna (sem SSL); localmente ou via URL pública exige SSL validado.
-const isInternal = (process.env.DATABASE_URL || "").includes(".railway.internal");
+const dbUrl = process.env.DATABASE_URL || "";
+const isInternal = dbUrl.includes(".railway.internal");
+const isLocalDb = (dbUrl.includes("127.0.0.1") || dbUrl.includes("localhost")) && process.env.DATABASE_SSL !== "true";
 const rejectUnauthorized = process.env.DATABASE_SSL_REJECT_UNAUTHORIZED !== "false";
 const sslConfig =
-  process.env.DATABASE_URL && !isInternal
+  dbUrl && !isInternal && !isLocalDb
     ? {
         rejectUnauthorized,
         ...(process.env.DATABASE_SSL_CA ? { ca: process.env.DATABASE_SSL_CA } : {}),
